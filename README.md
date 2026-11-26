@@ -1,0 +1,11 @@
+# 📡 Rastreador de Precios
+
+Rastreador de precios **reales** y ofertas verificadas en **España 🇪🇸 y EE. UU. 🇺🇸**, en español e inglés.
+Menús: Moda, Tecnología, Supermercado, Belleza y Viajes.
+
+- El ahorro se mide contra la **media real de los últimos 90 días**, nunca contra el precio tachado.
+- Solo se muestran **tiendas verificadas** (5 criterios, cada uno con su prueba).
+- Solo precios actualizados en las **últimas 48 horas**.
+- Todo automático y gratuito: GitHub Pages + GitHub Actions + Python (solo librería estándar) + Telegram.
+
+Propiedad de Community16 LLC.
