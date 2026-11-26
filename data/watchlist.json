@@ -1,0 +1,110 @@
+{
+ "info": "Qué busca el rastreador en cada tienda, menú, sección y país. Se pueden añadir más líneas.",
+ "queries": [
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "hombre",
+   "q": "Hugo Boss camisa",
+   "brand": "Hugo Boss"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "mujer",
+   "q": "Guess bolso",
+   "brand": "Guess"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "zapatillas Nike Air Max",
+   "brand": "Nike"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "moviles-tablets",
+   "q": "iPhone 16 128GB nuevo",
+   "brand": "Apple"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "gaming-consolas",
+   "q": "PlayStation 5 consola",
+   "brand": "Sony"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "ordenadores-componentes",
+   "q": "tarjeta grafica RTX 4070",
+   "brand": "NVIDIA"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "perifericos",
+   "q": "auriculares Sony WH-1000XM5",
+   "brand": "Sony"
+  },
+  {
+   "region": "es",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "serum vitamina C",
+   "brand": ""
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "hombre",
+   "q": "Hugo Boss shirt",
+   "brand": "Hugo Boss"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "mujer",
+   "q": "Guess handbag",
+   "brand": "Guess"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "Nike Air Max sneakers",
+   "brand": "Nike"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "moviles-tablets",
+   "q": "iPhone 16 128GB unlocked new",
+   "brand": "Apple"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "gaming-consolas",
+   "q": "PlayStation 5 console",
+   "brand": "Sony"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "ordenadores-componentes",
+   "q": "RTX 4070 graphics card",
+   "brand": "NVIDIA"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "perifericos",
+   "q": "Sony WH-1000XM5 headphones",
+   "brand": "Sony"
+  }
+ ]
+}
