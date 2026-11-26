@@ -1,0 +1,47 @@
+name: Rastreador de precios
+
+on:
+  schedule:
+    - cron: "17 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rastreador
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Precios reales de eBay
+        env:
+          EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
+          EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+          EBAY_CAMPAIGN_ID: ${{ secrets.EBAY_CAMPAIGN_ID }}
+        run: python scripts/fetch_ebay.py
+
+      - name: Motor anti falsas rebajas
+        run: python scripts/deal_radar_engine.py
+
+      - name: Avisos de Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/telegram_notifier.py
+
+      - name: Guardar datos
+        run: |
+          git config user.name "rastreador-bot"
+          git config user.email "rastreador-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Rastreador: datos actualizados"
+          git push
