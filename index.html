@@ -361,7 +361,7 @@ function render(){
   document.documentElement.lang = S.lang; document.title = t.title;
   $("#q").placeholder = t.search;
   $("#toggles").innerHTML =
-    `<button class="${S.region==="es"?"on":""}" onclick="setRegion('es')">🇪🇸</button><button class="${S.region==="us"?"on":""}" onclick="setRegion('us')">🇺🇸</button>`+
+    `<button class="${S.region==="es"?"on":""}" onclick="setRegion('es')">${t.region.es}</button><button class="${S.region==="us"?"on":""}" onclick="setRegion('us')">${t.region.us}</button>`+
     `<button class="${S.lang==="es"?"on":""}" onclick="setLang('es')">ES</button><button class="${S.lang==="en"?"on":""}" onclick="setLang('en')">EN</button>`;
   $("#nav").innerHTML = Object.entries(t.menus).map(([k,v]) =>
     `<button class="${S.menu===k?"on":""}" onclick="go('${k}')">${v}</button>`).join("");
