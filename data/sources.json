@@ -1,0 +1,67 @@
+{
+ "info": "Tiendas donde rastreamos. Cada una se conecta por su vía oficial y gratuita. Solo salen en la web cuando pasan los 5 criterios de stores.json.",
+ "sources": [
+  {
+   "name": "eBay",
+   "regions": [
+    "es",
+    "us"
+   ],
+   "via": "API oficial gratuita de eBay (Browse API) + eBay Partner Network",
+   "status": "listo, falta conectar la cuenta"
+  },
+  {
+   "name": "Amazon",
+   "regions": [
+    "es",
+    "us"
+   ],
+   "via": "Programa de Afiliados de Amazon",
+   "status": "pendiente de alta"
+  },
+  {
+   "name": "El Corte Inglés",
+   "regions": [
+    "es"
+   ],
+   "via": "Programa de afiliados oficial",
+   "status": "pendiente de alta"
+  },
+  {
+   "name": "Guess",
+   "regions": [
+    "es",
+    "us"
+   ],
+   "via": "Programa de afiliados oficial",
+   "status": "pendiente de alta"
+  },
+  {
+   "name": "Hugo Boss",
+   "regions": [
+    "es",
+    "us"
+   ],
+   "via": "Programa de afiliados oficial",
+   "status": "pendiente de alta"
+  },
+  {
+   "name": "AliExpress",
+   "regions": [
+    "es",
+    "us"
+   ],
+   "via": "AliExpress Portals (afiliados)",
+   "status": "pendiente de alta"
+  },
+  {
+   "name": "Shein",
+   "regions": [
+    "es",
+    "us"
+   ],
+   "via": "Programa de afiliados oficial",
+   "status": "pendiente de alta"
+  }
+ ]
+}
