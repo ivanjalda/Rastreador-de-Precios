@@ -1,27 +1,87 @@
 #!/usr/bin/env python3
 """
-Rastreador de Precios - Motor de mejora diaria.
+Rastreador de Precios - MOTOR DE MEJORA DIARIA (aparte del motor de mantenimiento).
 
-Una vez al día hace crecer la web con datos reales:
-  1) Amplía la cobertura: añade cada día nuevas búsquedas reales a data/watchlist.json,
-     empezando por las secciones con menos productos (España y EE. UU.).
-     El rastreador trae después sus precios reales: nunca se inventa nada.
-  2) Actualiza el mapa de la web (sitemap.xml) para que Google y Bing vuelvan a pasar.
-  3) Mide cómo va la web y escribe un informe con próximos pasos en data/growth.json
-     (se ve en el Panel del dueño).
+El mantenimiento revisa y arregla errores. Este motor hace CRECER la web cada día,
+siempre con datos reales (nunca inventa precios ni ofertas):
+
+  1) Más productos: añade cada día nuevas búsquedas reales (España y EE. UU.),
+     empezando por las secciones con menos productos. El rastreador trae sus precios.
+  2) Limpieza de la lista: quita búsquedas repetidas o mal escritas.
+  3) Páginas para Google y Bing: crea y refresca una página propia por menú,
+     en español (/es/...) y en inglés (/en/...), con las ofertas reales del día
+     o con los productos que se están vigilando.
+  4) Mapa de la web (sitemap.xml) con todas las páginas y la fecha de hoy.
+  5) Revisión de calidad de la web (textos para Google, imagen para redes, logo...).
+  6) Novedades: guarda lo mejorado cada día en data/changelog.json y el informe
+     con próximos pasos en data/growth.json (se ve en el Panel del dueño).
+
 Solo librería estándar.
 """
 
 import json
 import os
 from datetime import datetime, timezone
+from html import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 SITE = os.environ.get("SITE_URL", "https://ivanjalda.github.io/Rastreador-de-Precios/").rstrip("/") + "/"
-NEW_PER_DAY = 2
+BRAND = os.environ.get("BRAND_NAME", "Rastreador de Precios")
+NEW_PER_DAY = 3
+MAX_DEALS_PER_PAGE = 24
 
-# Búsquedas de productos reales y populares, por sección: (sección, menú, es, us, marca)
+MENUS = ["moda", "tecnologia", "supermercado", "belleza", "viajes"]
+SLUG_EN = {"moda": "fashion", "tecnologia": "tech", "supermercado": "grocery",
+           "belleza": "beauty", "viajes": "travel"}
+TXT = {
+    "es": {
+        "region": "es", "locale": "es_ES", "home": "Inicio",
+        "names": {"moda": "Moda", "tecnologia": "Tecnología", "supermercado": "Supermercado",
+                  "belleza": "Belleza", "viajes": "Viajes"},
+        "title": "Ofertas reales de {m} en España: mejor precio hoy | {b}",
+        "desc": "Ofertas reales de {m} comparadas con la media de los últimos 90 días. "
+                "Solo tiendas fiables con envío verificado. Actualizado cada día.",
+        "h1": "Ofertas reales de {m}",
+        "lead": "Comparamos el precio de hoy con la media real de los últimos 90 días. "
+                "Si una rebaja es falsa, no sale aquí.",
+        "deals": "Mejores precios de hoy",
+        "none": "Estamos reuniendo el historial de precios. Las ofertas aparecen cuando "
+                "hay datos reales suficientes (mínimo 30 días).",
+        "watching": "Productos que ya estamos vigilando",
+        "open": "Abrir la web completa",
+        "save": "ahorro", "avg": "media 90 días", "go": "Ver en la tienda",
+        "updated": "Actualizado", "other": "English version",
+        "home_title": "{b}: ofertas reales y mejor precio en España",
+        "home_h1": "Ofertas reales, sin rebajas falsas",
+        "home_lead": "Moda, tecnología, supermercado, belleza y viajes. "
+                     "Cada precio se compara con su media real de 90 días.",
+    },
+    "en": {
+        "region": "us", "locale": "en_US", "home": "Home",
+        "names": {"moda": "Fashion", "tecnologia": "Tech", "supermercado": "Grocery",
+                  "belleza": "Beauty", "viajes": "Travel"},
+        "title": "Real {m} deals in the USA: best price today | {b}",
+        "desc": "Real {m} deals compared with the 90-day average price. "
+                "Only trusted stores with verified shipping. Updated every day.",
+        "h1": "Real {m} deals",
+        "lead": "We compare today's price with the real average of the last 90 days. "
+                "Fake sales never show up here.",
+        "deals": "Best prices today",
+        "none": "We are building the price history. Deals appear once there is enough "
+                "real data (at least 30 days).",
+        "watching": "Products we are already tracking",
+        "open": "Open the full site",
+        "save": "off", "avg": "90-day avg", "go": "See in store",
+        "updated": "Updated", "other": "Versión en español",
+        "home_title": "{b}: real deals and best prices in the USA",
+        "home_h1": "Real deals, no fake sales",
+        "home_lead": "Fashion, tech, grocery, beauty and travel. "
+                     "Every price is checked against its real 90-day average.",
+    },
+}
+
+# Búsquedas de productos reales y populares: (menú, sección, España, EE. UU., marca)
 POOL = [
     ("moda", "hombre", "Tommy Hilfiger polo hombre", "Tommy Hilfiger polo men", "Tommy Hilfiger"),
     ("moda", "mujer", "Michael Kors bolso", "Michael Kors handbag", "Michael Kors"),
@@ -30,6 +90,13 @@ POOL = [
     ("moda", "calzado-complementos", "reloj Casio G-Shock", "Casio G-Shock watch", "Casio"),
     ("moda", "mujer", "Calvin Klein bolso mujer", "Calvin Klein women bag", "Calvin Klein"),
     ("moda", "calzado-complementos", "New Balance 530", "New Balance 530 sneakers", "New Balance"),
+    ("moda", "hombre", "Hugo Boss camisa hombre", "Hugo Boss shirt men", "Hugo Boss"),
+    ("moda", "mujer", "Guess bolso mujer", "Guess women handbag", "Guess"),
+    ("moda", "calzado-complementos", "Ray-Ban Wayfarer", "Ray-Ban Wayfarer sunglasses", "Ray-Ban"),
+    ("moda", "calzado-complementos", "Nike Air Force 1", "Nike Air Force 1 sneakers", "Nike"),
+    ("moda", "hombre", "Ralph Lauren polo hombre", "Ralph Lauren polo men", "Ralph Lauren"),
+    ("moda", "mujer", "Pandora pulsera", "Pandora bracelet", "Pandora"),
+    ("moda", "calzado-complementos", "Converse Chuck Taylor", "Converse Chuck Taylor", "Converse"),
     ("tecnologia", "moviles-tablets", "Samsung Galaxy S25 nuevo", "Samsung Galaxy S25 unlocked new", "Samsung"),
     ("tecnologia", "moviles-tablets", "iPad Air M2 nuevo", "iPad Air M2 new", "Apple"),
     ("tecnologia", "perifericos", "AirPods Pro 2", "AirPods Pro 2", "Apple"),
@@ -40,20 +107,36 @@ POOL = [
     ("tecnologia", "tv-audio", "Sonos Era 100", "Sonos Era 100 speaker", "Sonos"),
     ("tecnologia", "tv-audio", "barra de sonido Samsung", "Samsung soundbar", "Samsung"),
     ("tecnologia", "perifericos", "Logitech MX Master 3S", "Logitech MX Master 3S mouse", "Logitech"),
+    ("tecnologia", "moviles-tablets", "Apple Watch Series 10", "Apple Watch Series 10", "Apple"),
+    ("tecnologia", "tv-audio", "Sony WH-1000XM5", "Sony WH-1000XM5 headphones", "Sony"),
+    ("tecnologia", "gaming-consolas", "mando DualSense PS5", "PS5 DualSense controller", "Sony"),
+    ("tecnologia", "perifericos", "Kindle Paperwhite", "Kindle Paperwhite", "Amazon"),
+    ("tecnologia", "tv-audio", "JBL Charge 5", "JBL Charge 5 speaker", "JBL"),
+    ("tecnologia", "ordenadores-componentes", "monitor LG UltraGear 27", "LG UltraGear 27 monitor", "LG"),
+    ("tecnologia", "perifericos", "GoPro Hero 12", "GoPro Hero 12", "GoPro"),
     ("belleza", "cremas-serums", "La Roche-Posay Effaclar Duo", "La Roche-Posay Effaclar Duo", "La Roche-Posay"),
     ("belleza", "cremas-serums", "The Ordinary Niacinamide 10%", "The Ordinary Niacinamide 10%", "The Ordinary"),
     ("belleza", "cremas-serums", "CeraVe crema hidratante", "CeraVe moisturizing cream", "CeraVe"),
     ("belleza", "alternativas", "serum retinol 0.5%", "retinol serum 0.5%", ""),
+    ("belleza", "cremas-serums", "ISDIN Fusion Water SPF 50", "ISDIN Eryfotona SPF 50", "ISDIN"),
+    ("belleza", "cremas-serums", "Clinique Moisture Surge", "Clinique Moisture Surge", "Clinique"),
+    ("belleza", "alternativas", "perfume Carolina Herrera Good Girl", "Carolina Herrera Good Girl perfume", "Carolina Herrera"),
+    ("belleza", "alternativas", "Dyson Airwrap", "Dyson Airwrap", "Dyson"),
+    ("belleza", "cremas-serums", "Estée Lauder Advanced Night Repair", "Estee Lauder Advanced Night Repair", "Estée Lauder"),
     ("supermercado", "proteinas-saludable", "proteína whey 1kg", "whey protein 2lb", ""),
     ("supermercado", "bebidas", "café en grano 1kg", "whole bean coffee 2lb", ""),
     ("supermercado", "despensa", "aceite de oliva virgen extra 5 litros", "extra virgin olive oil 3 liter", ""),
+    ("supermercado", "bebidas", "cápsulas Nespresso", "Nespresso capsules", "Nespresso"),
+    ("supermercado", "proteinas-saludable", "creatina monohidrato 500g", "creatine monohydrate 500g", ""),
+    ("supermercado", "despensa", "detergente Ariel cápsulas", "Tide pods", ""),
+    ("supermercado", "packs-ahorro", "pack pañales Dodot", "Pampers diapers pack", ""),
+    ("supermercado", "bebidas", "té matcha en polvo", "matcha green tea powder", ""),
 ]
 
 
 def load(name, default):
-    path = os.path.join(DATA, name)
     try:
-        with open(path, "r", encoding="utf-8") as fh:
+        with open(os.path.join(DATA, name), "r", encoding="utf-8") as fh:
             return json.load(fh)
     except Exception:  # noqa: BLE001
         return default
@@ -65,41 +148,262 @@ def save(path, payload):
         fh.write("\n")
 
 
-def main():
-    today = datetime.now(timezone.utc).date().isoformat()
-    growth = load("growth.json", {"history": []})
-    if growth.get("last_day") == today:
-        print("La mejora de hoy ya está hecha.")
-        return
+def write_text(rel, text):
+    path = os.path.join(ROOT, rel)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    old = None
+    if os.path.exists(path):
+        with open(path, "r", encoding="utf-8") as fh:
+            old = fh.read()
+    if old != text:
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(text)
+        return True
+    return False
 
+
+# ---------- 1 y 2: lista de productos ----------
+def grow_watchlist(improvements):
     watch = load("watchlist.json", {"queries": []})
-    queries = watch.setdefault("queries", [])
-    have = {(q["region"], q["q"].lower()) for q in queries}
+    raw = watch.get("queries", [])
+    clean, seen = [], set()
+    for q in raw:
+        if not isinstance(q, dict) or not str(q.get("q", "")).strip():
+            continue
+        if q.get("region") not in ("es", "us") or q.get("menu") not in MENUS:
+            continue
+        key = (q["region"], q["q"].strip().lower())
+        if key in seen:
+            continue
+        seen.add(key)
+        clean.append(q)
+    removed = len(raw) - len(clean)
+    if removed:
+        improvements.append("Lista de productos limpiada: %d búsquedas repetidas o mal escritas quitadas" % removed)
 
-    # Secciones con menos búsquedas primero
     count = {}
-    for q in queries:
-        count[(q["menu"], q["section"])] = count.get((q["menu"], q["section"]), 0) + 1
+    for q in clean:
+        count[(q["menu"], q.get("section"))] = count.get((q["menu"], q.get("section")), 0) + 1
     pool = sorted(POOL, key=lambda p: count.get((p[0], p[1]), 0))
-
     added = []
     for menu, section, q_es, q_us, brand in pool:
         if len(added) >= NEW_PER_DAY:
             break
-        if ("es", q_es.lower()) in have:
+        if ("es", q_es.lower()) in seen:
             continue
-        queries.append({"region": "es", "menu": menu, "section": section, "q": q_es, "brand": brand})
-        queries.append({"region": "us", "menu": menu, "section": section, "q": q_us, "brand": brand})
+        clean.append({"region": "es", "menu": menu, "section": section, "q": q_es, "brand": brand})
+        clean.append({"region": "us", "menu": menu, "section": section, "q": q_us, "brand": brand})
+        seen.add(("es", q_es.lower()))
         added.append(q_es)
     if added:
+        improvements.append("Nuevos productos vigilados en España y EE. UU.: " + ", ".join(added))
+    if added or removed:
+        watch["queries"] = clean
         save(os.path.join(DATA, "watchlist.json"), watch)
+    return added, clean
 
-    # Mapa de la web con la fecha de hoy
-    with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as fh:
-        fh.write('<?xml version="1.0" encoding="UTF-8"?>\n'
-                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                 '  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>\n'
-                 '</urlset>\n' % (SITE, today))
+
+# ---------- 3: páginas para Google ----------
+CSS = """*{box-sizing:border-box}body{margin:0;background:#0b0f14;color:#e6edf3;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:#22d3a6}.wrap{width:100%;padding:0 clamp(14px,3vw,48px)}
+header{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid #1c2733;flex-wrap:wrap}
+header img{width:40px;height:40px;border-radius:10px}header b{font-size:20px;color:#fff}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}nav a{padding:7px 12px;border:1px solid #1c2733;border-radius:999px;text-decoration:none;color:#c9d4df;font-size:14px}
+nav a.on{background:#22d3a6;color:#04120d;border-color:#22d3a6}
+h1{font-size:clamp(26px,4vw,44px);margin:28px 0 8px;color:#fff}.lead{color:#9fb0c0;max-width:900px}
+h2{margin:30px 0 14px;font-size:22px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:#111821;border:1px solid #1c2733;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.card h3{margin:0;font-size:16px;color:#fff}.price{font-size:24px;font-weight:700;color:#22d3a6}
+.save{display:inline-block;background:#f5c542;color:#1a1300;border-radius:999px;padding:2px 10px;font-weight:700;font-size:13px}
+.muted{color:#8193a5;font-size:13px}.badge{font-size:12px;border:1px solid #2a3a4a;border-radius:999px;padding:2px 8px;margin-right:4px}
+.btn{display:inline-block;margin-top:auto;padding:10px 14px;border-radius:10px;background:#22d3a6;color:#04120d;font-weight:700;text-decoration:none;text-align:center}
+.cta{display:inline-block;margin:26px 0;padding:14px 22px;border-radius:12px;background:#f5c542;color:#1a1300;font-weight:800;text-decoration:none}
+ul.watch{columns:3 220px;padding-left:18px;color:#c9d4df}footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid #1c2733;color:#8193a5;font-size:13px}"""
+
+
+def page_url(lang, menu=None):
+    if menu is None:
+        return "%s%s/" % (SITE, lang)
+    return "%s%s/%s/" % (SITE, lang, menu if lang == "es" else SLUG_EN[menu])
+
+
+def money(v, cur, lang):
+    try:
+        s = "{:,.2f}".format(float(v))
+    except Exception:  # noqa: BLE001
+        return ""
+    if lang == "es":
+        s = s.replace(",", "X").replace(".", ",").replace("X", ".")
+        return "%s %s" % (s, "€" if cur == "EUR" else cur)
+    return ("$" if cur == "USD" else cur + " ") + s
+
+
+def build_page(lang, menu, deals, watch, today):
+    t = TXT[lang]
+    other = "en" if lang == "es" else "es"
+    is_home = menu is None
+    mname = "" if is_home else t["names"][menu]
+    title = (t["home_title"] if is_home else t["title"]).format(m=mname.lower() if lang == "es" else mname, b=BRAND)
+    desc = t["desc"].format(m=mname.lower() if lang == "es" else mname) if not is_home else t["home_lead"]
+    h1 = t["home_h1"] if is_home else t["h1"].format(m=mname.lower() if lang == "es" else mname)
+    url = page_url(lang, menu)
+    depth = "../" if is_home else "../../"
+    region = t["region"]
+
+    mine = [d for d in deals if d.get("region") == region and (is_home or d.get("menu") == menu)]
+    mine.sort(key=lambda d: -(d.get("saving_pct") or 0))
+    mine = mine[:MAX_DEALS_PER_PAGE]
+
+    nav = ['<a href="%s"%s>%s</a>' % (page_url(lang), ' class="on"' if is_home else "", t["home"])]
+    for m in MENUS:
+        nav.append('<a href="%s"%s>%s</a>' % (page_url(lang, m), ' class="on"' if m == menu else "", t["names"][m]))
+    nav.append('<a href="%s" hreflang="%s">%s</a>' % (page_url(other, menu), other, TXT[lang]["other"]))
+
+    cards = []
+    for d in mine:
+        b = d.get("best") or {}
+        cur = b.get("currency", "EUR" if region == "es" else "USD")
+        badges = "".join('<span class="badge">%s</span>' % escape(str(x)) for x in (d.get("badges") or [])[:3])
+        save_txt = ('<span class="save">-%d%% %s</span>' % (round(d["saving_pct"]), t["save"])) if d.get("saving_pct") else ""
+        avg = ('<span class="muted">%s: %s</span>' % (t["avg"], money(b.get("avg90"), cur, lang))) if b.get("avg90") else ""
+        cards.append(
+            '<article class="card"><h3>%s</h3><div class="price">%s</div><div>%s</div>%s'
+            '<div class="muted">%s</div><div>%s</div>'
+            '<a class="btn" href="%s" target="_blank" rel="sponsored nofollow noopener">%s</a></article>'
+            % (escape(d.get("name", "")), money(b.get("price"), cur, lang), save_txt, avg,
+               escape(b.get("store_name", "")), badges, escape(b.get("url", "#")), t["go"]))
+
+    if cards:
+        body = '<h2>%s</h2><div class="grid">%s</div>' % (t["deals"], "".join(cards))
+    else:
+        tracked = sorted({q["q"] for q in watch if q.get("region") == region and (is_home or q.get("menu") == menu)})
+        items = "".join("<li>%s</li>" % escape(x) for x in tracked[:60])
+        body = '<p class="lead">%s</p>' % t["none"]
+        if items:
+            body += '<h2>%s</h2><ul class="watch">%s</ul>' % (t["watching"], items)
+
+    app_hash = "" if is_home else "#" + menu
+    set_pref = "try{localStorage.setItem('lang','%s');localStorage.setItem('region','%s')}catch(e){}" % (lang, region)
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": url,
+          "inLanguage": lang, "isPartOf": {"@type": "WebSite", "name": BRAND, "url": SITE}}
+    if mine:
+        ld["mainEntity"] = {"@type": "ItemList", "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": d.get("name", ""),
+             "url": (d.get("best") or {}).get("url", "")} for i, d in enumerate(mine)]}
+
+    return """<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="{lang}" href="{url}">
+<link rel="alternate" hreflang="{other}" href="{other_url}">
+<link rel="alternate" hreflang="x-default" href="{site}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{site}assets/og.png">
+<meta property="og:locale" content="{locale}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="{depth}assets/logo.png">
+<link rel="apple-touch-icon" href="{depth}assets/logo.png">
+<script type="application/ld+json">{ld}</script>
+<style>{css}</style>
+</head>
+<body>
+<div class="wrap">
+<header><a href="{depth}"><img src="{depth}assets/logo.png" alt="{brand}"></a><b>{brand}</b><nav>{nav}</nav></header>
+<main>
+<h1>{h1}</h1>
+<p class="lead">{lead}</p>
+{body}
+<a class="cta" href="{depth}{app_hash}" onclick="{set_pref}">{open} →</a>
+</main>
+<footer>{updated}: {today} · Community16 LLC · Albuquerque, New Mexico, USA</footer>
+</div>
+</body>
+</html>
+""".format(lang=lang, title=escape(title), desc=escape(desc), url=url, other=other,
+           other_url=page_url(other, menu), site=SITE, locale=t["locale"], depth=depth,
+           ld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), css=CSS, brand=escape(BRAND),
+           nav="".join(nav), h1=escape(h1), lead=escape(t["lead"] if not is_home else t["home_lead"]),
+           body=body, app_hash=app_hash, set_pref=set_pref, open=t["open"],
+           updated=t["updated"], today=today)
+
+
+def build_pages(watch, today, improvements):
+    deals = load("deals.json", {"deals": []}).get("deals", []) or []
+    pages, changed = [], 0
+    for lang in ("es", "en"):
+        for menu in [None] + MENUS:
+            rel = "%s/index.html" % lang if menu is None else "%s/%s/index.html" % (
+                lang, menu if lang == "es" else SLUG_EN[menu])
+            if write_text(rel, build_page(lang, menu, deals, watch, today)):
+                changed += 1
+            pages.append(page_url(lang, menu))
+    if changed:
+        improvements.append("Páginas para Google y Bing actualizadas: %d (español e inglés)" % changed)
+    return pages
+
+
+# ---------- 4: mapa de la web ----------
+def write_sitemap(pages, today):
+    rows = ['  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>'
+            % (SITE, today)]
+    for p in pages:
+        rows.append('  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>'
+                    % (p, today))
+    write_text("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(rows) + "\n</urlset>\n")
+
+
+# ---------- 5: revisión de calidad ----------
+def quality_audit():
+    notes = []
+    try:
+        with open(os.path.join(ROOT, "index.html"), "r", encoding="utf-8") as fh:
+            html = fh.read()
+    except Exception:  # noqa: BLE001
+        return ["No se pudo leer la página principal"]
+    checks = {
+        'name="description"': "Falta la descripción para Google en la página principal",
+        'og:image': "Falta la imagen para compartir en redes",
+        'rel="canonical"': "Falta la dirección principal (canonical)",
+        'application/ld+json': "Faltan los datos de empresa para Google",
+        'name="viewport"': "Falta el ajuste para móvil",
+    }
+    for needle, msg in checks.items():
+        if needle not in html:
+            notes.append(msg)
+    for asset in ("assets/logo.png", "assets/og.png"):
+        if not os.path.exists(os.path.join(ROOT, asset)):
+            notes.append("Falta la imagen " + asset)
+    size_kb = len(html.encode("utf-8")) / 1024
+    if size_kb > 150:
+        notes.append("La página principal pesa %d KB: conviene aligerarla" % size_kb)
+    return notes
+
+
+def main():
+    today = datetime.now(timezone.utc).date().isoformat()
+    growth = load("growth.json", {"history": []})
+    force = os.environ.get("FORCE") == "1"
+    if growth.get("last_day") == today and not force:
+        print("La mejora de hoy ya está hecha.")
+        return
+
+    improvements = []
+    added, watch = grow_watchlist(improvements)
+    pages = build_pages(watch, today, improvements)
+    write_sitemap(pages, today)
+    audit = quality_audit()
+    if not audit:
+        improvements.append("Revisión de calidad superada: textos para Google, imagen para redes y logo correctos")
 
     status = load("status.json", {})
     health = load("health.json", {})
@@ -107,7 +411,7 @@ def main():
     pending = [s["name"] for s in sources if "pendiente" in s.get("status", "") or "falta" in s.get("status", "")]
     empty_menus = [m for m, n in (status.get("deals_by_menu") or {}).items() if not n]
 
-    next_steps = []
+    next_steps = list(audit)
     if pending:
         next_steps.append("Conectar tiendas: " + ", ".join(pending[:4]))
     if empty_menus:
@@ -117,14 +421,19 @@ def main():
     if health and not health.get("ok", True):
         next_steps.append("Revisar avisos del mantenimiento")
 
-    entry = {"date": today, "added_queries": added,
-             "products_tracked": status.get("products_in", 0),
-             "deals_published": status.get("deals_out", 0),
-             "watchlist_size": len(queries)}
-    growth = {"last_day": today, "today": entry, "next_steps": next_steps,
-              "history": (growth.get("history", []) + [entry])[-90:]}
-    save(os.path.join(DATA, "growth.json"), growth)
-    print(json.dumps(entry, ensure_ascii=False))
+    entry = {"date": today, "added_queries": added, "improvements": improvements,
+             "pages": len(pages) + 1, "products_tracked": status.get("products_in", 0),
+             "deals_published": status.get("deals_out", 0), "watchlist_size": len(watch)}
+    history = [h for h in growth.get("history", []) if h.get("date") != today]
+    save(os.path.join(DATA, "growth.json"), {
+        "engine": "motor de mejora diaria", "last_day": today, "today": entry,
+        "next_steps": next_steps, "history": (history + [entry])[-90:]})
+
+    log = load("changelog.json", {"days": []})
+    days = [d for d in log.get("days", []) if d.get("date") != today]
+    days.append({"date": today, "improvements": improvements})
+    save(os.path.join(DATA, "changelog.json"), {"days": days[-120:]})
+    print(json.dumps(entry, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":
