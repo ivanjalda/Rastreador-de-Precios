@@ -210,7 +210,7 @@
       ? `<div class="box" style="display:flex;justify-content:space-between;align-items:center"><div><b>${t.hello}, ${esc(USER.displayName || USER.email)}</b><br><span class="meta">${t.plan}: ${t.free}</span></div><button class="mebtn" onclick="doLogout()">${t.logout}</button></div>`
       : `<div class="box" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span class="meta">${FIREBASE_CONFIG ? "" : t.loginSoon}</span><button class="mebtn" onclick="doLogin()">${t.login}</button></div>`;
     return `<h2 style="margin-top:22px">${t.me}</h2>${head}
-      ${isAdmin() ? adminHTML() + careHTML() : ""}
+      ${isAdmin() ? adminHTML() + (window.enginesHTML ? enginesHTML() : "") + careHTML() : ""}
       <h2>${t.favs}</h2>
       ${items.length ? `<div class="cards">${items.map(cardHTML).join("")}</div>` : `<div class="empty">${t.favEmpty}</div>`}
       ${plansHTML()}`;
@@ -247,10 +247,11 @@
   function list(ds) {
     return ds.slice(0, 5).map((d) => `• <a href="${esc(safeUrl(d.best.url))}" target="_blank" rel="nofollow sponsored noopener">${esc(d.name)}</a> — <b>${money(d.best.price, d.best.currency)}</b> ${d.saving_pct ? `(-${Math.round(d.saving_pct)}%)` : ""} · ${esc(d.best.store_name)}`).join("<br>");
   }
-  function answer(q) {
+  function offList(os) { return os.slice(0, 5).map((o) => `• <a href="${esc(safeUrl(o.url))}" target="_blank" rel="nofollow noopener">${esc(o.title)}</a> — <b>${o.price != null ? money(o.price, o.currency) : ""}</b> · ${esc(o.store)}`).join("<br>"); }
+function answer(q) {
     const t = tx(), s = q.toLowerCase();
     const has = (...w) => w.some((x) => s.includes(x));
-    if (has("chollo", "mejor", "top", "best", "deal")) { const ds = D.deals.filter((d) => d.region === S.region); return ds.length ? t.top + "<br>" + list(ds) : t.topEmpty; }
+    if (has("chollo", "mejor", "top", "best", "deal")) { const ds = D.deals.filter((d) => d.region === S.region); if (ds.length) return t.top + "<br>" + list(ds); const os = (typeof OFF !== "undefined" ? OFF : []).filter((o) => o.region === S.region).sort((a, b) => (b.temp || 0) - (a.temp || 0)); return os.length ? t.top + "<br>" + offList(os) : t.topEmpty; }
     if (has("fiab", "estafa", "seguro", "verific", "reliab", "scam", "safe", "trust")) return t.aTrust;
     if (has("falsa", "rebaja", "media", "fake", "average", "sale")) return t.aFake;
     if (has("premium", "telegram", "suscrip", "plan", "pagar", "subscri")) return t.aPrem;
@@ -258,7 +259,7 @@
     if (has("hola", "ayuda", "help", "hello", "hi ")) return t.aHelp;
     const words = s.split(/\s+/).filter((w) => w.length > 1);
     const ds = D.deals.filter((d) => words.every((w) => (d.name + " " + d.brand).toLowerCase().includes(w)));
-    return ds.length ? t.found + "<br>" + list(ds) : t.notFound;
+    if (ds.length) return t.found + "<br>" + list(ds); const os = (typeof OFF !== "undefined" ? OFF : []).filter((o) => o.region === S.region && words.every((w) => (o.title + " " + o.store).toLowerCase().includes(w))); return os.length ? t.found + "<br>" + offList(os) : t.notFound;
   }
   function ask(q) { if (!q.trim()) return; say(esc(q), "u"); setTimeout(() => say(answer(q)), 250); }
   function botLang() {
