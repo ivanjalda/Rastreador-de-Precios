@@ -105,6 +105,34 @@
    "section": "perifericos",
    "q": "Sony WH-1000XM5 headphones",
    "brand": "Sony"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "tv-audio",
+   "q": "Sonos Era 100",
+   "brand": "Sonos"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "tv-audio",
+   "q": "Sonos Era 100 speaker",
+   "brand": "Sonos"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "tv-audio",
+   "q": "barra de sonido Samsung",
+   "brand": "Samsung"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "tv-audio",
+   "q": "Samsung soundbar",
+   "brand": "Samsung"
   }
  ]
 }

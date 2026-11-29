@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-29T02:06:37.899532+00:00",
+  "ok": true,
+  "checks": [
+    {
+      "name": "Archivos imprescindibles",
+      "ok": true
+    },
+    {
+      "name": "Archivos de datos",
+      "ok": true
+    },
+    {
+      "name": "Motores (código)",
+      "ok": true
+    },
+    {
+      "name": "Web en línea",
+      "ok": true
+    },
+    {
+      "name": "Motor de precios al día",
+      "ok": true
+    },
+    {
+      "name": "Automatizaciones",
+      "ok": true
+    }
+  ],
+  "fixes": [],
+  "warnings": [],
+  "history": [
+    {
+      "date": "2026-11-29T02:06:37.899532+00:00",
+      "ok": true,
+      "fixes": 0
+    }
+  ]
+}
