@@ -1,0 +1,125 @@
+{
+ "generated": "2026-11-29T21:53:08.900190+00:00",
+ "es": {
+  "featured": [
+   "15b650f022a3",
+   "8ab8c18954e6",
+   "438ebdde4968",
+   "0d03508aa726",
+   "ae75ddd49ef8",
+   "797dea74b43b",
+   "51d4d7b061b5",
+   "ab23599f7940",
+   "18c6ff785aff",
+   "80b6f6e77a95",
+   "8098b4c37fed",
+   "d7492fcddc8e"
+  ],
+  "per_menu": {
+   "tecnologia": [
+    "ab23599f7940",
+    "0d03508aa726",
+    "797dea74b43b",
+    "0ffa8c8f5b46"
+   ],
+   "supermercado": [
+    "18c6ff785aff",
+    "8098b4c37fed",
+    "15b650f022a3",
+    "ee408386190d"
+   ],
+   "moda": [
+    "438ebdde4968",
+    "da9c4e6804c3",
+    "449fc579cf88",
+    "51a1cfddae17"
+   ],
+   "belleza": [
+    "9a28e3405639",
+    "751607898520",
+    "13e99ee63e1f",
+    "815413ca162a"
+   ]
+  },
+  "free": [
+   "3854c773dd4d",
+   "18c6ff785aff",
+   "49918cd83969",
+   "f2c9a43330ad",
+   "969498030148",
+   "b234540c57e7"
+  ],
+  "stores_live": [
+   "AliExpress",
+   "Amazon",
+   "Carrefour",
+   "Decathlon",
+   "El Corte Inglés",
+   "Guess",
+   "Lidl",
+   "MediaMarkt",
+   "Miravia",
+   "PcComponentes",
+   "Sprinter",
+   "Steam",
+   "Zalando",
+   "eBay"
+  ]
+ },
+ "us": {
+  "featured": [
+   "e86d1a33cd9e",
+   "54ba7d6da8de",
+   "d2d480b4b91a",
+   "10a5935e102b",
+   "06f5d46bfa7f",
+   "36345b9382b3",
+   "c8003848c7a2",
+   "a8b51802e757",
+   "8a6940fd2af4",
+   "3a7066c66a9e",
+   "ae94cafbc6ef",
+   "bf10a8533193"
+  ],
+  "per_menu": {
+   "belleza": [
+    "a8b51802e757",
+    "81f3bfbf889b",
+    "5cd5ef5e6ea5",
+    "f7260afc7b71"
+   ],
+   "moda": [
+    "8a6940fd2af4",
+    "3a7066c66a9e",
+    "06bf724d0634",
+    "238c3605192c"
+   ],
+   "tecnologia": [
+    "54ba7d6da8de",
+    "10a5935e102b",
+    "06f5d46bfa7f",
+    "b9b794b6b73e"
+   ],
+   "supermercado": [
+    "99b7d306208f"
+   ]
+  },
+  "free": [
+   "52e26c933388",
+   "05b3f2195c2d",
+   "8dad906f7ada",
+   "e2e9f0cf2635",
+   "8ff2d1cc6b4a",
+   "c16bf55718af"
+  ],
+  "stores_live": [
+   "Amazon",
+   "Best Buy",
+   "Costco",
+   "Lowe's",
+   "Nike",
+   "Sephora",
+   "eBay"
+  ]
+ }
+}

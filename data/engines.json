@@ -1,0 +1,178 @@
+{
+ "generated": "2026-11-29T21:53:08.900190+00:00",
+ "engines": [
+  {
+   "id": "precios",
+   "name_es": "Búsqueda de mejores precios",
+   "name_en": "Best price finder",
+   "ok": true,
+   "last_run": "2026-11-29T21:53:08.900190+00:00",
+   "summary_es": "163 ofertas vivas de tiendas fiables (163 nuevas, 0 retiradas por caducar)",
+   "summary_en": "163 live deals from trusted stores (163 new, 0 expired removed)",
+   "sources": [
+    {
+     "source": "Chollometro · Lo más votado",
+     "ok": true,
+     "items": 30
+    },
+    {
+     "source": "Chollometro · Nuevos",
+     "ok": true,
+     "items": 30
+    },
+    {
+     "source": "Chollometro · Electrónica",
+     "ok": true,
+     "items": 30
+    },
+    {
+     "source": "Chollometro · Videojuegos",
+     "ok": true,
+     "items": 30
+    },
+    {
+     "source": "Chollometro · Moda",
+     "ok": true,
+     "items": 30
+    },
+    {
+     "source": "Chollometro · Supermercado",
+     "ok": true,
+     "items": 0
+    },
+    {
+     "source": "Chollometro · Salud y belleza",
+     "ok": true,
+     "items": 30
+    },
+    {
+     "source": "dealnews",
+     "ok": true,
+     "items": 48
+    },
+    {
+     "source": "Slickdeals · Frontpage",
+     "ok": true,
+     "items": 25
+    }
+   ],
+   "skipped": {
+    "tienda_no_fiable": 70,
+    "antigua": 0,
+    "gratis": 0
+   }
+  },
+  {
+   "id": "noticias",
+   "name_es": "Noticias de consumo",
+   "name_en": "Consumer news",
+   "ok": true,
+   "last_run": "2026-11-29T21:53:08.900190+00:00",
+   "summary_es": "120 noticias reales con su fuente",
+   "summary_en": "120 real news items with source",
+   "sources": [
+    {
+     "source": "Compradiccion",
+     "ok": true,
+     "items": 12
+    },
+    {
+     "source": "Google Noticias · ofertas",
+     "ok": true,
+     "items": 100
+    },
+    {
+     "source": "Google Noticias · consumo",
+     "ok": true,
+     "items": 60
+    },
+    {
+     "source": "Google Noticias · supermercados",
+     "ok": true,
+     "items": 53
+    },
+    {
+     "source": "Google News · deals",
+     "ok": true,
+     "items": 100
+    },
+    {
+     "source": "Google News · consumer",
+     "ok": true,
+     "items": 48
+    },
+    {
+     "source": "Retail Dive",
+     "ok": true,
+     "items": 10
+    }
+   ]
+  },
+  {
+   "id": "gratis",
+   "name_es": "Cosas gratis y muestras",
+   "name_en": "Freebies and samples",
+   "ok": true,
+   "last_run": "2026-11-29T21:53:08.900190+00:00",
+   "summary_es": "44 cosas gratis vivas (44 muestras), 0 caducadas retiradas",
+   "summary_en": "44 live freebies (44 samples), 0 expired removed",
+   "sources": [
+    {
+     "source": "Chollometro · Muestras gratis",
+     "ok": true,
+     "items": 30
+    },
+    {
+     "source": "Hip2Save · Freebies",
+     "ok": true,
+     "items": 100
+    },
+    {
+     "source": "Freebie Shark",
+     "ok": true,
+     "items": 23
+    }
+   ]
+  },
+  {
+   "id": "atraccion",
+   "name_es": "Atracción del cliente",
+   "name_en": "Customer attraction",
+   "ok": true,
+   "last_run": "2026-11-29T21:53:08.900190+00:00",
+   "summary_es": "Calendario con 18 campañas y cuenta atrás. Próxima: Cyber Monday",
+   "summary_en": "Calendar with 18 campaigns and countdowns. Next: Cyber Monday",
+   "sources": []
+  },
+  {
+   "id": "diseno",
+   "name_es": "Diseño",
+   "name_en": "Design",
+   "ok": true,
+   "last_run": "2026-11-29T21:53:08.900190+00:00",
+   "summary_es": "Tema de temporada «blackfriday» aplicado (blanco y dorado, modo día y noche)",
+   "summary_en": "Seasonal theme «blackfriday» applied (white & gold, day and night mode)",
+   "sources": []
+  },
+  {
+   "id": "escaparate",
+   "name_es": "Escaparate digital",
+   "name_en": "Digital showcase",
+   "ok": true,
+   "last_run": "2026-11-29T21:53:08.900190+00:00",
+   "summary_es": "Portada montada: 12 destacados en España y 12 en EE. UU.",
+   "summary_en": "Home built: 12 featured in Spain and 12 in the USA",
+   "sources": []
+  },
+  {
+   "id": "marketing",
+   "name_es": "Marketing",
+   "name_en": "Marketing",
+   "ok": true,
+   "last_run": "2026-11-29T21:53:08.900190+00:00",
+   "summary_es": "Publicación del día lista para redes (español e inglés)",
+   "summary_en": "Today's social post ready (Spanish and English)",
+   "sources": []
+  }
+ ]
+}
