@@ -1,44 +1,44 @@
 {
- "generated": "2026-11-29T22:17:43.084155+00:00",
+ "generated": "2026-11-29T23:13:44.032453+00:00",
  "es": {
   "featured": [
+   "8098b4c37fed",
    "d7492fcddc8e",
    "0d03508aa726",
    "cd30d43155ff",
    "ae75ddd49ef8",
+   "954bd7fbc110",
    "15b650f022a3",
-   "ccdec24d9e98",
-   "2f957dcd24fc",
    "ab23599f7940",
    "80b6f6e77a95",
    "18c6ff785aff",
    "8397ad00d25d",
-   "8098b4c37fed"
+   "bd95559006bd"
   ],
   "per_menu": {
    "tecnologia": [
     "ab23599f7940",
     "0d03508aa726",
     "2f957dcd24fc",
-    "797dea74b43b"
+    "a5fe17f41ca1"
    ],
    "supermercado": [
     "18c6ff785aff",
     "8098b4c37fed",
-    "15b650f022a3",
-    "2378d00eab7c"
-   ],
-   "moda": [
-    "8ab8c18954e6",
-    "438ebdde4968",
-    "aa0ed0b1c07a",
-    "866362f25c9d"
+    "954bd7fbc110",
+    "15b650f022a3"
    ],
    "belleza": [
+    "d14c37431ad7",
+    "cecf2d89113c",
     "0258bec2416c",
-    "a27871344339",
-    "2e8f257e1cbe",
-    "6daf9e6898b9"
+    "a27871344339"
+   ],
+   "moda": [
+    "f1d27a5757e2",
+    "8ab8c18954e6",
+    "438ebdde4968",
+    "86a8e3babfb2"
    ],
    "viajes": [
     "19608f729201",
@@ -48,14 +48,15 @@
    ]
   },
   "free": [
-   "3854c773dd4d",
    "18c6ff785aff",
+   "3854c773dd4d",
    "49918cd83969",
    "f2c9a43330ad",
    "969498030148",
    "b234540c57e7"
   ],
   "stores_live": [
+   "Adidas",
    "AliExpress",
    "Amazon",
    "Brico Depôt",
@@ -79,40 +80,40 @@
  },
  "us": {
   "featured": [
-   "08e8b4c2c4b1",
-   "906c4dbd6090",
-   "a311fdf6ea61",
-   "e9d0e7763e03",
-   "fcd1028cee40",
-   "995fb690bf4a",
-   "3068caa62e95",
+   "226fda00ebc6",
+   "adcb35472f16",
+   "8e3a3f476bd8",
+   "b9bf477c4b43",
+   "0f817e179d96",
    "869eca86bdfd",
    "83abd96b47d5",
-   "9c822d182571",
-   "7afb65127824",
-   "2e6f377a1648"
+   "eecffe916780",
+   "33ed6e69de3d",
+   "b25d2e1434ec",
+   "ec31313e3e13",
+   "31b2e9eb9cd8"
   ],
   "per_menu": {
-   "moda": [
-    "869eca86bdfd",
-    "2e6f377a1648",
-    "a311fdf6ea61",
-    "995fb690bf4a"
-   ],
    "tecnologia": [
+    "eecffe916780",
     "7afb65127824",
     "08e8b4c2c4b1",
-    "1df28d4414ae",
-    "54ba7d6da8de"
+    "1df28d4414ae"
+   ],
+   "moda": [
+    "33ed6e69de3d",
+    "adcb35472f16",
+    "8e3a3f476bd8",
+    "0f817e179d96"
+   ],
+   "belleza": [
+    "ec31313e3e13",
+    "a8b51802e757",
+    "81f3bfbf889b",
+    "5cd5ef5e6ea5"
    ],
    "viajes": [
     "fcd1028cee40"
-   ],
-   "belleza": [
-    "a8b51802e757",
-    "81f3bfbf889b",
-    "5cd5ef5e6ea5",
-    "f7260afc7b71"
    ],
    "supermercado": [
     "99b7d306208f"
@@ -132,6 +133,7 @@
    "Amazon",
    "Best Buy",
    "Costco",
+   "Kohl's",
    "Lowe's",
    "Nike",
    "Sephora",
