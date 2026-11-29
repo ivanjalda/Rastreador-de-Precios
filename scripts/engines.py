@@ -42,7 +42,7 @@ UA = "Mozilla/5.0 (compatible; RastreadorDePrecios/1.0; +%s)" % SITE
 REPORT = []
 FREE_FROM_OFFERS = []
 COUPONS_FROM_OFFERS = []
-COUPON_RX = re.compile(r"promo code|coupon|cup[oó]n|c[oó]digo|\bcode\b|sitewide|toda la tienda", re.I)
+COUPON_RX = re.compile(r"promo code|coupon|cup[oó]n|c[oó]digo|\bcode\b|sitewide|toda la tienda|extra \d+% off", re.I)
 
 
 # ---------------------------------------------------------------- utilidades
@@ -303,9 +303,11 @@ OFFER_FEEDS = [
     {"name": "Chollometro · Deporte", "url": "https://www.chollometro.com/rss/categorias/deportes-y-ejercicio", "region": "es", "kind": "pepper", "menu": "moda", "optional": True},
     {"name": "dealnews", "url": "https://www.dealnews.com/?rss=1", "region": "us", "kind": "dealnews"},
     {"name": "Slickdeals · Frontpage", "url": "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1", "region": "us", "kind": "slick"},
+    {"name": "Free Stuff Finder", "url": "https://www.freestufffinder.com/feed/", "region": "us", "kind": "blog"},
+    {"name": "Hip2Save", "url": "https://hip2save.com/feed/", "region": "us", "kind": "blog", "optional": True},
 ]
 SOURCE_HOME = {"pepper": ("Chollometro", "https://www.chollometro.com"), "dealnews": ("dealnews", "https://www.dealnews.com"),
-               "slick": ("Slickdeals", "https://slickdeals.net")}
+               "slick": ("Slickdeals", "https://slickdeals.net"), "blog": ("", "")}
 
 
 def engine_offers():
@@ -324,10 +326,15 @@ def engine_offers():
         if not merchant and f["kind"] == "slick":
             mm = re.search(r"(?:\bat\b|@|\bvia\b)\s+([A-Z][\w&.' ]{1,30})\s*$", title)
             merchant = mm.group(1) if mm else ""
+        if not merchant and f["kind"] == "blog":
+            mm = re.search(r"(?:\bat\b|@)\s+([A-Z][\w&.']+(?:\s[A-Z][\w&.']+)?)", title)
+            merchant = mm.group(1) if mm else ""
         if not merchant and f["kind"] == "pepper":
             mm = re.search(r"\[(.+?)\]\s*$", title)
             merchant = mm.group(1) if mm else ""
         store = match_store(merchant, idx[region])
+        if not store and f["kind"] == "blog":
+            store = match_store(title, idx[region])
         if not store:
             skipped["tienda_no_fiable"] += 1
             continue
@@ -336,7 +343,7 @@ def engine_offers():
             skipped["antigua"] += 1
             continue
         price = money_num(e["price"]) if e["price"] else None
-        if price is None and f["kind"] in ("slick",):
+        if price is None and f["kind"] in ("slick", "blog"):
             mp = re.search(r"\$\s?(\d[\d,]*(?:\.\d{2})?)", title)
             price = money_num(mp.group(1)) if mp else None
         if price == 0:
@@ -354,6 +361,8 @@ def engine_offers():
             disc = int(md.group(1))
         oid = uid(region, e["link"])
         src_name, src_home = SOURCE_HOME[f["kind"]]
+        if f["kind"] == "blog":
+            src_name, src_home = f["name"], re.sub(r"(https://[^/]+/).*", r"\1", f["url"])
         prev = old.get(oid, {})
         item = {
             "id": oid, "region": region, "menu": classify(title, e["categories"], f.get("menu")),
