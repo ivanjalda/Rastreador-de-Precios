@@ -1,0 +1,242 @@
+/* Rastreador de Precios — extras: favoritos, Mi espacio, planes, panel del dueño y asistente virtual.
+   Todo funciona sin servidor. El inicio de sesión con Google se activa al rellenar FIREBASE_CONFIG. */
+(function () {
+  const FIREBASE_CONFIG = null; // se rellena cuando se cree el proyecto gratuito de Firebase
+  const ADMIN_EMAILS = ["community16jalda@gmail.com"];
+
+  const X = {
+    es: {
+      me: "👤 Mi espacio", fav: "☆ Guardar", faved: "★ Guardado", favs: "⭐ Mis favoritos",
+      favEmpty: "Pulsa «☆ Guardar» en cualquier producto y aparecerá aquí, con su precio actualizado.",
+      login: "Entrar con Google", logout: "Salir", loginSoon: "El acceso con cuenta llega muy pronto. Mientras tanto, tus favoritos se guardan en este dispositivo.",
+      hello: "Hola", plan: "Tu plan", free: "Gratis",
+      plansTitle: "💎 Elige tu plan", plansSub: "Empieza gratis. Pásate a Premium cuando quieras más.",
+      freeName: "Gratis", freePrice: "0 €", freeList: ["Todas las ofertas verificadas", "Filtros -50% / -60% / -70%", "España y EE. UU.", "Favoritos en tu espacio", "Asistente virtual"],
+      premName: "Premium", premPrice: "Próximamente", premList: ["Todo lo del plan Gratis", "🔔 Avisos por Telegram al precio que tú elijas", "⚡ Errores de precio y chollos flash antes que nadie", "📈 Historial completo de precios", "📬 Resumen diario por correo", "🇪🇸🇺🇸 Comparación España vs EE. UU. con envío"],
+      freeBtn: "Empezar gratis", premBtn: "Avísame cuando abra",
+      premNote: "Te avisaremos en cuanto Premium esté disponible.",
+      admin: "🛠️ Panel del dueño", adminSub: "Cómo va la web, en directo",
+      engines: "Motores", stores: "Tiendas", sources: "Conexiones",
+      eTracker: "Rastreador de eBay", eEngine: "Motor anti falsas rebajas", eTg: "Avisos de Telegram",
+      ok: "funcionando", waiting: "esperando claves", products: "Productos en seguimiento", deals: "Ofertas publicadas", alerts: "Chollos -50%", verified: "Tiendas verificadas",
+      lastRun: "Última vuelta", byMenu: "Ofertas por menú", byRegion: "Ofertas por país", skipped: "Filtradas por calidad",
+      sk: { store_not_verified: "tienda sin verificar", price_too_old: "precio de más de 48 h", no_valid_offer: "sin oferta válida", bad_menu: "fuera de menú" },
+      botTitle: "Asistente", botHi: "¡Hola! Soy el asistente del Rastreador. Puedo buscarte ofertas o explicarte cómo funcionamos. ¿Qué necesitas?",
+      botPh: "Escribe aquí… (ej. «PS5», «Hugo Boss»)", send: "Enviar",
+      chips: ["🔥 Mejores chollos", "🛡️ ¿Es fiable?", "📉 Falsas rebajas", "💎 Premium", "📬 Contacto"],
+      found: "Esto es lo que tengo ahora mismo:", notFound: "Ahora mismo no tengo ofertas verificadas de eso. Lo guardo en el radar: en cuanto aparezca un precio real que pase los filtros, saldrá en la web.",
+      top: "Los mejores chollos de ahora:", topEmpty: "Estamos reuniendo los primeros precios reales. ¡Vuelve pronto o guarda productos en favoritos!",
+      aTrust: "Solo mostramos tiendas que cumplen 5 requisitos: empresa con datos legales, opiniones reales, pago protegido, devoluciones de al menos 14 días y plazos de envío reales. Pulsa «🛡️ Tienda verificada» en cualquier producto para ver las pruebas.",
+      aFake: "Guardamos el precio real de cada producto y calculamos su media de los últimos 90 días. El % de ahorro se mide contra esa media, nunca contra el precio tachado de la tienda.",
+      aPrem: "Premium te avisará por Telegram al precio que elijas, con chollos flash antes que nadie e historial completo. Abre muy pronto: mira la sección «Elige tu plan».",
+      aContact: "Puedes escribirnos a community16jalda@gmail.com.",
+      aHelp: "Puedo buscar productos (escribe una marca o un producto), enseñarte los mejores chollos o explicarte cómo verificamos tiendas y precios."
+    },
+    en: {
+      me: "👤 My space", fav: "☆ Save", faved: "★ Saved", favs: "⭐ My favorites",
+      favEmpty: "Tap «☆ Save» on any product and it will show up here with its updated price.",
+      login: "Sign in with Google", logout: "Sign out", loginSoon: "Account sign-in is coming very soon. Meanwhile your favorites are saved on this device.",
+      hello: "Hi", plan: "Your plan", free: "Free",
+      plansTitle: "💎 Choose your plan", plansSub: "Start free. Upgrade to Premium whenever you want more.",
+      freeName: "Free", freePrice: "$0", freeList: ["All verified deals", "-50% / -60% / -70% filters", "Spain and USA", "Favorites in your space", "Virtual assistant"],
+      premName: "Premium", premPrice: "Coming soon", premList: ["Everything in Free", "🔔 Telegram alerts at the price you choose", "⚡ Price errors and flash deals first", "📈 Full price history", "📬 Daily email digest", "🇪🇸🇺🇸 Spain vs USA comparison with shipping"],
+      freeBtn: "Start free", premBtn: "Notify me when it opens",
+      premNote: "We'll let you know as soon as Premium is available.",
+      admin: "🛠️ Owner panel", adminSub: "How the site is doing, live",
+      engines: "Engines", stores: "Stores", sources: "Connections",
+      eTracker: "eBay tracker", eEngine: "Fake-sale engine", eTg: "Telegram alerts",
+      ok: "running", waiting: "waiting for keys", products: "Products tracked", deals: "Deals published", alerts: "-50% deals", verified: "Verified stores",
+      lastRun: "Last run", byMenu: "Deals by menu", byRegion: "Deals by country", skipped: "Filtered for quality",
+      sk: { store_not_verified: "store not verified", price_too_old: "price older than 48 h", no_valid_offer: "no valid offer", bad_menu: "outside menus" },
+      botTitle: "Assistant", botHi: "Hi! I'm the Price Tracker assistant. I can find deals for you or explain how we work. What do you need?",
+      botPh: "Type here… (e.g. «PS5», «Hugo Boss»)", send: "Send",
+      chips: ["🔥 Top deals", "🛡️ Is it reliable?", "📉 Fake sales", "💎 Premium", "📬 Contact"],
+      found: "Here's what I have right now:", notFound: "I have no verified deals for that right now. It's on the radar: as soon as a real price passes our filters, it will show up on the site.",
+      top: "Today's top deals:", topEmpty: "We're gathering the first real prices. Come back soon or save products to favorites!",
+      aTrust: "We only show stores that meet 5 requirements: legal company details, real reviews, protected payment, returns within at least 14 days and real shipping times. Tap «🛡️ Verified store» on any product to see the proof.",
+      aFake: "We record each product's real price and calculate its 90-day average. Savings are measured against that average, never against the store's crossed-out price.",
+      aPrem: "Premium will alert you on Telegram at the price you choose, with flash deals first and full price history. Opening very soon: see «Choose your plan».",
+      aContact: "You can write to us at community16jalda@gmail.com.",
+      aHelp: "I can search products (type a brand or product), show today's top deals or explain how we verify stores and prices."
+    }
+  };
+  const tx = () => X[S.lang];
+
+  /* ---------- estilos ---------- */
+  const css = `
+  .favbtn{font-size:12px;padding:3px 9px;border-radius:6px;border:1px solid var(--line);color:var(--muted);margin-left:6px}
+  .favbtn.on{border-color:var(--gold);color:var(--gold)}
+  .mebtn{padding:6px 12px;border:1px solid var(--acc);border-radius:8px;font-size:13px;color:var(--acc);white-space:nowrap}
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:10px 0 6px}
+  .plan{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:10px}
+  .plan.pro{border-color:var(--gold);background:linear-gradient(160deg,rgba(245,197,66,.08),var(--card) 55%)}
+  .plan h3{font-size:20px}.plan .pp{font-size:28px;font-weight:800}
+  .plan ul{list-style:none;display:grid;gap:6px;font-size:14px;color:var(--muted)}
+  .plan ul li:before{content:"✓ ";color:var(--acc);font-weight:800}
+  .plan button{margin-top:auto;padding:12px;border-radius:10px;font-weight:800;background:var(--acc);color:#06130f}
+  .plan.pro button{background:var(--gold)}
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:10px 0}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .kpi b{display:block;font-size:26px;color:var(--acc)}.kpi span{font-size:12px;color:var(--muted)}
+  .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:var(--acc)}
+  .dot.w{background:var(--gold)}
+  .row{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed var(--line);font-size:14px}
+  .bot-fab{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--acc);color:#06130f;font-size:26px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+  .bot{position:fixed;right:18px;bottom:88px;z-index:60;width:min(380px,calc(100vw - 24px));height:min(540px,calc(100vh - 120px));background:var(--bg2);border:1px solid var(--line);border-radius:16px;display:none;flex-direction:column;overflow:hidden;box-shadow:0 12px 40px rgba(0,0,0,.55)}
+  .bot.on{display:flex}
+  .bot header{position:static;display:flex;justify-content:space-between;align-items:center;padding:12px 14px;background:var(--card);border-bottom:1px solid var(--line);font-weight:800}
+  .bot .msgs{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+  .bot .m{max-width:88%;padding:9px 12px;border-radius:12px;font-size:14px;line-height:1.4}
+  .bot .m.b{background:var(--card);align-self:flex-start}
+  .bot .m.u{background:var(--acc);color:#06130f;align-self:flex-end}
+  .bot .m a{color:var(--acc);text-decoration:underline}
+  .bot .chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px}
+  .bot .chips button{font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+  .bot form{display:flex;gap:6px;padding:10px;border-top:1px solid var(--line)}
+  .bot input{flex:1;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;color:var(--txt)}
+  .bot form button{background:var(--acc);color:#06130f;font-weight:800;border-radius:10px;padding:0 14px}
+  @media(max-width:900px){.plans,.kpis{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.plans{grid-template-columns:1fr}}`;
+  const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
+
+  /* ---------- favoritos (en el dispositivo; se sincronizan con la cuenta cuando exista) ---------- */
+  const FKEY = "rdp_favs";
+  const getFavs = () => { try { return JSON.parse(localStorage.getItem(FKEY) || "[]"); } catch (e) { return []; } };
+  const setFavs = (a) => { try { localStorage.setItem(FKEY, JSON.stringify(a)); } catch (e) {} };
+  window.toggleFav = function (id) {
+    const f = getFavs(); const i = f.indexOf(id);
+    if (i >= 0) f.splice(i, 1); else f.push(id);
+    setFavs(f); render();
+  };
+
+  /* ---------- cuenta ---------- */
+  let USER = null;
+  window.doLogin = function () {
+    if (!FIREBASE_CONFIG || !window.firebase) { alertBox(tx().loginSoon); return; }
+    firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider());
+  };
+  window.doLogout = function () { if (window.firebase && FIREBASE_CONFIG) firebase.auth().signOut(); };
+  function alertBox(msg) { openModal(`<h3>👤</h3><p>${msg}</p>`); }
+  if (FIREBASE_CONFIG) {
+    const load = (src) => new Promise((ok) => { const s = document.createElement("script"); s.src = src; s.onload = ok; document.head.appendChild(s); });
+    load("https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js")
+      .then(() => load("https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"))
+      .then(() => { firebase.initializeApp(FIREBASE_CONFIG); firebase.auth().onAuthStateChanged((u) => { USER = u; render(); }); });
+  }
+  const isAdmin = () => USER && ADMIN_EMAILS.includes((USER.email || "").toLowerCase());
+
+  /* ---------- tarjetas con botón de favorito ---------- */
+  const baseCard = window.cardHTML;
+  window.cardHTML = function (d) {
+    const on = getFavs().includes(d.id);
+    const btn = `<button class="favbtn ${on ? "on" : ""}" onclick="toggleFav('${esc(d.id)}')">${on ? tx().faved : tx().fav}</button>`;
+    return baseCard(d).replace(`${T().verified}</button></span>`, `${T().verified}</button>${btn}</span>`);
+  };
+
+  window.premNotify = function () { openModal(`<h3>⭐ Premium</h3><p>${tx().premNote}</p>`); };
+
+  /* ---------- planes ---------- */
+  function plansHTML() {
+    const t = tx();
+    return `<h2>${t.plansTitle} <small>${t.plansSub}</small></h2>
+    <div class="plans" id="planes">
+      <div class="plan"><h3>${t.freeName}</h3><div class="pp">${t.freePrice}</div><ul>${t.freeList.map((x) => `<li>${x}</li>`).join("")}</ul>
+        <button onclick="go('me')">${t.freeBtn}</button></div>
+      <div class="plan pro"><h3>⭐ ${t.premName}</h3><div class="pp">${t.premPrice}</div><ul>${t.premList.map((x) => `<li>${x}</li>`).join("")}</ul>
+        <button onclick="premNotify()">${t.premBtn}</button></div>
+    </div>`;
+  }
+
+  /* ---------- panel del dueño ---------- */
+  function adminHTML() {
+    const t = tx(), s = ST || {}, hasEbay = (s.products_in || 0) > 0;
+    const kv = (o, lab) => Object.entries(o || {}).map(([k, v]) => `<div class="row"><span>${lab ? lab(k) : esc(k)}</span><b>${v}</b></div>`).join("");
+    return `<h2 style="margin-top:22px">${t.admin} <small>${t.adminSub}</small></h2>
+    <div class="kpis">
+      <div class="kpi"><b>${s.products_in ?? 0}</b><span>${t.products}</span></div>
+      <div class="kpi"><b>${s.deals_out ?? 0}</b><span>${t.deals}</span></div>
+      <div class="kpi"><b>${s.alerts_out ?? 0}</b><span>${t.alerts}</span></div>
+      <div class="kpi"><b>${s.stores_verified ?? 0}/${s.stores_total ?? 0}</b><span>${t.verified}</span></div>
+    </div>
+    <div class="grid3">
+      <div class="box"><h3>${t.engines}</h3>
+        <div class="row"><span><i class="dot ${hasEbay ? "" : "w"}"></i>${t.eTracker}</span><b>${hasEbay ? t.ok : t.waiting}</b></div>
+        <div class="row"><span><i class="dot ${s.ok === false ? "w" : ""}"></i>${t.eEngine}</span><b>${s.ok === false ? "⚠️" : t.ok}</b></div>
+        <div class="row"><span><i class="dot w"></i>${t.eTg}</span><b>${t.waiting}</b></div>
+        <div class="row"><span>${t.lastRun}</span><b>${s.last_run ? new Date(s.last_run).toLocaleString(S.lang === "es" ? "es-ES" : "en-US") : "—"}</b></div>
+      </div>
+      <div class="box"><h3>${t.byMenu}</h3>${kv(s.deals_by_menu, (k) => T().menus[k] || k)}<h3 style="margin-top:12px">${t.byRegion}</h3>${kv(s.deals_by_region, (k) => T().region[k] || k)}</div>
+      <div class="box"><h3>${t.skipped}</h3>${kv(s.skipped, (k) => t.sk[k] || k)}<h3 style="margin-top:12px">${t.sources}</h3>${SRC.map((x) => `<div class="row"><span>${esc(x.name)}</span><b style="color:var(--muted);font-weight:400">${esc(x.status)}</b></div>`).join("")}</div>
+    </div>`;
+  }
+
+  /* ---------- Mi espacio ---------- */
+  function meHTML() {
+    const t = tx(), favs = getFavs();
+    const items = D.deals.filter((d) => favs.includes(d.id));
+    const head = USER
+      ? `<div class="box" style="display:flex;justify-content:space-between;align-items:center"><div><b>${t.hello}, ${esc(USER.displayName || USER.email)}</b><br><span class="meta">${t.plan}: ${t.free}</span></div><button class="mebtn" onclick="doLogout()">${t.logout}</button></div>`
+      : `<div class="box" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span class="meta">${FIREBASE_CONFIG ? "" : t.loginSoon}</span><button class="mebtn" onclick="doLogin()">${t.login}</button></div>`;
+    return `<h2 style="margin-top:22px">${t.me}</h2>${head}
+      ${isAdmin() ? adminHTML() : ""}
+      <h2>${t.favs}</h2>
+      ${items.length ? `<div class="cards">${items.map(cardHTML).join("")}</div>` : `<div class="empty">${t.favEmpty}</div>`}
+      ${plansHTML()}`;
+  }
+
+  /* ---------- enganchar a la web ---------- */
+  const baseHome = window.homeHTML;
+  window.homeHTML = function () {
+    const h = baseHome();
+    const cut = h.lastIndexOf("<h2>");
+    return h.slice(0, cut) + plansHTML() + h.slice(cut);
+  };
+  const baseRender = window.render;
+  window.render = function () {
+    if (S.menu === "me") {
+      const m = S.menu; S.menu = "inicio"; baseRender(); S.menu = m;
+      $("#nav").querySelectorAll("button").forEach((b) => b.classList.remove("on"));
+      $("#app").innerHTML = meHTML();
+    } else baseRender();
+    const tg = $("#toggles");
+    if (tg && !tg.querySelector(".mebtn")) tg.insertAdjacentHTML("beforeend", `<button class="mebtn ${S.menu === "me" ? "on" : ""}" onclick="go('me')">${tx().me}</button>`);
+    botLang();
+  };
+  if (location.hash.slice(1) === "me") S.menu = "me";
+
+  /* ---------- asistente virtual ---------- */
+  document.body.insertAdjacentHTML("beforeend", `
+    <button class="bot-fab" id="botFab" aria-label="Asistente">💬</button>
+    <div class="bot" id="bot"><header><span id="botT"></span><button onclick="document.getElementById('bot').classList.remove('on')">×</button></header>
+      <div class="msgs" id="botM"></div><div class="chips" id="botC"></div>
+      <form id="botF"><input id="botI" autocomplete="off"><button id="botS"></button></form></div>`);
+  const M = $("#botM");
+  function say(html, who) { M.insertAdjacentHTML("beforeend", `<div class="m ${who || "b"}">${html}</div>`); M.scrollTop = M.scrollHeight; }
+  function list(ds) {
+    return ds.slice(0, 5).map((d) => `• <a href="${esc(safeUrl(d.best.url))}" target="_blank" rel="nofollow sponsored noopener">${esc(d.name)}</a> — <b>${money(d.best.price, d.best.currency)}</b> ${d.saving_pct ? `(-${Math.round(d.saving_pct)}%)` : ""} · ${esc(d.best.store_name)}`).join("<br>");
+  }
+  function answer(q) {
+    const t = tx(), s = q.toLowerCase();
+    const has = (...w) => w.some((x) => s.includes(x));
+    if (has("chollo", "mejor", "top", "best", "deal")) { const ds = D.deals.filter((d) => d.region === S.region); return ds.length ? t.top + "<br>" + list(ds) : t.topEmpty; }
+    if (has("fiab", "estafa", "seguro", "verific", "reliab", "scam", "safe", "trust")) return t.aTrust;
+    if (has("falsa", "rebaja", "media", "fake", "average", "sale")) return t.aFake;
+    if (has("premium", "telegram", "suscrip", "plan", "pagar", "subscri")) return t.aPrem;
+    if (has("contact", "correo", "email", "mail")) return t.aContact;
+    if (has("hola", "ayuda", "help", "hello", "hi ")) return t.aHelp;
+    const words = s.split(/\s+/).filter((w) => w.length > 1);
+    const ds = D.deals.filter((d) => words.every((w) => (d.name + " " + d.brand).toLowerCase().includes(w)));
+    return ds.length ? t.found + "<br>" + list(ds) : t.notFound;
+  }
+  function ask(q) { if (!q.trim()) return; say(esc(q), "u"); setTimeout(() => say(answer(q)), 250); }
+  function botLang() {
+    const t = tx();
+    $("#botT").textContent = "🤖 " + t.botTitle; $("#botI").placeholder = t.botPh; $("#botS").textContent = t.send;
+    $("#botC").innerHTML = t.chips.map((c) => `<button type="button">${c}</button>`).join("");
+    $("#botC").querySelectorAll("button").forEach((b) => (b.onclick = () => ask(b.textContent)));
+  }
+  $("#botFab").onclick = () => { const b = $("#bot"); b.classList.toggle("on"); if (!M.children.length) say(tx().botHi); };
+  $("#botF").onsubmit = (e) => { e.preventDefault(); const i = $("#botI"); ask(i.value); i.value = ""; };
+
+  render();
+})();
