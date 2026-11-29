@@ -1,0 +1,37 @@
+name: Equipo de motores
+
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rastreador
+  cancel-in-progress: false
+
+jobs:
+  engines:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Motores (precios, noticias, gratis, escaparate, diseño, atracción y marketing)
+        run: python scripts/engines.py
+      - name: Refrescar páginas para Google con lo nuevo
+        env:
+          FORCE: "1"
+        run: python scripts/growth.py
+      - name: Guardar
+        run: |
+          git config user.name "rastreador-bot"
+          git config user.email "$(git log -1 --pretty=format:%ae)"
+          git rm -r -q --cached scripts/__pycache__ 2>/dev/null || true
+          git add -A data/ sitemap.xml es/ en/ .gitignore
+          git diff --cached --quiet || git commit -m "Motores: ofertas, noticias y gratis actualizados"
+          git pull --rebase
+          git push
