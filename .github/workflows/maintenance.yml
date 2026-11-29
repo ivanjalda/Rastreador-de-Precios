@@ -1,0 +1,39 @@
+name: Mantenimiento y mejora diaria
+
+on:
+  schedule:
+    - cron: "41 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: rastreador
+  cancel-in-progress: false
+
+jobs:
+  care:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Mantenimiento automático (revisa y arregla)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/maintenance.py
+      - name: Mejora diaria (crecer cada día)
+        run: python scripts/growth.py
+      - name: Guardar
+        run: |
+          git config user.name "rastreador-bot"
+          git config user.email "$(git log -1 --pretty=format:%ae)"
+          git add -A data/ sitemap.xml index.html extra.js assets/ scripts/
+          git diff --cached --quiet || git commit -m "Mantenimiento y mejora diaria"
+          git pull --rebase
+          git push
