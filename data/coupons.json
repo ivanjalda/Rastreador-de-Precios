@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:13:44.032453+00:00",
+ "generated": "2026-11-29T23:16:09.123680+00:00",
  "items": [
   {
    "id": "b1b4952c6e8d",
@@ -12,7 +12,7 @@
    "image": "https://static.chollometro.com/threads/raw/QkjvK/2086200_1/re/300x300/qt/55/2086200_1.jpg",
    "source": "Chollometro",
    "date": "2026-11-30T00:10:00+01:00",
-   "last_seen": "2026-11-29T23:13:44.032453+00:00"
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
    "id": "a09483196c57",
@@ -25,7 +25,7 @@
    "image": "https://static.chollometro.com/threads/raw/rYEju/2096916_1/re/300x300/qt/55/2096916_1.jpg",
    "source": "Chollometro",
    "date": "2026-11-29T23:56:52+01:00",
-   "last_seen": "2026-11-29T23:13:44.032453+00:00"
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
    "id": "51a1cfddae17",
@@ -38,7 +38,20 @@
    "image": "https://static.chollometro.com/threads/raw/ZiF7i/2096826_1/re/300x300/qt/55/2096826_1.jpg",
    "source": "Chollometro",
    "date": "2026-11-29T22:13:17+01:00",
-   "last_seen": "2026-11-29T23:13:44.032453+00:00"
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+  },
+  {
+   "id": "c7068486e9c3",
+   "region": "us",
+   "title": "EXTRA 40% Off adidas Cyber Monday Sale + Free Shipping",
+   "store": "Adidas",
+   "store_id": "adidas",
+   "code": "",
+   "url": "https://hip2save.com/deals/adidas-cyber-monday/",
+   "image": "",
+   "source": "Hip2Save",
+   "date": "2026-11-29T20:05:16+00:00",
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
    "id": "99629f64d763",
@@ -51,7 +64,33 @@
    "image": "https://static.chollometro.com/threads/raw/xTB8h/2096513_1/re/300x300/qt/55/2096513_1.jpg",
    "source": "Chollometro",
    "date": "2026-11-29T17:00:54+01:00",
-   "last_seen": "2026-11-29T23:13:44.032453+00:00"
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+  },
+  {
+   "id": "a446c5072faf",
+   "region": "us",
+   "title": "ULTA Cyber Monday Sale + RARE Coupon = Hot Deals on tarte, Sol de Janeiro & More",
+   "store": "Ulta Beauty",
+   "store_id": "ulta",
+   "code": "",
+   "url": "https://hip2save.com/deals/ulta-cyber-monday/",
+   "image": "",
+   "source": "Hip2Save",
+   "date": "2026-11-29T15:49:41+00:00",
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+  },
+  {
+   "id": "b7440b53ba71",
+   "region": "us",
+   "title": "Dunkin’ Is Giving Away 1 Million Free Coffees (Code Drops 11/30!)",
+   "store": "Dunkin'",
+   "store_id": "dunkin",
+   "code": "",
+   "url": "https://hip2save.com/deals/dunkin-rewards/",
+   "image": "",
+   "source": "Hip2Save",
+   "date": "2026-11-29T13:14:02+00:00",
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
    "id": "252137ea613b",
@@ -64,7 +103,33 @@
    "image": "https://d.dlnws.com/64599/1701448376-dn-image-6644956.png?h=100&w=250",
    "source": "dealnews",
    "date": "2026-11-29T09:02:03-05:00",
-   "last_seen": "2026-11-29T23:13:44.032453+00:00"
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+  },
+  {
+   "id": "ec1dff73f551",
+   "region": "us",
+   "title": "adidas Cyber Monday Deals: Up to 60% off + extra 40% off + free shipping",
+   "store": "Adidas",
+   "store_id": "adidas",
+   "code": "",
+   "url": "https://www.dealnews.com/adidas-Cyber-Monday-Deals-Up-to-60-off-extra-40-off-free-shipping/22446835.html?iref=rss",
+   "image": "https://d.dlnws.com/64599/1795956705-product-trimmed.jpg?h=159&w=250",
+   "source": "dealnews",
+   "date": "2026-11-29T08:45:09-05:00",
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+  },
+  {
+   "id": "05876359d770",
+   "region": "us",
+   "title": "Marc Jacobs Extra 25% Off Sale (Small Tote $149!)",
+   "store": "Marc Jacobs",
+   "store_id": "marcjacobs",
+   "code": "",
+   "url": "https://www.freestufffinder.com/marc-jacobs-extra-25-off-sale/",
+   "image": "https://www.freestufffinder.com/wp-content/uploads/2026/11/Marc-Jacobs-The-Jacquard-Small-Tote.jpg",
+   "source": "Free Stuff Finder",
+   "date": "2026-11-29T04:53:11+00:00",
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
    "id": "4f98c48eaa08",
@@ -77,7 +142,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/348_4/re/352x352/qt/60/348_4.jpg",
    "source": "Chollometro",
    "date": "2026-11-28T18:22:29+01:00",
-   "last_seen": "2026-11-29T23:13:44.032453+00:00"
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
    "id": "89b11ad5f187",
@@ -90,7 +155,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/6942_1/re/352x352/qt/60/6942_1.jpg",
    "source": "Chollometro",
    "date": "2026-11-27T15:38:48+01:00",
-   "last_seen": "2026-11-29T23:13:44.032453+00:00"
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
    "id": "0808b66d06ab",
@@ -103,7 +168,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/266_3/re/352x352/qt/60/266_3.jpg",
    "source": "Chollometro",
    "date": "2026-11-27T10:04:48+01:00",
-   "last_seen": "2026-11-29T23:13:44.032453+00:00"
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
    "id": "47a0cf6c8024",
@@ -116,7 +181,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/238_2/re/352x352/qt/60/238_2.jpg",
    "source": "Chollometro",
    "date": "2026-11-26T21:01:01+01:00",
-   "last_seen": "2026-11-29T23:13:44.032453+00:00"
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
    "id": "655cbc8eb842",
@@ -129,7 +194,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/182_4/re/352x352/qt/60/182_4.jpg",
    "source": "Chollometro",
    "date": "2026-11-25T00:59:40+01:00",
-   "last_seen": "2026-11-29T23:13:44.032453+00:00"
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
    "id": "6f4526527c32",
@@ -142,7 +207,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/348_4/re/352x352/qt/60/348_4.jpg",
    "source": "Chollometro",
    "date": "2026-11-25T00:00:02+01:00",
-   "last_seen": "2026-11-29T23:13:44.032453+00:00"
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
    "id": "9ac081353c43",
@@ -155,7 +220,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/256_1/re/352x352/qt/60/256_1.jpg",
    "source": "Chollometro",
    "date": "2026-11-24T16:09:28+01:00",
-   "last_seen": "2026-11-29T23:13:44.032453+00:00"
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
    "id": "a887faa0a9b2",
@@ -168,7 +233,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/3520_2/re/352x352/qt/60/3520_2.jpg",
    "source": "Chollometro",
    "date": "2026-11-23T19:26:23+01:00",
-   "last_seen": "2026-11-29T23:13:44.032453+00:00"
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
    "id": "4fdeab45545c",
@@ -181,7 +246,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/348_4/re/352x352/qt/60/348_4.jpg",
    "source": "Chollometro",
    "date": "2026-11-22T12:08:14+01:00",
-   "last_seen": "2026-11-29T23:13:44.032453+00:00"
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
    "id": "e1128a3cb2a8",
@@ -194,7 +259,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/229_2/re/352x352/qt/60/229_2.jpg",
    "source": "Chollometro",
    "date": "2026-11-21T04:16:29+01:00",
-   "last_seen": "2026-11-29T23:13:44.032453+00:00"
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
    "id": "1da960898051",
@@ -207,7 +272,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/348_4/re/352x352/qt/60/348_4.jpg",
    "source": "Chollometro",
    "date": "2026-11-20T00:29:55+01:00",
-   "last_seen": "2026-11-29T23:13:44.032453+00:00"
+   "last_seen": "2026-11-29T23:16:09.123680+00:00"
   }
  ]
 }

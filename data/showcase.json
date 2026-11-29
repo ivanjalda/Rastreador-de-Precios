@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:13:44.032453+00:00",
+ "generated": "2026-11-29T23:16:09.123680+00:00",
  "es": {
   "featured": [
    "8098b4c37fed",
@@ -7,26 +7,26 @@
    "0d03508aa726",
    "cd30d43155ff",
    "ae75ddd49ef8",
+   "2378d00eab7c",
    "954bd7fbc110",
-   "15b650f022a3",
    "ab23599f7940",
    "80b6f6e77a95",
    "18c6ff785aff",
-   "8397ad00d25d",
-   "bd95559006bd"
+   "bd95559006bd",
+   "8397ad00d25d"
   ],
   "per_menu": {
    "tecnologia": [
     "ab23599f7940",
     "0d03508aa726",
-    "2f957dcd24fc",
-    "a5fe17f41ca1"
+    "a5fe17f41ca1",
+    "2f957dcd24fc"
    ],
    "supermercado": [
     "18c6ff785aff",
     "8098b4c37fed",
-    "954bd7fbc110",
-    "15b650f022a3"
+    "2378d00eab7c",
+    "954bd7fbc110"
    ],
    "belleza": [
     "d14c37431ad7",
@@ -80,43 +80,49 @@
  },
  "us": {
   "featured": [
-   "226fda00ebc6",
-   "adcb35472f16",
-   "8e3a3f476bd8",
-   "b9bf477c4b43",
-   "0f817e179d96",
-   "869eca86bdfd",
-   "83abd96b47d5",
-   "eecffe916780",
-   "33ed6e69de3d",
-   "b25d2e1434ec",
-   "ec31313e3e13",
-   "31b2e9eb9cd8"
+   "0cbe810b81f8",
+   "f87f3d7014b5",
+   "89d104c48cfc",
+   "8a4d49d0ffd3",
+   "b884010e2653",
+   "7cbd20af30bf",
+   "805a0f21944b",
+   "b24f0f5f0de7",
+   "4ea863acd525",
+   "4175187cd811",
+   "97f319beaa74",
+   "5b2a6950d63a"
   ],
   "per_menu": {
-   "tecnologia": [
-    "eecffe916780",
-    "7afb65127824",
-    "08e8b4c2c4b1",
-    "1df28d4414ae"
-   ],
-   "moda": [
-    "33ed6e69de3d",
-    "adcb35472f16",
-    "8e3a3f476bd8",
-    "0f817e179d96"
-   ],
    "belleza": [
-    "ec31313e3e13",
-    "a8b51802e757",
-    "81f3bfbf889b",
-    "5cd5ef5e6ea5"
-   ],
-   "viajes": [
-    "fcd1028cee40"
+    "b24f0f5f0de7",
+    "f87f3d7014b5",
+    "b884010e2653",
+    "6781f197c166"
    ],
    "supermercado": [
-    "99b7d306208f"
+    "97f319beaa74",
+    "5b2a6950d63a",
+    "7cbd20af30bf",
+    "a9981c608547"
+   ],
+   "moda": [
+    "89d104c48cfc",
+    "c7068486e9c3",
+    "784c31119cb4",
+    "33ed6e69de3d"
+   ],
+   "tecnologia": [
+    "50dc26a49589",
+    "eecffe916780",
+    "7afb65127824",
+    "08e8b4c2c4b1"
+   ],
+   "viajes": [
+    "0274c266564f",
+    "fcd1028cee40",
+    "7709a80436e9",
+    "62937d2df769"
    ]
   },
   "free": [
@@ -131,13 +137,28 @@
    "Adidas",
    "AliExpress",
    "Amazon",
+   "Bath & Body Works",
    "Best Buy",
    "Costco",
+   "Dunkin'",
+   "Gap",
+   "JCPenney",
    "Kohl's",
+   "Kroger",
+   "LEGO",
    "Lowe's",
+   "Macy's",
+   "Marc Jacobs",
    "Nike",
+   "Old Navy",
+   "Sam's Club",
    "Sephora",
+   "Steam",
+   "Target",
+   "Ulta Beauty",
+   "Walgreens",
    "Walmart",
+   "Wayfair",
    "eBay"
   ]
  }
