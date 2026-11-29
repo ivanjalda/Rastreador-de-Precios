@@ -31,14 +31,14 @@ BRAND = os.environ.get("BRAND_NAME", "Rastreador de Precios")
 NEW_PER_DAY = 3
 MAX_DEALS_PER_PAGE = 24
 
-MENUS = ["moda", "tecnologia", "supermercado", "belleza", "viajes", "gratis"]
+MENUS = ["moda", "tecnologia", "supermercado", "belleza", "viajes", "cupones", "gratis"]
 SLUG_EN = {"moda": "fashion", "tecnologia": "tech", "supermercado": "grocery",
-           "belleza": "beauty", "viajes": "travel", "gratis": "free"}
+           "belleza": "beauty", "viajes": "travel", "cupones": "coupons", "gratis": "free"}
 TXT = {
     "es": {
         "region": "es", "locale": "es_ES", "home": "Inicio",
         "names": {"moda": "Moda", "tecnologia": "Tecnología", "supermercado": "Supermercado",
-                  "belleza": "Belleza", "viajes": "Viajes", "gratis": "Muestras y cosas gratis"},
+                  "belleza": "Belleza", "viajes": "Viajes", "cupones": "Cupones y códigos descuento", "gratis": "Muestras y cosas gratis"},
         "title": "Ofertas reales de {m} en España: mejor precio hoy | {b}",
         "desc": "Ofertas reales de {m} comparadas con la media de los últimos 90 días. "
                 "Solo tiendas fiables con envío verificado. Actualizado cada día.",
@@ -60,7 +60,7 @@ TXT = {
     "en": {
         "region": "us", "locale": "en_US", "home": "Home",
         "names": {"moda": "Fashion", "tecnologia": "Tech", "supermercado": "Grocery",
-                  "belleza": "Beauty", "viajes": "Travel", "gratis": "Freebies and free samples"},
+                  "belleza": "Beauty", "viajes": "Travel", "cupones": "Coupons and promo codes", "gratis": "Freebies and free samples"},
         "title": "Real {m} deals in the USA: best price today | {b}",
         "desc": "Real {m} deals compared with the 90-day average price. "
                 "Only trusted stores with verified shipping. Updated every day.",
@@ -274,12 +274,13 @@ def build_page(lang, menu, deals, watch, today):
                escape(b.get("store_name", "")), badges, escape(b.get("url", "#")), t["go"]))
 
     if not cards:
-        if menu == "gratis":
-            pool = [x for x in load("free.json", {"items": []}).get("items", []) if x.get("region") == region]
+        if menu in ("gratis", "cupones"):
+            src = ("free.json", "items") if menu == "gratis" else ("coupons.json", "items")
+            pool = [x for x in load(src[0], {"items": []}).get(src[1], []) if x.get("region") == region]
             for x in pool[:MAX_DEALS_PER_PAGE]:
                 cards.append('<article class="card"><h3>%s</h3><div class="muted">%s</div><div class="muted">%s</div>'
                              '<a class="btn" href="%s" target="_blank" rel="nofollow noopener">%s</a></article>'
-                             % (escape(x.get("title", "")), escape(x.get("what", "")[:160]), escape(x.get("source", "")),
+                             % (escape(x.get("title", "")), escape((x.get("what") or x.get("store") or "")[:160]), escape(x.get("source", "")),
                                 escape(x.get("url", "#")), "Cómo conseguirlo" if lang == "es" else "How to get it"))
         else:
             pool = [o for o in load("offers.json", {"offers": []}).get("offers", [])

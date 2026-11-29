@@ -11,6 +11,7 @@ Nada se inventa. Si una fuente falla, ese motor lo apunta y sigue con las demás
      (data/stores_directory.json). Quita las que ya no aparecen en las fuentes.
   2) Motor de noticias de consumo            -> data/news.json
   3) Motor de cosas gratis (muestras y regalos de segunda mano) -> data/free.json
+  3b) Motor de cupones y códigos descuento                    -> data/coupons.json
   4) Motor de escaparate digital (lo más destacado de cada día) -> data/showcase.json
   5) Motor de diseño (temporada, colores y aviso de cabecera)     -> data/design.json
   6) Motor de atracción del cliente (calendario de campañas con cuenta atrás
@@ -40,6 +41,8 @@ UA = "Mozilla/5.0 (compatible; RastreadorDePrecios/1.0; +%s)" % SITE
 
 REPORT = []
 FREE_FROM_OFFERS = []
+COUPONS_FROM_OFFERS = []
+COUPON_RX = re.compile(r"promo code|coupon|cup[oó]n|c[oó]digo|\bcode\b|sitewide|toda la tienda", re.I)
 
 
 # ---------------------------------------------------------------- utilidades
@@ -113,7 +116,7 @@ def parse_feed(raw):
         if local(it.tag) not in ("item", "entry"):
             continue
         e = {"title": "", "link": "", "desc": "", "date": None, "image": "", "merchant": "", "price": "",
-             "source": "", "categories": []}
+             "source": "", "categories": [], "code": ""}
         for c in it:
             n = local(c.tag)
             txt = (c.text or "").strip()
@@ -133,6 +136,8 @@ def parse_feed(raw):
             elif n == "merchant":
                 e["merchant"] = c.attrib.get("name", "") or txt
                 e["price"] = c.attrib.get("price", "") or e["price"]
+            elif n in ("voucher_code", "vouchercode", "code", "coupon_code") and txt:
+                e["code"] = txt
             elif n == "retailer":
                 e["merchant"] = txt
             elif n == "price" and txt:
@@ -361,6 +366,10 @@ def engine_offers():
             "published": when.isoformat(), "first_seen": prev.get("first_seen", NOW.isoformat()),
             "last_seen": NOW.isoformat(),
         }
+        if COUPON_RX.search(title):
+            COUPONS_FROM_OFFERS.append({"id": oid, "region": region, "title": item["title"], "store": store["name"],
+                                        "store_id": store["id"], "code": "", "url": e["link"], "image": item["image"],
+                                        "source": src_name, "date": when.isoformat()})
         if oid not in old and oid not in seen:
             fresh += 1
         if oid in seen and seen[oid].get("menu") not in ("otros",) and item["menu"] == "otros":
@@ -496,6 +505,62 @@ def engine_free(offers):
     report("gratis", "Cosas gratis y muestras", "Freebies and samples", any(x["ok"] for x in log),
            "%d cosas gratis vivas (%d muestras), %d caducadas retiradas" % (len(lst), n_m, removed),
            "%d live freebies (%d samples), %d expired removed" % (len(lst), n_m, removed), log)
+    return lst
+
+
+# ---------------------------------------------------------------- 3b) cupones y códigos descuento
+COUPON_FEEDS = [
+    {"name": "Chollometro · Cupones", "url": "https://www.chollometro.com/rss/cupones", "region": "es", "kind": "pepper"},
+    {"name": "Hip2Save · Coupons", "url": "https://hip2save.com/category/coupons/feed/", "region": "us", "kind": "blog", "optional": True},
+]
+
+
+def engine_coupons():
+    log = []
+    old = {x["id"]: x for x in load("coupons.json", {"items": []}).get("items", [])}
+    idx = {"es": store_index("es"), "us": store_index("us")}
+    items, skipped = {}, 0
+    for f, e in read_feeds(COUPON_FEEDS, log):
+        title = e["title"]
+        m = re.match(r"^\s*-?\d+\s*°\s*-\s*(.+)$", title)
+        if m:
+            title = m.group(1)
+        when = e["date"] or NOW
+        if NOW - when > timedelta(days=10):
+            continue
+        merchant = e["merchant"]
+        if not merchant and f["kind"] == "blog":
+            mm = re.search(r"\b(?:at|@)\s+([A-Z][\w&.' ]{1,30})", title)
+            merchant = mm.group(1) if mm else ""
+        store = match_store(merchant, idx[f["region"]]) or match_store(title, idx[f["region"]])
+        if not store:
+            skipped += 1
+            continue
+        cid = uid(f["region"], e["link"])
+        items[cid] = {"id": cid, "region": f["region"], "title": clean(title, 140), "store": store["name"],
+                      "store_id": store["id"], "code": clean(e.get("code", ""), 40), "url": e["link"],
+                      "image": e["image"] if e["image"].startswith("https://") else "",
+                      "source": f["name"].split(" · ")[0], "date": when.isoformat(), "last_seen": NOW.isoformat()}
+    for c in COUPONS_FROM_OFFERS:
+        c = dict(c, last_seen=NOW.isoformat())
+        items.setdefault(c["id"], c)
+    removed = 0
+    for cid, x in old.items():
+        if cid in items:
+            continue
+        last = parse_date(x.get("last_seen")) or NOW
+        d = parse_date(x.get("date")) or NOW
+        if NOW - last < timedelta(hours=48) and NOW - d < timedelta(days=7):
+            items[cid] = x
+        else:
+            removed += 1
+    lst = sorted(items.values(), key=lambda x: x["date"], reverse=True)[:300]
+    save("coupons.json", {"generated": NOW.isoformat(), "items": lst})
+    n_es = sum(1 for x in lst if x["region"] == "es")
+    report("cupones", "Cupones y códigos descuento", "Coupons and promo codes", any(x["ok"] for x in log) or bool(lst),
+           "%d cupones vivos de tiendas fiables (%d España, %d EE. UU.), %d caducados retirados" % (len(lst), n_es, len(lst) - n_es, removed),
+           "%d live coupons from trusted stores (%d Spain, %d USA), %d expired removed" % (len(lst), n_es, len(lst) - n_es, removed),
+           log, skipped={"tienda_no_fiable": skipped})
     return lst
 
 
@@ -664,6 +729,7 @@ def main():
     offers = engine_offers()
     news = engine_news()
     free = engine_free(offers)
+    engine_coupons()
     campaigns = engine_campaigns()
     engine_design(campaigns)
     engine_showcase(offers, free, news)
