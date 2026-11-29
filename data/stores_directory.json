@@ -487,6 +487,137 @@
     "bricodepot",
     "brico depot"
    ]
+  },
+  {
+   "id": "buscounchollo",
+   "name": "BuscoUnChollo",
+   "url": "https://www.buscounchollo.com",
+   "cat": "Viajes",
+   "aliases": [
+    "buscounchollo",
+    "busco un chollo"
+   ]
+  },
+  {
+   "id": "esquiades",
+   "name": "Esquiades",
+   "url": "https://www.esquiades.com",
+   "cat": "Viajes (esquí)",
+   "aliases": [
+    "esquiades"
+   ]
+  },
+  {
+   "id": "amimir",
+   "name": "Amimir",
+   "url": "https://www.amimir.com",
+   "cat": "Viajes (hoteles)",
+   "aliases": [
+    "amimir"
+   ]
+  },
+  {
+   "id": "destinia",
+   "name": "Destinia",
+   "url": "https://destinia.com",
+   "cat": "Viajes",
+   "aliases": [
+    "destinia"
+   ]
+  },
+  {
+   "id": "atrapalo",
+   "name": "Atrápalo",
+   "url": "https://www.atrapalo.com",
+   "cat": "Viajes y ocio",
+   "aliases": [
+    "atrapalo"
+   ]
+  },
+  {
+   "id": "rumbo",
+   "name": "Rumbo",
+   "url": "https://www.rumbo.es",
+   "cat": "Viajes",
+   "aliases": [
+    "rumbo"
+   ]
+  },
+  {
+   "id": "tripcom",
+   "name": "Trip.com",
+   "url": "https://es.trip.com",
+   "cat": "Viajes",
+   "aliases": [
+    "trip.com",
+    "tripcom"
+   ]
+  },
+  {
+   "id": "hotelscom",
+   "name": "Hotels.com",
+   "url": "https://es.hotels.com",
+   "cat": "Viajes",
+   "aliases": [
+    "hotels.com",
+    "hotelscom"
+   ]
+  },
+  {
+   "id": "melia",
+   "name": "Meliá",
+   "url": "https://www.melia.com/es",
+   "cat": "Hoteles",
+   "aliases": [
+    "melia"
+   ]
+  },
+  {
+   "id": "barcelo",
+   "name": "Barceló",
+   "url": "https://www.barcelo.com/es-es/",
+   "cat": "Hoteles",
+   "aliases": [
+    "barcelo"
+   ]
+  },
+  {
+   "id": "nh",
+   "name": "NH Hotels",
+   "url": "https://www.nh-hotels.com/es",
+   "cat": "Hoteles",
+   "aliases": [
+    "nh hotels",
+    "nhhotel",
+    "nh-hotels"
+   ]
+  },
+  {
+   "id": "iberostar",
+   "name": "Iberostar",
+   "url": "https://www.iberostar.com/es/",
+   "cat": "Hoteles",
+   "aliases": [
+    "iberostar"
+   ]
+  },
+  {
+   "id": "skyscanner",
+   "name": "Skyscanner",
+   "url": "https://www.skyscanner.es",
+   "cat": "Vuelos",
+   "aliases": [
+    "skyscanner"
+   ]
+  },
+  {
+   "id": "kayak",
+   "name": "Kayak",
+   "url": "https://www.kayak.es",
+   "cat": "Vuelos",
+   "aliases": [
+    "kayak"
+   ]
   }
  ],
  "us": [
