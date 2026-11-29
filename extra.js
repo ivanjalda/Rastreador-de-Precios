@@ -138,6 +138,24 @@
       .then(() => { firebase.initializeApp(FIREBASE_CONFIG); firebase.auth().onAuthStateChanged((u) => { USER = u; render(); }); });
   }
   const isAdmin = () => USER && ADMIN_EMAILS.includes((USER.email || "").toLowerCase());
+  let HEALTH = null, GROWTH = null;
+  Promise.all([getJSON("data/health.json", null), getJSON("data/growth.json", null)]).then(([h, g]) => { HEALTH = h; GROWTH = g; render(); });
+  function careHTML() {
+    const es = S.lang === "es", h = HEALTH || {}, g = GROWTH || {}, td = g.today || {};
+    const li = (a) => (a && a.length ? a.map((x) => `<div class="row"><span>${esc(x)}</span></div>`).join("") : `<div class="row"><span class="meta">${es ? "Nada pendiente" : "Nothing pending"}</span></div>`);
+    return `<div class="grid3">
+      <div class="box"><h3>🩺 ${es ? "Mantenimiento automático" : "Auto maintenance"}</h3>
+        <div class="row"><span>${es ? "Estado" : "Status"}</span><b>${h.date ? (h.ok ? (es ? "✅ Todo bien" : "✅ All good") : (es ? "⚠️ Revisando" : "⚠️ Checking")) : "—"}</b></div>
+        ${(h.checks || []).map((c) => `<div class="row"><span><i class="dot ${c.ok ? "" : "w"}"></i>${esc(c.name)}</span><b>${c.ok ? "OK" : "⚠️"}</b></div>`).join("")}
+        <div class="row"><span>${es ? "Última revisión" : "Last check"}</span><b>${h.date ? new Date(h.date).toLocaleString(es ? "es-ES" : "en-US") : "—"}</b></div></div>
+      <div class="box"><h3>🔧 ${es ? "Arreglos y avisos" : "Fixes and alerts"}</h3>${li([...(h.fixes || []).map((x) => "✅ " + x), ...(h.warnings || []).map((x) => "⚠️ " + x)])}</div>
+      <div class="box"><h3>📈 ${es ? "Mejora diaria" : "Daily growth"}</h3>
+        <div class="row"><span>${es ? "Búsquedas en el radar" : "Searches on radar"}</span><b>${td.watchlist_size ?? "—"}</b></div>
+        <div class="row"><span>${es ? "Añadidas hoy" : "Added today"}</span><b>${(td.added_queries || []).length}</b></div>
+        ${(td.added_queries || []).map((x) => `<div class="row"><span class="meta">+ ${esc(x)}</span></div>`).join("")}
+        <h3 style="margin-top:12px">${es ? "Próximos pasos" : "Next steps"}</h3>${li(g.next_steps)}</div>
+    </div>`;
+  }
 
   /* ---------- tarjetas con botón de favorito ---------- */
   const baseCard = window.cardHTML;
@@ -192,7 +210,7 @@
       ? `<div class="box" style="display:flex;justify-content:space-between;align-items:center"><div><b>${t.hello}, ${esc(USER.displayName || USER.email)}</b><br><span class="meta">${t.plan}: ${t.free}</span></div><button class="mebtn" onclick="doLogout()">${t.logout}</button></div>`
       : `<div class="box" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span class="meta">${FIREBASE_CONFIG ? "" : t.loginSoon}</span><button class="mebtn" onclick="doLogin()">${t.login}</button></div>`;
     return `<h2 style="margin-top:22px">${t.me}</h2>${head}
-      ${isAdmin() ? adminHTML() : ""}
+      ${isAdmin() ? adminHTML() + careHTML() : ""}
       <h2>${t.favs}</h2>
       ${items.length ? `<div class="cards">${items.map(cardHTML).join("")}</div>` : `<div class="empty">${t.favEmpty}</div>`}
       ${plansHTML()}`;
