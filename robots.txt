@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ivanjalda.github.io/Rastreador-de-Precios/sitemap.xml
