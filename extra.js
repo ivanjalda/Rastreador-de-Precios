@@ -2,13 +2,20 @@
    Todo funciona sin servidor. El inicio de sesión con Google se activa al rellenar FIREBASE_CONFIG. */
 (function () {
   const FIREBASE_CONFIG = {
-  apiKey: "AIzaSyCM07Dxxbtyh32cDdwrTnCr09pdfXEDRWs",
-  authDomain: "equity-intelligence-f02ac.firebaseapp.com",
-  projectId: "equity-intelligence-f02ac",
-  storageBucket: "equity-intelligence-f02ac.firebasestorage.app",
-  messagingSenderId: "313039081250",
-  appId: "1:313039081250:web:260e91249ef20f3ab9df7b"
-}; // cuenta Community16 compartida (proyecto Firebase gratuito)
+
+  apiKey: "AIzaSyCo5gztw3JlkowfkUAXK2nEumPww5TorNA",
+
+  authDomain: "rastreador-de-precios-92dae.firebaseapp.com",
+
+  projectId: "rastreador-de-precios-92dae",
+
+  storageBucket: "rastreador-de-precios-92dae.firebasestorage.app",
+
+  messagingSenderId: "898967909465",
+
+  appId: "1:898967909465:web:07a2aa2946013148ab6d48"
+
+}; // proyecto Firebase propio y gratuito de Rastreador de Precios
   const ADMIN_EMAILS = ["community16jalda@gmail.com"];
 
   const X = {
