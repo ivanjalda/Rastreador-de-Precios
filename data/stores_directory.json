@@ -1103,6 +1103,117 @@
    "aliases": [
     "lego"
    ]
+  },
+  {
+   "id": "jcpenney",
+   "name": "JCPenney",
+   "url": "https://www.jcpenney.com",
+   "cat": "Fashion & home",
+   "aliases": [
+    "jcpenney"
+   ]
+  },
+  {
+   "id": "marcjacobs",
+   "name": "Marc Jacobs",
+   "url": "https://www.marcjacobs.com",
+   "cat": "Fashion",
+   "aliases": [
+    "marc jacobs",
+    "marcjacobs"
+   ]
+  },
+  {
+   "id": "bathbody",
+   "name": "Bath & Body Works",
+   "url": "https://www.bathandbodyworks.com",
+   "cat": "Beauty",
+   "aliases": [
+    "bath & body works",
+    "bathbodyworks"
+   ]
+  },
+  {
+   "id": "victoriassecret",
+   "name": "Victoria's Secret",
+   "url": "https://www.victoriassecret.com",
+   "cat": "Fashion",
+   "aliases": [
+    "victoria's secret",
+    "victoriassecret"
+   ]
+  },
+  {
+   "id": "etsy",
+   "name": "Etsy",
+   "url": "https://www.etsy.com",
+   "cat": "Everything",
+   "aliases": [
+    "etsy"
+   ]
+  },
+  {
+   "id": "chewy",
+   "name": "Chewy",
+   "url": "https://www.chewy.com",
+   "cat": "Pets",
+   "aliases": [
+    "chewy"
+   ]
+  },
+  {
+   "id": "petco",
+   "name": "Petco",
+   "url": "https://www.petco.com",
+   "cat": "Pets",
+   "aliases": [
+    "petco"
+   ]
+  },
+  {
+   "id": "dollargeneral",
+   "name": "Dollar General",
+   "url": "https://www.dollargeneral.com",
+   "cat": "Grocery",
+   "aliases": [
+    "dollar general"
+   ]
+  },
+  {
+   "id": "aldi",
+   "name": "Aldi",
+   "url": "https://www.aldi.us",
+   "cat": "Grocery",
+   "aliases": [
+    "aldi"
+   ]
+  },
+  {
+   "id": "wholefoods",
+   "name": "Whole Foods",
+   "url": "https://www.wholefoodsmarket.com",
+   "cat": "Grocery",
+   "aliases": [
+    "whole foods"
+   ]
+  },
+  {
+   "id": "dunkin",
+   "name": "Dunkin'",
+   "url": "https://www.dunkindonuts.com",
+   "cat": "Food",
+   "aliases": [
+    "dunkin"
+   ]
+  },
+  {
+   "id": "starbucks",
+   "name": "Starbucks",
+   "url": "https://www.starbucks.com",
+   "cat": "Food",
+   "aliases": [
+    "starbucks"
+   ]
   }
  ]
 }
