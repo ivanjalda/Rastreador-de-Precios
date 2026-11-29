@@ -1,0 +1,729 @@
+{
+ "note": "Tiendas fiables (grandes cadenas con datos legales, pago protegido y devoluciones). El motor de búsqueda de precios solo publica ofertas de estas tiendas.",
+ "es": [
+  {
+   "id": "amazon",
+   "name": "Amazon",
+   "url": "https://www.amazon.es",
+   "cat": "Todo",
+   "aliases": [
+    "amazon"
+   ]
+  },
+  {
+   "id": "elcorteingles",
+   "name": "El Corte Inglés",
+   "url": "https://www.elcorteingles.es",
+   "cat": "Todo",
+   "aliases": [
+    "elcorteingles",
+    "corteingles"
+   ]
+  },
+  {
+   "id": "mediamarkt",
+   "name": "MediaMarkt",
+   "url": "https://www.mediamarkt.es",
+   "cat": "Tecnología",
+   "aliases": [
+    "mediamarkt"
+   ]
+  },
+  {
+   "id": "pccomponentes",
+   "name": "PcComponentes",
+   "url": "https://www.pccomponentes.com",
+   "cat": "Tecnología",
+   "aliases": [
+    "pccomponentes"
+   ]
+  },
+  {
+   "id": "fnac",
+   "name": "Fnac",
+   "url": "https://www.fnac.es",
+   "cat": "Tecnología",
+   "aliases": [
+    "fnac"
+   ]
+  },
+  {
+   "id": "worten",
+   "name": "Worten",
+   "url": "https://www.worten.es",
+   "cat": "Tecnología",
+   "aliases": [
+    "worten"
+   ]
+  },
+  {
+   "id": "apple",
+   "name": "Apple",
+   "url": "https://www.apple.com/es/",
+   "cat": "Tecnología",
+   "aliases": [
+    "apple"
+   ]
+  },
+  {
+   "id": "samsung",
+   "name": "Samsung",
+   "url": "https://www.samsung.com/es/",
+   "cat": "Tecnología",
+   "aliases": [
+    "samsung"
+   ]
+  },
+  {
+   "id": "xiaomi",
+   "name": "Xiaomi",
+   "url": "https://www.mi.com/es/",
+   "cat": "Tecnología",
+   "aliases": [
+    "xiaomi",
+    "mi.com"
+   ]
+  },
+  {
+   "id": "game",
+   "name": "GAME",
+   "url": "https://www.game.es",
+   "cat": "Gaming",
+   "aliases": [
+    "game.es",
+    "gamees",
+    "tiendagame"
+   ]
+  },
+  {
+   "id": "carrefour",
+   "name": "Carrefour",
+   "url": "https://www.carrefour.es",
+   "cat": "Supermercado",
+   "aliases": [
+    "carrefour"
+   ]
+  },
+  {
+   "id": "lidl",
+   "name": "Lidl",
+   "url": "https://www.lidl.es",
+   "cat": "Supermercado",
+   "aliases": [
+    "lidl"
+   ]
+  },
+  {
+   "id": "alcampo",
+   "name": "Alcampo",
+   "url": "https://www.compraonline.alcampo.es",
+   "cat": "Supermercado",
+   "aliases": [
+    "alcampo"
+   ]
+  },
+  {
+   "id": "dia",
+   "name": "Dia",
+   "url": "https://www.dia.es",
+   "cat": "Supermercado",
+   "aliases": [
+    "dia.es",
+    "supermercadosdia",
+    "diasupermercado"
+   ]
+  },
+  {
+   "id": "mercadona",
+   "name": "Mercadona",
+   "url": "https://tienda.mercadona.es",
+   "cat": "Supermercado",
+   "aliases": [
+    "mercadona"
+   ]
+  },
+  {
+   "id": "eroski",
+   "name": "Eroski",
+   "url": "https://supermercado.eroski.es",
+   "cat": "Supermercado",
+   "aliases": [
+    "eroski"
+   ]
+  },
+  {
+   "id": "zara",
+   "name": "Zara",
+   "url": "https://www.zara.com/es/",
+   "cat": "Moda",
+   "aliases": [
+    "zara"
+   ]
+  },
+  {
+   "id": "mango",
+   "name": "Mango",
+   "url": "https://shop.mango.com/es",
+   "cat": "Moda",
+   "aliases": [
+    "mango"
+   ]
+  },
+  {
+   "id": "zalando",
+   "name": "Zalando",
+   "url": "https://www.zalando.es",
+   "cat": "Moda",
+   "aliases": [
+    "zalando"
+   ]
+  },
+  {
+   "id": "guess",
+   "name": "Guess",
+   "url": "https://www.guess.eu/es-es/home",
+   "cat": "Moda",
+   "aliases": [
+    "guess"
+   ]
+  },
+  {
+   "id": "hugoboss",
+   "name": "Hugo Boss",
+   "url": "https://www.hugoboss.com/es/",
+   "cat": "Moda",
+   "aliases": [
+    "hugoboss",
+    "boss"
+   ]
+  },
+  {
+   "id": "nike",
+   "name": "Nike",
+   "url": "https://www.nike.com/es/",
+   "cat": "Moda y deporte",
+   "aliases": [
+    "nike"
+   ]
+  },
+  {
+   "id": "adidas",
+   "name": "Adidas",
+   "url": "https://www.adidas.es",
+   "cat": "Moda y deporte",
+   "aliases": [
+    "adidas"
+   ]
+  },
+  {
+   "id": "decathlon",
+   "name": "Decathlon",
+   "url": "https://www.decathlon.es",
+   "cat": "Deporte",
+   "aliases": [
+    "decathlon"
+   ]
+  },
+  {
+   "id": "sprinter",
+   "name": "Sprinter",
+   "url": "https://www.sprinter.es",
+   "cat": "Deporte",
+   "aliases": [
+    "sprinter"
+   ]
+  },
+  {
+   "id": "primor",
+   "name": "Primor",
+   "url": "https://www.primor.eu",
+   "cat": "Belleza",
+   "aliases": [
+    "primor"
+   ]
+  },
+  {
+   "id": "druni",
+   "name": "Druni",
+   "url": "https://www.druni.es",
+   "cat": "Belleza",
+   "aliases": [
+    "druni"
+   ]
+  },
+  {
+   "id": "sephora",
+   "name": "Sephora",
+   "url": "https://www.sephora.es",
+   "cat": "Belleza",
+   "aliases": [
+    "sephora"
+   ]
+  },
+  {
+   "id": "notino",
+   "name": "Notino",
+   "url": "https://www.notino.es",
+   "cat": "Belleza",
+   "aliases": [
+    "notino"
+   ]
+  },
+  {
+   "id": "ikea",
+   "name": "IKEA",
+   "url": "https://www.ikea.com/es/es/",
+   "cat": "Hogar",
+   "aliases": [
+    "ikea"
+   ]
+  },
+  {
+   "id": "leroymerlin",
+   "name": "Leroy Merlin",
+   "url": "https://www.leroymerlin.es",
+   "cat": "Hogar",
+   "aliases": [
+    "leroymerlin"
+   ]
+  },
+  {
+   "id": "aliexpress",
+   "name": "AliExpress",
+   "url": "https://es.aliexpress.com",
+   "cat": "Todo",
+   "aliases": [
+    "aliexpress"
+   ]
+  },
+  {
+   "id": "ebay",
+   "name": "eBay",
+   "url": "https://www.ebay.es",
+   "cat": "Todo",
+   "aliases": [
+    "ebay"
+   ]
+  },
+  {
+   "id": "shein",
+   "name": "Shein",
+   "url": "https://es.shein.com",
+   "cat": "Moda",
+   "aliases": [
+    "shein"
+   ]
+  },
+  {
+   "id": "miravia",
+   "name": "Miravia",
+   "url": "https://www.miravia.es",
+   "cat": "Todo",
+   "aliases": [
+    "miravia"
+   ]
+  },
+  {
+   "id": "booking",
+   "name": "Booking.com",
+   "url": "https://www.booking.com",
+   "cat": "Viajes",
+   "aliases": [
+    "booking"
+   ]
+  },
+  {
+   "id": "steam",
+   "name": "Steam",
+   "url": "https://store.steampowered.com",
+   "cat": "Gaming",
+   "aliases": [
+    "steam"
+   ]
+  },
+  {
+   "id": "epic",
+   "name": "Epic Games Store",
+   "url": "https://store.epicgames.com/es-ES/",
+   "cat": "Gaming",
+   "aliases": [
+    "epicgames",
+    "epic games"
+   ]
+  }
+ ],
+ "us": [
+  {
+   "id": "amazon",
+   "name": "Amazon",
+   "url": "https://www.amazon.com",
+   "cat": "Everything",
+   "aliases": [
+    "amazon"
+   ]
+  },
+  {
+   "id": "walmart",
+   "name": "Walmart",
+   "url": "https://www.walmart.com",
+   "cat": "Everything",
+   "aliases": [
+    "walmart"
+   ]
+  },
+  {
+   "id": "target",
+   "name": "Target",
+   "url": "https://www.target.com",
+   "cat": "Everything",
+   "aliases": [
+    "target"
+   ]
+  },
+  {
+   "id": "costco",
+   "name": "Costco",
+   "url": "https://www.costco.com",
+   "cat": "Everything",
+   "aliases": [
+    "costco"
+   ]
+  },
+  {
+   "id": "samsclub",
+   "name": "Sam's Club",
+   "url": "https://www.samsclub.com",
+   "cat": "Everything",
+   "aliases": [
+    "samsclub",
+    "sam's club"
+   ]
+  },
+  {
+   "id": "bestbuy",
+   "name": "Best Buy",
+   "url": "https://www.bestbuy.com",
+   "cat": "Tech",
+   "aliases": [
+    "bestbuy"
+   ]
+  },
+  {
+   "id": "apple",
+   "name": "Apple",
+   "url": "https://www.apple.com",
+   "cat": "Tech",
+   "aliases": [
+    "apple"
+   ]
+  },
+  {
+   "id": "samsung",
+   "name": "Samsung",
+   "url": "https://www.samsung.com/us/",
+   "cat": "Tech",
+   "aliases": [
+    "samsung"
+   ]
+  },
+  {
+   "id": "dell",
+   "name": "Dell",
+   "url": "https://www.dell.com",
+   "cat": "Tech",
+   "aliases": [
+    "dell"
+   ]
+  },
+  {
+   "id": "lenovo",
+   "name": "Lenovo",
+   "url": "https://www.lenovo.com/us/",
+   "cat": "Tech",
+   "aliases": [
+    "lenovo"
+   ]
+  },
+  {
+   "id": "newegg",
+   "name": "Newegg",
+   "url": "https://www.newegg.com",
+   "cat": "Tech",
+   "aliases": [
+    "newegg"
+   ]
+  },
+  {
+   "id": "bhphoto",
+   "name": "B&H Photo",
+   "url": "https://www.bhphotovideo.com",
+   "cat": "Tech",
+   "aliases": [
+    "b&h",
+    "bhphoto"
+   ]
+  },
+  {
+   "id": "gamestop",
+   "name": "GameStop",
+   "url": "https://www.gamestop.com",
+   "cat": "Gaming",
+   "aliases": [
+    "gamestop"
+   ]
+  },
+  {
+   "id": "woot",
+   "name": "Woot",
+   "url": "https://www.woot.com",
+   "cat": "Everything",
+   "aliases": [
+    "woot"
+   ]
+  },
+  {
+   "id": "ebay",
+   "name": "eBay",
+   "url": "https://www.ebay.com",
+   "cat": "Everything",
+   "aliases": [
+    "ebay"
+   ]
+  },
+  {
+   "id": "homedepot",
+   "name": "The Home Depot",
+   "url": "https://www.homedepot.com",
+   "cat": "Home",
+   "aliases": [
+    "homedepot",
+    "home depot"
+   ]
+  },
+  {
+   "id": "lowes",
+   "name": "Lowe's",
+   "url": "https://www.lowes.com",
+   "cat": "Home",
+   "aliases": [
+    "lowes",
+    "lowe's"
+   ]
+  },
+  {
+   "id": "wayfair",
+   "name": "Wayfair",
+   "url": "https://www.wayfair.com",
+   "cat": "Home",
+   "aliases": [
+    "wayfair"
+   ]
+  },
+  {
+   "id": "macys",
+   "name": "Macy's",
+   "url": "https://www.macys.com",
+   "cat": "Fashion",
+   "aliases": [
+    "macys",
+    "macy's"
+   ]
+  },
+  {
+   "id": "kohls",
+   "name": "Kohl's",
+   "url": "https://www.kohls.com",
+   "cat": "Fashion",
+   "aliases": [
+    "kohls",
+    "kohl's"
+   ]
+  },
+  {
+   "id": "nordstrom",
+   "name": "Nordstrom",
+   "url": "https://www.nordstrom.com",
+   "cat": "Fashion",
+   "aliases": [
+    "nordstrom"
+   ]
+  },
+  {
+   "id": "gap",
+   "name": "Gap",
+   "url": "https://www.gap.com",
+   "cat": "Fashion",
+   "aliases": [
+    "gap.com",
+    "gapfactory"
+   ]
+  },
+  {
+   "id": "oldnavy",
+   "name": "Old Navy",
+   "url": "https://oldnavy.gap.com",
+   "cat": "Fashion",
+   "aliases": [
+    "oldnavy",
+    "old navy"
+   ]
+  },
+  {
+   "id": "guess",
+   "name": "Guess",
+   "url": "https://www.guess.com",
+   "cat": "Fashion",
+   "aliases": [
+    "guess"
+   ]
+  },
+  {
+   "id": "hugoboss",
+   "name": "Hugo Boss",
+   "url": "https://www.hugoboss.com/us/",
+   "cat": "Fashion",
+   "aliases": [
+    "hugoboss",
+    "hugo boss"
+   ]
+  },
+  {
+   "id": "nike",
+   "name": "Nike",
+   "url": "https://www.nike.com",
+   "cat": "Fashion & sport",
+   "aliases": [
+    "nike"
+   ]
+  },
+  {
+   "id": "adidas",
+   "name": "Adidas",
+   "url": "https://www.adidas.com/us",
+   "cat": "Fashion & sport",
+   "aliases": [
+    "adidas"
+   ]
+  },
+  {
+   "id": "dicks",
+   "name": "Dick's Sporting Goods",
+   "url": "https://www.dickssportinggoods.com",
+   "cat": "Sport",
+   "aliases": [
+    "dick's",
+    "dicks sporting"
+   ]
+  },
+  {
+   "id": "rei",
+   "name": "REI",
+   "url": "https://www.rei.com",
+   "cat": "Sport",
+   "aliases": [
+    "rei.com",
+    "rei"
+   ]
+  },
+  {
+   "id": "sephora",
+   "name": "Sephora",
+   "url": "https://www.sephora.com",
+   "cat": "Beauty",
+   "aliases": [
+    "sephora"
+   ]
+  },
+  {
+   "id": "ulta",
+   "name": "Ulta Beauty",
+   "url": "https://www.ulta.com",
+   "cat": "Beauty",
+   "aliases": [
+    "ulta"
+   ]
+  },
+  {
+   "id": "walgreens",
+   "name": "Walgreens",
+   "url": "https://www.walgreens.com",
+   "cat": "Beauty & pharmacy",
+   "aliases": [
+    "walgreens"
+   ]
+  },
+  {
+   "id": "cvs",
+   "name": "CVS",
+   "url": "https://www.cvs.com",
+   "cat": "Beauty & pharmacy",
+   "aliases": [
+    "cvs"
+   ]
+  },
+  {
+   "id": "kroger",
+   "name": "Kroger",
+   "url": "https://www.kroger.com",
+   "cat": "Grocery",
+   "aliases": [
+    "kroger"
+   ]
+  },
+  {
+   "id": "staples",
+   "name": "Staples",
+   "url": "https://www.staples.com",
+   "cat": "Office",
+   "aliases": [
+    "staples"
+   ]
+  },
+  {
+   "id": "aliexpress",
+   "name": "AliExpress",
+   "url": "https://www.aliexpress.us",
+   "cat": "Everything",
+   "aliases": [
+    "aliexpress"
+   ]
+  },
+  {
+   "id": "shein",
+   "name": "Shein",
+   "url": "https://us.shein.com",
+   "cat": "Fashion",
+   "aliases": [
+    "shein"
+   ]
+  },
+  {
+   "id": "expedia",
+   "name": "Expedia",
+   "url": "https://www.expedia.com",
+   "cat": "Travel",
+   "aliases": [
+    "expedia"
+   ]
+  },
+  {
+   "id": "steam",
+   "name": "Steam",
+   "url": "https://store.steampowered.com",
+   "cat": "Gaming",
+   "aliases": [
+    "steam"
+   ]
+  },
+  {
+   "id": "epic",
+   "name": "Epic Games Store",
+   "url": "https://store.epicgames.com",
+   "cat": "Gaming",
+   "aliases": [
+    "epicgames",
+    "epic games"
+   ]
+  }
+ ]
+}
