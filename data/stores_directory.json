@@ -350,6 +350,143 @@
     "epicgames",
     "epic games"
    ]
+  },
+  {
+   "id": "ryanair",
+   "name": "Ryanair",
+   "url": "https://www.ryanair.com/es/es",
+   "cat": "Viajes",
+   "aliases": [
+    "ryanair"
+   ]
+  },
+  {
+   "id": "vueling",
+   "name": "Vueling",
+   "url": "https://www.vueling.com/es",
+   "cat": "Viajes",
+   "aliases": [
+    "vueling"
+   ]
+  },
+  {
+   "id": "iberia",
+   "name": "Iberia",
+   "url": "https://www.iberia.com/es/",
+   "cat": "Viajes",
+   "aliases": [
+    "iberia"
+   ]
+  },
+  {
+   "id": "renfe",
+   "name": "Renfe",
+   "url": "https://www.renfe.com",
+   "cat": "Viajes",
+   "aliases": [
+    "renfe"
+   ]
+  },
+  {
+   "id": "iryo",
+   "name": "iryo",
+   "url": "https://iryo.eu/es/home",
+   "cat": "Viajes",
+   "aliases": [
+    "iryo"
+   ]
+  },
+  {
+   "id": "ouigo",
+   "name": "OUIGO",
+   "url": "https://www.ouigo.com/es/",
+   "cat": "Viajes",
+   "aliases": [
+    "ouigo"
+   ]
+  },
+  {
+   "id": "edreams",
+   "name": "eDreams",
+   "url": "https://www.edreams.es",
+   "cat": "Viajes",
+   "aliases": [
+    "edreams"
+   ]
+  },
+  {
+   "id": "logitravel",
+   "name": "Logitravel",
+   "url": "https://www.logitravel.com",
+   "cat": "Viajes",
+   "aliases": [
+    "logitravel"
+   ]
+  },
+  {
+   "id": "expedia",
+   "name": "Expedia",
+   "url": "https://www.expedia.es",
+   "cat": "Viajes",
+   "aliases": [
+    "expedia"
+   ]
+  },
+  {
+   "id": "airbnb",
+   "name": "Airbnb",
+   "url": "https://www.airbnb.es",
+   "cat": "Viajes",
+   "aliases": [
+    "airbnb"
+   ]
+  },
+  {
+   "id": "portaventura",
+   "name": "PortAventura World",
+   "url": "https://www.portaventuraworld.com",
+   "cat": "Ocio",
+   "aliases": [
+    "portaventura"
+   ]
+  },
+  {
+   "id": "parquewarner",
+   "name": "Parque Warner",
+   "url": "https://www.parquewarner.com",
+   "cat": "Ocio",
+   "aliases": [
+    "parquewarner",
+    "parque warner"
+   ]
+  },
+  {
+   "id": "consum",
+   "name": "Consum",
+   "url": "https://tienda.consum.es",
+   "cat": "Supermercado",
+   "aliases": [
+    "consum"
+   ]
+  },
+  {
+   "id": "conforama",
+   "name": "Conforama",
+   "url": "https://www.conforama.es",
+   "cat": "Hogar",
+   "aliases": [
+    "conforama"
+   ]
+  },
+  {
+   "id": "bricodepot",
+   "name": "Brico Depôt",
+   "url": "https://www.bricodepot.es",
+   "cat": "Hogar",
+   "aliases": [
+    "bricodepot",
+    "brico depot"
+   ]
   }
  ],
  "us": [
@@ -723,6 +860,117 @@
    "aliases": [
     "epicgames",
     "epic games"
+   ]
+  },
+  {
+   "id": "southwest",
+   "name": "Southwest",
+   "url": "https://www.southwest.com",
+   "cat": "Travel",
+   "aliases": [
+    "southwest"
+   ]
+  },
+  {
+   "id": "delta",
+   "name": "Delta",
+   "url": "https://www.delta.com",
+   "cat": "Travel",
+   "aliases": [
+    "delta air",
+    "delta.com"
+   ]
+  },
+  {
+   "id": "united",
+   "name": "United Airlines",
+   "url": "https://www.united.com",
+   "cat": "Travel",
+   "aliases": [
+    "united airlines",
+    "united.com"
+   ]
+  },
+  {
+   "id": "americanairlines",
+   "name": "American Airlines",
+   "url": "https://www.aa.com",
+   "cat": "Travel",
+   "aliases": [
+    "american airlines"
+   ]
+  },
+  {
+   "id": "jetblue",
+   "name": "JetBlue",
+   "url": "https://www.jetblue.com",
+   "cat": "Travel",
+   "aliases": [
+    "jetblue"
+   ]
+  },
+  {
+   "id": "hotelscom",
+   "name": "Hotels.com",
+   "url": "https://www.hotels.com",
+   "cat": "Travel",
+   "aliases": [
+    "hotels.com",
+    "hotelscom"
+   ]
+  },
+  {
+   "id": "priceline",
+   "name": "Priceline",
+   "url": "https://www.priceline.com",
+   "cat": "Travel",
+   "aliases": [
+    "priceline"
+   ]
+  },
+  {
+   "id": "amtrak",
+   "name": "Amtrak",
+   "url": "https://www.amtrak.com",
+   "cat": "Travel",
+   "aliases": [
+    "amtrak"
+   ]
+  },
+  {
+   "id": "airbnb",
+   "name": "Airbnb",
+   "url": "https://www.airbnb.com",
+   "cat": "Travel",
+   "aliases": [
+    "airbnb"
+   ]
+  },
+  {
+   "id": "booking",
+   "name": "Booking.com",
+   "url": "https://www.booking.com",
+   "cat": "Travel",
+   "aliases": [
+    "booking"
+   ]
+  },
+  {
+   "id": "disney",
+   "name": "Disney Store",
+   "url": "https://www.disneystore.com",
+   "cat": "Toys & fun",
+   "aliases": [
+    "disney"
+   ]
+  },
+  {
+   "id": "lego",
+   "name": "LEGO",
+   "url": "https://www.lego.com/en-us",
+   "cat": "Toys & fun",
+   "aliases": [
+    "lego"
    ]
   }
  ]
