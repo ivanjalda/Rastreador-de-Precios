@@ -1,7 +1,14 @@
 /* Rastreador de Precios — extras: favoritos, Mi espacio, planes, panel del dueño y asistente virtual.
    Todo funciona sin servidor. El inicio de sesión con Google se activa al rellenar FIREBASE_CONFIG. */
 (function () {
-  const FIREBASE_CONFIG = null; // se rellena cuando se cree el proyecto gratuito de Firebase
+  const FIREBASE_CONFIG = {
+  apiKey: "AIzaSyCM07Dxxbtyh32cDdwrTnCr09pdfXEDRWs",
+  authDomain: "equity-intelligence-f02ac.firebaseapp.com",
+  projectId: "equity-intelligence-f02ac",
+  storageBucket: "equity-intelligence-f02ac.firebasestorage.app",
+  messagingSenderId: "313039081250",
+  appId: "1:313039081250:web:260e91249ef20f3ab9df7b"
+}; // cuenta Community16 compartida (proyecto Firebase gratuito)
   const ADMIN_EMAILS = ["community16jalda@gmail.com"];
 
   const X = {
@@ -99,10 +106,11 @@
   @media(max-width:560px){.plans{grid-template-columns:1fr}}`;
   const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
-  /* ---------- favoritos (en el dispositivo; se sincronizan con la cuenta cuando exista) ---------- */
-  const FKEY = "rdp_favs";
-  const getFavs = () => { try { return JSON.parse(localStorage.getItem(FKEY) || "[]"); } catch (e) { return []; } };
-  const setFavs = (a) => { try { localStorage.setItem(FKEY, JSON.stringify(a)); } catch (e) {} };
+  let USER = null;
+  /* ---------- favoritos: cada perfil tiene los suyos ---------- */
+  const fkey = () => "rdp_favs_" + (USER ? USER.uid : "anon");
+  const getFavs = () => { try { return JSON.parse(localStorage.getItem(fkey()) || "[]"); } catch (e) { return []; } };
+  const setFavs = (a) => { try { localStorage.setItem(fkey(), JSON.stringify(a)); } catch (e) {} };
   window.toggleFav = function (id) {
     const f = getFavs(); const i = f.indexOf(id);
     if (i >= 0) f.splice(i, 1); else f.push(id);
@@ -110,7 +118,6 @@
   };
 
   /* ---------- cuenta ---------- */
-  let USER = null;
   window.doLogin = function () {
     if (!FIREBASE_CONFIG || !window.firebase) { alertBox(tx().loginSoon); return; }
     firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider());
