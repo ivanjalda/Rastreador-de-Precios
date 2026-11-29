@@ -1,14 +1,22 @@
 {
+ "engine": "motor de mejora diaria",
  "last_day": "2026-11-29",
  "today": {
   "date": "2026-11-29",
   "added_queries": [
-   "Sonos Era 100",
-   "barra de sonido Samsung"
+   "serum retinol 0.5%",
+   "perfume Carolina Herrera Good Girl",
+   "Dyson Airwrap"
   ],
+  "improvements": [
+   "Nuevos productos vigilados en España y EE. UU.: serum retinol 0.5%, perfume Carolina Herrera Good Girl, Dyson Airwrap",
+   "Páginas para Google y Bing actualizadas: 12 (español e inglés)",
+   "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+  ],
+  "pages": 13,
   "products_tracked": 0,
   "deals_published": 0,
-  "watchlist_size": 19
+  "watchlist_size": 25
  },
  "next_steps": [
   "Conectar tiendas: eBay, Amazon, El Corte Inglés, Guess",
@@ -19,12 +27,19 @@
   {
    "date": "2026-11-29",
    "added_queries": [
-    "Sonos Era 100",
-    "barra de sonido Samsung"
+    "serum retinol 0.5%",
+    "perfume Carolina Herrera Good Girl",
+    "Dyson Airwrap"
    ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: serum retinol 0.5%, perfume Carolina Herrera Good Girl, Dyson Airwrap",
+    "Páginas para Google y Bing actualizadas: 12 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 13,
    "products_tracked": 0,
    "deals_published": 0,
-   "watchlist_size": 19
+   "watchlist_size": 25
   }
  ]
 }

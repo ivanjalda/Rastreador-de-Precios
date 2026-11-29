@@ -133,6 +133,48 @@
    "section": "tv-audio",
    "q": "Samsung soundbar",
    "brand": "Samsung"
+  },
+  {
+   "region": "es",
+   "menu": "belleza",
+   "section": "alternativas",
+   "q": "serum retinol 0.5%",
+   "brand": ""
+  },
+  {
+   "region": "us",
+   "menu": "belleza",
+   "section": "alternativas",
+   "q": "retinol serum 0.5%",
+   "brand": ""
+  },
+  {
+   "region": "es",
+   "menu": "belleza",
+   "section": "alternativas",
+   "q": "perfume Carolina Herrera Good Girl",
+   "brand": "Carolina Herrera"
+  },
+  {
+   "region": "us",
+   "menu": "belleza",
+   "section": "alternativas",
+   "q": "Carolina Herrera Good Girl perfume",
+   "brand": "Carolina Herrera"
+  },
+  {
+   "region": "es",
+   "menu": "belleza",
+   "section": "alternativas",
+   "q": "Dyson Airwrap",
+   "brand": "Dyson"
+  },
+  {
+   "region": "us",
+   "menu": "belleza",
+   "section": "alternativas",
+   "q": "Dyson Airwrap",
+   "brand": "Dyson"
   }
  ]
 }
