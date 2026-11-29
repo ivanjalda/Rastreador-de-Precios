@@ -28,8 +28,9 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 API = "https://api.github.com/repos/" + REPO
 REQUIRED = ["index.html", "extra.js", "assets/logo.png", "assets/og.png",
-            "scripts/deal_radar_engine.py", "data/watchlist.json", "data/stores.json"]
-WATCHED_WORKFLOWS = ["radar_update.yml", "social_daily.yml"]
+            "scripts/deal_radar_engine.py", "scripts/engines.py", "data/watchlist.json", "data/stores.json",
+            "data/stores_directory.json"]
+WATCHED_WORKFLOWS = ["radar_update.yml", "social_daily.yml", "motores.yml", "improve_daily.yml"]
 
 checks, fixes, warnings = [], [], []
 

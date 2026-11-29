@@ -31,14 +31,14 @@ BRAND = os.environ.get("BRAND_NAME", "Rastreador de Precios")
 NEW_PER_DAY = 3
 MAX_DEALS_PER_PAGE = 24
 
-MENUS = ["moda", "tecnologia", "supermercado", "belleza", "viajes"]
+MENUS = ["moda", "tecnologia", "supermercado", "belleza", "viajes", "gratis"]
 SLUG_EN = {"moda": "fashion", "tecnologia": "tech", "supermercado": "grocery",
-           "belleza": "beauty", "viajes": "travel"}
+           "belleza": "beauty", "viajes": "travel", "gratis": "free"}
 TXT = {
     "es": {
         "region": "es", "locale": "es_ES", "home": "Inicio",
         "names": {"moda": "Moda", "tecnologia": "Tecnología", "supermercado": "Supermercado",
-                  "belleza": "Belleza", "viajes": "Viajes"},
+                  "belleza": "Belleza", "viajes": "Viajes", "gratis": "Muestras y cosas gratis"},
         "title": "Ofertas reales de {m} en España: mejor precio hoy | {b}",
         "desc": "Ofertas reales de {m} comparadas con la media de los últimos 90 días. "
                 "Solo tiendas fiables con envío verificado. Actualizado cada día.",
@@ -60,7 +60,7 @@ TXT = {
     "en": {
         "region": "us", "locale": "en_US", "home": "Home",
         "names": {"moda": "Fashion", "tecnologia": "Tech", "supermercado": "Grocery",
-                  "belleza": "Beauty", "viajes": "Travel"},
+                  "belleza": "Beauty", "viajes": "Travel", "gratis": "Freebies and free samples"},
         "title": "Real {m} deals in the USA: best price today | {b}",
         "desc": "Real {m} deals compared with the 90-day average price. "
                 "Only trusted stores with verified shipping. Updated every day.",
@@ -204,21 +204,21 @@ def grow_watchlist(improvements):
 
 
 # ---------- 3: páginas para Google ----------
-CSS = """*{box-sizing:border-box}body{margin:0;background:#0b0f14;color:#e6edf3;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-a{color:#22d3a6}.wrap{width:100%;padding:0 clamp(14px,3vw,48px)}
-header{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid #1c2733;flex-wrap:wrap}
-header img{width:40px;height:40px;border-radius:10px}header b{font-size:20px;color:#fff}
-nav{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}nav a{padding:7px 12px;border:1px solid #1c2733;border-radius:999px;text-decoration:none;color:#c9d4df;font-size:14px}
-nav a.on{background:#22d3a6;color:#04120d;border-color:#22d3a6}
-h1{font-size:clamp(26px,4vw,44px);margin:28px 0 8px;color:#fff}.lead{color:#9fb0c0;max-width:900px}
+CSS = """*{box-sizing:border-box}body{margin:0;background:#fbfaf6;color:#1d1a14;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:#b8901a}.wrap{width:100%;padding:0 clamp(14px,3vw,48px)}
+header{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid #ebe3cf;flex-wrap:wrap}
+header img{width:40px;height:40px;border-radius:10px}header b{font-size:20px;color:#1d1a14}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}nav a{padding:7px 12px;border:1px solid #ebe3cf;border-radius:999px;text-decoration:none;color:#6f6758;font-size:14px}
+nav a.on{background:#c9a227;color:#1d1a14;border-color:#c9a227}
+h1{font-size:clamp(26px,4vw,44px);margin:28px 0 8px;color:#1d1a14}.lead{color:#6f6758;max-width:900px}
 h2{margin:30px 0 14px;font-size:22px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
-.card{background:#111821;border:1px solid #1c2733;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
-.card h3{margin:0;font-size:16px;color:#fff}.price{font-size:24px;font-weight:700;color:#22d3a6}
+.card{background:#fff;border:1px solid #ebe3cf;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.card h3{margin:0;font-size:16px;color:#1d1a14}.price{font-size:24px;font-weight:700;color:#b8901a}
 .save{display:inline-block;background:#f5c542;color:#1a1300;border-radius:999px;padding:2px 10px;font-weight:700;font-size:13px}
-.muted{color:#8193a5;font-size:13px}.badge{font-size:12px;border:1px solid #2a3a4a;border-radius:999px;padding:2px 8px;margin-right:4px}
-.btn{display:inline-block;margin-top:auto;padding:10px 14px;border-radius:10px;background:#22d3a6;color:#04120d;font-weight:700;text-decoration:none;text-align:center}
+.muted{color:#6f6758;font-size:13px}.badge{font-size:12px;border:1px solid #ebe3cf;border-radius:999px;padding:2px 8px;margin-right:4px}
+.btn{display:inline-block;margin-top:auto;padding:10px 14px;border-radius:10px;background:#c9a227;color:#1d1a14;font-weight:700;text-decoration:none;text-align:center}
 .cta{display:inline-block;margin:26px 0;padding:14px 22px;border-radius:12px;background:#f5c542;color:#1a1300;font-weight:800;text-decoration:none}
-ul.watch{columns:3 220px;padding-left:18px;color:#c9d4df}footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid #1c2733;color:#8193a5;font-size:13px}"""
+ul.watch{columns:3 220px;padding-left:18px;color:#3a352b}footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid #ebe3cf;color:#6f6758;font-size:13px}"""
 
 
 def page_url(lang, menu=None):
@@ -273,6 +273,23 @@ def build_page(lang, menu, deals, watch, today):
             % (escape(d.get("name", "")), money(b.get("price"), cur, lang), save_txt, avg,
                escape(b.get("store_name", "")), badges, escape(b.get("url", "#")), t["go"]))
 
+    if not cards:
+        if menu == "gratis":
+            pool = [x for x in load("free.json", {"items": []}).get("items", []) if x.get("region") == region]
+            for x in pool[:MAX_DEALS_PER_PAGE]:
+                cards.append('<article class="card"><h3>%s</h3><div class="muted">%s</div><div class="muted">%s</div>'
+                             '<a class="btn" href="%s" target="_blank" rel="nofollow noopener">%s</a></article>'
+                             % (escape(x.get("title", "")), escape(x.get("what", "")[:160]), escape(x.get("source", "")),
+                                escape(x.get("url", "#")), "Cómo conseguirlo" if lang == "es" else "How to get it"))
+        else:
+            pool = [o for o in load("offers.json", {"offers": []}).get("offers", [])
+                    if o.get("region") == region and (is_home or o.get("menu") == menu)]
+            pool.sort(key=lambda o: -(o.get("temp") or 0))
+            for o in pool[:MAX_DEALS_PER_PAGE]:
+                cards.append('<article class="card"><h3>%s</h3><div class="price">%s</div><div class="muted">%s · %s</div>'
+                             '<a class="btn" href="%s" target="_blank" rel="nofollow noopener">%s</a></article>'
+                             % (escape(o.get("title", "")), money(o.get("price"), o.get("currency"), lang) if o.get("price") else "",
+                                escape(o.get("store", "")), escape(o.get("source", "")), escape(o.get("url", "#")), t["go"]))
     if cards:
         body = '<h2>%s</h2><div class="grid">%s</div>' % (t["deals"], "".join(cards))
     else:
@@ -309,7 +326,7 @@ def build_page(lang, menu, deals, watch, today):
 <meta property="og:image" content="{site}assets/og.png">
 <meta property="og:locale" content="{locale}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0f14">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="{depth}assets/logo.png">
 <link rel="apple-touch-icon" href="{depth}assets/logo.png">
 <script type="application/ld+json">{ld}</script>
@@ -393,8 +410,14 @@ def main():
     today = datetime.now(timezone.utc).date().isoformat()
     growth = load("growth.json", {"history": []})
     force = os.environ.get("FORCE") == "1"
-    if growth.get("last_day") == today and not force:
-        print("La mejora de hoy ya está hecha.")
+    if growth.get("last_day") == today:
+        if not force:
+            print("La mejora de hoy ya está hecha.")
+            return
+        # Ya creció hoy: solo se refrescan las páginas con las ofertas nuevas
+        watch = load("watchlist.json", {"queries": []}).get("queries", [])
+        write_sitemap(build_pages(watch, today, []), today)
+        print("Páginas refrescadas.")
         return
 
     improvements = []

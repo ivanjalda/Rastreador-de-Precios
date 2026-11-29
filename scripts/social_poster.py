@@ -84,6 +84,16 @@ def pick_post(state):
         return {"kind": "deal", "key": key, "title": d["name"][:95], "image": d["image"],
                 "link": b["url"], "es": es, "en": en}
 
+    # Publicación del motor de marketing: ofertas reales de hoy + cuenta atrás de la próxima campaña
+    mk = load("marketing.json", {})
+    today = datetime.now(timezone.utc).date().isoformat()
+    if mk.get("date") == today and (mk.get("post_es") or mk.get("post_en")):
+        es = (mk.get("post_es") or mk.get("post_en")) + "\n\n" + mk.get("hashtags_es", "")
+        en = (mk.get("post_en") or mk.get("post_es")) + "\n\n" + mk.get("hashtags_en", "")
+        return {"kind": "marketing", "key": "mk-" + today, "title": es.split("\n")[0][:95],
+                "image": SITE + "assets/post_es.png", "image_en": SITE + "assets/post_en.png", "link": SITE,
+                "es": es.strip(), "en": en.strip()}
+
     tips = load("social_tips.json", {"tips": []}).get("tips", [])
     if not tips:
         return None
