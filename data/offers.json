@@ -1,23 +1,87 @@
 {
- "generated": "2026-11-29T21:53:08.900190+00:00",
- "count": 163,
+ "generated": "2026-11-29T21:55:28.854761+00:00",
+ "count": 213,
  "by_region_menu": {
   "es": {
-   "belleza": 29,
-   "tecnologia": 44,
-   "supermercado": 6,
+   "supermercado": 26,
    "otros": 18,
-   "moda": 23
+   "belleza": 29,
+   "tecnologia": 50,
+   "moda": 40,
+   "viajes": 4
   },
   "us": {
    "belleza": 5,
-   "moda": 4,
-   "otros": 22,
-   "tecnologia": 11,
+   "moda": 5,
+   "otros": 23,
+   "tecnologia": 12,
    "supermercado": 1
   }
  },
  "offers": [
+  {
+   "id": "a74f19fc0b6d",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "Pellini N.9 Cremoso Café en Grano para Espresso, 1 kg",
+   "price": 17.99,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/pellini-n9-cremoso-cafe-en-grano-para-espresso-1-kg-2096860",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/pgbny/2096860_1/re/300x300/qt/55/2096860_1.jpg",
+   "temp": null,
+   "desc": "17,99€ - Amazon Pellini N.9 Cremoso Café en Grano para Espresso, 1 kg. Precio: 17,99 €. Referencia de Amazon: 23,35 €. Ahorro frente a esa referencia: 5,36 € (22,96 %).…",
+   "published": "2026-11-29T22:52:57+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "dfbe3930a0f1",
+   "region": "es",
+   "menu": "otros",
+   "title": "Robot Limpiacristales PuRuiKai Ultrafino por 55,39 € desde España en AliExpress",
+   "price": 55.39,
+   "currency": "EUR",
+   "disc": null,
+   "store": "AliExpress",
+   "store_id": "aliexpress",
+   "store_url": "https://es.aliexpress.com",
+   "url": "https://www.chollometro.com/ofertas/robot-limpiacristales-puruikai-ultrafino-por-5539-eur-desde-espana-en-aliexpress-2096859",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/sCBCJ/2096859_1/re/300x300/qt/55/2096859_1.jpg",
+   "temp": null,
+   "desc": "55,39€ - AliExpress Robot Limpiacristales PuRuiKai Ultrafino por 55,39 € desde España en AliExpress Chollazo de Black Friday en AliExpress para olvidarte de limpiar ventanas a…",
+   "published": "2026-11-29T22:52:55+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "481017c34b21",
+   "region": "es",
+   "menu": "otros",
+   "title": "Macetero con Patas y ojos pequeño",
+   "price": 11.89,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/macetero-con-patas-y-ojos-pequeno-2096858",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/g48h6/2096858_1/re/300x300/qt/55/2096858_1.jpg",
+   "temp": null,
+   "desc": "11,89€ - Amazon Color Azul Nombre del estilo Moderno Forma de la maceta Maceta para plantas Forma Redondo Patrón Ojos Temática Animales",
+   "published": "2026-11-29T22:52:54+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
   {
    "id": "9a28e3405639",
    "region": "es",
@@ -37,7 +101,7 @@
    "desc": "15,39€ - MediaMarkt Tensiómetro de brazo - MEDISANA BU 566, blanco Medición precisa de la presión arterial para el día a día El tensiómetro de brazo BU 566 de medisana permite un…",
    "published": "2026-11-29T22:50:57+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "0ffa8c8f5b46",
@@ -58,7 +122,7 @@
    "desc": "69,99€ - PcComponentes Pack teclado y ratón Logitech MK850 Performance de membrana 100% inalámbrico negro",
    "published": "2026-11-29T22:50:53+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "17446fd67b01",
@@ -79,7 +143,7 @@
    "desc": "23,80€ - Amazon Cecotec Difusor de aromas PureAroma 550 Connected Black Woody. Capacidad 500ml, Pantalla LED, Altavoz, Control por bluetooth, App, Temporizador 12h, 3 Modos de…",
    "published": "2026-11-29T22:50:51+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "ee408386190d",
@@ -100,7 +164,7 @@
    "desc": "30,26€ - Amazon UN DISEÑO ORIGINAL – CREACIÓN FRANCESA: imaginado por nuestro equipo de diseñadores, La Terai se define en dos palabras: elegancia y ligereza. Un estilo muy…",
    "published": "2026-11-29T22:50:49+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "bd95559006bd",
@@ -121,7 +185,7 @@
    "desc": "11,99€ - Amazon 1. 【Lámpara de medusa realista: fascinante mundo submarino para el hogar】 Esta lámpara de medusa de 30 cm trae el ambiente mágico del océano directamente a tu…",
    "published": "2026-11-29T22:50:47+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "8bff321faa15",
@@ -142,7 +206,7 @@
    "desc": "13,50€ - Amazon SABOR FRUTAS CON ZUMO: Caramelos masticables Mentos elaborados con zumo de frutas, con su característico sabor intenso y textura suave y envolvente. PACK FAMILIAR…",
    "published": "2026-11-29T22:50:44+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "751607898520",
@@ -163,7 +227,7 @@
    "desc": "69,99€ - Amazon Philips OneBlade Pro 360 Barbero, afeitadora y recortadora eléctrica facial y corporal, 2 cuchillas 360º, peine de 14 longitudes, kit corporal, soporte de carga,…",
    "published": "2026-11-29T22:50:40+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "51d4d7b061b5",
@@ -184,7 +248,7 @@
    "desc": "31,81€ - Amazon Despega rumbo al planeta rojo con el cohete de investigación a Marte de PLAYMOBIL Space ESA (72011) . Un set de temática espacial que permite...",
    "published": "2026-11-29T22:50:24+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "977895eadf7d",
@@ -205,7 +269,28 @@
    "desc": "12,49€ - Amazon 2 FIGURAS TRANSFORMERS QUE SE CONVIERTEN Y COMBINAN: ¡Juega con 2 populares figuras Transformers (Bumblebee y Optimus Prime) y combínalas para crear 1 r...",
    "published": "2026-11-29T22:49:30+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "de73e2e09a89",
+   "region": "es",
+   "menu": "tecnologia",
+   "title": "Makita HP488DAEX1. Taladro percutor 18V + 2 baterías 18V 2.0Ah (BL1820G) + cargador + maletín con 74 accesorios",
+   "price": 131.58,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Brico Depôt",
+   "store_id": "bricodepot",
+   "store_url": "https://www.bricodepot.es",
+   "url": "https://www.chollometro.com/ofertas/makita-hp488daex1-taladro-percutor-18v-2-baterias-18v-20ah-bl1820g-cargador-maletin-con-74-accesorios-2096715",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/7Z28E/2096715_1/re/300x300/qt/55/2096715_1.jpg",
+   "temp": 197,
+   "desc": "131,58€ - Bricodepot Oferta exclusiva online en Brico Depôt para este kit completo de taladro atornillador percutor Makita HP488DAEX1, con un 48 % de descuento sobre su tarifa…",
+   "published": "2026-11-29T22:45:46+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "1deb9f6ba73d",
@@ -226,7 +311,7 @@
    "desc": "28,49€ - Amazon Baúl Almacenaje Dormitorio 131L: este banco de almacenaje ofrece un amplio espacio interior para guardar mantas y ropa, mientras que su separador extraíble te…",
    "published": "2026-11-29T22:44:10+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "da9c4e6804c3",
@@ -247,7 +332,7 @@
    "desc": "76€ - Amazon Gafas de sol de Carolina Herrera con un 49% de descuento",
    "published": "2026-11-29T22:44:08+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "6539994ed0b0",
@@ -268,7 +353,7 @@
    "desc": "12,65€ - Amazon > Partidas de 30 a 45 minutos sin aburrimiento > Juega con 3 a 20 personas, adapta el juego a tu grupo > Actúa, canta y baila en lugar de solo hablar > [SPEED]:…",
    "published": "2026-11-29T22:44:06+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "449fc579cf88",
@@ -289,7 +374,7 @@
    "desc": "9,99€ - Lidl Pijama de franela para hombre de 100 % puro algodón Parte superior con clásico cuello de solapa y práctico bolsillo en el pecho Pantalón con cómoda cintura elástica…",
    "published": "2026-11-29T22:44:05+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "69de6ceaac4b",
@@ -310,7 +395,7 @@
    "desc": "217,55€ - MediaMarkt . ✨ Lo más destacado • Disfruta del sabor y el aroma del café preparado con granos recién molidos con la cafetera superautomática Philips EP2220/10. • Ajusta…",
    "published": "2026-11-29T22:44:03+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "a6f3518c3228",
@@ -331,7 +416,7 @@
    "desc": "9,74€ - Amazon Déjate sorprender por este organizador de escritorio de One Piece y añade un toque pirata a tu espacio de trabajo o estudio. Inspirado en el universo del anime más…",
    "published": "2026-11-29T22:44:02+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "0d03508aa726",
@@ -348,11 +433,11 @@
    "source": "Chollometro",
    "source_home": "https://www.chollometro.com",
    "image": "https://static.chollometro.com/threads/raw/wkVco/2095851_1/re/300x300/qt/55/2095851_1.jpg",
-   "temp": 205,
+   "temp": 222,
    "desc": "45€ - MediaMarkt Diseño centrado en la música Durante el diseño, nos centramos en ofrecer una reproducción de música precisa, desde los transductores hasta los orificios o ...",
    "published": "2026-11-29T22:43:33+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "8901714d6c2d",
@@ -394,7 +479,7 @@
    "desc": "79,99€ - Amazon Govee Lampara de Pie 3 Lite RGBICWW, 1400lm Lámpara Salon de Pie Regulable. Precio: 79,99 €. Referencia de Amazon: 119,99 €. Ahorro frente a esa referencia: 40,00…",
    "published": "2026-11-29T22:36:05+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "aec0de1e46e6",
@@ -415,7 +500,7 @@
    "desc": "10,91€ - Amazon Esta lámpara con licencia oficial de Wicked está diseñada por Numskull Designs y lleva el espíritu audaz de Elphaba a tu espacio con un resplandor que celebra la…",
    "published": "2026-11-29T22:36:03+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "ccdec24d9e98",
@@ -436,7 +521,7 @@
    "desc": "7,75€ - Amazon Bohemian Rhapsody Blu-Ray [Blu-ray] Idiomas: Castellano DTS 5.1, Inglés DTS-HD Master Audio 7.1, Ruso DTS 5.1, Hindi DD 5.1 Subtítulos: Castellano, Inglés para…",
    "published": "2026-11-29T22:33:39+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "80b6f6e77a95",
@@ -453,11 +538,11 @@
    "source": "Chollometro",
    "source_home": "https://www.chollometro.com",
    "image": "https://static.chollometro.com/threads/raw/QSXgA/2096820_1/re/300x300/qt/55/2096820_1.jpg",
-   "temp": 299,
+   "temp": 306,
    "desc": "594,15€ - El Corte Inglés Frigorífico americano con tecnología Total No Frost que evita la formación de hielo y mantiene una temperatura uniforme. Incluye sistema de control de…",
    "published": "2026-11-29T22:28:57+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "d7492fcddc8e",
@@ -478,7 +563,7 @@
    "desc": "8€ - Amazon REVIVE LAS AVENTURAS DE BERK: Sumérgete en el universo de How to Train Your Dragon con este set inspirado en la saga. Perfecto para fans de como entr...",
    "published": "2026-11-29T22:26:12+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "13e99ee63e1f",
@@ -499,28 +584,7 @@
    "desc": "129,99€ - Amazon Philips Sonicare DiamondClean 9000, cepillo dental eléctrico, edición especial, cepillo dental sónico con aplicación, sensor de presión, soporte de carga El…",
    "published": "2026-11-29T22:25:53+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
-  },
-  {
-   "id": "15b650f022a3",
-   "region": "es",
-   "menu": "supermercado",
-   "title": "Paladin, Chocolate Blanco, El Sabor más Dulce, Experiencia a la Taza - 250g CR",
-   "price": 3.24,
-   "currency": "EUR",
-   "disc": null,
-   "store": "Amazon",
-   "store_id": "amazon",
-   "store_url": "https://www.amazon.es",
-   "url": "https://www.chollometro.com/ofertas/paladin-chocolate-blanco-el-sabor-mas-dulce-experiencia-a-la-taza-250g-cr-2096814",
-   "source": "Chollometro",
-   "source_home": "https://www.chollometro.com",
-   "image": "https://static.chollometro.com/threads/raw/jvw6g/2096814_1/re/300x300/qt/55/2096814_1.jpg",
-   "temp": 224,
-   "desc": "3,24€ - Amazon Paladin, Chocolate Blanco, El Sabor más Dulce, Experiencia a la Taza - 250g",
-   "published": "2026-11-29T22:25:44+01:00",
-   "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "8397ad00d25d",
@@ -541,7 +605,7 @@
    "desc": "14,56€ - Amazon Limpieza excelente sin importar el clima: mantén tu parabrisas libre de rayas y manchas con estas escobillas de alta calidad y diseño preciso Seguridad prolongada…",
    "published": "2026-11-29T22:25:19+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "be91a66ca604",
@@ -562,7 +626,7 @@
    "desc": "6,90€ - Amazon Anís del Mono a 6,90€ con el descuento de 1,10€ al tramitar pedido. Para hacer rosquillas... (No sé me ocurren más usos)",
    "published": "2026-11-29T22:25:17+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "d35adafd008e",
@@ -583,7 +647,7 @@
    "desc": "49,99€ - Amazon MANDO OFICIAL ONE PIECE PS5 : desarrollado en colaboración con TOEI Animation bajo licencia oficial, diseño exclusivo Luffy Fishman para los fans del manga más…",
    "published": "2026-11-29T22:25:12+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "3fabf29a174f",
@@ -600,11 +664,11 @@
    "source": "Chollometro",
    "source_home": "https://www.chollometro.com",
    "image": "https://static.chollometro.com/threads/raw/kwfom/2096746_1/re/300x300/qt/55/2096746_1.jpg",
-   "temp": 196,
+   "temp": 208,
    "desc": "30,31€ - Amazon Compré este traje pensando en el día siguiente a las elecciones y cumple exactamente con lo prometido en su ficha técnica: Camuflaje facial integral:...",
    "published": "2026-11-29T22:20:19+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "3749958ab606",
@@ -625,7 +689,7 @@
    "desc": "211,65€ - Amazon Precio al añadir el descuento del 15% de lista de nacimiento para esta silla ligera de Inglesina. Aceptada como equipaje de cabina en la mayoría de aerolíneas. -…",
    "published": "2026-11-29T22:18:23+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "815413ca162a",
@@ -646,12 +710,12 @@
    "desc": "6,86€ - Amazon Parodontax Pasta de Dientes Sin Flúor, Ayuda a Detener y Prevenir el Sangrado de Encías, Para Unas Encías Sanas, 75 ml (Paquete de 2) ✅6,52€ Compra Recurrente. ✅La…",
    "published": "2026-11-29T22:16:30+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "b9ff02a75c26",
    "region": "es",
-   "menu": "otros",
+   "menu": "moda",
    "title": "Kids Licensing - Botella Deportiva PP de 750ml del Real Madrid",
    "price": 6.74,
    "currency": "EUR",
@@ -667,7 +731,7 @@
    "desc": "6,74€ - Amazon CAPACIDAD DE 750 ML: Perfecta para mantenerte hidratado durante todo el día, ya sea en el colegio, en el gimnasio, en el campo de fútbol o en actividades al aire…",
    "published": "2026-11-29T22:16:27+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "4e05034efe4b",
@@ -688,7 +752,7 @@
    "desc": "32,95€ - Amazon Vuelve el origen de la acción sigilosa. METAL GEAR SOLID: MASTER COLLECTION Vol. 1 aúna el comienzo de la experiencia de juego de METAL GEAR en un solo paquete.…",
    "published": "2026-11-29T22:13:19+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "51a1cfddae17",
@@ -709,7 +773,28 @@
    "desc": "69,34€ - Amazon CON CUPON PRIMERA COMPRA MODA Y DEPORTE : CUPON DE PRIMERA COMPRA MODA Y DEPORTE AQUI :…",
    "published": "2026-11-29T22:13:17+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "f6c341e55269",
+   "region": "es",
+   "menu": "moda",
+   "title": "Joma Camiseta Deportiva Manga Corta Mujer, 6XS - 3XL - Mantiene Seco el Contacto con el Cuerpo, Ideal para Running o Gym - Combi",
+   "price": 6.36,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/joma-camiseta-deportiva-manga-corta-mujer-6xs-3xl-mantiene-seco-el-contacto-con-el-cuerpo-ideal-para-running-o-gym-combi-2096824",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/ZLHvm/2096824_1/re/300x300/qt/55/2096824_1.jpg",
+   "temp": null,
+   "desc": "6,36€ - Amazon – Absorbe el sudor sin dejar sensación de humedad – Secado rápido, ideal para entrenamientos intensos – Tejido suave que mantiene su tacto tras múltiples lavados…",
+   "published": "2026-11-29T22:13:09+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "52e23595057d",
@@ -730,7 +815,28 @@
    "desc": "23,16€ - Amazon JACK & JONES Jpstace Jjtucker AMA Noos - Pantalones Cargo para Hombre, Negro, 28W x 30L. Precio: 23,16 €. Referencia de Amazon: 47,16 €. Ahorro frente a esa…",
    "published": "2026-11-29T22:13:07+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "175a2a137620",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "Haribo balla balla fresa pica 1 x 1kg",
+   "price": 6.8,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/haribo-balla-balla-fresa-pica-1-x-1kg-2096822",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/uwZHs/2096822_1/re/300x300/qt/55/2096822_1.jpg",
+   "temp": null,
+   "desc": "6,80€ - Amazon Geles dulces Deliciosas piezas con forma de tubito con exterior rojo sabor Fresa recubiertos de pica e interior de pasta de azúcar sabor nata. ¡Perfecto para gozar…",
+   "published": "2026-11-29T22:13:04+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "fc24a0f77076",
@@ -751,7 +857,7 @@
    "desc": "9,99€ - Amazon Teclado de oficina inalámbrico de tamaño normal con cursor y bloque numérico: Ideal para su uso en oficinas de planta abierta o en casa, con tecnología RF de 2,4…",
    "published": "2026-11-29T22:12:34+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "ab23599f7940",
@@ -768,11 +874,11 @@
    "source": "Chollometro",
    "source_home": "https://www.chollometro.com",
    "image": "https://static.chollometro.com/threads/raw/CCSIy/2096795_1/re/300x300/qt/55/2096795_1.jpg",
-   "temp": 439,
+   "temp": 490,
    "desc": "89,10€ - MediaMarkt Con 25 litros de capacidad y 1.000 W de potencia de microondas, el LG MH6535GIB es un microondas de libre ...",
    "published": "2026-11-29T22:12:07+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "c484dd2ddde2",
@@ -793,7 +899,7 @@
    "desc": "14,90€ - Amazon Apyforme Probio+ Intima Probioticos Mujer Flora Intima. Hasta 40 Mil Millones UFC/Día, Lactobacillus Reuteri Rhamnosus Crispatus Acidophilus, 60 Cápsulas…",
    "published": "2026-11-29T22:10:02+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "797dea74b43b",
@@ -814,7 +920,7 @@
    "desc": "12,79€ - Amazon JUEGO DE CARTAS Y ADIVINANZAS ESTRATÉGICAS: Descubre la palabra secreta oculta en la caja y utiliza tu ingenio para que el resto de jugadores la identifique, ge...",
    "published": "2026-11-29T22:08:13+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "540271e8d6ba",
@@ -835,7 +941,7 @@
    "desc": "9,99€ - Amazon Varios colores disponibles ALTA COMPATIBILIDAD - APPLE: iPhone 16, iPhone 16 Plus, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 15, iPhone 15 Plus, iPhone 15 Pro,…",
    "published": "2026-11-29T22:07:21+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "b72e79df4a2b",
@@ -856,28 +962,28 @@
    "desc": "35,95€ - Amazon Jersey Calvin Klein 100% algodón. Talla M. El jersey Calvin Klein de 100% algodón es una prenda que destaca por su diseño icónico y atemporal. Disponible en talla…",
    "published": "2026-11-29T22:06:50+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
-   "id": "8ab8c18954e6",
+   "id": "15b650f022a3",
    "region": "es",
-   "menu": "otros",
-   "title": "POC Auric Cut - Casco de Esqui y Snowboard versátil (Tallas M y L)",
-   "price": 78.99,
+   "menu": "supermercado",
+   "title": "Paladin, Chocolate Blanco, El Sabor más Dulce, Experiencia a la Taza - 250g CR",
+   "price": 3.24,
    "currency": "EUR",
    "disc": null,
    "store": "Amazon",
    "store_id": "amazon",
    "store_url": "https://www.amazon.es",
-   "url": "https://www.chollometro.com/ofertas/poc-auric-cut-casco-de-esqui-y-snowboard-versatil-tallas-m-y-l-2096578",
+   "url": "https://www.chollometro.com/ofertas/paladin-chocolate-blanco-el-sabor-mas-dulce-experiencia-a-la-taza-250g-cr-2096814",
    "source": "Chollometro",
    "source_home": "https://www.chollometro.com",
-   "image": "https://static.chollometro.com/threads/raw/ivdOy/2096578_1/re/300x300/qt/55/2096578_1.jpg",
-   "temp": 211,
-   "desc": "78,99€ - Amazon Casco versátil para esquí y snowboard orientado a freeride, pista, fuerapista y snowpark, con carcasa resistente y forro preparado para absorber impactos. — ...",
-   "published": "2026-11-29T22:02:50+01:00",
+   "image": "https://static.chollometro.com/threads/raw/jvw6g/2096814_1/re/300x300/qt/55/2096814_1.jpg",
+   "temp": 224,
+   "desc": "3,24€ - Amazon Paladin, Chocolate Blanco, El Sabor más Dulce, Experiencia a la Taza - 250g",
+   "published": "2026-11-29T22:06:46+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "bf46ba9838e3",
@@ -898,7 +1004,49 @@
    "desc": "29,95€ - Amazon El jean skinny Lynn Mid se ajusta a la mitad del cuerpo y presenta una construcción clásica de 5 bolsillos con bucles de cinturón transversal en la parte…",
    "published": "2026-11-29T22:02:24+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "4e5929b71e63",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "Paladin, Chocolate Noir, El Sabor más Intenso, Experiencia a la Taza - 250g CR",
+   "price": 2.81,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/paladin-chocolate-noir-el-sabor-mas-intenso-experiencia-a-la-taza-250g-cr-2096811",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/x4wGR/2096811_1/re/300x300/qt/55/2096811_1.jpg",
+   "temp": null,
+   "desc": "2,81€ - Amazon Paladin, Chocolate Noir, El Sabor más Intenso, Experiencia a la Taza - 250g",
+   "published": "2026-11-29T22:02:20+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "3242d653003a",
+   "region": "es",
+   "menu": "moda",
+   "title": "Amazon Basics Binoculares 7x50 para Adultos",
+   "price": 27.78,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/amazon-basics-binoculares-7x50-para-adultos-2096810",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/LnZH7/2096810_1/re/300x300/qt/55/2096810_1.jpg",
+   "temp": null,
+   "desc": "27,78€ - Amazon Los clientes consideran estos binoculares un producto excelente, bien fabricado y con gran relación calidad-precio, destacando vistas claras y nítidas de día, y…",
+   "published": "2026-11-29T22:02:18+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "ae75ddd49ef8",
@@ -915,11 +1063,11 @@
    "source": "Chollometro",
    "source_home": "https://www.chollometro.com",
    "image": "https://static.chollometro.com/threads/raw/jsSNB/2096611_1/re/300x300/qt/55/2096611_1.jpg",
-   "temp": 205,
+   "temp": 226,
    "desc": "19,99€ - Amazon LEGO Harry Potter Bosque Prohibido: Expecto Patronum 76475",
    "published": "2026-11-29T22:00:58+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "5bce772287a3",
@@ -940,7 +1088,7 @@
    "desc": "41,75€ - Amazon Especificaciones: Movimiento. Cuarzo de 3 agujas con calibre PC32 fabricado por Seiko y función de calendario (fecha). Caja. Acero inoxidable plateado de 42 mm de…",
    "published": "2026-11-29T22:00:23+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "8098b4c37fed",
@@ -961,7 +1109,7 @@
    "desc": "74€ - Amazon EXTRACCIÓN TOTAL DEL SABOR: disfruta de un auténtico espresso con una espuma cremosa gracias a los 15 bares de presión de la bomba y al hervidor, que garantiza ...",
    "published": "2026-11-29T22:00:14+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "42b3a2b72fe6",
@@ -982,7 +1130,7 @@
    "desc": "13,53€ - Amazon Decora cualquier rincón con este conjunto de 3 terrarios colgantes de diseño geométrico Fabricados en vidrio tipo vitral con acabado texturizado Diseño en forma…",
    "published": "2026-11-29T21:56:25+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "5a6dde2db2db",
@@ -1003,28 +1151,28 @@
    "desc": "18,20€ - Guess Top de bikini triangular. Estampado animalier. Reversible. La modelo lleva la talla 2/B. Consulte nuestra tabla de tallas más arriba. Ajuste conforme a la talla…",
    "published": "2026-11-29T21:56:24+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
-   "id": "18c6ff785aff",
+   "id": "44194569f9f6",
    "region": "es",
    "menu": "supermercado",
-   "title": "Bombones Lindt gratis en Carrefour (compras +20€)",
-   "price": null,
+   "title": "Llavero TY Beanie Boos Perro de 10 cm",
+   "price": 3.99,
    "currency": "EUR",
    "disc": null,
-   "store": "Carrefour",
-   "store_id": "carrefour",
-   "store_url": "https://www.carrefour.es",
-   "url": "https://www.chollometro.com/ofertas/bombones-lind-gratis-en-carrefour-compras-20-2096721",
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/llavero-ty-beanie-boos-perro-de-10-cm-2096798",
    "source": "Chollometro",
    "source_home": "https://www.chollometro.com",
-   "image": "https://static.chollometro.com/threads/raw/gjgXc/2096721_1/re/300x300/qt/55/2096721_1.jpg",
-   "temp": 354,
-   "desc": "Carrefour GRATIS Bombones leche Lindt 100 gramos (Lindt Lindor Milch) Solo los días 30 de noviembre y 1 de diciembre Por compras super...",
-   "published": "2026-11-29T21:55:06+01:00",
-   "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "image": "https://static.chollometro.com/threads/raw/lEaSt/2096798_1/re/300x300/qt/55/2096798_1.jpg",
+   "temp": null,
+   "desc": "3,99€ - Amazon Llavero de la colección TY Beanie Boos con forma de perrito, con sus característicos ojos grandes y brillantes Diseño pintado a mano con detalles texturizados…",
+   "published": "2026-11-29T21:56:22+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "438ebdde4968",
@@ -1045,7 +1193,7 @@
    "desc": "56,90€ - Privé by Zalando Tallas disponibles El look innovador que buscas con la comodidad que necesitas para dar confianza a cada paso. Las ultraligeras Ava X tienen un aspe...",
    "published": "2026-11-29T21:54:53+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "eba069848f1d",
@@ -1087,7 +1235,7 @@
    "desc": "17,95€ - Amazon Diseño de cremallera integral de tecnología en el bolsillo trasero De secado rápido Tela elástica Hecho con tela reciclada Detalles de la marca PUMA Los…",
    "published": "2026-11-29T21:50:00+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "974de9031875",
@@ -1108,7 +1256,7 @@
    "desc": "35,95€ - Amazon Calvin Klein Tote bag Mujer Webbing Strap Canvas pequeño, Beige (Khaki Canvas), Talla Única. Precio: 35,95 €. Referencia de Amazon: 69,37 €. Ahorro frente a esa…",
    "published": "2026-11-29T21:49:14+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "251f45a4eabe",
@@ -1129,7 +1277,7 @@
    "desc": "13,25€ - Amazon La pasta dentífrica Sensodyne Repair & Protect Whitening proporciona una protección eficaz para los dientes sensibles con un cepillado dos veces al día Sensodyne…",
    "published": "2026-11-29T21:48:50+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "ea4361851170",
@@ -1150,7 +1298,7 @@
    "desc": "1,27€ - Amazon Fragancia Mandarina y Lima: Gel de baño con fragancia inspirada en la frescura de la mandarina y la lima, pensado para quienes buscan una ducha refrescante y…",
    "published": "2026-11-29T21:41:36+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "9328586a5a7d",
@@ -1171,7 +1319,7 @@
    "desc": "1,27€ - Amazon Fragancia Caramel & Toffee: Gel de baño con fragancia intensa a caramelo y toffee, enriquecido con extracto de semilla de café, para una ducha cálida, golosa y muy…",
    "published": "2026-11-29T21:40:55+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "58fb0a4dfd97",
@@ -1192,7 +1340,7 @@
    "desc": "44,99€ - Amazon La mochila de deporte Venum Trainer Lite EVO baja a 44,99 € en Amazon, lo que supone un 40 % de descuento respecto a su precio recomendado de 74,99 € y mejora en…",
    "published": "2026-11-29T21:40:51+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "c385fd77147f",
@@ -1213,7 +1361,28 @@
    "desc": "1,38€ - Amazon Fragancia Coco Pure White: Gel de baño con fragancia a coco, pensado para quienes buscan una ducha cálida y tropical, con un perfume intenso que permanece en la…",
    "published": "2026-11-29T21:38:20+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "5edd9fd9a775",
+   "region": "es",
+   "menu": "tecnologia",
+   "title": "KontrolFreek Call of Duty Aim Box Grips para Mando PS5 | 2x Palancas Altas para PS5 & PS4 | Accesorio PS5 para Máximo Aim Assist",
+   "price": 29.28,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/kontrolfreek-call-of-duty-aim-box-grips-para-mando-ps5-2x-palancas-altas-para-ps5-ps4-accesorio-ps5-para-maximo-aim-assist-2096784",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/25fU8/2096784_1/re/300x300/qt/55/2096784_1.jpg",
+   "temp": null,
+   "desc": "29,28€ - Amazon · Palancas más altas para ajustes de puntería más precisos · Grabado láser mantiene tus pulgares fijos en el objetivo · Sistema de anclaje patentado que no se…",
+   "published": "2026-11-29T21:37:40+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "b50021a0bb1e",
@@ -1234,7 +1403,7 @@
    "desc": "599€ - Amazon Referente musical los tocadiscos Technics, en este caso con una buena rebaja para este modelo! Acerca de este producto DISEÑO MODERNO: Aporta armonía a tu hogar con…",
    "published": "2026-11-29T21:37:08+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "1811e547e23e",
@@ -1255,7 +1424,7 @@
    "desc": "176,92€ - AliExpress Xiaomi Redmi 17 5G CPU------- Plataforma móvil Snapdragon 4 Gen 5 Pantalla-------- Pantalla de 6,9\", resolución: 1600 × 720, frecuencia de actualización:…",
    "published": "2026-11-29T21:37:04+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "3dbc04491bac",
@@ -1276,7 +1445,7 @@
    "desc": "11,63€ - Amazon KIKO Milano Green Me Eyeshadow Palette - Tono 102 Feisty Saffron 9 Sombras | Multiacabado | Fórmula de Origen Natural | Aceite de Argán | Difuminable La KIKO…",
    "published": "2026-11-29T21:27:06+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "69aef949f9c3",
@@ -1297,7 +1466,7 @@
    "desc": "29,99€ - MediaMarkt El revolucionario recambio para afeitadora, Philips QP410/50, cuchilla 360 se puede girar en todas las direcciones para adaptarse a las curvas del rostro. Su…",
    "published": "2026-11-29T21:27:03+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "00c59c1b278b",
@@ -1318,7 +1487,28 @@
    "desc": "26,95€ - Amazon Acerca de este artículo Material exterior: Cuero Revestimiento: sintético. Material de la suela: Caucho Cierre: Cordones Tipo de tacón: Plano Anchura del zapato:…",
    "published": "2026-11-29T21:27:00+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "b779291449b9",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "Mardel Alfajores Chocolate Negro - 24 Unidades",
+   "price": 18.61,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/mardel-alfajores-chocolate-negro-24-unidades-2096766",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/DG802/2096766_1/re/300x300/qt/55/2096766_1.jpg",
+   "temp": null,
+   "desc": "18,61€ - Amazon A 0,78 eur la unidad. Si se coge suscripción y luego cancelas a 0,70 eur la unidad Ideales para el desayuno, la merienda o como postre. Rellenos con dulce de…",
+   "published": "2026-11-29T21:26:37+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "4d9e34f92c64",
@@ -1339,7 +1529,7 @@
    "desc": "183,95€ - Amazon.fr Muy buen precio para este Citizen Promaster Diver's Automatic, referencia NY0129-07L, cuyo PVP oficial en España es de 268 €. En otras relojerías suele…",
    "published": "2026-11-29T21:19:49+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "a72527038818",
@@ -1360,7 +1550,28 @@
    "desc": "6,69€ - Zalando Selección de artículos de Zalando con descuentos de hasta el 70 % sobre el PVPR, ordenados del más barato al más caro. Los precios indicados son los más bajos de…",
    "published": "2026-11-29T21:19:46+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "1b247f8dd0c7",
+   "region": "es",
+   "menu": "moda",
+   "title": "Zapatillas SALOMON XA Pro V8 (Tallas 28-36)",
+   "price": 42.49,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/zapatillas-salomon-xa-pro-v8-tallas-28-36-2096758",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/j5Yqt/2096758_1/re/300x300/qt/55/2096758_1.jpg",
+   "temp": null,
+   "desc": "42,49€ - Amazon SALOMON XA Pro V8 Waterproof desde talla 28 hasta 36, por 42,49€ . Aplicando el código , te descuentan 7,50€. ¡Perfectas para regalar! Deja que los niños y…",
+   "published": "2026-11-29T21:19:43+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "476bd3c6e1da",
@@ -1381,7 +1592,7 @@
    "desc": "3,54€ - Amazon Hidratación y protección completa: Bálsamos labiales que hidratan, protegen, reparan, suavizan y calman la piel delicada de los labios Reparación profunda: Reparan…",
    "published": "2026-11-29T21:19:40+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "79ac4d6c2f05",
@@ -1402,7 +1613,7 @@
    "desc": "13,16€ - Amazon Rebaja del 67% en esta camiseta de manga corta para mujer Calvin Klein Off Shoulder en color blanco, disponible por 13,16 € frente a su precio oficial recomendado…",
    "published": "2026-11-29T21:12:33+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "0268b0435b97",
@@ -1423,7 +1634,7 @@
    "desc": "24,09€ - Amazon Vaqueros Wrangler Red Kabel de corte regular para hombre, en color Dark Stone, con 99% algodón y 1% elastano, cierre de botones y cinco bolsillos. El precio de…",
    "published": "2026-11-29T21:12:23+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "c2e0fe288fb9",
@@ -1444,7 +1655,7 @@
    "desc": "14,78€ - Amazon Para que salga a ese precio hay que suscribirse a compra recurrente y aplicar el cupón del 45% de descuento en la primera entrega. Más suave que nunca: papel…",
    "published": "2026-11-29T21:12:07+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "5021519585cc",
@@ -1465,7 +1676,7 @@
    "desc": "20,95€ - eBay LEGO HARRY POTTER COLLECTION SWITCH2 TARJETA LLAVE DE JUEGO",
    "published": "2026-11-29T21:07:09+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "91b8bce04558",
@@ -1486,7 +1697,7 @@
    "desc": "3,79€ - Amazon Bálsamo labial infantil Lip Smacker Disney Stitch en blíster individual (7,4 g / 0,26 oz), presentado en una cápsula transparente con figura 3D de Stitch en la…",
    "published": "2026-11-29T21:06:29+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "1910b61f9504",
@@ -1507,7 +1718,28 @@
    "desc": "32,49€ - Amazon Bajada de precio en las zapatillas de running para mujer adidas Galaxy 8 hasta los 32,49 € en Amazon. Supone un ahorro del 41 % respecto a su PVP oficial de 55,00…",
    "published": "2026-11-29T20:50:01+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "fb196f8daffd",
+   "region": "es",
+   "menu": "moda",
+   "title": "Linterna LED Recargable 650mAh, 11 Modos, Base Magnética, IP66 | Portátil Flashlight, Aluminio UV Luz, EDC, Ciclismo/Camping/Senderismo",
+   "price": 14.99,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/linterna-led-recargable-650mah-11-modos-base-magnetica-ip66-portatil-flashlight-aluminio-uv-luz-edc-ciclismocampingsenderismo-2096740",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/W8VC3/2096740_1/re/300x300/qt/55/2096740_1.jpg",
+   "temp": null,
+   "desc": "14,99€ - Amazon 【Diseño con Imán y Clip Trasero, Compacta y Portátil】esta minilinterna portátil mide tan solo 6,6 × 2,9 × 2,4 cm (2,6 × 1,14 × 0,94 pulgadas) y pesa solo 61 g…",
+   "published": "2026-11-29T20:49:49+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "ee5ff0c57557",
@@ -1528,7 +1760,7 @@
    "desc": "29,53€ - Amazon Vaqueros Lee Legendary Slim Indy de hombre, de corte slim recto y tejido vaquero elástico (99% algodón, 1% elastano), en color azul Mid Worn-in. El precio de…",
    "published": "2026-11-29T20:49:48+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "9b9740da8579",
@@ -1549,7 +1781,7 @@
    "desc": "27,70€ - Zalando Para sacarlo a este precio hay que combinar la oferta actual de Zalando con la tarjeta regalo de 25 € que tiene Amazon rebajada. 1. Compra la tarjeta regalo de…",
    "published": "2026-11-29T20:44:02+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "45916bac6a12",
@@ -1570,7 +1802,7 @@
    "desc": "84,20€ - Amazon Tommy Hilfiger Reloj Analógico de Cuarzo Multifunción para Hombre con Correa de Acero Inoxidable Plateada - 1710401. Precio: 84,20 €. Referencia de Amazon: 107,95…",
    "published": "2026-11-29T20:43:55+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "5735c47551ff",
@@ -1591,7 +1823,7 @@
    "desc": "20,20€ - AliExpress La Braun Series 5 AIO5520 es un kit de cuidado personal 7 en 1 diseñado para recortar la barba, el pelo y el vello corporal, además de trabajar zonas como la…",
    "published": "2026-11-29T20:43:50+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "dce27ba9438c",
@@ -1612,7 +1844,7 @@
    "desc": "35,95€ - Amazon El bolso tote pequeño Calvin Klein Webbing Strap Canvas para mujer en color azul (Ensign Blue) alcanza un 50 % de descuento respecto a su precio habitual y mínimo…",
    "published": "2026-11-29T20:43:46+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "f5069529da34",
@@ -1633,7 +1865,7 @@
    "desc": "9,49€ - Amazon Funda Apple transparente La funda transparente para iPhone 16 Plus disponible en Amazon por 9.49, es una opción ideal para quienes buscan proteger su dispositivo…",
    "published": "2026-11-29T20:36:23+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "82585e1eb2ae",
@@ -1654,7 +1886,28 @@
    "desc": "11,30€ - Amazon Vikingo Revolution Beard Oil 3 Pack Unscented Compra recurrente y 20%dcto MarcaViking Revolution Tipo de cabelloTodo, grueso, grueso Peso del producto263 g…",
    "published": "2026-11-29T20:33:47+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "18c6ff785aff",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "Bombones Lindt gratis en Carrefour (compras +20€)",
+   "price": null,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Carrefour",
+   "store_id": "carrefour",
+   "store_url": "https://www.carrefour.es",
+   "url": "https://www.chollometro.com/ofertas/bombones-lind-gratis-en-carrefour-compras-20-2096721",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/gjgXc/2096721_1/re/300x300/qt/55/2096721_1.jpg",
+   "temp": 354,
+   "desc": "Carrefour GRATIS Bombones leche Lindt 100 gramos (Lindt Lindor Milch) Solo los días 30 de noviembre y 1 de diciembre Por compras superiores a 20 euros Dto. aplicable a máximo una…",
+   "published": "2026-11-29T20:33:45+01:00",
+   "first_seen": "2026-11-29T21:53:08.900190+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "cba2b308ac42",
@@ -1675,7 +1928,7 @@
    "desc": "10,47€ - Amazon VITALDIN Gominolas para Pelo Piel y Uñas con Biotina - Sin Azúcar - 120 uds Las gominolas VITALDIN para pelo, piel y uñas son una opción ideal para quienes buscan…",
    "published": "2026-11-29T20:27:18+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "2a5cacd283ce",
@@ -1696,7 +1949,28 @@
    "desc": "7,57€ - Amazon La Roche-Posay, Effaclar Duo+M Parches Anti-Granos, Hidrocoloides Los Effaclar Duo+M Parches Anti-Granos de La Roche-Posay, disponibles en Amazon por 7.57, son una…",
    "published": "2026-11-29T20:21:22+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "8e26fca5a761",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "Lavazza Qualità Oro Café Molido Natural (250 g, 100% Arábica, Intensidad 5) | Compra Recurrente | Envío Gratis con Prime",
+   "price": 4.26,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/lavazza-qualita-oro-cafe-molido-natural-250-g-100-arabica-intensidad-5-compra-recurrente-envio-gratis-con-prime-2096713",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/Y6hYX/2096713_1/re/300x300/qt/55/2096713_1.jpg",
+   "temp": null,
+   "desc": "4,26€ - Amazon El paquete de 250 g de café molido natural Lavazza Qualità Oro baja hasta los 4,26 € en Amazon activando COMPRA RECURRENTE (con compra única también se queda en un…",
+   "published": "2026-11-29T20:21:15+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "5c4e677db741",
@@ -1717,7 +1991,7 @@
    "desc": "22,99€ - Miravia BARBERO DEPILADORA 5EN1 BRAUN AIO5520 RECARGABLE Braun Todo En Uno Series 5 AIO5520, Kit de Styling 7en1, Lámina Afilada, Recorte Corporal, Gris Descripción…",
    "published": "2026-11-29T20:14:32+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "637d8447960f",
@@ -1738,7 +2012,49 @@
    "desc": "37€ - Amazon Colonia CK one de 300ml por 37€. Y con compra recurrente se queda por 33.30. La Colonia CK One de 300 ml , disponible en Amazon por 37,00 € , es una fragancia…",
    "published": "2026-11-29T20:11:11+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "46fa017c50b7",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "Tullamore DEW Whiskey Irlandés Triple mezcla, 1l.",
+   "price": 17.29,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/tullamore-dew-whiskey-irlandes-triple-mezcla-1l-2096698",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/Hom3L/2096698_1/re/300x300/qt/55/2096698_1.jpg",
+   "temp": null,
+   "desc": "17,29€ - Amazon Tullamore DEW Whiskey Irlandés Triple mezcla, 1L. ✅Color: Oro claro. Nariz: Frutal, picante, malteada, manzanas verdes, notas de caramelo, toffee, vainilla.…",
+   "published": "2026-11-29T20:05:57+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "7d0bf0592121",
+   "region": "es",
+   "menu": "moda",
+   "title": "Toputure Bicicleta Estática Magnética Plegable 5 en 1",
+   "price": 141.64,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/toputure-bicicleta-estatica-magnetica-plegable-5-en-1-2096693",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/q2k4J/2096693_1/re/300x300/qt/55/2096693_1.jpg",
+   "temp": null,
+   "desc": "141,64€ - Amazon Aplicando codigo 57€ que me refleja quedaría en 141,64€ Guardar 57 € en Promoción por tiempo limitado TEB6 B0H3V7VVY6 Ahorra 57,00 € con este cupón. Descuento al…",
+   "published": "2026-11-29T20:02:46+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "ea543881c369",
@@ -1759,7 +2075,28 @@
    "desc": "130€ - AliExpress Tamaño de Pantalla 6,9i Sistema operativo Android Teléfono Móvil Xiaomi REDMI 17 4 GB + 128 GB | 4 GB + 256 GB (Hasta 8 GB de RAM con ampliación de memoria)…",
    "published": "2026-11-29T20:00:01+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "d10790c1f46c",
+   "region": "es",
+   "menu": "moda",
+   "title": "Sofirn SD09L - Linterna de buceo LED, 6800 lúmenes. sumergible hasta 100 m, 3 LEDs de alto rendimiento con baterías recargables",
+   "price": 52.49,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/sofirn-sd09l-linterna-de-buceo-led-6800-lumenes-sumergible-hasta-100-m-3-leds-de-alto-rendimiento-con-baterias-recargables-2096680",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/Q8rPu/2096680_1/re/300x300/qt/55/2096680_1.jpg",
+   "temp": null,
+   "desc": "52,49€ - Amazon Linterna súper brillante: Con 3 LEDs de alto rendimiento, alcanza hasta 6800 lúmenes de brillo y 542 metros de alcance. Multimodo: cuatro niveles de brillo (bajo,…",
+   "published": "2026-11-29T19:51:24+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "dc14e8674c55",
@@ -1780,7 +2117,49 @@
    "desc": "14,17€ - AliExpress Edición deluxe: Contenido exclusivo y premium para coleccionistas. Versión en español: Audio e interfaz localizados para jugadores españoles. Aventura TMNT:…",
    "published": "2026-11-29T19:51:22+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "93d1cd96d49f",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "Lavazza Cafe Molido Crema e Gusto 250 gramos - PACK AHORRO 2 UNIDADES - Qumir",
+   "price": 12.88,
+   "currency": "EUR",
+   "disc": null,
+   "store": "AliExpress",
+   "store_id": "aliexpress",
+   "store_url": "https://es.aliexpress.com",
+   "url": "https://www.chollometro.com/ofertas/lavazza-cafe-molido-crema-e-gusto-250-gramos-pack-ahorro-2-unidades-qumir-2096677",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/HAouW/2096677_1/re/300x300/qt/55/2096677_1.jpg",
+   "temp": null,
+   "desc": "12,88€ - AliExpress ☕ Lavazza Crema e Gusto – Café Molido Pack de 2 Unidades Pack ahorro de 2 unidades: Incluye dos paquetes de café molido Lavazza Crema e Gusto de 250 gramos…",
+   "published": "2026-11-29T19:42:05+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "89cbaa0ecfc3",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "NESCAFÉ Dolce Gusto Caffè Latte Genova, 42 cápsulas (3x14), 352,8 g Café latte, intensidad 8, a base de leche y café, rico y aterciopelado.",
+   "price": 10.56,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/nescafe-dolce-gusto-caffe-latte-genova-42-capsulas-3x14-3528-g-cafe-latte-intensidad-8-a-base-de-leche-y-cafe-rico-y-aterciopelado-2096675",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/dZKDm/2096675_1/re/300x300/qt/55/2096675_1.jpg",
+   "temp": null,
+   "desc": "10,56€ - Amazon NESCAFÉ Dolce Gusto Caffè Latte Genova, 42 cápsulas (3x14), 352,8 g Café latte, intensidad 8, a base de leche y café, rico y aterciopelado, textura cremosa.…",
+   "published": "2026-11-29T19:41:16+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "99e6a6690c80",
@@ -1801,7 +2180,49 @@
    "desc": "56,75€ - MediaMarkt Precio con descuento de miembro de miMediaMarkt aplicado. – El Magic Mouse es inalámbrico y recargable, con una nueva base que se desliza perfectamente sobre…",
    "published": "2026-11-29T19:35:39+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "eb4e0b2f0428",
+   "region": "es",
+   "menu": "moda",
+   "title": "Patinete infantil Globber Go Up Pistacho - Rebaja",
+   "price": 79.99,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Decathlon",
+   "store_id": "decathlon",
+   "store_url": "https://www.decathlon.es",
+   "url": "https://www.chollometro.com/ofertas/patinete-infantil-globber-go-up-pistacho-rebaja-2096667",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/ufHek/2096667_1/re/300x300/qt/55/2096667_1.jpg",
+   "temp": null,
+   "desc": "79,99€ - Decathlon Descubre el patinete Globber Go Up Pistacho, ideal para los más pequeños. Este patinete convertible ofrece una solución versátil para el desarrollo de tus…",
+   "published": "2026-11-29T19:35:36+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "5ba6282b72df",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "NESCAFÉ Dolce Gusto Ristretto Barista, 48 cápsulas (3x16), 312 g Ristretto, intensidad 9, tueste natural,selección de café arábica y robusta",
+   "price": 13.4,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/nescafe-dolce-gusto-ristretto-barista-48-capsulas-3x16-312-g-ristretto-intensidad-9-tueste-naturalseleccion-de-cafe-arabica-y-robusta-2096666",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/RwIfG/2096666_1/re/300x300/qt/55/2096666_1.jpg",
+   "temp": null,
+   "desc": "13,40€ - Amazon NESCAFÉ Dolce Gusto Ristretto Barista, 48 cápsulas (3x16), 312 g Ristretto, intensidad 9, tueste natural, selección de café arábica y robusta, aroma intenso y…",
+   "published": "2026-11-29T19:34:10+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "ec8af18bbc38",
@@ -1822,7 +2243,7 @@
    "desc": "1,59€ - Amazon Compra Recurrente Aroma Fresco y Duradero Bergamota y Mandarina Frescor duradero. Notas olfativas de bergamota y mandarina. Atemporal y muy familiar. Fresca e…",
    "published": "2026-11-29T19:33:29+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "2725578b124d",
@@ -1843,7 +2264,7 @@
    "desc": "2,36€ - Amazon Fórmula con pigmentos reflectantes que capturan la luz √ Textura cremosa e hidratante que no reseca los labios VColor intenso que dura hasta 8 horas sin…",
    "published": "2026-11-29T19:29:29+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "d14c37431ad7",
@@ -1864,7 +2285,7 @@
    "desc": "35,16€ - Amazon El Eau de Parfum Juicy Couture para mujer en formato grande de 100 ml se encuentra disponible por 35,16 € con envío incluido, lo que equivale a 0,35 € por…",
    "published": "2026-11-29T19:29:20+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "5ba3a01ea6db",
@@ -1885,7 +2306,49 @@
    "desc": "5,20€ - Amazon Varios tonos en oferta COLOR INTENSO Y ACABADO MATE: Labial de larga duración con pigmentos ultra concentrados que ofrecen una cobertura opaca en una sola pasada y…",
    "published": "2026-11-29T19:29:19+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "44c0a8e6d4f1",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "Jameson Original Whiskey Irlandés, 1 L",
+   "price": 17.81,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/jameson-original-whiskey-irlandes-1-l-2096651",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/5QkkF/2096651_1/re/300x300/qt/55/2096651_1.jpg",
+   "temp": null,
+   "desc": "17,81€ - Amazon Su triple destilación lo convierte en un whiskey especialmente suave Su color recuerda a una cálida y dorada puesta de sol Tiene un aroma suave y fragante, con…",
+   "published": "2026-11-29T19:25:05+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "e182ee6346ba",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "Air Wick Active Fresh Kit Ambientador Automático (Difusor + 4 Recambios Lavanda, 280 Días) | Envío y Devolución Gratis con Amazon Prime",
+   "price": 14.25,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/air-wick-active-fresh-kit-ambientador-automatico-difusor-4-recambios-lavanda-280-dias-envio-y-devolucion-gratis-con-amazon-prime-2096647",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/D7zFE/2096647_1/re/300x300/qt/55/2096647_1.jpg",
+   "temp": null,
+   "desc": "14,25€ - Amazon El kit completo Air Wick Active Fresh (difusor + 4 recambios) baja hasta los 14,99 € en Amazon, lo que supone un 42 % de ahorro respecto a los 25,96 €, marcados…",
+   "published": "2026-11-29T19:13:57+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "4501bff52f1f",
@@ -1906,7 +2369,7 @@
    "desc": "65,65€ - Amazon Descuento directo del 53 % en Amazon para la lámpara de pie inteligente Govee Torchiere (Uplighter) , que baja desde su precio recomendado y mínimo de los últimos…",
    "published": "2026-11-29T19:13:52+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "0be0f65ba748",
@@ -1927,7 +2390,7 @@
    "desc": "4,97€ - Amazon Corrector maybelline El Corrector Maybelline disponible en Amazon por 4.97 es un producto versátil diseñado para disimular ojeras , corregir imperfecciones y…",
    "published": "2026-11-29T19:08:43+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "1200a41698a9",
@@ -1948,7 +2411,7 @@
    "desc": "35,99€ - Amazon tomtoc 360° Funda Bandoleras para Nuevo 16 Pulgadas MacBook Pro M5 Pro/Max A3428 A3429 (2026), M4/M3/M2/M1 Pro/Max (2024). Precio: 35,99 €. Referencia de Amazon:…",
    "published": "2026-11-29T19:06:02+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "fe3928557c6f",
@@ -1969,7 +2432,7 @@
    "desc": "666€ - PcComponentes Llevaba un tiempo mirando teles de 65\" y esta me ha parecido de las mejores del Black Friday: la LG QNED evo MiniLED 65QNED86B6B está a 666€ en…",
    "published": "2026-11-29T19:05:56+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "eee23dbcd261",
@@ -1990,7 +2453,7 @@
    "desc": "71,10€ - MediaMarkt Descuento miMediaMarkt: promoción exclusiva para usuarios registrados en el programa miMediaMarkt de MediaMarkt. Para beneficiarte del descuento, debes estar…",
    "published": "2026-11-29T18:59:30+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "93865b3838d6",
@@ -2011,7 +2474,7 @@
    "desc": "8€ - Amazon HIDRATACIÓN INTENSA HASTA 10 HORAS: Este labial ofrece una hidratación duradera que mantiene los labios suaves y confortables durante todo el día. Su fórmula…",
    "published": "2026-11-29T18:58:41+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "d53abd238877",
@@ -2032,7 +2495,7 @@
    "desc": "36,99€ - PcComponentes – La nueva MSI M100R puede incorporar hasta 6 ventiladores de sistema, proporcionando ventilación y rendimiento estable a todo el sistema. – Además, con su…",
    "published": "2026-11-29T18:58:31+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "6885d4195308",
@@ -2053,7 +2516,7 @@
    "desc": "34,21€ - Amazon Todas las copias americanas de primera tirada de Virche Evermore -Error: Salvation- incluyen un conjunto exclusivo de siete cartas de personajes a todo color.…",
    "published": "2026-11-29T18:44:59+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "4ab3fa091ed2",
@@ -2074,7 +2537,70 @@
    "desc": "33,05€ - Amazon El reproductor de CD Gueray ofrece una amplia variedad de modos de reproducción de audio, incluyendo el modo CD, los modos de recepción y transmisión de…",
    "published": "2026-11-29T18:44:52+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "0918c4f75ab3",
+   "region": "es",
+   "menu": "moda",
+   "title": "Stanley 1913 IceFlow Bottle Twist Flip 0.47L - Azure Botella termo",
+   "price": 20.0,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/stanley-1913-iceflow-bottle-twist-flip-047l-azure-botella-termo-2096619",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/BLJcJ/2096619_1/re/300x300/qt/55/2096619_1.jpg",
+   "temp": null,
+   "desc": "20€ - Amazon BEBIDAS HELADAS HASTA 3 DÍAS: Mantén una hidratación adecuada durante más tiempo, estés donde estés. La IceFlow Bottle mantiene las bebidas heladas durante tres días…",
+   "published": "2026-11-29T18:42:53+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "9ac1058446dd",
+   "region": "es",
+   "menu": "moda",
+   "title": "Stanley 1913 Flip Straw Botella Agua Con Pajita 0.47L Termo",
+   "price": 28.0,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/stanley-1913-flip-straw-botella-agua-con-pajita-047l-termo-2096614",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/92EtI/2096614_1/re/300x300/qt/55/2096614_1.jpg",
+   "temp": null,
+   "desc": "28€ - Amazon 40 HORAS FRÍO CON HIELO: Mantén tus bebidas frías por más tiempo, dondequiera que te lleve el día. La botella termica Flip Straw 2.0 mantiene tus bebidas frías por 8…",
+   "published": "2026-11-29T18:40:08+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "492ba5b9d5d2",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "Dispensador de Comida Petlibro Granary 3L (Hasta 6 Comidas/Día, Diseño Frescura) | PcComponentes | Envío y Devoluciones Gratis",
+   "price": 58.73,
+   "currency": "EUR",
+   "disc": null,
+   "store": "PcComponentes",
+   "store_id": "pccomponentes",
+   "store_url": "https://www.pccomponentes.com",
+   "url": "https://www.chollometro.com/ofertas/dispensador-de-comida-petlibro-granary-3l-hasta-6-comidasdia-diseno-frescura-pccomponentes-envio-y-devoluciones-gratis-2096612",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/nPJ2U/2096612_1/re/300x300/qt/55/2096612_1.jpg",
+   "temp": null,
+   "desc": "58,73€ - PcComponentes Disponible con mínimo histórico en PcComponentes el dispensador automático de comida Petlibro Granary de 3 litros en color negro por 58,73 € . Frente a…",
+   "published": "2026-11-29T18:35:45+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "3eb0643aa88f",
@@ -2095,7 +2621,49 @@
    "desc": "36€ - Miravia La Braun AIO7560 redefine el cuidado personal avanzado gracias a su sistema de cuchillas de acero inoxidable, que garantiza cortes precisos y uniformes en cualquier…",
    "published": "2026-11-29T18:31:14+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "d330d774db01",
+   "region": "es",
+   "menu": "tecnologia",
+   "title": "Paladone NINTENDO - Question Block 3D Mini Light - 10cm : P.Derive",
+   "price": 11.24,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/paladone-nintendo-question-block-3d-mini-light-10cm-pderive-2096608",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/FEIyM/2096608_1/re/300x300/qt/55/2096608_1.jpg",
+   "temp": null,
+   "desc": "11,24€ - Amazon · Luz suave ideal como quitamiedos en el dormitorio infantil · Batería dura meses, incluso dejándola encendida toda la noche · Tamaño compacto de 10 cm, perfecto…",
+   "published": "2026-11-29T18:31:12+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "f6e2d147fb5f",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "TOKI Whisky Japonés 70cl",
+   "price": 24.59,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/toki-whisky-japones-70cl-2096607",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/05eem/2096607_1/re/300x300/qt/55/2096607_1.jpg",
+   "temp": null,
+   "desc": "24,59€ - Amazon Whisky blended japonés, de textura sedosa y color oro claro Elaborado con la combinación de tres whiskies de las destilerías Hakushu, Yamazaki y Chita, consigue…",
+   "published": "2026-11-29T18:31:09+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "367979bf6714",
@@ -2116,7 +2684,7 @@
    "desc": "52,24€ - Amazon Retrolife INDIVIDUAL SUITCASE RECORD PLAYER: Una combinación satisfactoria de elementos modernos y vintage. Perspectiva de cuero PU clásico negro con tornillos y…",
    "published": "2026-11-29T18:31:07+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "2a0e3f8f9dd2",
@@ -2137,7 +2705,28 @@
    "desc": "3,38€ - Amazon ALVAREZ GÓMEZ te ofrece el Perfume de Mora , una de las fragancias más destacadas de la colección Fruit Tea. Este perfume captura la esencia afrutada y refrescante…",
    "published": "2026-11-29T18:29:32+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "387e5696b45b",
+   "region": "es",
+   "menu": "moda",
+   "title": "Guantes de Invierno Cálidos Táctiles Hombre Mujer para Bicicleta",
+   "price": 10.98,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/guantes-de-invierno-calidos-tactiles-hombre-mujer-para-bicicleta-2096597",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/mkBIV/2096597_1/re/300x300/qt/55/2096597_1.jpg",
+   "temp": null,
+   "desc": "10,98€ - Amazon Forro Cálido Transpirable, Cortavientos Resistente a Salpicaduras | Guantes Térmicos para Snowboard Esquí Correr Conducir Los Guantes de Invierno Cálidos Táctiles…",
+   "published": "2026-11-29T18:25:19+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "9510742d6e4f",
@@ -2158,7 +2747,7 @@
    "desc": "3,15€ - Amazon Acondicionador que nutre el cabello en profundidad gracias a una tecnología transgresora Fórmula enriquecida con extractos de flores preciosas, que se focalizan en…",
    "published": "2026-11-29T18:25:17+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "ff357b184a1a",
@@ -2179,7 +2768,7 @@
    "desc": "99,99€ - Amazon Corsair Scimitar Elite Wireless SE MMO Ratón para Juegos – Gunmetal. Precio: 99,99 €. Referencia de Amazon: 121,14 €. Ahorro frente a esa referencia: 21,15 €…",
    "published": "2026-11-29T18:25:11+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "73ee29320a68",
@@ -2200,7 +2789,70 @@
    "desc": "27,19€ - Amazon Visita la tienda Amazon Fire TV Amazon Fire TV Stick 4K Select: comienza a reproducir contenido 4K en streaming, ve cientos de miles de películas y episodios de…",
    "published": "2026-11-29T18:25:09+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "7a3f034560d7",
+   "region": "es",
+   "menu": "moda",
+   "title": "Cecotec Casco Urbano y Montaña para Bicicletas y Patinetes Eléctricos",
+   "price": 17.9,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/cecotec-casco-urbano-y-montana-para-bicicletas-y-patinetes-electricos-2096586",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/4wk1g/2096586_1/re/300x300/qt/55/2096586_1.jpg",
+   "temp": null,
+   "desc": "17,90€ - Amazon Gran ligereza El casco para bicicletas y patinetes eléctricos está homologado para cumplir con la máxima seguridad, esto, junto a su ligereza, con un peso de 220…",
+   "published": "2026-11-29T18:14:25+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "53a374567259",
+   "region": "es",
+   "menu": "tecnologia",
+   "title": "ASUS TUF Gaming M4 Air - Ratón para Juegos, Ultraligero 6 Botones programables",
+   "price": 33.34,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/asus-tuf-gaming-m4-air-raton-para-juegos-ultraligero-6-botones-programables-2096585",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/IJFxh/2096585_1/re/300x300/qt/55/2096585_1.jpg",
+   "temp": null,
+   "desc": "33,34€ - Amazon Equipado con un sensor óptico de 16.000 ppp y un botón DPI que puede ajustar la sensibilidad de 4 niveles Diseño ultraligero de 47 g Air Shell para mayor…",
+   "published": "2026-11-29T18:14:21+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "8ab8c18954e6",
+   "region": "es",
+   "menu": "moda",
+   "title": "POC Auric Cut - Casco de Esqui y Snowboard versátil (Tallas M y L)",
+   "price": 78.99,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/poc-auric-cut-casco-de-esqui-y-snowboard-versatil-tallas-m-y-l-2096578",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/ivdOy/2096578_1/re/300x300/qt/55/2096578_1.jpg",
+   "temp": 211,
+   "desc": "78,99€ - Amazon Casco versátil para esquí y snowboard orientado a freeride, pista, fuerapista y snowpark, con carcasa resistente y forro preparado para absorber impactos. —…",
+   "published": "2026-11-29T18:08:00+01:00",
+   "first_seen": "2026-11-29T21:53:08.900190+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "62d1914b6136",
@@ -2221,7 +2873,70 @@
    "desc": "598,35€ - Amazon Google Pixel 11 - Smartphone Android libre - Hibiscus, 256GB 100€ descuento para Prime Students El Google Pixel 11 en color Hibiscus, disponible en Amazon por…",
    "published": "2026-11-29T17:51:08+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "4508d3df0d85",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "Lavazza, Espresso Maestro Ristretto, 30 Cápsulas Café Compatibles Nespresso",
+   "price": 6.38,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/lavazza-espresso-maestro-ristretto-30-capsulas-cafe-compatibles-nespresso-2096553",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/HPeR1/2096553_1/re/300x300/qt/55/2096553_1.jpg",
+   "temp": null,
+   "desc": "6,38€ - Amazon ESPRESSO MAESTRO RISTRETTO: Café cortado, fuerte, Ristretto. 30 cápsulas de aluminio compatibles con las máquinas Nespresso*. *Lavazza no está afiliada, avalada ni…",
+   "published": "2026-11-29T17:45:21+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "c4fa31f4e9b5",
+   "region": "es",
+   "menu": "moda",
+   "title": "VENUM Kontact Protectores de Codo",
+   "price": 11.99,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/venum-kontact-protectores-de-codo-2096549",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/qqpLY/2096549_1/re/300x300/qt/55/2096549_1.jpg",
+   "temp": null,
+   "desc": "11,99€ - Amazon Excelente soporte; comodidad flexible; algodón elástico transpirable Reforzado acolchado; construcción duradera Diseñado para deportes de combate: Muay Thai,…",
+   "published": "2026-11-29T17:38:18+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "789964e5a39e",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "Milka MMMAX Tableta de Chocolate con Leche con Galleta Lotus Biscoff, 275g",
+   "price": 4.49,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/milka-mmmax-tableta-de-chocolate-con-leche-con-galleta-lotus-biscoff-275g-2096543",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/nbQkV/2096543_1/re/300x300/qt/55/2096543_1.jpg",
+   "temp": null,
+   "desc": "4,49€ - Amazon Milka MMMAX Tableta de Chocolate con Leche con Galleta Lotus Biscoff, 275g. Precio: 4,49 €. Referencia de Amazon: 6,25 €. Ahorro frente a esa referencia: 1,76 €…",
+   "published": "2026-11-29T17:38:02+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "3ad26e9f81f9",
@@ -2242,7 +2957,28 @@
    "desc": "9,16€ - Amazon Toy Story 4 Pebble Gear Disney Mickey and Friends - Bolsa de Neopreno para niños (7 Kids Edition, Fire HD 8), diseño de Mickey y Amigos La bolsa de neopreno Pebble…",
    "published": "2026-11-29T17:30:26+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "c511e6c61b5f",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "Desperados 24 botellas con suscríbete a 22.79€",
+   "price": 22.79,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/desperados-24-botellas-con-suscribete-a-2279eur-2096532",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/O1IeP/2096532_1/re/300x300/qt/55/2096532_1.jpg",
+   "temp": null,
+   "desc": "22,79€ - Amazon 24 botellas de Desperados 330ml a 22.79€ con suscríbete y ahorra en vez de 36€.",
+   "published": "2026-11-29T17:22:04+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "2153ab320f0c",
@@ -2263,7 +2999,7 @@
    "desc": "699€ - Amazon HUAWEI Pura 80 Pro Smartphone Móvil, 12 GB + 512 GB, 5170 mAh, Blanco. Precio: 699,00 €. Referencia de Amazon: 999,00 €. Ahorro frente a esa referencia: 300,00 €…",
    "published": "2026-11-29T17:14:03+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "99629f64d763",
@@ -2284,7 +3020,7 @@
    "desc": "14,06€ - AliExpress Compra el juego Hello Kitty Island Adventure Edición Standard para PS5 y sumérgete en un juego donde la amistad y la creatividad lo son todo. Únete a Hello…",
    "published": "2026-11-29T17:00:54+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "a8b51802e757",
@@ -2305,7 +3041,7 @@
    "desc": "This nutribullet Chill Ice Cream Maker is $80 off at Amazon, and the $119 price matches its Amazon all-time low. It comes with two pint cups, so a second flavor can be made…",
    "published": "2026-11-29T16:47:51-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "8a6940fd2af4",
@@ -2326,7 +3062,7 @@
    "desc": "With promo code \"CYBER\", these Nike C1TY \"Street\" shoes drop to $47.23 in Black/Stadium Green/Summit White. That's a $17 low and the best price we've seen for this style.…",
    "published": "2026-11-29T16:45:43-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "3a7066c66a9e",
@@ -2347,7 +3083,7 @@
    "desc": "At Amazon, this Calvin Klein 7-pack of boxer briefs is 50% off. The $44.98 price is well below its 90-day Amazon average of $72. Shipping is free. Buy Now at Amazon Features…",
    "published": "2026-11-29T16:43:40-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "ae94cafbc6ef",
@@ -2368,7 +3104,7 @@
    "desc": "Parents washing, sterilizing, and drying bottles multiple times a day will appreciate having all three steps handled by one machine instead of juggling separate tools, and at…",
    "published": "2026-11-29T16:43:39-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "bf10a8533193",
@@ -2389,7 +3125,7 @@
    "desc": "This Traeger Pro 22 pellet grill is $160 off at Lowe's, and free assembly is included. MyLowe's Rewards members get free shipping on this order (it's free to join). Pickup may…",
    "published": "2026-11-29T16:38:43-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "e86d1a33cd9e",
@@ -2410,7 +3146,7 @@
    "desc": "Take up to 64% off grills and more from Blackstone, Pit Boss, Weber, Charbroil, and more. We've pictured the Blackstone 36\" Original Omnivore Griddle with Hard Cover for $299…",
    "published": "2026-11-29T16:34:49-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "54ba7d6da8de",
@@ -2431,7 +3167,7 @@
    "desc": "Best Buy discounts a selection of soundbars up to 50% off for its Cyber Monday sale, featuring brands like Sony, Samsung, Bose, Klipsch, Sono, and JBL. We've pictured the Samsung…",
    "published": "2026-11-29T16:33:40-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "bddb61fd6a63",
@@ -2452,7 +3188,7 @@
    "desc": "799€ - Carrefour El Smart TV Neo QLED Samsung TQ75QN73HAU es un televisor de 75 pulgadas (190,5 cm) con resolución 4K y tecnología MiniLED, frecuencia de refresco de 60 Hz e…",
    "published": "2026-11-29T16:30:40+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "d2d480b4b91a",
@@ -2473,7 +3209,7 @@
    "desc": "This pops up into a play space or folds down flat for storage, making it a solid pick for parents short on room or anyone who wants a toy that packs away easily between uses. At…",
    "published": "2026-11-29T16:28:19-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "10a5935e102b",
@@ -2494,7 +3230,7 @@
    "desc": "Best Buy takes up to 53% off party speakers during its Cyber Monday sale from brands like JBL, Sony, LG, Klipsch, Marshall, and more. We've pictured the Insignia Wireless Party…",
    "published": "2026-11-29T16:27:11-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "27bc852e1b20",
@@ -2515,7 +3251,7 @@
    "desc": "34,99€ - Decathlon Controla tu salud, responde llamadas por Bluetooth y supera tus metas con este smartwatch deportivo. Su pantalla AMOLED y batería de 7 días te ofrecen máximo…",
    "published": "2026-11-29T16:24:45+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "06f5d46bfa7f",
@@ -2536,7 +3272,7 @@
    "desc": "Amazon offers the LG Gallery TV LX7B Mini LED 55\" 4K Smart TV for $599.99. That's its best-ever price. Shipping is free. Buy Now at Amazon Features 55\" 4K Mini LED display LG…",
    "published": "2026-11-29T16:23:20-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "36345b9382b3",
@@ -2557,7 +3293,7 @@
    "desc": "This KitchenAid Pure Power Blender is $80 off at Amazon and hits its Amazon all-time low of $120. The set includes a 68-oz. jar and two 16-oz. personal jars for single servings.…",
    "published": "2026-11-29T16:19:25-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "c8003848c7a2",
@@ -2578,7 +3314,7 @@
    "desc": "The Nuwave Bravo Pro air fryer toaster oven combo is $54 off at Amazon and hits its Amazon all-time low of $126. The 21-quart oven covers 10 functions and lets you adjust top and…",
    "published": "2026-11-29T16:17:59-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "8b60ff0e3c32",
@@ -2599,7 +3335,7 @@
    "desc": "Lowe's Black Friday bathroom storage deals start at $65 and cover medicine cabinets, linen cabinets, and wall cabinets from brands like KOHLER, allen + roth, and RiverRidge.…",
    "published": "2026-11-29T16:17:17-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "b9b794b6b73e",
@@ -2620,7 +3356,7 @@
    "desc": "At Amazon, this Wyze Bulb Cam is $35, which is its Amazon all-time low and is below its 90-day average of $44. It screws into a standard E26 light socket and records 2K video…",
    "published": "2026-11-29T16:15:13-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "fa1dfc194511",
@@ -2641,7 +3377,7 @@
    "desc": "809€ - PcComponentes Gran rebaja en para el Samsung Galaxy Z Flip8 5G en su versión de 12 GB de RAM y 256 GB de almacenamiento en color Grafito (SM-F776BZKGEUB). Especificaciones…",
    "published": "2026-11-29T16:13:58+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "c705fce2e709",
@@ -2662,7 +3398,7 @@
    "desc": "Amazon is offering up to 63% off Chamberlain myQ smart home and garage products, from a $14 indoor security camera to a $458 wall mount garage door opener with battery backup.…",
    "published": "2026-11-29T16:12:21-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "3d8c408d7bdf",
@@ -2683,7 +3419,28 @@
    "desc": "Best Buy offers an assortment of gaming desktops for up to 30% off during its Cyber Monday sale. Brands include Asus, MSI, CyberPowerPC, and iBuyPower. Shipping is free. We've…",
    "published": "2026-11-29T16:12:09-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "d4155688a104",
+   "region": "es",
+   "menu": "moda",
+   "title": "Asics GT 2000 15. Tallas 37 a 40,5",
+   "price": 79.99,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Decathlon",
+   "store_id": "decathlon",
+   "store_url": "https://www.decathlon.es",
+   "url": "https://www.chollometro.com/ofertas/asics-gt-2000-15-tallas-37-a-405-2096465",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/9Qw6L/2096465_1/re/300x300/qt/55/2096465_1.jpg",
+   "temp": null,
+   "desc": "79,99€ - Decathlon • Modelo GT-2000™ 15 • Diseñadas para correr por carretera • Incorporan Stable Trampoline Pod • Espuma FF BLAST™ MAX",
+   "published": "2026-11-29T16:09:23+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "e171de19f3bc",
@@ -2704,7 +3461,7 @@
    "desc": "This NutriBullet Full-Size Blender Combo is 50% off at Amazon. The price is below its 90-day average of $90 on Amazon and the lowest price it's ever been at Amazon. The set…",
    "published": "2026-11-29T16:08:55-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "fb0249537aa7",
@@ -2725,7 +3482,7 @@
    "desc": "These AI smart glasses pair with your phone for notifications and audio without needing earbuds, a decent option if you want a low-cost entry point into the category before…",
    "published": "2026-11-29T16:08:10-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "006b8638d5ae",
@@ -2746,7 +3503,7 @@
    "desc": "Amazon's NutriBullet Cyber Monday Deals cover personal blenders, full-size blenders, a juicer, a baby food maker, and an 8-qt. air fryer. The Magic Bullet personal blender is…",
    "published": "2026-11-29T16:06:45-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "2b7ad87662fd",
@@ -2767,7 +3524,7 @@
    "desc": "26,99€ - MediaMarkt Únete a Pilgor y prepárate para crear tu propia aventura vertiginosa en la isla de San Angora, el Multiverso y las Tierras Baad. ¡Lame con la cabeza y arruina…",
    "published": "2026-11-29T16:06:30+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "d33d47e8915b",
@@ -2788,7 +3545,7 @@
    "desc": "This Logitech Blue Yeti USB microphone is 50% off at Amazon and reaches its Amazon all-time low of $70. The four pickup patterns let one mic cover solo vocals, interviews, and…",
    "published": "2026-11-29T16:03:31-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "68c603342369",
@@ -2809,7 +3566,7 @@
    "desc": "Diagnosing check-engine lights yourself instead of paying a shop for a diagnostic fee makes sense if you own multiple vehicles or just like knowing what's wrong before you fix…",
    "published": "2026-11-29T16:02:29-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "3ba5010bd92b",
@@ -2830,7 +3587,7 @@
    "desc": "The Jasion EB5 Sport e-bike is $460 off at Amazon, and its $539 price achieves an Amazon all-time low. It is below its 90-day Amazon average of $1,012. It has a 720Wh removable…",
    "published": "2026-11-29T16:00:40-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "335495fbe77c",
@@ -2851,7 +3608,7 @@
    "desc": "We've pictured the Anker MagGo Wireless Charging Station for $59.99 ($40 off). My Best Buy members get free shipping on all orders (it's free to join). Deal ends November 30th.…",
    "published": "2026-11-29T15:58:58-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "fd7e9d319d6e",
@@ -2872,7 +3629,7 @@
    "desc": "At $76, this CAP Barbell Olympic bumper plate set reaches its Amazon all-time low and sits well below its 90-day average of $96. The 100-lb. set includes pairs of 10-lb., 15-lb.,…",
    "published": "2026-11-29T15:57:03-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "15c1aa480477",
@@ -2893,7 +3650,7 @@
    "desc": "This Wyze Window Cam 2-pack reaches its Amazon all-time low of $35 and is below its 90-day average of $56. Each camera has a window mount sticker designed to cut glare and…",
    "published": "2026-11-29T15:52:13-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "4187c6b13b0a",
@@ -2914,7 +3671,7 @@
    "desc": "Amazon is offering a Wyze storefront covering security cameras, video doorbells, floodlight cameras, and a smart door lock. The Wyze Window Camera starts at $22, and the Wyze Cam…",
    "published": "2026-11-29T15:51:03-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "81f3bfbf889b",
@@ -2935,7 +3692,7 @@
    "desc": "This Nautica Voyage gift set at Amazon matches its Amazon all-time low of $17, and sits below its 90-day average of $24. The set pairs a full-size 3.2-oz. spray with a 0.33-oz.…",
    "published": "2026-11-29T15:47:38-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "8ada874dd3af",
@@ -2956,7 +3713,7 @@
    "desc": "Ending today, Best Buy offers the LEGO Creator 3-in-1 Retro Telephone Set for $14.99. That's its best price, and other merchants charge around double. My Best Buy members get…",
    "published": "2026-11-29T15:46:53-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "06bf724d0634",
@@ -2977,7 +3734,7 @@
    "desc": "Amazon's Nautica storefront is running Cyber Monday deals with discounts up to 65% off across men's and kids' clothing and fragrances. A men's soft knit sleep lounge set drops to…",
    "published": "2026-11-29T15:45:34-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "238c3605192c",
@@ -2998,7 +3755,7 @@
    "desc": "Amazon has this Nautica Men's Classic Fit Pocket T-Shirt from as low as $12, which is 26% off. These prices are below its 90-day Amazon average of $14. Shipping is free for Prime…",
    "published": "2026-11-29T15:44:07-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "5cd5ef5e6ea5",
@@ -3019,7 +3776,7 @@
    "desc": "This Nautica Voyage Intense Eau de Toilette is 48% off at Amazon and matches its Amazon all-time low of $19. The 1.6 fl. oz. spray is a men's aquatic fragrance with smoky leather…",
    "published": "2026-11-29T15:42:06-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "3d5a35adac11",
@@ -3040,7 +3797,7 @@
    "desc": "Best Buy offers the Ugreen MagSafe Compatible Magnetic Wireless Charger Pad for $8.99. That's a $21 savings. My Best Buy members get free shipping (it's free to join). Deal ends…",
    "published": "2026-11-29T15:41:25-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "7d5208cb4e75",
@@ -3061,7 +3818,7 @@
    "desc": "This scanner handles bidirectional diagnostics, meaning it can send commands to reset systems and run component tests, not just read codes, which matters if you do your own car…",
    "published": "2026-11-29T15:41:11-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "f7260afc7b71",
@@ -3082,7 +3839,7 @@
    "desc": "Amazon's Cyber Monday fragrance deals cover body mists and designer perfumes from Sol de Janeiro, Billie Eilish, Giorgio Armani, Lancôme, and Azzaro. Prices start at $19.50 for…",
    "published": "2026-11-29T15:40:48-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "36ab22efc3db",
@@ -3103,7 +3860,7 @@
    "desc": "This Jasion X-Hunter electric bike is $620 off at Amazon and matches its Amazon all-time low. Its price is also below its 90-day Amazon average of $1,499. The foldable frame…",
    "published": "2026-11-29T15:38:01-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "393ad0c23a4d",
@@ -3124,7 +3881,7 @@
    "desc": "44,99€ - Amazon Un nuevo RPG de acción de los creadores de OCTOPATH TRAVELER y BRAVELY DEFAULT: The Adventures of Elliot: The Millennium Tales presenta una narrativa audaz, una…",
    "published": "2026-11-29T15:37:39+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "d2e6bf486125",
@@ -3145,7 +3902,7 @@
    "desc": "27,90€ - Amazon Cronos: The New Dawn es un juego de supervivencia y terror en tercera persona en el que lucharás por salvaguardar el futuro protegiendo el pasado. Quema monstruos…",
    "published": "2026-11-29T15:37:29+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "4021e7018a09",
@@ -3166,7 +3923,7 @@
    "desc": "This Jasion Thunder Pro/ST electric bike is $809 off at Amazon, and its $1,040 price achieves its Amazon all-time low. It is also well below its 90-day Amazon average of $2,175.…",
    "published": "2026-11-29T15:37:00-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "e0e08bde75b2",
@@ -3187,7 +3944,7 @@
    "desc": "During Amazon's Cyber Monday sales, Jasion electric bikes are discounted by up to 70%. The EB5 Electric Bike for Adults is the lowest price at $300, down from $1,000. Other…",
    "published": "2026-11-29T15:35:04-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "94e144e301d6",
@@ -3208,7 +3965,70 @@
    "desc": "Best Buy offers the HP OmniBook X Core Ultra X7 358H 16\" Laptop for $999.99. That's an $1,100 savings. Shipping is free. Deal ends November 30th. Buy Now at Best Buy Features…",
    "published": "2026-11-29T15:28:21-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "3e3749a5d384",
+   "region": "es",
+   "menu": "moda",
+   "title": "Paredes Teide Zapatillas Trekking Hombre",
+   "price": 28.79,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Sprinter",
+   "store_id": "sprinter",
+   "store_url": "https://www.sprinter.es",
+   "url": "https://www.chollometro.com/ofertas/paredes-teide-zapatillas-trekking-hombre-2096417",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/eWSgp/2096417_1/re/300x300/qt/55/2096417_1.jpg",
+   "temp": null,
+   "desc": "28,79€ - Sprinter Suela de caucho y Phylon. Entresuela amortiguada. Tobillo acolchado. Acabado resistente al agua.",
+   "published": "2026-11-29T15:26:54+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "030fab89b27a",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "Afeitadora de Garras para Perros, Recargable Cortapelos Perros y Gatos,Silenciosa",
+   "price": 9.97,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/afeitadora-de-garras-para-perros-recargable-cortapelos-perros-y-gatossilenciosa-2096416",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/AT5Nm/2096416_1/re/300x300/qt/55/2096416_1.jpg",
+   "temp": null,
+   "desc": "9,97€ - Amazon Multifuncional 2 en 1: Esta herramienta de aseo para mascotas combina un cabezal para cortar el pelo de las patas y un cabezal para pulir las uñas, cubriendo todas…",
+   "published": "2026-11-29T15:25:47+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "375cc0942713",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "Eliminador de Nitratos Acuario 473 ml - Aqua Balance Agua Estable",
+   "price": 12.03,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/eliminador-de-nitratos-acuario-473-ml-aqua-balance-agua-estable-2096414",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/NmgDZ/2096414_1/re/300x300/qt/55/2096414_1.jpg",
+   "temp": null,
+   "desc": "12,03€ - Amazon Con bacterias contra nitrato y algas – ARKA Aqua Balance degrada el nitrato con esporas bacterianas útiles y priva a las algas de nutrientes clave. Para valores…",
+   "published": "2026-11-29T15:24:29+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "28e625a66c5e",
@@ -3229,7 +4049,28 @@
    "desc": "This GEARWRENCH 3/8\" drive micrometer torque wrench at $81 is $49 off at Amazon. Its price is also below the 90-day Amazon average of $134. The 30-250 in/lbs. range is paired…",
    "published": "2026-11-29T15:22:19-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "c22d0d37ad73",
+   "region": "es",
+   "menu": "supermercado",
+   "title": "3.2L Fuente para gatos,bebedero gatos Acero Inoxidable-2 Filtros+2 Esponjas",
+   "price": 23.13,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/32l-fuente-para-gatosbebedero-gatos-acero-inoxidable-2-filtros2-esponjas-2096413",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/3fe1j/2096413_1/re/300x300/qt/55/2096413_1.jpg",
+   "temp": null,
+   "desc": "23,13€ - Amazon 3.2 L depósito de gran capacidad, agua fresca purificada para tus mascotas La fuente para gatos de 3.2L , disponible en Amazon por 23.13, es una solución ideal…",
+   "published": "2026-11-29T15:22:17+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "6deb27762589",
@@ -3250,7 +4091,7 @@
    "desc": "At $15, this DURATECH E-Torx wrench set beats its Amazon all-time low of $16 and sits below its 90-day average of $19. Four double-ended wrenches cover eight sizes from E6 to E24…",
    "published": "2026-11-29T15:20:10-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "2b832e9a61df",
@@ -3271,7 +4112,28 @@
    "desc": "Sephora discounts a selection of Cyber Monday gift sets to $35 or less. We've pictured the Tower 28 Beauty JELL-O X Tower 28 Lil' Pudding Mini Lip Softie Gift Set for $12 (down…",
    "published": "2026-11-29T15:18:41-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "bdc17e970b07",
+   "region": "es",
+   "menu": "moda",
+   "title": "Zapatillas Puma ForeverRun NITRO 2 (Tallas 40, 40.5, 41, 42, 42.5, 45, 46.5 y 47)",
+   "price": 65.9,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Zalando",
+   "store_id": "zalando",
+   "store_url": "https://www.zalando.es",
+   "url": "https://www.chollometro.com/ofertas/zapatillas-puma-foreverrun-nitro-2-tallas-40-405-41-42-425-45-465-y-47-2096405",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/trODt/2096405_1/re/300x300/qt/55/2096405_1.jpg",
+   "temp": null,
+   "desc": "65,90€ - Privé by Zalando Tallas disponibles Disfruta de una sujeción superior con las ForeverRun NITRO™ 2. Con amortiguación NITROFOAM™ y sistema RUNGUIDE, la suela PUMAGRIP…",
+   "published": "2026-11-29T15:08:13+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "c9263bd41cfa",
@@ -3292,7 +4154,28 @@
    "desc": "31,86€ - Amazon > CRUZANDO UN MUNDO OSCURO Y CORROMPIDO. Viaja por un mundo intrigante pero aterrador, donde el camino principal es solo parte de una historia fragmentada. > UNA…",
    "published": "2026-11-29T15:05:44+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "f66b84175c0d",
+   "region": "es",
+   "menu": "tecnologia",
+   "title": "Corsair MM Pro Control Grande Alfombrilla para Ratón Gaming – Negro",
+   "price": 28.87,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/corsair-mm-pro-control-grande-alfombrilla-para-raton-gaming-negro-2096298",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/UTk8P/2096298_1/re/300x300/qt/55/2096298_1.jpg",
+   "temp": null,
+   "desc": "28,87€ - Amazon > Base hexagonal antideslizante que mantiene la alfombrilla firme > Bordes cosidos y reforzados para evitar desgaste con el uso > Grosor de 4 mm con acolchado que…",
+   "published": "2026-11-29T13:13:02+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "4b8bb4da7c19",
@@ -3313,7 +4196,28 @@
    "desc": "19,95€ - Amazon Recopilatorio físico Uncharted: Legacy of Thieves Collection (Colección Legado de los Ladrones) para PlayStation 5, remasterizado por Naughty Dog con dos…",
    "published": "2026-11-29T12:06:37+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "98dbe87e180d",
+   "region": "es",
+   "menu": "tecnologia",
+   "title": "Playstation - Mando inalámbrico DualSense Edge para PS5 con gatillos adaptativos",
+   "price": 150.95,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Miravia",
+   "store_id": "miravia",
+   "store_url": "https://www.miravia.es",
+   "url": "https://www.chollometro.com/ofertas/playstation-mando-inalambrico-dualsense-edge-para-ps5-con-gatillos-adaptativos-2096018",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/na7Ll/2096018_1/re/300x300/qt/55/2096018_1.jpg",
+   "temp": null,
+   "desc": "150,95€ - Miravia Playstation - Mando inalámbrico DualSense Edge para PS5 con gatillos adaptativos retroalimentación háptica y botones traseros mapeables personalización total |",
+   "published": "2026-11-29T09:44:28+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "21e141861180",
@@ -3355,7 +4259,7 @@
    "desc": "22,20€ - MediaMarkt PS5 The Grinch 2: Saving Christmas Todos los Quién de Villaquién andan cantando y celebrando. ¿Y a que no sabes quién está deseando unirse a ellos? ¡El…",
    "published": "2026-11-29T09:30:28+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "b305b3bc5259",
@@ -3376,7 +4280,28 @@
    "desc": "29,90€ - Carrefour Plataforma:PS5 N/A PEGI:PEGI 3 Edición:Standard Fecha lanzamiento:18/09/26",
    "published": "2026-11-29T09:27:11+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "8f31e35ffa7e",
+   "region": "us",
+   "menu": "otros",
+   "title": "HBO Max Basic Black Friday Subscription Deal on Prime Video for $5.49/month for 12 months + free shipping",
+   "price": 5.49,
+   "currency": "USD",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.com",
+   "url": "https://www.dealnews.com/HBO-Max-Basic-Black-Friday-Subscription-Deal-on-Prime-Video-for-5-49-month-for-12-months-free-shipping/22446849.html?iref=rss",
+   "source": "dealnews",
+   "source_home": "https://www.dealnews.com",
+   "image": "https://d.dlnws.com/64599/1795456924-product-trimmed.png?h=250&w=250",
+   "temp": null,
+   "desc": "HBO Max Basic with Ads is $5.49 per month for 12 months through Amazon, half off the regular $11 monthly price. The plan streams in Full HD and goes up to $11 per month after the…",
+   "published": "2026-11-29T09:04:37-05:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "252137ea613b",
@@ -3397,7 +4322,49 @@
    "desc": "At eBay, promo code \"CYBERFINDS20\" takes 20% off eligible items across fashion, electronics, home & garden, and more during Black Friday, up to $500 off with two uses per…",
    "published": "2026-11-29T09:02:03-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "e44530a673ec",
+   "region": "us",
+   "menu": "tecnologia",
+   "title": "AliExpress Black Friday Sale: Up to 90% off + extra $3 to $180 off + free shipping",
+   "price": null,
+   "currency": "USD",
+   "disc": 90,
+   "store": "AliExpress",
+   "store_id": "aliexpress",
+   "store_url": "https://www.aliexpress.us",
+   "url": "https://www.dealnews.com/Ali-Express-Black-Friday-Sale-Up-to-90-off-extra-3-to-180-off-free-shipping/22446847.html?iref=rss",
+   "source": "dealnews",
+   "source_home": "https://www.dealnews.com",
+   "image": "https://d.dlnws.com/64599/1779904978-1778166113-1778079469-2026-05-06_10-57-29.png?h=62&w=250",
+   "temp": null,
+   "desc": "The AliExpress Black Friday Sale has just gone live with discounts of up to 90% off across the store. Plus, we're seeing some of the best promo codes of the year, which stack to…",
+   "published": "2026-11-29T09:01:16-05:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "ec1dff73f551",
+   "region": "us",
+   "menu": "moda",
+   "title": "adidas Cyber Monday Deals: Up to 60% off + extra 40% off + free shipping",
+   "price": null,
+   "currency": "USD",
+   "disc": 60,
+   "store": "Adidas",
+   "store_id": "adidas",
+   "store_url": "https://www.adidas.com/us",
+   "url": "https://www.dealnews.com/adidas-Cyber-Monday-Deals-Up-to-60-off-extra-40-off-free-shipping/22446835.html?iref=rss",
+   "source": "dealnews",
+   "source_home": "https://www.dealnews.com",
+   "image": "https://d.dlnws.com/64599/1795956705-product-trimmed.jpg?h=159&w=250",
+   "temp": null,
+   "desc": "adidas is taking an extra 40% off nearly everything in its Cyber Monday Sale with the promo code \"CYBER\". It stacks with discounts already as high as 60% and is the best coupon…",
+   "published": "2026-11-29T08:45:09-05:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "99b7d306208f",
@@ -3418,7 +4385,7 @@
    "desc": "Join Costco as a new Gold Star member for $65, then be sure to enroll in auto renewal of your annual membership, and you'll receive a $45 Digital Costco Shop Card for free via…",
    "published": "2026-11-29T07:26:10-05:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
-   "last_seen": "2026-11-29T21:53:08.900190+00:00"
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   },
   {
    "id": "183dfa33cc61",
@@ -3440,6 +4407,90 @@
    "published": "2026-11-28T23:43:19+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00",
    "last_seen": "2026-11-29T21:53:08.900190+00:00"
+  },
+  {
+   "id": "ca7341bebf13",
+   "region": "es",
+   "menu": "viajes",
+   "title": "Reebok Maveryck Maleta de Cabina Rojo 38x55x20 cms Rígida ABS Cierre de combinación Lateral 34L",
+   "price": 47.51,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/reebok-maveryck-maleta-de-cabina-rojo-38x55x20-cms-rigida-abs-cierre-de-combinacion-lateral-34l-2094528",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/AF6QJ/2094528_1/re/300x300/qt/55/2094528_1.jpg",
+   "temp": null,
+   "desc": "47,51€ - Amazon Maleta de cabina de 38 cm x 55 cm x 20 cm; tiene una capacidad de 34 l y pesa 2,6 kg; fabricada en ABS, un material resistente y ligero Práctico interior con dos…",
+   "published": "2026-11-28T07:59:03+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "720683422645",
+   "region": "es",
+   "menu": "viajes",
+   "title": "Mochila Viaje Cabina Avion Mochilas Cabina para Ryanair Maletas de Viaje",
+   "price": 18.04,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/mochila-viaje-cabina-avion-mochilas-cabina-para-ryanair-maletas-de-viaje-2094526",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/33mAc/2094526_1/re/300x300/qt/55/2094526_1.jpg",
+   "temp": null,
+   "desc": "18,04€ - Amazon Esta mochila viaje cabina avion 40x20x25 está diseñada para cumplir con las normas de Ryanair y otras aerolíneas como EasyJet o Wizz Air. Con capacidad de 24L,…",
+   "published": "2026-11-28T07:58:57+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "8f151fa64ebb",
+   "region": "es",
+   "menu": "viajes",
+   "title": "Báscula de Equipaje Digital con Gancho, 110lb / 50kg medición de alta precision",
+   "price": 7.59,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Amazon",
+   "store_id": "amazon",
+   "store_url": "https://www.amazon.es",
+   "url": "https://www.chollometro.com/ofertas/bascula-de-equipaje-digital-con-gancho-110lb-50kg-medicion-de-alta-precision-2093833",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/ACt6Y/2093833_1/re/300x300/qt/55/2093833_1.jpg",
+   "temp": null,
+   "desc": "7,59€ - Amazon Medición de alta precisión: El rango de pesaje de la báscula portátil es de 0,05 kg a 50 kg, con tecnología de sensor de alta precisión puede medir con exactitud…",
+   "published": "2026-11-27T16:57:15+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
+  },
+  {
+   "id": "744faa5a8882",
+   "region": "es",
+   "menu": "viajes",
+   "title": "Compra un vuelo y llévate el segundo a mitad de precio en Ryanair (para volar hasta el 28/02/2027, excl. Navidad).",
+   "price": 22.5,
+   "currency": "EUR",
+   "disc": null,
+   "store": "Ryanair",
+   "store_id": "ryanair",
+   "store_url": "https://www.ryanair.com/es/es",
+   "url": "https://www.chollometro.com/ofertas/compra-un-vuelo-y-llevate-el-segundo-a-mitad-de-precio-en-ryanair-para-volar-hasta-el-28022027-excl-navidad-2092283",
+   "source": "Chollometro",
+   "source_home": "https://www.chollometro.com",
+   "image": "https://static.chollometro.com/threads/raw/2LJcU/2092283_1/re/300x300/qt/55/2092283_1.jpg",
+   "temp": null,
+   "desc": "22,50€ - Ryanair Promoción de Black Friday en Ryanair para conseguir el segundo billete al 50 % de descuento al comprar un vuelo para un mínimo de dos pasajeros en la misma…",
+   "published": "2026-11-26T23:12:53+01:00",
+   "first_seen": "2026-11-29T21:55:28.854761+00:00",
+   "last_seen": "2026-11-29T21:55:28.854761+00:00"
   }
  ]
 }

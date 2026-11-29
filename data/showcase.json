@@ -1,14 +1,14 @@
 {
- "generated": "2026-11-29T21:53:08.900190+00:00",
+ "generated": "2026-11-29T21:55:28.854761+00:00",
  "es": {
   "featured": [
+   "ae75ddd49ef8",
    "15b650f022a3",
+   "0d03508aa726",
    "8ab8c18954e6",
    "438ebdde4968",
-   "0d03508aa726",
-   "ae75ddd49ef8",
+   "3fabf29a174f",
    "797dea74b43b",
-   "51d4d7b061b5",
    "ab23599f7940",
    "18c6ff785aff",
    "80b6f6e77a95",
@@ -20,25 +20,31 @@
     "ab23599f7940",
     "0d03508aa726",
     "797dea74b43b",
-    "0ffa8c8f5b46"
+    "de73e2e09a89"
    ],
    "supermercado": [
     "18c6ff785aff",
     "8098b4c37fed",
     "15b650f022a3",
-    "ee408386190d"
+    "a74f19fc0b6d"
    ],
    "moda": [
+    "8ab8c18954e6",
     "438ebdde4968",
     "da9c4e6804c3",
-    "449fc579cf88",
-    "51a1cfddae17"
+    "449fc579cf88"
    ],
    "belleza": [
     "9a28e3405639",
     "751607898520",
     "13e99ee63e1f",
     "815413ca162a"
+   ],
+   "viajes": [
+    "ca7341bebf13",
+    "720683422645",
+    "8f151fa64ebb",
+    "744faa5a8882"
    ]
   },
   "free": [
@@ -52,6 +58,7 @@
   "stores_live": [
    "AliExpress",
    "Amazon",
+   "Brico Depôt",
    "Carrefour",
    "Decathlon",
    "El Corte Inglés",
@@ -60,6 +67,7 @@
    "MediaMarkt",
    "Miravia",
    "PcComponentes",
+   "Ryanair",
    "Sprinter",
    "Steam",
    "Zalando",
@@ -113,6 +121,8 @@
    "c16bf55718af"
   ],
   "stores_live": [
+   "Adidas",
+   "AliExpress",
    "Amazon",
    "Best Buy",
    "Costco",
