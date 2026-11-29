@@ -1,0 +1,34 @@
+name: Motor de mejora diaria
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rastreador
+  cancel-in-progress: false
+
+jobs:
+  improve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Mejorar la web (más productos, páginas para Google, revisión de calidad)
+        env:
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+        run: python scripts/growth.py
+      - name: Guardar
+        run: |
+          git config user.name "rastreador-bot"
+          git config user.email "$(git log -1 --pretty=format:%ae)"
+          git add -A data/ sitemap.xml es/ en/
+          git diff --cached --quiet || git commit -m "Mejora diaria de la web"
+          git pull --rebase
+          git push
