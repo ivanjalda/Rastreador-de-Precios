@@ -1,22 +1,22 @@
 {
  "engine": "motor de mejora diaria",
- "last_day": "2026-11-29",
+ "last_day": "2026-11-30",
  "today": {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "added_queries": [
-   "serum retinol 0.5%",
-   "perfume Carolina Herrera Good Girl",
-   "Dyson Airwrap"
+   "proteína whey 1kg",
+   "café en grano 1kg",
+   "aceite de oliva virgen extra 5 litros"
   ],
   "improvements": [
-   "Nuevos productos vigilados en España y EE. UU.: serum retinol 0.5%, perfume Carolina Herrera Good Girl, Dyson Airwrap",
-   "Páginas para Google y Bing actualizadas: 12 (español e inglés)",
+   "Nuevos productos vigilados en España y EE. UU.: proteína whey 1kg, café en grano 1kg, aceite de oliva virgen extra 5 litros",
+   "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
   ],
-  "pages": 13,
+  "pages": 17,
   "products_tracked": 0,
   "deals_published": 0,
-  "watchlist_size": 25
+  "watchlist_size": 31
  },
  "next_steps": [
   "Conectar tiendas: eBay, Amazon, El Corte Inglés, Guess",
@@ -40,6 +40,23 @@
    "products_tracked": 0,
    "deals_published": 0,
    "watchlist_size": 25
+  },
+  {
+   "date": "2026-11-30",
+   "added_queries": [
+    "proteína whey 1kg",
+    "café en grano 1kg",
+    "aceite de oliva virgen extra 5 litros"
+   ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: proteína whey 1kg, café en grano 1kg, aceite de oliva virgen extra 5 litros",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 31
   }
  ]
 }

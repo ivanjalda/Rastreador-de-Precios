@@ -175,6 +175,48 @@
    "section": "alternativas",
    "q": "Dyson Airwrap",
    "brand": "Dyson"
+  },
+  {
+   "region": "es",
+   "menu": "supermercado",
+   "section": "proteinas-saludable",
+   "q": "proteína whey 1kg",
+   "brand": ""
+  },
+  {
+   "region": "us",
+   "menu": "supermercado",
+   "section": "proteinas-saludable",
+   "q": "whey protein 2lb",
+   "brand": ""
+  },
+  {
+   "region": "es",
+   "menu": "supermercado",
+   "section": "bebidas",
+   "q": "café en grano 1kg",
+   "brand": ""
+  },
+  {
+   "region": "us",
+   "menu": "supermercado",
+   "section": "bebidas",
+   "q": "whole bean coffee 2lb",
+   "brand": ""
+  },
+  {
+   "region": "es",
+   "menu": "supermercado",
+   "section": "despensa",
+   "q": "aceite de oliva virgen extra 5 litros",
+   "brand": ""
+  },
+  {
+   "region": "us",
+   "menu": "supermercado",
+   "section": "despensa",
+   "q": "extra virgin olive oil 3 liter",
+   "brand": ""
   }
  ]
 }

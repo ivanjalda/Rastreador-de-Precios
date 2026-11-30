@@ -1,6 +1,110 @@
 {
- "generated": "2026-11-29T23:16:09.123680+00:00",
+ "generated": "2026-11-30T08:44:40.609916+00:00",
  "items": [
+  {
+   "id": "33ae2df35b80",
+   "region": "us",
+   "title": "Shop Kohl’s Cyber Monday Deals NOW | Stackable Coupons + $15 Kohl’s Cash",
+   "store": "Kohl's",
+   "store_id": "kohls",
+   "code": "",
+   "url": "https://hip2save.com/deals/kohls-cyber-monday/",
+   "image": "",
+   "source": "Hip2Save",
+   "date": "2026-11-30T03:40:00+00:00",
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
+  },
+  {
+   "id": "c7068486e9c3",
+   "region": "us",
+   "title": "EXTRA 40% Off adidas Cyber Monday Sale + Free Shipping",
+   "store": "Adidas",
+   "store_id": "adidas",
+   "code": "",
+   "url": "https://hip2save.com/deals/adidas-cyber-monday/",
+   "image": "",
+   "source": "Hip2Save",
+   "date": "2026-11-30T03:35:00+00:00",
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
+  },
+  {
+   "id": "9974968c99ef",
+   "region": "us",
+   "title": "Nike Cyber Monday Sale 2026: Extra 25% off + free shipping w/ $50",
+   "store": "Nike",
+   "store_id": "nike",
+   "code": "",
+   "url": "https://www.dealnews.com/Nike-Cyber-Monday-Sale-2026-Extra-25-off-free-shipping-w-50/22446618.html?iref=rss",
+   "image": "https://d.dlnws.com/64599/1793092456-nike-logo.png?h=95&w=250",
+   "source": "dealnews",
+   "date": "2026-11-30T03:32:54-05:00",
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
+  },
+  {
+   "id": "ba494bba6d29",
+   "region": "us",
+   "title": "adidas Cyber Monday Deals: Up to 60% off + extra 40% off + free shipping",
+   "store": "Adidas",
+   "store_id": "adidas",
+   "code": "",
+   "url": "https://www.dealnews.com/adidas-Cyber-Monday-Deals-Up-to-60-off-extra-40-off-free-shipping/22446794.html?iref=rss",
+   "image": "https://d.dlnws.com/64599/1795956705-product-trimmed.jpg?h=159&w=250",
+   "source": "dealnews",
+   "date": "2026-11-30T03:32:28-05:00",
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
+  },
+  {
+   "id": "f2d3159e7a4a",
+   "region": "us",
+   "title": "eBay Cyber Monday Promo Code: Extra 20% off + free shipping",
+   "store": "eBay",
+   "store_id": "ebay",
+   "code": "",
+   "url": "https://www.dealnews.com/eBay-Cyber-Monday-Promo-Code-Extra-20-off-free-shipping/22446761.html?iref=rss",
+   "image": "https://d.dlnws.com/64599/1701448376-dn-image-6644956.png?h=100&w=250",
+   "source": "dealnews",
+   "date": "2026-11-30T03:31:47-05:00",
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
+  },
+  {
+   "id": "487cb69c68b9",
+   "region": "us",
+   "title": "Amazon Resale Cyber Monday Sale: Up to an extra 15% off + free shipping w/ Prime",
+   "store": "Amazon",
+   "store_id": "amazon",
+   "code": "",
+   "url": "https://www.dealnews.com/Amazon-Resale-Cyber-Monday-Sale-Up-to-an-extra-15-off-free-shipping-w-Prime/22446941.html?iref=rss",
+   "image": "https://d.dlnws.com/64599/1724080346-amazon-resale-logo-2024.png?h=250&w=250",
+   "source": "dealnews",
+   "date": "2026-11-30T03:24:29-05:00",
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
+  },
+  {
+   "id": "65cdf03fbd93",
+   "region": "us",
+   "title": "Kohl's Cyber Monday Sale: Up to 70% off + extra 40% off + free shipping",
+   "store": "Kohl's",
+   "store_id": "kohls",
+   "code": "",
+   "url": "https://www.dealnews.com/Kohls-Cyber-Monday-Sale-Up-to-70-off-extra-40-off-free-shipping/22446693.html?iref=rss",
+   "image": "https://d.dlnws.com/64599/1701448358-dn-image-6648373.png?h=38&w=250",
+   "source": "dealnews",
+   "date": "2026-11-30T03:13:06-05:00",
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
+  },
+  {
+   "id": "04ffb420eabc",
+   "region": "es",
+   "title": "10% descuento en TODO por compra +150€ [SÓLO hoy día 30]",
+   "store": "IKEA",
+   "store_id": "ikea",
+   "code": "",
+   "url": "https://www.chollometro.com/cupones/10-descuento-en-todo-por-compra-150eur-solo-hoy-dia-30-2096984",
+   "image": "https://static.chollometro.com/merchants/raw/avatar/348_4/re/352x352/qt/60/348_4.jpg",
+   "source": "Chollometro",
+   "date": "2026-11-30T01:00:40+01:00",
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
+  },
   {
    "id": "b1b4952c6e8d",
    "region": "es",
@@ -15,6 +119,19 @@
    "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
+   "id": "5a9e56d491dc",
+   "region": "es",
+   "title": "CYBER MONDAY: hasta -50% y -20% extra",
+   "store": "Zalando",
+   "store_id": "zalando",
+   "code": "",
+   "url": "https://www.chollometro.com/cupones/cyber-monday-hasta-50-y-20-extra-2096922",
+   "image": "https://static.chollometro.com/merchants/raw/avatar/229_2/re/352x352/qt/60/229_2.jpg",
+   "source": "Chollometro",
+   "date": "2026-11-30T00:03:41+01:00",
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
+  },
+  {
    "id": "a09483196c57",
    "region": "es",
    "title": "Mizuno NEO VISTA 3 de 180 € por unos 95,55 € con cupón (-47 %)",
@@ -25,7 +142,7 @@
    "image": "https://static.chollometro.com/threads/raw/rYEju/2096916_1/re/300x300/qt/55/2096916_1.jpg",
    "source": "Chollometro",
    "date": "2026-11-29T23:56:52+01:00",
-   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
   },
   {
    "id": "51a1cfddae17",
@@ -41,17 +158,17 @@
    "last_seen": "2026-11-29T23:16:09.123680+00:00"
   },
   {
-   "id": "c7068486e9c3",
+   "id": "84de82c2f6c1",
    "region": "us",
-   "title": "EXTRA 40% Off adidas Cyber Monday Sale + Free Shipping",
-   "store": "Adidas",
-   "store_id": "adidas",
+   "title": "Gap Factory Cyber Monday Sale: 60% off + extra 10% off, extra 65% off clearance + free shipping",
+   "store": "Gap",
+   "store_id": "gap",
    "code": "",
-   "url": "https://hip2save.com/deals/adidas-cyber-monday/",
-   "image": "",
-   "source": "Hip2Save",
-   "date": "2026-11-29T20:05:16+00:00",
-   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+   "url": "https://www.dealnews.com/Gap-Factory-Cyber-Monday-Sale-60-off-extra-10-off-extra-65-off-clearance-free-shipping/22448144.html?iref=rss",
+   "image": "https://d.dlnws.com/64599/1701448420-dn-image-6662929.png?h=250&w=250",
+   "source": "dealnews",
+   "date": "2026-11-29T21:42:05-05:00",
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
   },
   {
    "id": "99629f64d763",
@@ -103,7 +220,7 @@
    "image": "https://d.dlnws.com/64599/1701448376-dn-image-6644956.png?h=100&w=250",
    "source": "dealnews",
    "date": "2026-11-29T09:02:03-05:00",
-   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
   },
   {
    "id": "ec1dff73f551",
@@ -129,7 +246,7 @@
    "image": "https://www.freestufffinder.com/wp-content/uploads/2026/11/Marc-Jacobs-The-Jacquard-Small-Tote.jpg",
    "source": "Free Stuff Finder",
    "date": "2026-11-29T04:53:11+00:00",
-   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
   },
   {
    "id": "4f98c48eaa08",
@@ -142,7 +259,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/348_4/re/352x352/qt/60/348_4.jpg",
    "source": "Chollometro",
    "date": "2026-11-28T18:22:29+01:00",
-   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
   },
   {
    "id": "89b11ad5f187",
@@ -155,7 +272,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/6942_1/re/352x352/qt/60/6942_1.jpg",
    "source": "Chollometro",
    "date": "2026-11-27T15:38:48+01:00",
-   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
   },
   {
    "id": "0808b66d06ab",
@@ -168,7 +285,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/266_3/re/352x352/qt/60/266_3.jpg",
    "source": "Chollometro",
    "date": "2026-11-27T10:04:48+01:00",
-   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
   },
   {
    "id": "47a0cf6c8024",
@@ -181,7 +298,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/238_2/re/352x352/qt/60/238_2.jpg",
    "source": "Chollometro",
    "date": "2026-11-26T21:01:01+01:00",
-   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
   },
   {
    "id": "655cbc8eb842",
@@ -194,7 +311,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/182_4/re/352x352/qt/60/182_4.jpg",
    "source": "Chollometro",
    "date": "2026-11-25T00:59:40+01:00",
-   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
   },
   {
    "id": "6f4526527c32",
@@ -207,7 +324,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/348_4/re/352x352/qt/60/348_4.jpg",
    "source": "Chollometro",
    "date": "2026-11-25T00:00:02+01:00",
-   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
   },
   {
    "id": "9ac081353c43",
@@ -220,7 +337,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/256_1/re/352x352/qt/60/256_1.jpg",
    "source": "Chollometro",
    "date": "2026-11-24T16:09:28+01:00",
-   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
   },
   {
    "id": "a887faa0a9b2",
@@ -233,7 +350,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/3520_2/re/352x352/qt/60/3520_2.jpg",
    "source": "Chollometro",
    "date": "2026-11-23T19:26:23+01:00",
-   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
   },
   {
    "id": "4fdeab45545c",
@@ -246,7 +363,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/348_4/re/352x352/qt/60/348_4.jpg",
    "source": "Chollometro",
    "date": "2026-11-22T12:08:14+01:00",
-   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
   },
   {
    "id": "e1128a3cb2a8",
@@ -259,20 +376,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/229_2/re/352x352/qt/60/229_2.jpg",
    "source": "Chollometro",
    "date": "2026-11-21T04:16:29+01:00",
-   "last_seen": "2026-11-29T23:16:09.123680+00:00"
-  },
-  {
-   "id": "1da960898051",
-   "region": "es",
-   "title": "IKEA: -10 € por cada 100 € de compra en la app con el código APP10X100 – Solo hoy 20/11 (acumulable: -20 € en 200 €, -30 € en 300 €...)",
-   "store": "IKEA",
-   "store_id": "ikea",
-   "code": "",
-   "url": "https://www.chollometro.com/cupones/ikea-10-eur-por-cada-100-eur-de-compra-en-la-app-con-el-codigo-app10x100-solo-hoy-2011-acumulable-20-eur-en-200-eur-30-eur-en-300-eur-2079778",
-   "image": "https://static.chollometro.com/merchants/raw/avatar/348_4/re/352x352/qt/60/348_4.jpg",
-   "source": "Chollometro",
-   "date": "2026-11-20T00:29:55+01:00",
-   "last_seen": "2026-11-29T23:16:09.123680+00:00"
+   "last_seen": "2026-11-30T08:44:40.609916+00:00"
   }
  ]
 }
