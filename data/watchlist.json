@@ -217,6 +217,48 @@
    "section": "despensa",
    "q": "extra virgin olive oil 3 liter",
    "brand": ""
+  },
+  {
+   "region": "es",
+   "menu": "supermercado",
+   "section": "packs-ahorro",
+   "q": "pack pañales Dodot",
+   "brand": ""
+  },
+  {
+   "region": "us",
+   "menu": "supermercado",
+   "section": "packs-ahorro",
+   "q": "Pampers diapers pack",
+   "brand": ""
+  },
+  {
+   "region": "es",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "La Roche-Posay Effaclar Duo",
+   "brand": "La Roche-Posay"
+  },
+  {
+   "region": "us",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "La Roche-Posay Effaclar Duo",
+   "brand": "La Roche-Posay"
+  },
+  {
+   "region": "es",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "The Ordinary Niacinamide 10%",
+   "brand": "The Ordinary"
+  },
+  {
+   "region": "us",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "The Ordinary Niacinamide 10%",
+   "brand": "The Ordinary"
   }
  ]
 }

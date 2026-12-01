@@ -1,17 +1,7 @@
 {
- "generated": "2026-11-30T22:44:13.797117+00:00",
+ "generated": "2026-12-01T16:18:14.880883+00:00",
  "rule": "Fechas calculadas por calendario oficial y costumbre comercial de cada país",
  "campaigns": [
-  {
-   "id": "cyber-monday-2026",
-   "region": "both",
-   "date": "2026-11-30",
-   "days": 1,
-   "emoji": "💻",
-   "name_es": "Cyber Monday",
-   "name_en": "Cyber Monday",
-   "live": true
-  },
   {
    "id": "navidad-2026",
    "region": "both",

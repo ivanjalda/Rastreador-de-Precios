@@ -1,27 +1,28 @@
 {
  "engine": "motor de mejora diaria",
- "last_day": "2026-11-30",
+ "last_day": "2026-12-01",
  "today": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "added_queries": [
-   "proteína whey 1kg",
-   "café en grano 1kg",
-   "aceite de oliva virgen extra 5 litros"
+   "pack pañales Dodot",
+   "La Roche-Posay Effaclar Duo",
+   "The Ordinary Niacinamide 10%"
   ],
   "improvements": [
-   "Nuevos productos vigilados en España y EE. UU.: proteína whey 1kg, café en grano 1kg, aceite de oliva virgen extra 5 litros",
+   "Nuevos productos vigilados en España y EE. UU.: pack pañales Dodot, La Roche-Posay Effaclar Duo, The Ordinary Niacinamide 10%",
    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
   ],
   "pages": 17,
   "products_tracked": 0,
   "deals_published": 0,
-  "watchlist_size": 31
+  "watchlist_size": 37
  },
  "next_steps": [
   "Conectar tiendas: eBay, Amazon, El Corte Inglés, Guess",
   "Menús todavía sin ofertas: moda, tecnologia, supermercado, belleza, viajes",
-  "Verificar la primera tienda para empezar a publicar ofertas"
+  "Verificar la primera tienda para empezar a publicar ofertas",
+  "Revisar avisos del mantenimiento"
  ],
  "history": [
   {
@@ -57,6 +58,23 @@
    "products_tracked": 0,
    "deals_published": 0,
    "watchlist_size": 31
+  },
+  {
+   "date": "2026-12-01",
+   "added_queries": [
+    "pack pañales Dodot",
+    "La Roche-Posay Effaclar Duo",
+    "The Ordinary Niacinamide 10%"
+   ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: pack pañales Dodot, La Roche-Posay Effaclar Duo, The Ordinary Niacinamide 10%",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 37
   }
  ]
 }
