@@ -259,6 +259,48 @@
    "section": "cremas-serums",
    "q": "The Ordinary Niacinamide 10%",
    "brand": "The Ordinary"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "hombre",
+   "q": "Tommy Hilfiger polo hombre",
+   "brand": "Tommy Hilfiger"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "hombre",
+   "q": "Tommy Hilfiger polo men",
+   "brand": "Tommy Hilfiger"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "mujer",
+   "q": "Michael Kors bolso",
+   "brand": "Michael Kors"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "mujer",
+   "q": "Michael Kors handbag",
+   "brand": "Michael Kors"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "Adidas Samba",
+   "brand": "Adidas"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "Adidas Samba sneakers",
+   "brand": "Adidas"
   }
  ]
 }
