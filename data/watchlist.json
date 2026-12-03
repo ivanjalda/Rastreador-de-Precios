@@ -301,6 +301,48 @@
    "section": "calzado-complementos",
    "q": "Adidas Samba sneakers",
    "brand": "Adidas"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "moviles-tablets",
+   "q": "Samsung Galaxy S25 nuevo",
+   "brand": "Samsung"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "moviles-tablets",
+   "q": "Samsung Galaxy S25 unlocked new",
+   "brand": "Samsung"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "moviles-tablets",
+   "q": "iPad Air M2 nuevo",
+   "brand": "Apple"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "moviles-tablets",
+   "q": "iPad Air M2 new",
+   "brand": "Apple"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "perifericos",
+   "q": "AirPods Pro 2",
+   "brand": "Apple"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "perifericos",
+   "q": "AirPods Pro 2",
+   "brand": "Apple"
   }
  ]
 }

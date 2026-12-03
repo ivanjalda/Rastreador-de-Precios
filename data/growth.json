@@ -1,22 +1,22 @@
 {
  "engine": "motor de mejora diaria",
- "last_day": "2026-12-02",
+ "last_day": "2026-12-03",
  "today": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "added_queries": [
-   "Tommy Hilfiger polo hombre",
-   "Michael Kors bolso",
-   "Adidas Samba"
+   "Samsung Galaxy S25 nuevo",
+   "iPad Air M2 nuevo",
+   "AirPods Pro 2"
   ],
   "improvements": [
-   "Nuevos productos vigilados en España y EE. UU.: Tommy Hilfiger polo hombre, Michael Kors bolso, Adidas Samba",
+   "Nuevos productos vigilados en España y EE. UU.: Samsung Galaxy S25 nuevo, iPad Air M2 nuevo, AirPods Pro 2",
    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
   ],
   "pages": 17,
   "products_tracked": 0,
   "deals_published": 0,
-  "watchlist_size": 43
+  "watchlist_size": 49
  },
  "next_steps": [
   "Conectar tiendas: eBay, Amazon, El Corte Inglés, Guess",
@@ -92,6 +92,23 @@
    "products_tracked": 0,
    "deals_published": 0,
    "watchlist_size": 43
+  },
+  {
+   "date": "2026-12-03",
+   "added_queries": [
+    "Samsung Galaxy S25 nuevo",
+    "iPad Air M2 nuevo",
+    "AirPods Pro 2"
+   ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: Samsung Galaxy S25 nuevo, iPad Air M2 nuevo, AirPods Pro 2",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 49
   }
  ]
 }
