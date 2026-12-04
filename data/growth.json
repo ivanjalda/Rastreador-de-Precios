@@ -1,22 +1,22 @@
 {
  "engine": "motor de mejora diaria",
- "last_day": "2026-12-03",
+ "last_day": "2026-12-04",
  "today": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "added_queries": [
-   "Samsung Galaxy S25 nuevo",
-   "iPad Air M2 nuevo",
-   "AirPods Pro 2"
+   "Nintendo Switch OLED",
+   "Xbox Series X consola",
+   "SSD Samsung 990 Pro 2TB"
   ],
   "improvements": [
-   "Nuevos productos vigilados en España y EE. UU.: Samsung Galaxy S25 nuevo, iPad Air M2 nuevo, AirPods Pro 2",
+   "Nuevos productos vigilados en España y EE. UU.: Nintendo Switch OLED, Xbox Series X consola, SSD Samsung 990 Pro 2TB",
    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
   ],
   "pages": 17,
   "products_tracked": 0,
   "deals_published": 0,
-  "watchlist_size": 49
+  "watchlist_size": 55
  },
  "next_steps": [
   "Conectar tiendas: eBay, Amazon, El Corte Inglés, Guess",
@@ -109,6 +109,23 @@
    "products_tracked": 0,
    "deals_published": 0,
    "watchlist_size": 49
+  },
+  {
+   "date": "2026-12-04",
+   "added_queries": [
+    "Nintendo Switch OLED",
+    "Xbox Series X consola",
+    "SSD Samsung 990 Pro 2TB"
+   ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: Nintendo Switch OLED, Xbox Series X consola, SSD Samsung 990 Pro 2TB",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 55
   }
  ]
 }

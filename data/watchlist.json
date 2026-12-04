@@ -343,6 +343,48 @@
    "section": "perifericos",
    "q": "AirPods Pro 2",
    "brand": "Apple"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "gaming-consolas",
+   "q": "Nintendo Switch OLED",
+   "brand": "Nintendo"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "gaming-consolas",
+   "q": "Nintendo Switch OLED console",
+   "brand": "Nintendo"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "gaming-consolas",
+   "q": "Xbox Series X consola",
+   "brand": "Microsoft"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "gaming-consolas",
+   "q": "Xbox Series X console",
+   "brand": "Microsoft"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "ordenadores-componentes",
+   "q": "SSD Samsung 990 Pro 2TB",
+   "brand": "Samsung"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "ordenadores-componentes",
+   "q": "Samsung 990 Pro 2TB SSD",
+   "brand": "Samsung"
   }
  ]
 }
