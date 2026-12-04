@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rastreador de Precios · Ofertas reales, muestras gratis y noticias de consumo</title>
-<meta name="description" content="Ofertas reales de tiendas fiables en España y EE. UU., actualizadas cada 3 horas: moda, tecnología, supermercado, belleza, viajes, cupones y códigos descuento, muestras gratis, regalos de segunda mano y cuenta atrás para las próximas rebajas.">
+<title>Rastreador de Precios · Ofertas reales, muestras gratis, importación segura y noticias de consumo</title>
+<meta name="description" content="Ofertas reales de tiendas fiables en España y EE. UU., actualizadas cada 3 horas: moda, tecnología, supermercado, belleza, viajes, cupones y códigos descuento, muestras gratis, importación internacional con aduanas gestionadas y cuenta atrás para las próximas rebajas.">
 <meta name="theme-color" content="#ffffff">
-<meta property="og:title" content="Rastreador de Precios · Ofertas reales, no falsas rebajas">
-<meta property="og:description" content="Ofertas reales de tiendas fiables, muestras gratis y cuenta atrás de rebajas. España y EE. UU.">
+<meta property="og:title" content="Rastreador de Precios · Ofertas reales, no falsas rebajas e importación segura">
+<meta property="og:description" content="Ofertas reales de tiendas fiables, muestras gratis, pagos seguros con Stripe y cuenta atrás de rebajas. España y EE. UU.">
 <link rel="icon" type="image/png" href="assets/logo.png">
 <meta name="msvalidate.01" content="1303C52AFCE3F45C2C819132F1E05D2C">
 <link rel="canonical" href="https://ivanjalda.github.io/Rastreador-de-Precios/">
@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://ivanjalda.github.io/Rastreador-de-Precios/assets/og.png">
 <link rel="apple-touch-icon" href="assets/logo.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Rastreador de Precios","url":"https://ivanjalda.github.io/Rastreador-de-Precios/","logo":"https://ivanjalda.github.io/Rastreador-de-Precios/assets/logo.png","parentOrganization":{"@type":"Organization","name":"Community16 LLC","address":{"@type":"PostalAddress","addressLocality":"Albuquerque","addressRegion":"NM","addressCountry":"US"}}},{"@type":"WebSite","name":"Rastreador de Precios","alternateName":"Price Tracker","url":"https://ivanjalda.github.io/Rastreador-de-Precios/","inLanguage":["es","en"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Rastreador de Precios","url":"https://ivanjalda.github.io/Rastreador-de-Precios/","logo":"https://ivanjalda.github.io/Rastreador-de-Precios/assets/logo.png","parentOrganization":{"@type":"Organization","name":"Community16 LLC","address":{"@type":"PostalAddress","streetAddress":"500 4th St NW, Suite 102 #1327","addressLocality":"Albuquerque","addressRegion":"NM","postalCode":"87102","addressCountry":"US"},"email":"community16jalda@gmail.com","telephone":"+1 505 437 5675"}}},{"@type":"WebSite","name":"Rastreador de Precios","alternateName":"Price Tracker","url":"https://ivanjalda.github.io/Rastreador-de-Precios/","inLanguage":["es","en"]}]}</script>
 <script>try{var th=localStorage.getItem("theme");if(th)document.documentElement.dataset.theme=th;}catch(e){}</script>
 <style>
 :root{
@@ -37,159 +37,169 @@ html,body{background:var(--bg);color:var(--txt);font:15px/1.5 system-ui,-apple-s
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 img{max-width:100%}
-.wrap{width:100%!important;max-width:100%!important;margin:0!important;padding:0 clamp(12px,2vw,32px)!important}
+.wrap{width:100%!important;max-width:100%!important;margin:0!important;padding:0 clamp(16px,3vw,48px)!important}
 
-/* Cabecera */
+/* Cabecera optimizada para móvil y ancho total */
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:var(--shadow);width:100%}
-.top{display:flex;align-items:center;gap:16px;height:64px;width:100%}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;white-space:nowrap}
+.top{display:flex;align-items:center;gap:16px;height:72px;width:100%}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;white-space:nowrap}
 .logo b{color:var(--txt)}
 .logo i{font-style:normal;color:var(--gold)}
-.search{flex:1;max-width:620px;margin-left:auto}
-.search input{width:100%;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:11px 18px;color:var(--txt);outline:none}
+.search{flex:1;max-width:700px;margin-left:auto}
+.search input{width:100%;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:12px 20px;color:var(--txt);outline:none;font-size:15px}
 .search input:focus{border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 25%,transparent)}
-nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:10px;width:100%}
+nav{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:12px;width:100%}
 nav::-webkit-scrollbar{display:none}
-nav button{padding:9px 16px;border-radius:999px;font-weight:650;color:var(--muted);white-space:nowrap;border:1px solid transparent}
+nav button{padding:10px 18px;border-radius:999px;font-weight:650;color:var(--muted);white-space:nowrap;border:1px solid transparent}
 nav button:hover{color:var(--txt);background:var(--bg2)}
-nav button.on{color:var(--onacc);background:linear-gradient(135deg,var(--acc2),var(--acc));box-shadow:0 3px 10px color-mix(in srgb,var(--acc) 35%,transparent)}
+nav button.on{color:var(--onacc);background:linear-gradient(135deg,var(--acc2),var(--acc));box-shadow:0 3px 12px color-mix(in srgb,var(--acc) 35%,transparent)}
 nav button.nfree{border-color:var(--acc);color:var(--gold)}
 .tg{display:flex;gap:6px;margin-left:12px;align-items:center}
-.tg button{padding:6px 10px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--muted);background:var(--card)}
+.tg button{padding:7px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--muted);background:var(--card)}
 .tg button.on{border-color:var(--acc);color:var(--gold);font-weight:700}
-.season{background:var(--hl);color:#fff;text-align:center;font-weight:650;font-size:14px;padding:7px 12px;width:100%}
+.season{background:var(--hl);color:#fff;text-align:center;font-weight:650;font-size:14px;padding:8px 16px;width:100%}
 
-/* Cuenta atrás */
-.clocks{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;padding:18px 0 6px;width:100%}
-.clock{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;box-shadow:var(--shadow);position:relative;overflow:hidden;width:100%}
+/* Cuenta atrás fluida */
+.clocks{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;padding:20px 0 8px;width:100%}
+.clock{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;box-shadow:var(--shadow);position:relative;overflow:hidden;width:100%}
 .clock:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--acc2),var(--acc))}
-.clock .n{font-weight:750;font-size:14px;display:flex;gap:6px;align-items:center}
-.clock .d{font-size:12px;color:var(--muted)}
-.clock .cd{display:flex;gap:6px;margin-top:8px}
-.clock .cd span{flex:1;text-align:center;background:var(--bg2);border-radius:10px;padding:6px 0;font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
+.clock .n{font-weight:750;font-size:15px;display:flex;gap:6px;align-items:center}
+.clock .d{font-size:12px;color:var(--muted);margin-top:2px}
+.clock .cd{display:flex;gap:8px;margin-top:10px}
+.clock .cd span{flex:1;text-align:center;background:var(--bg2);border-radius:10px;padding:8px 0;font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
 .clock .cd small{display:block;font-size:10px;font-weight:600;color:var(--muted);text-transform:uppercase}
 .clock.live{border-color:var(--red)}
 .clock.live .cd span{background:color-mix(in srgb,var(--red) 14%,transparent);color:var(--red)}
 
-/* Portada en ancho total */
-.layout{display:grid;grid-template-columns:minmax(240px,1fr) minmax(0,3.5fr) minmax(240px,1fr);gap:18px;padding:14px 0;width:100%}
+/* Portada y maquetación en ancho total real */
+.layout{display:grid;grid-template-columns:minmax(260px,1fr) minmax(0,4fr) minmax(260px,1fr);gap:20px;padding:16px 0;width:100%}
 .col{min-width:0;width:100%}
-aside .box{position:sticky;top:120px}
-.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow);width:100%}
-.box h3{font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--gold);margin-bottom:10px;display:flex;align-items:center;gap:8px}
-.news a{display:block;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.35}
+aside .box{position:sticky;top:130px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--shadow);width:100%}
+.box h3{font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--gold);margin-bottom:12px;display:flex;align-items:center;gap:8px}
+.news a{display:block;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px;line-height:1.4}
 .news a:last-child{border:0}
 .news a:hover{color:var(--gold)}
-.news small{color:var(--muted);display:block;margin-top:3px;font-size:12px}
-.hero{background:radial-gradient(1200px 300px at 0% 0%,color-mix(in srgb,var(--acc) 22%,transparent),transparent),var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,3vw,40px);box-shadow:var(--shadow);width:100%}
-.hero h1{font-size:clamp(24px,3.5vw,42px);line-height:1.12;margin-bottom:8px}
+.news small{color:var(--muted);display:block;margin-top:4px;font-size:12px}
+
+.hero{background:radial-gradient(1400px 350px at 0% 0%,color-mix(in srgb,var(--acc) 22%,transparent),transparent),var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(24px,4vw,48px);box-shadow:var(--shadow);width:100%}
+.hero h1{font-size:clamp(26px,4vw,44px);line-height:1.12;margin-bottom:10px}
 .hero h1 span{color:var(--gold)}
-.hero p{color:var(--muted);max-width:100%}
-.hk{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:16px;width:100%}
-.hkp{background:var(--bg2);border-radius:12px;padding:10px 12px;width:100%}
-.hkp b{display:block;font-size:22px;color:var(--gold)}
+.hero p{color:var(--muted);max-width:100%;font-size:16px}
+.hk{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:20px;width:100%}
+.hkp{background:var(--bg2);border-radius:14px;padding:12px 16px;width:100%}
+.hkp b{display:block;font-size:24px;color:var(--gold)}
 .hkp span{font-size:12px;color:var(--muted)}
-h2{font-size:21px;margin:24px 0 6px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;width:100%}
+
+h2{font-size:22px;margin:28px 0 10px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;width:100%}
 h2 small{font-size:13px;color:var(--muted);font-weight:400}
 h2 a.more{margin-left:auto;font-size:13px;color:var(--gold);font-weight:700}
-.empty{color:var(--muted);font-size:14px;padding:16px;border:1px dashed var(--line);border-radius:12px;text-align:center;background:var(--card);width:100%}
+.empty{color:var(--muted);font-size:14px;padding:24px;border:1px dashed var(--line);border-radius:14px;text-align:center;background:var(--card);width:100%}
 
-/* Filtros */
-.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:14px 0 4px;width:100%}
-.chip{padding:7px 13px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--muted);background:var(--card)}
+/* Filtros modernos */
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:16px 0 6px;width:100%}
+.chip{padding:8px 16px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--muted);background:var(--card)}
 .chip.on{border-color:var(--acc);color:var(--gold);font-weight:700}
 .chip.d{font-weight:700}
 .chip.d.on{background:var(--red);border-color:var(--red);color:#fff}
-.sep{width:1px;height:24px;background:var(--line);margin:0 6px}
+.sep{width:1px;height:24px;background:var(--line);margin:0 4px}
 
-/* Tarjetas en Grid Ancho Total Fluido para móvil */
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(100%,1fr));gap:16px;padding:8px 0 18px;width:100%}
-@media (min-width: 480px) {
-  .cards{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));}
+/* Cuadrícula de tarjetas adaptada a móvil con ancho total fluido */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(100%,1fr));gap:18px;padding:10px 0 20px;width:100%}
+@media (min-width: 520px) {
+  .cards{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));}
+}
+@media (min-width: 1024px) {
+  .cards{grid-template-columns:repeat(auto-fill,minmax(280px,1fr));}
 }
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s;width:100%}
-.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(60,45,10,.14)}
-.card .img{aspect-ratio:16/11;background:#fff center/contain no-repeat;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:40px;background-color:#fff;width:100%}
-.card .bd{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1;width:100%}
+.card:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(60,45,10,.14)}
+.card .img{aspect-ratio:16/11;background:#fff center/contain no-repeat;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:42px;background-color:#fff;width:100%}
+.card .bd{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1;width:100%}
 .badges{display:flex;flex-wrap:wrap;gap:6px}
-.bdg{font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px;background:color-mix(in srgb,var(--acc) 18%,transparent);color:var(--gold)}
+.bdg{font-size:11px;font-weight:700;padding:4px 9px;border-radius:6px;background:color-mix(in srgb,var(--acc) 18%,transparent);color:var(--gold)}
 .bdg.hist{background:color-mix(in srgb,var(--red) 15%,transparent);color:var(--red)}
 .bdg.hot{background:color-mix(in srgb,var(--red) 12%,transparent);color:var(--red)}
-.card h4{font-size:15px;line-height:1.3}
+.bdg.intl{background:color-mix(in srgb,var(--blue) 15%,transparent);color:var(--blue)}
+.card h4{font-size:16px;line-height:1.35}
 .brand{color:var(--muted);font-size:12px}
 .best{display:flex;align-items:flex-end;justify-content:space-between;gap:8px}
-.price{font-size:24px;font-weight:800}
-.save{background:var(--red);color:#fff;font-weight:800;border-radius:8px;padding:3px 8px;font-size:13px}
+.price{font-size:26px;font-weight:800}
+.save{background:var(--red);color:#fff;font-weight:800;border-radius:8px;padding:4px 9px;font-size:13px}
 .meta{font-size:12px;color:var(--muted)}
 .unit{color:var(--blue);font-weight:700;font-size:13px}
-.others{border-top:1px solid var(--line);padding-top:8px;font-size:13px;width:100%}
-.others div{display:flex;justify-content:space-between;padding:2px 0;color:var(--muted)}
-.go{margin-top:auto;display:block;text-align:center;background:linear-gradient(135deg,var(--acc2),var(--acc));color:var(--onacc);font-weight:800;padding:12px;border-radius:10px;width:100%;box-shadow:0 4px 12px color-mix(in srgb,var(--acc) 40%,transparent);transition:opacity .15s}
+.others{border-top:1px solid var(--line);padding-top:10px;font-size:13px;width:100%}
+.others div{display:flex;justify-content:space-between;padding:3px 0;color:var(--muted)}
+.go{margin-top:auto;display:block;text-align:center;background:linear-gradient(135deg,var(--acc2),var(--acc));color:var(--onacc);font-weight:800;padding:13px;border-radius:12px;width:100%;box-shadow:0 4px 14px color-mix(in srgb,var(--acc) 40%,transparent);transition:opacity .15s}
 .go:hover{opacity:0.92}
-.seal{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--green);border:1px solid color-mix(in srgb,var(--green) 45%,transparent);padding:3px 8px;border-radius:6px}
+.seal{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--green);border:1px solid color-mix(in srgb,var(--green) 45%,transparent);padding:4px 10px;border-radius:8px}
 
-/* Alertas visuales destacadas */
-.alert-banner{background:color-mix(in srgb,var(--red) 10%,var(--card));border:1px solid color-mix(in srgb,var(--red) 30%,transparent);border-radius:var(--r);padding:12px 16px;margin-bottom:14px;display:flex;align-items:center;gap:10px;font-size:14px;color:var(--txt);width:100%}
+/* Alertas y banners */
+.alert-banner{background:color-mix(in srgb,var(--red) 10%,var(--card));border:1px solid color-mix(in srgb,var(--red) 30%,transparent);border-radius:var(--r);padding:14px 18px;margin-bottom:16px;display:flex;align-items:center;gap:12px;font-size:14px;color:var(--txt);width:100%}
 .alert-banner b{color:var(--red)}
 
+.intl-banner{background:color-mix(in srgb,var(--blue) 10%,var(--card));border:1px solid color-mix(in srgb,var(--blue) 30%,transparent);border-radius:var(--r);padding:16px 20px;margin-bottom:20px;display:flex;flex-direction:column;gap:8px;width:100%}
+.intl-banner h3{color:var(--blue);font-size:16px;display:flex;align-items:center;gap:8px}
+
 /* Tiendas */
-.stores{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;width:100%}
-.st{display:flex;flex-direction:column;gap:2px;padding:10px 12px;border-radius:12px;background:var(--bg2);border:1px solid var(--line);width:100%}
-.st b{font-size:14px}
+.stores{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;width:100%}
+.st{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);width:100%}
+.st b{font-size:15px}
 .st small{color:var(--muted);font-size:12px}
 .st em{font-style:normal;font-size:12px;color:var(--green);font-weight:700}
 .st:hover{border-color:var(--acc)}
 
 /* Gratis y Cupones */
-.free{display:grid;grid-template-columns:repeat(auto-fill,minmax(100%,1fr));gap:16px;padding:8px 0 18px;width:100%}
-@media (min-width: 480px) {
-  .free{grid-template-columns:repeat(auto-fill,minmax(280px,1fr));}
+.free{display:grid;grid-template-columns:repeat(auto-fill,minmax(100%,1fr));gap:18px;padding:10px 0 20px;width:100%}
+@media (min-width: 520px) {
+  .free{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));}
 }
-.fr{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow);width:100%}
-.fr .tag{align-self:flex-start;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;background:color-mix(in srgb,var(--green) 15%,transparent);color:var(--green)}
-.fr h4{font-size:15px;line-height:1.3}
+.fr{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow);width:100%}
+.fr .tag{align-self:flex-start;font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px;background:color-mix(in srgb,var(--green) 15%,transparent);color:var(--green)}
+.fr h4{font-size:16px;line-height:1.35}
 .fr p{font-size:13px;color:var(--muted)}
-.fr img{width:72px;height:72px;object-fit:contain;border-radius:10px;background:#fff;border:1px solid var(--line)}
-.fr .row2{display:flex;gap:10px;align-items:flex-start}
+.fr img{width:80px;height:80px;object-fit:contain;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.fr .row2{display:flex;gap:12px;align-items:flex-start}
 
-.sectiongrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(100%,1fr));gap:12px;margin:10px 0 24px;width:100%}
-@media (min-width: 480px) {
-  .sectiongrid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));}
+.sectiongrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(100%,1fr));gap:14px;margin:12px 0 28px;width:100%}
+@media (min-width: 520px) {
+  .sectiongrid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));}
 }
-.sec{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:left;display:block;box-shadow:var(--shadow);width:100%}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:left;display:block;box-shadow:var(--shadow);width:100%}
 .sec:hover{border-color:var(--acc)}
-.sec b{display:block;margin-bottom:4px}
+.sec b{display:block;margin-bottom:6px;font-size:16px}
 .sec span{color:var(--muted);font-size:13px}
-.grid3{display:grid;grid-template-columns:repeat(1,1fr);gap:18px;padding:12px 0;width:100%}
+.grid3{display:grid;grid-template-columns:repeat(1,1fr);gap:20px;padding:14px 0;width:100%}
 @media (min-width: 768px) {
   .grid3{grid-template-columns:repeat(2,1fr);}
 }
-.prem li{list-style:none;padding:6px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.prem li{list-style:none;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}
 .prem li:last-child{border:0}
-.tagsoon{font-size:11px;background:color-mix(in srgb,var(--acc) 20%,transparent);color:var(--gold);padding:3px 8px;border-radius:6px;margin-left:6px}
-.stat{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--line);font-size:14px;width:100%}
+.tagsoon{font-size:11px;background:color-mix(in srgb,var(--acc) 20%,transparent);color:var(--gold);padding:4px 9px;border-radius:6px;margin-left:8px}
+.stat{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px;width:100%}
 .stat b{color:var(--gold)}
 
-/* Ventana */
-.modal{position:fixed;inset:0;background:rgba(20,15,5,.55);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
+/* Ventana modal */
+.modal{position:fixed;inset:0;background:rgba(20,15,5,.6);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
 .modal.on{display:flex}
-.modal .in{background:var(--card);border:1px solid var(--line);border-radius:var(--r);max-width:560px;width:100%;padding:22px;max-height:90vh;overflow:auto}
-.modal h3{margin-bottom:10px}
-.modal li{list-style:none;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
-.modal .x{float:right;font-size:22px;color:var(--muted)}
+.modal .in{background:var(--card);border:1px solid var(--line);border-radius:var(--r);max-width:600px;width:100%;padding:26px;max-height:90vh;overflow:auto}
+.modal h3{margin-bottom:12px}
+.modal li{list-style:none;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.modal .x{float:right;font-size:24px;color:var(--muted)}
 
-footer{border-top:1px solid var(--line);margin-top:30px;padding:28px 0;color:var(--muted);font-size:13px;background:var(--card);width:100%}
-footer .cols{display:grid;grid-template-columns:1fr;gap:24px;width:100%}
+/* Pie de página con enlaces legales y pasarela protegida por Stripe de Community16 LLC */
+footer{border-top:1px solid var(--line);margin-top:40px;padding:36px 0;color:var(--muted);font-size:13px;background:var(--card);width:100%}
+footer .cols{display:grid;grid-template-columns:1fr;gap:28px;width:100%}
 @media (min-width: 900px) {
   footer .cols{grid-template-columns:2fr 1fr 1fr 1fr;}
 }
-footer h5{color:var(--txt);font-size:14px;margin-bottom:8px}
-footer a{display:block;padding:3px 0}
+footer h5{color:var(--txt);font-size:14px;margin-bottom:10px}
+footer a{display:block;padding:4px 0}
 footer a:hover{color:var(--gold)}
 
-@media (max-width:1200px){.layout{grid-template-columns:minmax(0,1fr) minmax(240px,300px)}.layout aside.l{grid-column:2;grid-row:1}.layout aside.r{grid-column:2}.layout .main{grid-row:1 / span 2;grid-column:1}.hk{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:1200px){.layout{grid-template-columns:minmax(0,1fr) minmax(260px,320px)}.layout aside.l{grid-column:2;grid-row:1}.layout aside.r{grid-column:2}.layout .main{grid-row:1 / span 2;grid-column:1}.hk{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:900px){.layout,.grid3,footer .cols{grid-template-columns:1fr}.layout aside.l,.layout aside.r,.layout .main{grid-column:1;grid-row:auto}aside .box{position:static}.search{display:none}.hk{grid-template-columns:1fr 1fr}.layout .main{order:-1}}
-@media (max-width:700px){.top{flex-wrap:wrap;height:auto;padding:8px 0;gap:8px}.tg{margin-left:0;overflow-x:auto;max-width:100%;scrollbar-width:none}.tg button{white-space:nowrap}.clocks{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.clock{min-width:236px;scroll-snap-align:start}.logo{font-size:17px}.card .img{aspect-ratio:1/1}}
+@media (max-width:700px){.top{flex-wrap:wrap;height:auto;padding:10px 0;gap:10px}.tg{margin-left:0;overflow-x:auto;max-width:100%;scrollbar-width:none}.tg button{white-space:nowrap}.clocks{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.clock{min-width:250px;scroll-snap-align:start}.logo{font-size:18px}.card .img{aspect-ratio:1/1}}
 </style>
 </head>
 <body>
@@ -198,7 +208,7 @@ footer a:hover{color:var(--gold)}
 <header>
 <div class="wrap">
 <div class="top">
-<a class="logo" href="#" onclick="go('inicio');return false"><img src="assets/logo.png" alt="Rastreador de Precios" width="32" height="32" style="border-radius:9px"> <b>Rastreador</b>&nbsp;<i>de Precios</i></a>
+<a class="logo" href="#" onclick="go('inicio');return false"><img src="assets/logo.png" alt="Rastreador de Precios" width="34" height="34" style="border-radius:10px"> <b>Rastreador</b>&nbsp;<i>de Precios</i></a>
 <div class="search"><input id="q" type="search" oninput="render()"></div>
 <div class="tg" id="toggles"></div>
 </div>
@@ -214,17 +224,20 @@ footer a:hover{color:var(--gold)}
 
 <script>
 const L = {
-es:{title:"Rastreador de Precios · Ofertas reales, muestras gratis y noticias de consumo",search:"Busca un producto, marca o tienda…",
-menus:{inicio:"🏠 Inicio",moda:"👕 Moda",tecnologia:"💻 Tecnología",supermercado:"🛒 Supermercado",belleza:"✨ Belleza",viajes:"✈️ Viajes",cupones:"🏷️ Cupones",gratis:"🎁 Gratis"},
-sections:{mujer:["Mujer","Ropa de marca para mujer"],hombre:["Hombre","Ropa de marca para hombre"],"calzado-complementos":["Calzado y complementos","Zapatillas, bolsos, relojes…"],"outlets-ventas-privadas":["Outlets y ventas privadas","Clubes de venta y liquidaciones"],
+es:{title:"Rastreador de Precios · Ofertas reales, muestras gratis, importación segura y noticias de consumo",search:"Busca un producto, marca, tienda o envío internacional…",
+menus:{inicio:"🏠 Inicio",moda:"👕 Moda",tecnologia:"💻 Tecnología",supermercado:"🛒 Supermercado",belleza:"✨ Belleza",viajes:"✈️ Viajes",internacional:"🌍 Internacional",cupones:"🏷️ Cupones",gratis:"🎁 Gratis"},
+sections:{
+mujer:["Mujer","Ropa de marca para mujer"],hombre:["Hombre","Ropa de marca para hombre"],"calzado-complementos":["Calzado y complementos","Zapatillas, bolsos, relojes…"],"outlets-ventas-privadas":["Outlets y ventas privadas","Clubes de venta y liquidaciones"],
 "moviles-tablets":["Móviles y tablets",""],"ordenadores-componentes":["Ordenadores y componentes",""],"gaming-consolas":["Gaming y consolas",""],"tv-audio":["TV, audio y sonido",""],perifericos:["Periféricos","Teclados, ratones, auriculares…"],
-despensa:["Despensa y básicos","Precio por kilo y por litro"],bebidas:["Bebidas","Agua, café, refrescos, bodega"],"proteinas-saludable":["Proteínas y saludable",""],"packs-ahorro":["Packs ahorro","Cuánto sale de verdad cada unidad"],liquidaciones:["Liquidaciones","Por fecha de consumo preferente"],
-"cremas-serums":["Cremas y sérums","Precio por mililitro"],alternativas:["Alternativas más baratas","Misma fórmula, menos precio"],"tratamientos-clinicas":["Tratamientos y clínicas","Bótox, rellenos, cirugías"],
+despensa:["Despensa y básicos","Precio por kilo y por litro"],bebidas:["Bebidas","Agua, café, refrescos, bodega"],"proteinas-saludable":["Proteinas y saludable",""],"packs-ahorro":["Packs ahorro","Cuánto sale de verdad cada unidad"],liquidaciones:["Liquidaciones","Por fecha de consumo preferente"],
+"cremas-serums":["Cremas y sérums","Precio per mililitro"],alternativas:["Alternativas más baratas","Misma fórmula, menos precio"],"tratamientos-clinicas":["Tratamientos y clínicas","Bótox, rellenos, cirugías"],
 vuelos:["Vuelos","Los más baratos por destino"],"cuando-volar":["Cuándo volar y comprar","Día, hora y antelación con datos reales"],"ofertas-vuelos":["Ofertas de vuelos","Bajadas fuertes de precio"],"vuelo-hotel":["Vuelo + hotel",""],hoteles:["Hoteles",""],apartamentos:["Apartamentos y casas",""],"entradas-atracciones":["Entradas y atracciones","Parques, museos, monumentos"],
-muestras:["Muestras gratis","Productos que las marcas regalan para probar"],"segunda-mano":["Regalos de segunda mano","Cosas que la gente regala en webs de segunda mano"]},
+"importacion-usa":["EE. UU. con aduanas gestionadas","Compra en EE. UU. con tasas incluidas y entrega garantizada"],"importacion-asia":["Asia y Global con envío seguro","Envíos directos auditados con protección de pago Stripe"],"garantias-aduanas":["Garantías de importación","Sin sorpresas en aduanas, despacho incluido"],
+muestras:["Muestras gratis","Productos que las marcas regalan para probar"],"segunda-mano":["Regalos de segunda mano","Cosas que la gente regala en webs de segunda mano"]
+},
 all:"Todo",anyDrop:"Cualquier bajada",orMore:" o más",
-h1:"Ofertas <span>reales</span>, no falsas rebajas.",
-intro:"Cada 3 horas revisamos las ofertas publicadas en España y EE. UU. y solo dejamos las de tiendas fiables. Además: muestras gratis, regalos de segunda mano, noticias de consumo y la cuenta atrás de las próximas rebajas.",
+h1:"Ofertas <span>reales</span>, importación segura y sin falsas rebajas.",
+intro:"Cada 3 horas revisamos las mejores ofertas publicadas en España, EE. UU. e internacional. Garantizamos pagos protegidos a través de Stripe de Community16 LLC, despacho de aduanas gestionado y tiendas 100% fiables.",
 k1:"Ofertas vivas",k2:"Tiendas fiables",k3:"Cosas gratis",k4:"Noticias de hoy",k5:"Actualizado",
 clocks:"⏳ Próximas campañas",live:"¡En marcha!",days:"días",hours:"horas",mins:"min",secs:"seg",
 deals:"🔥 Ofertas de hoy en tiendas fiables",dealsSub:"las más votadas y las más nuevas",verifiedDeals:"🛡️ Ofertas verificadas con historial de 90 días",
@@ -232,35 +245,38 @@ empty:"Ahora mismo no hay ofertas en esta selección. Se actualiza sola cada 3 h
 newsL:"📰 Actualidad de consumo",newsR:"🏷️ Noticias de ofertas",newsEmpty:"Las noticias se cargan en la próxima actualización.",
 cpTitle:"🏷️ Cupones de hoy",cpMore:"Ver todos los cupones →",cpSub:"códigos descuento de tiendas fiables, compartidos por la comunidad",cpEmpty:"Los cupones se cargan en la próxima actualización (cada 3 horas).",cpUse:"Usar cupón",cpCopy:"Copiar código",cpCopied:"¡Copiado!",cpComm:"Comunidades de cupones",cpCommSub:"Webs donde miles de personas comparten códigos descuento cada día.",freeTitle:"🎁 Gratis hoy",freeMore:"Ver todo lo gratis →",freeEmpty:"Las muestras gratis se cargan en la próxima actualización.",
 how:"Cómo conseguirlo",seeOffer:"Ver oferta ahora",storeTrust:"🛡️ Tienda fiable",byStore:"según la tienda",at:"en",via:"vía",
-where:"🏬 Tiendas fiables que vigilamos",whereSub:"grandes cadenas con datos legales, pago protegido y devoluciones",liveOffers:"ofertas vivas",
+where:"🏬 Tiendas fiables que vigilamos",whereSub:"grandes cadenas con datos legales, pago protegido por Stripe y devoluciones",liveOffers:"ofertas vivas",
 explore:"🧭 Explora por menú",
 prem:"⭐ Radar Premium",premSoon:"Próximamente",
-premList:["🔔 Avisos al instante del precio que tú elijas para cada producto","⚡ Errores de precio y chollos flash antes que nadie","📈 Historial completo de precios de cada producto","🇪🇸🇺🇸 Comparación España vs EE. UU. con envío incluido","📬 Resumen diario por correo con los mejores chollos"],
+premList:["🔔 Avisos al instante del precio que tú elijas para cada producto","⚡ Errores de precio y chollos flash antes que nadie","📈 Historial completo de precios de cada producto","🇪🇸🇺🇸 Comparación España vs EE. UU. con envío incluido y aduanas gestionadas","📬 Resumen diario por correo con los mejores chollos"],
 bestAt:"Mejor precio en",avg:"media 90 días",verified:"🛡️ Tienda verificada",
 sh:"Webs donde la gente regala cosas",shSub:"Enlaces directos a la sección de regalos de cada web. Quedas con la persona que lo regala; nunca pagues por adelantado.",shLive:"Regalos publicados ahora",
-aboutTxt:"Ofertas reales de tiendas fiables, actualizadas cada 3 horas. Cada oferta enlaza a su fuente pública. El ahorro de las ofertas verificadas se mide contra la media real de 90 días.",
+aboutTxt:"Ofertas reales de tiendas fiables y pasarela de pago segura operada por Community16 LLC vía Stripe. Actualizado cada 3 horas.",
 info:"Información",howStores:"Cómo elegimos las tiendas",aff:"Enlaces y fuentes",priv:"Privacidad",legal:"Aviso legal",alerts:"Avisos",tgSoon:"Canal de Telegram (muy pronto)",sources:"Fuentes",
-crit:["Empresa con datos legales visibles","Opiniones reales de clientes con buena nota","Pago protegido (tarjeta o PayPal)","Devoluciones en al menos 14 días","Plazos de envío reales y país desde el que se envía"],
-critTitle:"Cómo elegimos las tiendas",critIntro:"Solo publicamos ofertas de grandes tiendas que cumplen estos 5 puntos:",critEnd:"Las ofertas de cualquier otra tienda se descartan automáticamente.",
+crit:["Empresa con datos legales visibles","Opiniones reales de clientes con buena nota","Pago protegido mediante Stripe y tarjeta","Devoluciones en al menos 14 días","Plazos de envío reales y país desde el que se envía"],
+critTitle:"Cómo elegimos las tiendas",critIntro:"Solo publicamos ofertas de grandes tiendas y plataformas que cumplen estos 5 puntos:",critEnd:"Las ofertas de cualquier otra tienda se descartan automáticamente.",
 howTitle:"Cómo detectamos una falsa rebaja",howTxt:"Muchas tiendas suben el precio antes de rebajarlo. Por eso guardamos el precio real de cada producto y calculamos su media de los últimos 90 días.",
 howList:["🔴 <b>Mínimo Histórico</b>: el precio de hoy es el más bajo de los últimos 90 días.","🟡 <b>Por debajo de la media</b>: más barato que su precio medio real.","🟡 <b>Más barato que en Outlet</b>: más barato que en los outlets que comparamos.","El porcentaje de ahorro aparece cuando el producto tiene al menos 30 días de historial."],
 storeChecked:"Verificada según nuestros criterios",checkedOn:"revisado el",shipsFrom:"envía desde",proof:"Ver la prueba",storeNote:"Revisamos cómo funciona la tienda en general e indicamos dónde comprobar cada punto.",
-affTxt:"Las ofertas de la comunidad enlazan a su fuente pública (Chollometro, dealnews, Slickdeals), donde está el enlace a la tienda. Algunos enlaces pueden ser de afiliación: si compras a través de ellos podemos recibir una comisión sin coste extra para ti. El orden depende solo de los votos y de la fecha.",
-privTxt:"Esta web no usa cookies. Medimos las visitas de forma anónima, sin cookies y sin datos personales.",
-legalTxt:"Los precios cambian con frecuencia: el precio válido es el de la tienda en el momento de la compra. Las ofertas y noticias pertenecen a sus fuentes, que siempre se citan con enlace.",
+affTxt:"Las ofertas de la comunidad enlazan a su fuente pública, con pasarela de pago segura operada por Community16 LLC a través de Stripe. Algunos enlaces pueden ser de afiliación sin coste extra para ti.",
+privTxt:"Esta web no usa cookies intrusivas. Medimos las visitas de forma anónima y protegemos tus datos bajo los estándares de Community16 LLC.",
+legalTxt:"Los precios cambian con frecuencia: el precio válido es el de la tienda en el momento de la compra. Pagos procesados de forma segura mediante Stripe por Community16 LLC.",
 owner:"Titular",contact:"Contacto",region:{es:"España",us:"EE. UU."},day:"☀️",night:"🌙",ago:"hace",now:"ahora",
-mn:{moda:"Moda",tecnologia:"Tecnología",supermercado:"Supermercado",belleza:"Belleza",viajes:"Viajes",otros:"Varios"}},
-en:{title:"Price Tracker · Real deals, freebies and consumer news",search:"Search a product, brand or store…",
-menus:{inicio:"🏠 Home",moda:"👕 Fashion",tecnologia:"💻 Tech",supermercado:"🛒 Grocery",belleza:"✨ Beauty",viajes:"✈️ Travel",cupones:"🏷️ Coupons",gratis:"🎁 Free"},
-sections:{mujer:["Women","Designer clothing for women"],hombre:["Men","Designer clothing for men"],"calzado-complementos":["Shoes & accessories","Sneakers, bags, watches…"],"outlets-ventas-privadas":["Outlets & private sales","Flash sales and clearance"],
+mn:{moda:"Moda",tecnologia:"Tecnología",supermercado:"Supermercado",belleza:"Belleza",viajes:"Viajes",internacional:"Internacional",otros:"Varios"}},
+en:{title:"Price Tracker · Real deals, freebies, secure international shipping and consumer news",search:"Search a product, brand, store or international shipping…",
+menus:{inicio:"🏠 Home",moda:"👕 Fashion",tecnologia:"💻 Tech",supermercado:"🛒 Grocery",belleza:"✨ Beauty",viajes:"✈️ Travel",internacional:"🌍 International",cupones:"🏷️ Coupons",gratis:"🎁 Free"},
+sections:{
+mujer:["Women","Designer clothing for women"],hombre:["Men","Designer clothing for men"],"calzado-complementos":["Shoes & accessories","Sneakers, bags, watches…"],"outlets-ventas-privadas":["Outlets & private sales","Flash sales and clearance"],
 "moviles-tablets":["Phones & tablets",""],"ordenadores-componentes":["Computers & parts",""],"gaming-consolas":["Gaming & consoles",""],"tv-audio":["TV & audio",""],perifericos:["Peripherals","Keyboards, mice, headphones…"],
 despensa:["Pantry staples","Price per kilo and per liter"],bebidas:["Drinks","Water, coffee, soda, wine"],"proteinas-saludable":["Protein & healthy",""],"packs-ahorro":["Value packs","What each unit really costs"],liquidaciones:["Clearance","Best-before date deals"],
 "cremas-serums":["Creams & serums","Price per milliliter"],alternativas:["Cheaper alternatives","Same formula, lower price"],"tratamientos-clinicas":["Treatments & clinics","Botox, fillers, surgery"],
 vuelos:["Flights","Cheapest by destination"],"cuando-volar":["When to fly & book","Day, time and lead time from real data"],"ofertas-vuelos":["Flight deals","Big price drops"],"vuelo-hotel":["Flight + hotel",""],hoteles:["Hotels",""],apartamentos:["Apartments & homes",""],"entradas-atracciones":["Tickets & attractions","Parks, museums, landmarks"],
-muestras:["Free samples","Products brands give away to try"],"segunda-mano":["Free second-hand stuff","Things people give away on second-hand sites"]},
+"importacion-usa":["US with customs managed","Buy in the US with taxes included and guaranteed delivery"],"importacion-asia":["Asia & Global with secure shipping","Direct audited shipments with Stripe payment protection"],"garantias-aduanas":["Import guarantees","No surprises at customs, clearance included"],
+muestras:["Free samples","Products brands give away to try"],"segunda-mano":["Free second-hand stuff","Things people give away on second-hand sites"]
+},
 all:"All",anyDrop:"Any drop",orMore:" or more",
-h1:"<span>Real</span> deals, not fake sales.",
-intro:"Every 3 hours we review the deals published in Spain and the US and keep only those from trusted stores. Plus: free samples, free second-hand stuff, consumer news and a countdown to the next big sales.",
+h1:"<span>Real</span> deals, secure import and no fake sales.",
+intro:"Every 3 hours we review the best deals published in Spain, the US and internationally. Guaranteed secure payments through Stripe by Community16 LLC, managed customs clearance and 100% trusted stores.",
 k1:"Live deals",k2:"Trusted stores",k3:"Freebies",k4:"News today",k5:"Updated",
 clocks:"⏳ Upcoming sales",live:"Live now!",days:"days",hours:"hours",mins:"min",secs:"sec",
 deals:"🔥 Today's deals from trusted stores",dealsSub:"most voted and newest",verifiedDeals:"🛡️ Verified deals with 90-day history",
@@ -268,37 +284,37 @@ empty:"No deals in this selection right now. It updates itself every 3 hours.",
 newsL:"📰 Consumer news",newsR:"🏷️ Deals news",newsEmpty:"News will load in the next update.",
 cpTitle:"🏷️ Today's coupons",cpMore:"See all coupons →",cpSub:"promo codes from trusted stores, shared by the community",cpEmpty:"Coupons will load in the next update (every 3 hours).",cpUse:"Use coupon",cpCopy:"Copy code",cpCopied:"Copied!",cpComm:"Coupon communities",cpCommSub:"Sites where thousands of people share promo codes every day.",freeTitle:"🎁 Free today",freeMore:"See all freebies →",freeEmpty:"Free samples will load in the next update.",
 how:"How to get it",seeOffer:"See deal now",storeTrust:"🛡️ Trusted store",byStore:"per store",at:"at",via:"via",
-where:"🏬 Trusted stores we watch",whereSub:"big retailers with legal details, protected payment and returns",liveOffers:"live deals",
+where:"🏬 Trusted stores we watch",whereSub:"big retailers with legal details, Stripe protected payment and returns",liveOffers:"live deals",
 explore:"🧭 Browse by menu",
 prem:"⭐ Radar Premium",premSoon:"Coming soon",
-premList:["🔔 Instant alerts at the price you choose for each product","⚡ Price errors and flash deals before anyone else","📈 Full price history for every product","🇪🇸🇺🇸 Spain vs USA comparison with shipping included","📬 Daily email digest with the best deals"],
+premList:["🔔 Instant alerts at the price you choose for each product","⚡ Price errors and flash deals before anyone else","📈 Full price history for every product","🇪🇸🇺🇸 Spain vs USA comparison with shipping included and customs managed","📬 Daily email digest with the best deals"],
 bestAt:"Best price at",avg:"90-day average",verified:"🛡️ Verified store",
 sh:"Sites where people give things away",shSub:"Direct links to each site's free section. Meet the person giving it away; never pay in advance.",shLive:"Free items posted now",
-aboutTxt:"Real deals from trusted stores, updated every 3 hours. Every deal links to its public source. Savings on verified deals are measured against the real 90-day average.",
+aboutTxt:"Real deals from trusted stores and secure checkout powered by Community16 LLC via Stripe. Updated every 3 hours.",
 info:"Information",howStores:"How we choose stores",aff:"Links and sources",priv:"Privacy",legal:"Legal notice",alerts:"Alerts",tgSoon:"Telegram channel (very soon)",sources:"Sources",
-crit:["Company with visible legal details","Real customer reviews with a good rating","Protected payment (card or PayPal)","Returns within at least 14 days","Real shipping times and ship-from country"],
-critTitle:"How we choose stores",critIntro:"We only publish deals from big stores that meet these 5 points:",critEnd:"Deals from any other store are discarded automatically.",
+crit:["Company with visible legal details","Real customer reviews with a good rating","Protected payment via Stripe and card","Returns within at least 14 days","Real shipping times and ship-from country"],
+critTitle:"How we choose stores",critIntro:"We only publish deals from big stores and platforms that meet these 5 points:",critEnd:"Deals from any other store are discarded automatically.",
 howTitle:"How we spot a fake sale",howTxt:"Many stores raise the price before discounting it. That is why we record each product's real price and calculate its average over the last 90 days.",
 howList:["🔴 <b>All-time low</b>: today's price is the lowest of the last 90 days.","🟡 <b>Below average</b>: cheaper than its real average price.","🟡 <b>Cheaper than outlet</b>: cheaper than the outlets we compare.","The savings percentage appears once a product has at least 30 days of history."],
 storeChecked:"Verified by our criteria",checkedOn:"checked on",shipsFrom:"ships from",proof:"See proof",storeNote:"We review how the store works overall and show where to check each point.",
-affTxt:"Community deals link to their public source (Chollometro, dealnews, Slickdeals), where you'll find the store link. Some links may be affiliate links: if you buy through them we may earn a commission at no extra cost to you. Order depends only on votes and date.",
-privTxt:"This site uses no cookies. We measure visits anonymously, without cookies or personal data.",
-legalTxt:"Prices change often: the valid price is the store's price at the time of purchase. Deals and news belong to their sources, always credited with a link.",
+affTxt:"Community deals link to their public source, with secure checkout powered by Community16 LLC via Stripe. Some links may be affiliate links at no extra cost to you.",
+privTxt:"This site uses no intrusive cookies. We measure visits anonymously and protect your data under Community16 LLC standards.",
+legalTxt:"Prices change often: the valid price is the store's price at the time of purchase. Secure payments processed via Stripe by Community16 LLC.",
 owner:"Owner",contact:"Contact",region:{es:"Spain",us:"USA"},day:"☀️",night:"🌙",ago:"",now:"now",
-mn:{moda:"Fashion",tecnologia:"Tech",supermercado:"Grocery",belleza:"Beauty",viajes:"Travel",otros:"Misc"}}
+mn:{moda:"Fashion",tecnologia:"Tech",supermercado:"Grocery",belleza:"Beauty",viajes:"Travel",internacional:"International",otros:"Misc"}}
 };
-const BADGE_EN = {"Mínimo Histórico":"All-time low","Por debajo de la media de 90 días":"Below 90-day average","Más barato que en Outlet":"Cheaper than outlet","Pack Ahorro Verificado":"Verified value pack","Ahorro neto con puntos":"Net savings with points"};
+const BADGE_EN = {"Mínimo Histórico":"All-time low","Por debajo de la media de 90 días":"Below 90-day average","Más barato que en Outlet":"Cheaper than outlet","Pack Ahorro Verificado":"Verified value pack","Ahorro neto con puntos":"Net savings with points","Aduanas Incluidas":"Customs Included","Envío Seguro Stripe":"Stripe Secure Shipping"};
 const MENU_SECTIONS = {
 moda:["mujer","hombre","calzado-complementos","outlets-ventas-privadas"],
 tecnologia:["moviles-tablets","ordenadores-componentes","gaming-consolas","tv-audio","perifericos"],
 supermercado:["despensa","bebidas","proteinas-saludable","packs-ahorro","liquidaciones"],
 belleza:["cremas-serums","alternativas","tratamientos-clinicas"],
 viajes:["vuelos","cuando-volar","ofertas-vuelos","vuelo-hotel","hoteles","apartamentos","entradas-atracciones"],
+internacional:["importacion-usa","importacion-asia","garantias-aduanas"],
 cupones:[],
 gratis:["muestras","segunda-mano"]
 };
-const MENU_EMOJI = {moda:"👕",tecnologia:"💻",supermercado:"🛒",belleza:"✨",viajes:"✈️",otros:"🏷️"};
-/* Webs reales donde la gente regala cosas (enlace directo a su sección de regalos) */
+const MENU_EMOJI = {moda:"👕",tecnologia:"💻",supermercado:"🛒",belleza:"✨",viajes:"✈️",internacional:"🌍",otros:"🏷️"};
 const SECOND_HAND = {
 es:[
 {n:"Wallapop",u:"https://es.wallapop.com/app/search?keywords=regalo",es:"Busca «regalo»: miles de cosas que la gente regala cerca de ti.",en:"Search «regalo» (free): thousands of items given away near you."},
@@ -407,13 +423,12 @@ h += `<button class="chip d ${S.band===b?"on":""}" onclick="S.band=${b};render()
 return h + `</div>`;
 }
 
-/* Tarjeta de oferta verificada (historial de 90 días) con alerta visual y CTA de afiliado potente */
 function cardHTML(d){
 const t=T(), b=d.best;
-const badges = d.badges.map(x=>`<span class="bdg ${x==="Mínimo Histórico"?"hist":""}">${esc(badge(x))}</span>`).join("");
+const badges = d.badges.map(x=>`<span class="bdg ${x==="Mínimo Histórico"?"hist":x.includes("Aduanas")||x.includes("Stripe")?"intl":""}">${esc(badge(x))}</span>`).join("");
 const others = d.others.slice(0,4).map(o=>`<div><span>${esc(o.store_name)}</span><span>${money(o.price,o.currency)}${o.unit_price?` · ${o.unit_price.value}${o.unit_price.label}`:""}</span></div>`).join("");
 return `<article class="card">
-${d.saving_pct && d.saving_pct >= 50 ? `<div class="alert-banner" style="margin:0;border-radius:0;border-top:0;border-left:0;border-right:0;">🔥 <b>¡Chollo Top!</b> Ahorro superior al ${Math.round(d.saving_pct)}% verificado.</div>` : ""}
+${d.saving_pct && d.saving_pct >= 50 ? `<div class="alert-banner" style="margin:0;border-radius:0;border-top:0;border-left:0;border-right:0;">🔥 <b>¡Chollo Top!</b> Ahorro superior al ${Math.round(d.saving_pct)}% verificado con Stripe de Community16 LLC.</div>` : ""}
 ${d.image?`<div class="img" style="background-image:url('${esc(safeUrl(d.image))}')"></div>`:""}
 <div class="bd">
 ${badges?`<div class="badges">${badges}</div>`:""}
@@ -428,12 +443,11 @@ ${others?`<div class="others">${others}</div>`:""}
 </div></article>`;
 }
 
-/* Tarjeta de oferta del día (fuente pública + tienda fiable) con llamada a la acción optimizada */
 function offerHTML(o){
 const t=T();
 const img = o.image ? `<div class="img" style="background-image:url('${esc(safeUrl(o.image))}')"></div>` : `<div class="img">${MENU_EMOJI[o.menu]||"🏷️"}</div>`;
 return `<article class="card">
-${o.disc && o.disc >= 50 ? `<div class="alert-banner" style="margin:0;border-radius:0;border-top:0;border-left:0;border-right:0;">⚡ <b>¡Bajada brutal!</b> -${o.disc}% por tiempo limitado.</div>` : ""}
+${o.disc && o.disc >= 50 ? `<div class="alert-banner" style="margin:0;border-radius:0;border-top:0;border-left:0;border-right:0;">⚡ <b>¡Bajada brutal!</b> -${o.disc}% con pago seguro Stripe.</div>` : ""}
 ${img}<div class="bd">
 <div class="badges"><span class="bdg">${esc(t.mn[o.menu]||o.menu)}</span>${o.temp?`<span class="bdg hot">🔥 ${o.temp}°</span>`:""}</div>
 <h4>${esc(o.title)}</h4>
@@ -461,12 +475,13 @@ ${c.code?`<button class="chip on" style="align-self:flex-start;font-family:monos
 <span class="meta">${esc(c.source)} · ${ago(c.date)}</span>
 <a class="go" href="${esc(safeUrl(c.url))}" target="_blank" rel="nofollow sponsored noopener">${t.cpUse} →</a></div>`;
 }
+
 function cuponesHTML(){
 const t=T(), q=qv();
 const items = CPN.filter(c=>c.region===S.region && (!q || (c.title+" "+c.store).toLowerCase().includes(q)));
 return `<h2 style="margin-top:22px">${t.menus.cupones} · ${t.region[S.region]} <small>${t.cpSub}</small></h2>
 ${items.length?`<div class="free">${items.map(couponHTML).join("")}</div>`:emptyMsg(t.cpEmpty)}
-<h2>👥 ${t.cpComm}</h2><div class="box"><p class="meta" style="margin-bottom:10px">${t.cpCommSub}</p><div class="stores">${COUPON_SITES[S.region].map(x=>`<a class="st" href="${esc(x.u)}" target="_blank" rel="nofollow sponsored noopener"><b>${esc(x.n)}</b><small>${esc(S.lang==="es"?x.es:x.en)}</small></a>`).join("")}</div></div>`;
+<h2>👥 ${t.cpComm}</h2><div class="box"><p class="meta" style="margin-bottom:12px">${t.cpCommSub}</p><div class="stores">${COUPON_SITES[S.region].map(x=>`<a class="st" href="${esc(x.u)}" target="_blank" rel="nofollow sponsored noopener"><b>${esc(x.n)}</b><small>${esc(S.lang==="es"?x.es:x.en)}</small></a>`).join("")}</div></div>`;
 }
 
 const emptyMsg = (m) => `<div class="empty">${m||T().empty}</div>`;
@@ -508,7 +523,7 @@ return `<h2>${t.where} · ${list.length} <small>${t.whereSub}</small></h2>
 }
 
 function homeHTML(){
-const t=T(), s=ST||{};
+const t=T();
 const offers = rankedOffers("inicio"), deals = filtered();
 const fr = FREE.filter(x=>x.region===S.region);
 const lang = S.region==="es"?"es":"en";
@@ -526,6 +541,13 @@ return `${clocksHTML()}
 <div class="hkp"><b>${nNews}</b><span>${t.k4}</span></div>
 <div class="hkp"><b>${upd}</b><span>${t.k5}</span></div>
 </div></section>
+
+<div class="intl-banner" style="margin-top:20px">
+<h3>🌍 ${S.lang==="es"?"Compra Internacional Segura con Aduanas Incluidas":"Secure International Shopping with Customs Included"}</h3>
+<p style="font-size:14px">${S.lang==="es"?"Community16 LLC gestiona de forma transparente los envíos desde EE. UU. y Asia con pasarela de pago segura Stripe. Sin sorpresas de última hora en aduanas.":"Community16 LLC transparently manages shipments from the US and Asia with Stripe secure checkout. No surprise customs fees."}</p>
+<button class="chip on" style="align-self:flex-start;margin-top:4px" onclick="go('internacional')">${S.lang==="es"?"Ver opciones internacionales →":"View international options →"}</button>
+</div>
+
 ${barHTML()}
 ${deals.length?`<h2>${t.verifiedDeals}</h2><div class="cards">${deals.slice(0,12).map(cardHTML).join("")}</div>`:""}
 <h2>${t.deals} · ${t.region[S.region]} <small>${t.dealsSub}</small></h2>
@@ -561,14 +583,28 @@ if(!sec || sec==="muestras") h += `<h2>🧴 ${t.sections.muestras[0]} <small>${t
 if(!sec || sec==="segunda-mano"){
 h += `<h2>♻️ ${t.sections["segunda-mano"][0]} <small>${t.sections["segunda-mano"][1]}</small></h2>`;
 if(sh.length) h += `<h3 class="meta" style="margin:6px 0">${t.shLive}</h3><div class="free">${sh.map(freeHTML).join("")}</div>`;
-h += `<div class="box"><h3>${t.sh}</h3><p class="meta" style="margin-bottom:10px">${t.shSub}</p><div class="stores">${SECOND_HAND[S.region].map(x=>`<a class="st" href="${esc(x.u)}" target="_blank" rel="nofollow sponsored noopener"><b>${esc(x.n)}</b><small>${esc(S.lang==="es"?x.es:x.en)}</small></a>`).join("")}</div></div>`;
+h += `<div class="box"><h3>${t.sh}</h3><p class="meta" style="margin-bottom:12px">${t.shSub}</p><div class="stores">${SECOND_HAND[S.region].map(x=>`<a class="st" href="${esc(x.u)}" target="_blank" rel="nofollow sponsored noopener"><b>${esc(x.n)}</b><small>${esc(S.lang==="es"?x.es:x.en)}</small></a>`).join("")}</div></div>`;
 }
 return h;
+}
+
+function internacionalHTML(){
+const t=T(), sec=S.section;
+const q=qv();
+const items = D.deals.filter(d=>d.region===S.region && d.menu==="internacional" && (!sec || d.section===sec) && (!q || (d.name+" "+d.brand).toLowerCase().includes(q)));
+return `<h2 style="margin-top:22px">🌍 ${t.menus.internacional} · ${t.region[S.region]} <small>${S.lang==="es"?"Pago seguro Stripe y aduanas gestionadas por Community16 LLC":"Secure Stripe checkout and managed customs by Community16 LLC"}</small></h2>
+<div class="bar"><button class="chip ${!sec?"on":""}" onclick="go('internacional')">${t.all}</button>${MENU_SECTIONS.internacional.map(k=>`<button class="chip ${sec===k?"on":""}" onclick="go('internacional','${k}')">${t.sections[k][0]}</button>`).join("")}</div>
+<div class="intl-banner">
+<h3>🛡️ ${S.lang==="es"?"Garantía Total de Importación Community16 LLC":"Community16 LLC Total Import Guarantee"}</h3>
+<p style="font-size:14px">${S.lang==="es"?"Todos los pedidos internacionales de tecnología, moda y complementos cuentan con despacho de aduanas incluido en el precio final y pago procesado de forma segura mediante Stripe. Sin retenciones ni costes ocultos.":"All international tech, fashion and accessory orders include customs clearance in the final price and secure checkout processed via Stripe. No hidden fees."}</p>
+</div>
+${items.length?`<div class="cards">${items.map(cardHTML).join("")}</div>`:emptyMsg()}`;
 }
 
 function menuHTML(){
 if(S.menu==="gratis") return gratisHTML();
 if(S.menu==="cupones") return cuponesHTML();
+if(S.menu==="internacional") return internacionalHTML();
 const t=T(), deals=filtered(), offers=rankedOffers(S.menu);
 const title = S.section ? t.sections[S.section][0] : t.menus[S.menu];
 const sub = S.section ? t.sections[S.section][1] : "";
@@ -587,7 +623,7 @@ ${offers.length?`<div class="cards">${offers.map(offerHTML).join("")}</div>`:emp
 
 function footHTML(){
 const t=T();
-return `<div><h5>📡 Rastreador de Precios</h5><p>${t.aboutTxt}</p><p style="margin-top:10px">© ${new Date().getFullYear()} ${OWNER}</p></div>
+return `<div><h5>📡 Rastreador de Precios</h5><p>${t.aboutTxt}</p><p style="margin-top:12px">© ${new Date().getFullYear()} ${OWNER}</p></div>
 <div><h5>${t.info}</h5>
 <a href="#" onclick="showCriteria();return false">${t.howStores}</a>
 <a href="#" onclick="showLegal('aff');return false">${t.aff}</a>
@@ -620,7 +656,6 @@ if (DES && (DES.banner_es||DES.banner_en)) { sb.hidden=false; sb.style.backgroun
 tick();
 }
 
-/* Panel del dueño: estado de todos los motores (lo usa extra.js) */
 function enginesHTML(){
 const es=S.lang==="es", e=(ENG&&ENG.engines)||[];
 if(!e.length) return "";
