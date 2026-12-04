@@ -102,8 +102,11 @@ h2 a.more{margin-left:auto;font-size:13px;color:var(--gold);font-weight:700}
 .chip.d.on{background:var(--red);border-color:var(--red);color:#fff}
 .sep{width:1px;height:24px;background:var(--line);margin:0 6px}
 
-/* Tarjetas en Grid Ancho Total */
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;padding:8px 0 18px;width:100%}
+/* Tarjetas en Grid Ancho Total Fluido para móvil */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(100%,1fr));gap:16px;padding:8px 0 18px;width:100%}
+@media (min-width: 480px) {
+  .cards{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));}
+}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s;width:100%}
 .card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(60,45,10,.14)}
 .card .img{aspect-ratio:16/11;background:#fff center/contain no-repeat;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:40px;background-color:#fff;width:100%}
@@ -121,8 +124,13 @@ h2 a.more{margin-left:auto;font-size:13px;color:var(--gold);font-weight:700}
 .unit{color:var(--blue);font-weight:700;font-size:13px}
 .others{border-top:1px solid var(--line);padding-top:8px;font-size:13px;width:100%}
 .others div{display:flex;justify-content:space-between;padding:2px 0;color:var(--muted)}
-.go{margin-top:auto;display:block;text-align:center;background:linear-gradient(135deg,var(--acc2),var(--acc));color:var(--onacc);font-weight:800;padding:11px;border-radius:10px;width:100%}
+.go{margin-top:auto;display:block;text-align:center;background:linear-gradient(135deg,var(--acc2),var(--acc));color:var(--onacc);font-weight:800;padding:12px;border-radius:10px;width:100%;box-shadow:0 4px 12px color-mix(in srgb,var(--acc) 40%,transparent);transition:opacity .15s}
+.go:hover{opacity:0.92}
 .seal{display:inline-flex;align-items:center;gap:5px;font-size:12px;color:var(--green);border:1px solid color-mix(in srgb,var(--green) 45%,transparent);padding:3px 8px;border-radius:6px}
+
+/* Alertas visuales destacadas */
+.alert-banner{background:color-mix(in srgb,var(--red) 10%,var(--card));border:1px solid color-mix(in srgb,var(--red) 30%,transparent);border-radius:var(--r);padding:12px 16px;margin-bottom:14px;display:flex;align-items:center;gap:10px;font-size:14px;color:var(--txt);width:100%}
+.alert-banner b{color:var(--red)}
 
 /* Tiendas */
 .stores{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;width:100%}
@@ -133,7 +141,10 @@ h2 a.more{margin-left:auto;font-size:13px;color:var(--gold);font-weight:700}
 .st:hover{border-color:var(--acc)}
 
 /* Gratis y Cupones */
-.free{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;padding:8px 0 18px;width:100%}
+.free{display:grid;grid-template-columns:repeat(auto-fill,minmax(100%,1fr));gap:16px;padding:8px 0 18px;width:100%}
+@media (min-width: 480px) {
+  .free{grid-template-columns:repeat(auto-fill,minmax(280px,1fr));}
+}
 .fr{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow);width:100%}
 .fr .tag{align-self:flex-start;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;background:color-mix(in srgb,var(--green) 15%,transparent);color:var(--green)}
 .fr h4{font-size:15px;line-height:1.3}
@@ -141,12 +152,18 @@ h2 a.more{margin-left:auto;font-size:13px;color:var(--gold);font-weight:700}
 .fr img{width:72px;height:72px;object-fit:contain;border-radius:10px;background:#fff;border:1px solid var(--line)}
 .fr .row2{display:flex;gap:10px;align-items:flex-start}
 
-.sectiongrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:10px 0 24px;width:100%}
+.sectiongrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(100%,1fr));gap:12px;margin:10px 0 24px;width:100%}
+@media (min-width: 480px) {
+  .sectiongrid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));}
+}
 .sec{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:left;display:block;box-shadow:var(--shadow);width:100%}
 .sec:hover{border-color:var(--acc)}
 .sec b{display:block;margin-bottom:4px}
 .sec span{color:var(--muted);font-size:13px}
-.grid3{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;padding:12px 0;width:100%}
+.grid3{display:grid;grid-template-columns:repeat(1,1fr);gap:18px;padding:12px 0;width:100%}
+@media (min-width: 768px) {
+  .grid3{grid-template-columns:repeat(2,1fr);}
+}
 .prem li{list-style:none;padding:6px 0;border-bottom:1px dashed var(--line);font-size:14px}
 .prem li:last-child{border:0}
 .tagsoon{font-size:11px;background:color-mix(in srgb,var(--acc) 20%,transparent);color:var(--gold);padding:3px 8px;border-radius:6px;margin-left:6px}
@@ -162,15 +179,17 @@ h2 a.more{margin-left:auto;font-size:13px;color:var(--gold);font-weight:700}
 .modal .x{float:right;font-size:22px;color:var(--muted)}
 
 footer{border-top:1px solid var(--line);margin-top:30px;padding:28px 0;color:var(--muted);font-size:13px;background:var(--card);width:100%}
-footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px;width:100%}
+footer .cols{display:grid;grid-template-columns:1fr;gap:24px;width:100%}
+@media (min-width: 900px) {
+  footer .cols{grid-template-columns:2fr 1fr 1fr 1fr;}
+}
 footer h5{color:var(--txt);font-size:14px;margin-bottom:8px}
 footer a{display:block;padding:3px 0}
 footer a:hover{color:var(--gold)}
 
 @media (max-width:1200px){.layout{grid-template-columns:minmax(0,1fr) minmax(240px,300px)}.layout aside.l{grid-column:2;grid-row:1}.layout aside.r{grid-column:2}.layout .main{grid-row:1 / span 2;grid-column:1}.hk{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:900px){.layout,.grid3,footer .cols{grid-template-columns:1fr}.layout aside.l,.layout aside.r,.layout .main{grid-column:1;grid-row:auto}aside .box{position:static}.search{display:none}.hk{grid-template-columns:1fr 1fr}.layout .main{order:-1}}
-@media (max-width:700px){.top{flex-wrap:wrap;height:auto;padding:8px 0;gap:8px}.tg{margin-left:0;overflow-x:auto;max-width:100%;scrollbar-width:none}.tg button{white-space:nowrap}.clocks{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.clock{min-width:236px;scroll-snap-align:start}.logo{font-size:17px}.cards{grid-template-columns:1fr 1fr}.card .img{aspect-ratio:1/1}}
-@media (max-width:480px){.cards{grid-template-columns:1fr}}
+@media (max-width:700px){.top{flex-wrap:wrap;height:auto;padding:8px 0;gap:8px}.tg{margin-left:0;overflow-x:auto;max-width:100%;scrollbar-width:none}.tg button{white-space:nowrap}.clocks{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.clock{min-width:236px;scroll-snap-align:start}.logo{font-size:17px}.card .img{aspect-ratio:1/1}}
 </style>
 </head>
 <body>
@@ -212,7 +231,7 @@ deals:"🔥 Ofertas de hoy en tiendas fiables",dealsSub:"las más votadas y las 
 empty:"Ahora mismo no hay ofertas en esta selección. Se actualiza sola cada 3 horas.",
 newsL:"📰 Actualidad de consumo",newsR:"🏷️ Noticias de ofertas",newsEmpty:"Las noticias se cargan en la próxima actualización.",
 cpTitle:"🏷️ Cupones de hoy",cpMore:"Ver todos los cupones →",cpSub:"códigos descuento de tiendas fiables, compartidos por la comunidad",cpEmpty:"Los cupones se cargan en la próxima actualización (cada 3 horas).",cpUse:"Usar cupón",cpCopy:"Copiar código",cpCopied:"¡Copiado!",cpComm:"Comunidades de cupones",cpCommSub:"Webs donde miles de personas comparten códigos descuento cada día.",freeTitle:"🎁 Gratis hoy",freeMore:"Ver todo lo gratis →",freeEmpty:"Las muestras gratis se cargan en la próxima actualización.",
-how:"Cómo conseguirlo",seeOffer:"Ver oferta",storeTrust:"🛡️ Tienda fiable",byStore:"según la tienda",at:"en",via:"vía",
+how:"Cómo conseguirlo",seeOffer:"Ver oferta ahora",storeTrust:"🛡️ Tienda fiable",byStore:"según la tienda",at:"en",via:"vía",
 where:"🏬 Tiendas fiables que vigilamos",whereSub:"grandes cadenas con datos legales, pago protegido y devoluciones",liveOffers:"ofertas vivas",
 explore:"🧭 Explora por menú",
 prem:"⭐ Radar Premium",premSoon:"Próximamente",
@@ -248,7 +267,7 @@ deals:"🔥 Today's deals from trusted stores",dealsSub:"most voted and newest",
 empty:"No deals in this selection right now. It updates itself every 3 hours.",
 newsL:"📰 Consumer news",newsR:"🏷️ Deals news",newsEmpty:"News will load in the next update.",
 cpTitle:"🏷️ Today's coupons",cpMore:"See all coupons →",cpSub:"promo codes from trusted stores, shared by the community",cpEmpty:"Coupons will load in the next update (every 3 hours).",cpUse:"Use coupon",cpCopy:"Copy code",cpCopied:"Copied!",cpComm:"Coupon communities",cpCommSub:"Sites where thousands of people share promo codes every day.",freeTitle:"🎁 Free today",freeMore:"See all freebies →",freeEmpty:"Free samples will load in the next update.",
-how:"How to get it",seeOffer:"See deal",storeTrust:"🛡️ Trusted store",byStore:"per store",at:"at",via:"via",
+how:"How to get it",seeOffer:"See deal now",storeTrust:"🛡️ Trusted store",byStore:"per store",at:"at",via:"via",
 where:"🏬 Trusted stores we watch",whereSub:"big retailers with legal details, protected payment and returns",liveOffers:"live deals",
 explore:"🧭 Browse by menu",
 prem:"⭐ Radar Premium",premSoon:"Coming soon",
@@ -388,12 +407,13 @@ h += `<button class="chip d ${S.band===b?"on":""}" onclick="S.band=${b};render()
 return h + `</div>`;
 }
 
-/* Tarjeta de oferta verificada (historial de 90 días) */
+/* Tarjeta de oferta verificada (historial de 90 días) con alerta visual y CTA de afiliado potente */
 function cardHTML(d){
 const t=T(), b=d.best;
 const badges = d.badges.map(x=>`<span class="bdg ${x==="Mínimo Histórico"?"hist":""}">${esc(badge(x))}</span>`).join("");
 const others = d.others.slice(0,4).map(o=>`<div><span>${esc(o.store_name)}</span><span>${money(o.price,o.currency)}${o.unit_price?` · ${o.unit_price.value}${o.unit_price.label}`:""}</span></div>`).join("");
 return `<article class="card">
+${d.saving_pct && d.saving_pct >= 50 ? `<div class="alert-banner" style="margin:0;border-radius:0;border-top:0;border-left:0;border-right:0;">🔥 <b>¡Chollo Top!</b> Ahorro superior al ${Math.round(d.saving_pct)}% verificado.</div>` : ""}
 ${d.image?`<div class="img" style="background-image:url('${esc(safeUrl(d.image))}')"></div>`:""}
 <div class="bd">
 ${badges?`<div class="badges">${badges}</div>`:""}
@@ -404,21 +424,23 @@ ${b.unit_price?`<span class="unit">${b.unit_price.value}${b.unit_price.label}</s
 <span class="meta">${t.bestAt} <b>${esc(b.store_name)}</b>${b.avg90?` · ${t.avg}: ${money(b.avg90,b.currency)}`:""}</span>
 <span><button class="seal" onclick="showStore('${esc(b.store)}')">${t.verified}</button></span>
 ${others?`<div class="others">${others}</div>`:""}
-<a class="go" href="${esc(safeUrl(b.url))}" target="_blank" rel="nofollow sponsored noopener">${t.seeOffer} · ${esc(b.store_name)}</a>
+<a class="go" href="${esc(safeUrl(b.url))}" target="_blank" rel="nofollow sponsored noopener">⚡ ${t.seeOffer} · ${esc(b.store_name)}</a>
 </div></article>`;
 }
 
-/* Tarjeta de oferta del día (fuente pública + tienda fiable) */
+/* Tarjeta de oferta del día (fuente pública + tienda fiable) con llamada a la acción optimizada */
 function offerHTML(o){
 const t=T();
 const img = o.image ? `<div class="img" style="background-image:url('${esc(safeUrl(o.image))}')"></div>` : `<div class="img">${MENU_EMOJI[o.menu]||"🏷️"}</div>`;
-return `<article class="card">${img}<div class="bd">
+return `<article class="card">
+${o.disc && o.disc >= 50 ? `<div class="alert-banner" style="margin:0;border-radius:0;border-top:0;border-left:0;border-right:0;">⚡ <b>¡Bajada brutal!</b> -${o.disc}% por tiempo limitado.</div>` : ""}
+${img}<div class="bd">
 <div class="badges"><span class="bdg">${esc(t.mn[o.menu]||o.menu)}</span>${o.temp?`<span class="bdg hot">🔥 ${o.temp}°</span>`:""}</div>
 <h4>${esc(o.title)}</h4>
 <div class="best"><span class="price">${o.price!=null?money(o.price,o.currency):""}</span>${o.disc?`<span class="save" title="${t.byStore}">-${o.disc}%</span>`:""}</div>
 <span class="meta">${t.at} <b>${esc(o.store)}</b> · ${ago(o.published)}</span>
 <span><span class="seal">${t.storeTrust}</span></span>
-<a class="go" href="${esc(safeUrl(o.url))}" target="_blank" rel="nofollow sponsored noopener">${t.seeOffer} · ${t.via} ${esc(o.source)}</a>
+<a class="go" href="${esc(safeUrl(o.url))}" target="_blank" rel="nofollow sponsored noopener">⚡ ${t.seeOffer} · ${t.via} ${esc(o.source)}</a>
 </div></article>`;
 }
 
