@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05T01:22:22.804149+00:00",
-  "ok": true,
+  "date": "2026-12-05T15:56:06.728931+00:00",
+  "ok": false,
   "checks": [
     {
       "name": "Archivos imprescindibles",
@@ -20,14 +20,16 @@
     },
     {
       "name": "Motor de precios al día",
-      "ok": true
+      "ok": false
     },
     {
       "name": "Automatizaciones",
       "ok": true
     }
   ],
-  "fixes": [],
+  "fixes": [
+    "Motor de precios parado: relanzado"
+  ],
   "warnings": [],
   "history": [
     {
@@ -74,6 +76,11 @@
       "date": "2026-12-05T01:22:22.804149+00:00",
       "ok": true,
       "fixes": 0
+    },
+    {
+      "date": "2026-12-05T15:56:06.728931+00:00",
+      "ok": false,
+      "fixes": 1
     }
   ]
 }
