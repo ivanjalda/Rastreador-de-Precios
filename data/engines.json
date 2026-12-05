@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-04T21:01:13.422290+00:00",
+ "generated": "2026-12-05T02:57:02.677782+00:00",
  "engines": [
   {
    "id": "precios",
    "name_es": "Búsqueda de mejores precios",
    "name_en": "Best price finder",
    "ok": true,
-   "last_run": "2026-12-04T21:01:13.422290+00:00",
-   "summary_es": "600 ofertas vivas de tiendas fiables (274 nuevas, 0 retiradas por caducar)",
-   "summary_en": "600 live deals from trusted stores (274 new, 0 expired removed)",
+   "last_run": "2026-12-05T02:57:02.677782+00:00",
+   "summary_es": "600 ofertas vivas de tiendas fiables (142 nuevas, 0 retiradas por caducar)",
+   "summary_en": "600 live deals from trusted stores (142 new, 0 expired removed)",
    "sources": [
     {
      "source": "Chollometro · Lo más votado",
@@ -87,7 +87,7 @@
     }
    ],
    "skipped": {
-    "tienda_no_fiable": 207,
+    "tienda_no_fiable": 211,
     "antigua": 0,
     "gratis": 0
    }
@@ -97,7 +97,7 @@
    "name_es": "Noticias de consumo",
    "name_en": "Consumer news",
    "ok": true,
-   "last_run": "2026-12-04T21:01:13.422290+00:00",
+   "last_run": "2026-12-05T02:57:02.677782+00:00",
    "summary_es": "120 noticias reales con su fuente",
    "summary_en": "120 real news items with source",
    "sources": [
@@ -108,28 +108,28 @@
     },
     {
      "source": "Google Noticias · ofertas",
-     "ok": false,
-     "error": "HTTP Error 429: Too Many Requests"
+     "ok": true,
+     "items": 60
     },
     {
      "source": "Google Noticias · consumo",
      "ok": true,
-     "items": 73
+     "items": 71
     },
     {
      "source": "Google Noticias · supermercados",
      "ok": true,
-     "items": 62
+     "items": 59
     },
     {
      "source": "Google News · deals",
-     "ok": false,
-     "error": "HTTP Error 429: Too Many Requests"
+     "ok": true,
+     "items": 100
     },
     {
      "source": "Google News · consumer",
      "ok": true,
-     "items": 47
+     "items": 51
     },
     {
      "source": "Retail Dive",
@@ -143,9 +143,9 @@
    "name_es": "Cosas gratis y muestras",
    "name_en": "Freebies and samples",
    "ok": true,
-   "last_run": "2026-12-04T21:01:13.422290+00:00",
-   "summary_es": "117 cosas gratis vivas (117 muestras), 3 caducadas retiradas",
-   "summary_en": "117 live freebies (117 samples), 3 expired removed",
+   "last_run": "2026-12-05T02:57:02.677782+00:00",
+   "summary_es": "119 cosas gratis vivas (119 muestras), 1 caducadas retiradas",
+   "summary_en": "119 live freebies (119 samples), 1 expired removed",
    "sources": [
     {
      "source": "Chollometro · Muestras gratis",
@@ -169,9 +169,9 @@
    "name_es": "Cupones y códigos descuento",
    "name_en": "Coupons and promo codes",
    "ok": true,
-   "last_run": "2026-12-04T21:01:13.422290+00:00",
-   "summary_es": "20 cupones vivos de tiendas fiables (16 España, 4 EE. UU.), 9 caducados retirados",
-   "summary_en": "20 live coupons from trusted stores (16 Spain, 4 USA), 9 expired removed",
+   "last_run": "2026-12-05T02:57:02.677782+00:00",
+   "summary_es": "20 cupones vivos de tiendas fiables (14 España, 6 EE. UU.), 2 caducados retirados",
+   "summary_en": "20 live coupons from trusted stores (14 Spain, 6 USA), 2 expired removed",
    "sources": [
     {
      "source": "Chollometro · Cupones",
@@ -188,7 +188,7 @@
    "name_es": "Atracción del cliente",
    "name_en": "Customer attraction",
    "ok": true,
-   "last_run": "2026-12-04T21:01:13.422290+00:00",
+   "last_run": "2026-12-05T02:57:02.677782+00:00",
    "summary_es": "Calendario con 17 campañas y cuenta atrás. Próxima: Navidad",
    "summary_en": "Calendar with 17 campaigns and countdowns. Next: Christmas",
    "sources": []
@@ -198,7 +198,7 @@
    "name_es": "Diseño",
    "name_en": "Design",
    "ok": true,
-   "last_run": "2026-12-04T21:01:13.422290+00:00",
+   "last_run": "2026-12-05T02:57:02.677782+00:00",
    "summary_es": "Tema de temporada «navidad» aplicado (blanco y dorado, modo día y noche)",
    "summary_en": "Seasonal theme «navidad» applied (white & gold, day and night mode)",
    "sources": []
@@ -208,7 +208,7 @@
    "name_es": "Escaparate digital",
    "name_en": "Digital showcase",
    "ok": true,
-   "last_run": "2026-12-04T21:01:13.422290+00:00",
+   "last_run": "2026-12-05T02:57:02.677782+00:00",
    "summary_es": "Portada montada: 12 destacados en España y 12 en EE. UU.",
    "summary_en": "Home built: 12 featured in Spain and 12 in the USA",
    "sources": []
@@ -218,7 +218,7 @@
    "name_es": "Marketing",
    "name_en": "Marketing",
    "ok": true,
-   "last_run": "2026-12-04T21:01:13.422290+00:00",
+   "last_run": "2026-12-05T02:57:02.677782+00:00",
    "summary_es": "Publicación del día lista para redes (español e inglés)",
    "summary_en": "Today's social post ready (Spanish and English)",
    "sources": []

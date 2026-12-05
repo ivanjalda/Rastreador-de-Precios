@@ -1,28 +1,27 @@
 {
  "engine": "motor de mejora diaria",
- "last_day": "2026-12-04",
+ "last_day": "2026-12-05",
  "today": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "added_queries": [
-   "Nintendo Switch OLED",
-   "Xbox Series X consola",
-   "SSD Samsung 990 Pro 2TB"
+   "cápsulas Nespresso",
+   "creatina monohidrato 500g",
+   "detergente Ariel cápsulas"
   ],
   "improvements": [
-   "Nuevos productos vigilados en España y EE. UU.: Nintendo Switch OLED, Xbox Series X consola, SSD Samsung 990 Pro 2TB",
+   "Nuevos productos vigilados en España y EE. UU.: cápsulas Nespresso, creatina monohidrato 500g, detergente Ariel cápsulas",
    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
   ],
   "pages": 17,
   "products_tracked": 0,
   "deals_published": 0,
-  "watchlist_size": 55
+  "watchlist_size": 61
  },
  "next_steps": [
   "Conectar tiendas: eBay, Amazon, El Corte Inglés, Guess",
   "Menús todavía sin ofertas: moda, tecnologia, supermercado, belleza, viajes",
-  "Verificar la primera tienda para empezar a publicar ofertas",
-  "Revisar avisos del mantenimiento"
+  "Verificar la primera tienda para empezar a publicar ofertas"
  ],
  "history": [
   {
@@ -126,6 +125,23 @@
    "products_tracked": 0,
    "deals_published": 0,
    "watchlist_size": 55
+  },
+  {
+   "date": "2026-12-05",
+   "added_queries": [
+    "cápsulas Nespresso",
+    "creatina monohidrato 500g",
+    "detergente Ariel cápsulas"
+   ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: cápsulas Nespresso, creatina monohidrato 500g, detergente Ariel cápsulas",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 61
   }
  ]
 }

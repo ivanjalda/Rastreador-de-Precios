@@ -1,13 +1,52 @@
 {
- "generated": "2026-12-04T21:01:13.422290+00:00",
+ "generated": "2026-12-05T02:57:02.677782+00:00",
  "items": [
+  {
+   "id": "c04cb2901fd7",
+   "region": "es",
+   "kind": "muestras",
+   "title": "Gratis! Strange antiquites",
+   "what": "Epic Games 100% GRATIS por tiempo limitado (habitual 16,19€) Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify…",
+   "brand": "Epic Games",
+   "url": "https://www.chollometro.com/ofertas/gratis-strange-antiquites-2103749",
+   "image": "https://static.chollometro.com/threads/raw/qXkoy/2103749_1/re/150x150/qt/55/2103749_1.jpg",
+   "source": "Chollometro",
+   "date": "2026-12-05T01:32:35+01:00",
+   "first_seen": "2026-12-05T02:57:02.677782+00:00"
+  },
+  {
+   "id": "aa83a0aac6d0",
+   "region": "es",
+   "kind": "muestras",
+   "title": "36 cursos de Udemy en español GRATIS (100 % de descuento) hoy con cupón activo",
+   "what": "Udemy 36 cursos de Udemy en español GRATIS (100 % de descuento) hoy con cupón activo. Todos han sido verificados uno a uno. Una vez te inscribes, el acceso es tuyo de por vida e incluye certificado de finalización.…",
+   "brand": "Udemy",
+   "url": "https://www.chollometro.com/ofertas/36-cursos-de-udemy-en-espanol-gratis-100-de-descuento-hoy-con-cupon-activo-2103710",
+   "image": "https://static.chollometro.com/threads/raw/WWQal/2103710_1/re/150x150/qt/55/2103710_1.jpg",
+   "source": "Chollometro",
+   "date": "2026-12-05T00:18:30+01:00",
+   "first_seen": "2026-12-05T02:57:02.677782+00:00"
+  },
+  {
+   "id": "b76096133b7a",
+   "region": "us",
+   "kind": "muestras",
+   "title": "FREE Le Labo Another 13 Fragrance Sample",
+   "what": "Bloomingdale's is giving away FREE samples of Le Labo's Another 13 fragrance while supplies last! The post FREE Le Labo Another 13 Fragrance Sample appeared first on FreebieShark.com .",
+   "brand": "",
+   "url": "https://www.freebieshark.com/2026/12/free-le-labo-another-13-fragrance-sample.html",
+   "image": "",
+   "source": "Freebie Shark",
+   "date": "2026-12-04T21:44:03+00:00",
+   "first_seen": "2026-12-05T02:57:02.677782+00:00"
+  },
   {
    "id": "50b416b5af97",
    "region": "es",
    "kind": "muestras",
    "title": "Reembolso danone griego",
-   "what": "PROMOCIÓN VÁLIDA HASTA EL 31/12/2026. APLICABLE SOLAMENTE EN: -CARREFOUR. -EL CORTE INGLÉS. -ALCAMPO. -EROSKI. -OTROS(Cualquier otro).",
-   "brand": "",
+   "what": "Danone PROMOCIÓN VÁLIDA HASTA EL 31/12/2026. APLICABLE SOLAMENTE EN: -CARREFOUR. -EL CORTE INGLÉS. -ALCAMPO. -EROSKI. -OTROS(Cualquier otro).",
+   "brand": "Danone",
    "url": "https://www.chollometro.com/ofertas/reembolso-danone-griego-2103626",
    "image": "https://static.chollometro.com/threads/raw/iRQzo/2103626_1/re/150x150/qt/55/2103626_1.jpg",
    "source": "Chollometro",
@@ -93,19 +132,6 @@
    "first_seen": "2026-12-03T17:22:59.372304+00:00"
   },
   {
-   "id": "653da36230e4",
-   "region": "us",
-   "kind": "muestras",
-   "title": "Amazon: Dot’s Homestyle Pretzels Twists – Only $3.99",
-   "what": "Dot's Homestyle Pretzels Twists are as low as $3.49 shipped on Amazon when you stack the digital coupon with Subscribe & Save! 🥨 The post Amazon: Dot’s Homestyle Pretzels Twists – Only $3.99 appeared first on…",
-   "brand": "",
-   "url": "https://www.freebieshark.com/2026/12/amazon-dots-homestyle-pretzels-twists-only-3-99.html",
-   "image": "",
-   "source": "Freebie Shark",
-   "date": "2026-12-04T13:22:06+00:00",
-   "first_seen": "2026-12-04T21:01:13.422290+00:00"
-  },
-  {
    "id": "713328b3f33c",
    "region": "us",
    "kind": "muestras",
@@ -113,6 +139,19 @@
    "what": "EV drivers, grab a free $5 charging credit from EVgo by entering promo code HOLIDAYADVENTURES5 in the app! The post FREE $5 EVgo Electric Vehicle Charging Credit appeared first on FreebieShark.com .",
    "brand": "",
    "url": "https://www.freebieshark.com/2026/12/free-5-evgo-electric-vehicle-charging-credit-2.html",
+   "image": "",
+   "source": "Freebie Shark",
+   "date": "2026-12-04T13:22:06+00:00",
+   "first_seen": "2026-12-04T21:01:13.422290+00:00"
+  },
+  {
+   "id": "653da36230e4",
+   "region": "us",
+   "kind": "muestras",
+   "title": "Amazon: Dot’s Homestyle Pretzels Twists – Only $3.99",
+   "what": "Dot's Homestyle Pretzels Twists are as low as $3.49 shipped on Amazon when you stack the digital coupon with Subscribe & Save! 🥨 The post Amazon: Dot’s Homestyle Pretzels Twists – Only $3.99 appeared first on…",
+   "brand": "",
+   "url": "https://www.freebieshark.com/2026/12/amazon-dots-homestyle-pretzels-twists-only-3-99.html",
    "image": "",
    "source": "Freebie Shark",
    "date": "2026-12-04T13:22:06+00:00",
@@ -1507,19 +1546,6 @@
    "image": "https://static.chollometro.com/threads/raw/oxi4H/2088921_1/re/150x150/qt/55/2088921_1.jpg",
    "source": "Chollometro",
    "date": "2026-11-25T07:11:27+01:00",
-   "first_seen": "2026-11-29T21:53:08.900190+00:00"
-  },
-  {
-   "id": "00fc058c070f",
-   "region": "es",
-   "kind": "muestras",
-   "title": "BOLA DE HELADO GRATIS SI ERES GARCÍA",
-   "what": "Ben and Jerry's Actualmente esta promoción no está activada en su web, pero se ha visto este cartel en tiendas de Madrid y Asturias, por lo que si tienes una tienda accesible me acercaría a preguntar. Detalles de la…",
-   "brand": "Ben and Jerry's",
-   "url": "https://www.chollometro.com/ofertas/bola-de-helado-gratis-si-eres-garcia-2081827",
-   "image": "https://static.chollometro.com/threads/raw/2jc5U/2081827_1/re/150x150/qt/55/2081827_1.jpg",
-   "source": "Chollometro",
-   "date": "2026-11-25T00:10:01+01:00",
    "first_seen": "2026-11-29T21:53:08.900190+00:00"
   }
  ]

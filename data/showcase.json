@@ -1,59 +1,59 @@
 {
- "generated": "2026-12-04T21:01:13.422290+00:00",
+ "generated": "2026-12-05T02:57:02.677782+00:00",
  "es": {
   "featured": [
-   "20b494ef56b3",
-   "d415248a3a00",
+   "2d20950ac429",
    "ff19818fed6a",
-   "144e090e101b",
-   "de273feaa196",
    "a4a6c4ee1147",
+   "5b5a363e5252",
    "0c426107f07f",
+   "1ba7af39c2b6",
    "d7bec1833560",
    "6be36f5b13bd",
    "7ec4a767c136",
    "36058a43c001",
-   "2d20950ac429"
+   "75283941521a",
+   "d4f06e3244b2"
   ],
   "per_menu": {
    "moda": [
-    "de273feaa196",
     "0c426107f07f",
     "d7bec1833560",
-    "5986c8b77bf6"
+    "5986c8b77bf6",
+    "a07b8e99f4c4"
    ],
    "tecnologia": [
     "6be36f5b13bd",
     "7ec4a767c136",
     "2d20950ac429",
-    "d4dfb646ab29"
+    "d366124b8627"
    ],
    "supermercado": [
     "36058a43c001",
+    "75283941521a",
     "e9eb37061a52",
-    "37029cd1b8bc",
-    "2db3ee174349"
-   ],
-   "belleza": [
-    "4784f906888a",
-    "ab5c72f14007",
-    "00e28a500d35",
-    "7b3bfc4983ee"
+    "e942458ec6b8"
    ],
    "viajes": [
-    "38b983c55e55",
-    "9c3802d0ab61",
-    "c43126a12a74",
-    "bfcf5120fb53"
+    "1f29ce335082",
+    "822206cf37ed",
+    "a993eabea554",
+    "38b983c55e55"
+   ],
+   "belleza": [
+    "dc0b6c61c615",
+    "2b7c19c1ab32",
+    "6e8e73a459a4",
+    "e902bc13107f"
    ]
   },
   "free": [
+   "c04cb2901fd7",
+   "aa83a0aac6d0",
    "50b416b5af97",
    "3db713be519d",
    "944e1c741de5",
-   "1d951136ebb9",
-   "cf1ce25e4d1c",
-   "198146f4f736"
+   "1d951136ebb9"
   ],
   "stores_live": [
    "Adidas",
@@ -83,58 +83,58 @@
  },
  "us": {
   "featured": [
-   "8e7980c8fc91",
-   "931275b42e7b",
-   "8ac1f7af71b8",
-   "3b952fc5c7a2",
-   "e98324b7c538",
-   "c279b34ce827",
-   "3ee88ed95a2f",
-   "ffc74b330c14",
-   "482120c1404c",
-   "4826e35b13d3",
-   "98f10131f3db",
-   "c43f3562c8b4"
+   "a615bdc4c8d8",
+   "32d28f92a8c4",
+   "f2bbdab92dac",
+   "b5a13d58b907",
+   "768f7d4183a1",
+   "bf2356a5d79b",
+   "c67045401041",
+   "8d6712acde1c",
+   "6d14f5a4d276",
+   "8dd438c74956",
+   "1791021054e6",
+   "e142e9263a06"
   ],
   "per_menu": {
-   "supermercado": [
-    "8ac1f7af71b8",
-    "3b952fc5c7a2",
-    "e98324b7c538",
-    "c279b34ce827"
-   ],
    "moda": [
-    "4826e35b13d3",
     "f2bbdab92dac",
-    "07e334cc801a",
-    "af6e0032c49f"
+    "8d6712acde1c",
+    "e142e9263a06",
+    "a87b602af400"
    ],
    "belleza": [
-    "c43f3562c8b4",
-    "0c12fa45dba8",
-    "8129aa80694d",
-    "360ae78a541e"
-   ],
-   "tecnologia": [
-    "3d83232899b7",
-    "e2f80937f9ad",
-    "8c052fcd1188",
-    "633070d6c723"
+    "b5a13d58b907",
+    "c67045401041",
+    "51e72fcc6b5e",
+    "b198fca0accd"
    ],
    "viajes": [
-    "500ffc9170b7",
     "bf2356a5d79b",
+    "500ffc9170b7",
     "00fac648b5f3",
     "dc8d4208dcd9"
+   ],
+   "supermercado": [
+    "8dd438c74956",
+    "a615bdc4c8d8",
+    "ab1760a22563",
+    "8d6692c97835"
+   ],
+   "tecnologia": [
+    "cb660f75845e",
+    "3d83232899b7",
+    "e2f80937f9ad",
+    "8c052fcd1188"
    ]
   },
   "free": [
+   "b76096133b7a",
    "e6c79af50ca4",
    "3dd7408274b7",
    "f53ba7cb2015",
    "483159ad93cf",
-   "7f66d2787b53",
-   "c8e61a852187"
+   "7f66d2787b53"
   ],
   "stores_live": [
    "Adidas",
@@ -146,14 +146,13 @@
    "Disney Store",
    "Dunkin'",
    "JCPenney",
-   "LEGO",
    "Lowe's",
    "Macy's",
    "Nike",
+   "Nordstrom",
    "Old Navy",
    "Sam's Club",
    "Sephora",
-   "Shein",
    "Starbucks",
    "Target",
    "Ulta Beauty",
