@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Rastreador de Precios - EQUIPO DE MOTORES AUTOMÁTICOS (cada 3 horas, gratis).
+Promozia - EQUIPO DE MOTORES AUTOMÁTICOS (cada 3 horas, gratis).
 
 Todo lo que publica es REAL: cada elemento sale de una fuente pública con su enlace.
 Nada se inventa. Si una fuente falla, ese motor lo apunta y sigue con las demás.

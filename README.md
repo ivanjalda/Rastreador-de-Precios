@@ -1,4 +1,4 @@
-# 📡 Rastreador de Precios
+# 📡 Promozia
 
 Rastreador de precios **reales** y ofertas verificadas en **España 🇪🇸 y EE. UU. 🇺🇸**, en español e inglés.
 Menús: Moda, Tecnología, Supermercado, Belleza y Viajes.

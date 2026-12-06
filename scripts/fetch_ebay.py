@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Rastreador de Precios - Recogida de precios reales de eBay (España y EE. UU.).
+Promozia - Recogida de precios reales de eBay (España y EE. UU.).
 
 Usa la API oficial y gratuita de eBay (Browse API). Necesita dos secretos en GitHub:
   EBAY_CLIENT_ID y EBAY_CLIENT_SECRET   (cuenta gratuita en developer.ebay.com)

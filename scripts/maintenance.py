@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Rastreador de Precios - Motor de mantenimiento automático.
+Promozia - Motor de mantenimiento automático.
 
 Revisa la web varias veces al día y arregla solo lo que es seguro arreglar:
   * Archivos de datos (JSON) dañados  -> los restaura desde la última versión buena.

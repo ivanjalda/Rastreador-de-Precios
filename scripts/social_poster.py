@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Rastreador de Precios - Publicación diaria automática y gratuita.
+Promozia - Publicación diaria automática y gratuita.
 
 Cada día elige UNA publicación:
   1) el mejor chollo real nuevo (de data/deals.json), o
@@ -102,8 +102,8 @@ def pick_post(state):
     state["next_tip"] = i + 1
     return {"kind": "tip", "key": "tip-%d" % i, "title": t["title_es"][:95],
             "image": SITE + "assets/post_es.png", "image_en": SITE + "assets/post_en.png", "link": SITE,
-            "es": "💡 %s\n\n%s\n\n📡 Rastreador de Precios: ofertas reales, no falsas rebajas 👉 %s" % (t["title_es"], t["text_es"], SITE),
-            "en": "💡 %s\n\n%s\n\n📡 Price Tracker: real deals, not fake sales 👉 %s" % (t["title_en"], t["text_en"], SITE)}
+            "es": "💡 %s\n\n%s\n\n📡 Promozia: ofertas reales, no falsas rebajas 👉 %s" % (t["title_es"], t["text_es"], SITE),
+            "en": "💡 %s\n\n%s\n\n📡 Promozia: real deals, not fake sales 👉 %s" % (t["title_en"], t["text_en"], SITE)}
 
 
 def run():

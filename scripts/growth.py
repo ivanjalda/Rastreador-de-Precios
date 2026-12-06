@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Rastreador de Precios - MOTOR DE MEJORA DIARIA (aparte del motor de mantenimiento).
+Promozia - MOTOR DE MEJORA DIARIA (aparte del motor de mantenimiento).
 
 El mantenimiento revisa y arregla errores. Este motor hace CRECER la web cada día,
 siempre con datos reales (nunca inventa precios ni ofertas):
@@ -27,7 +27,7 @@ from html import escape
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 SITE = os.environ.get("SITE_URL", "https://promozia.com/").rstrip("/") + "/"
-BRAND = os.environ.get("BRAND_NAME", "Rastreador de Precios")
+BRAND = os.environ.get("BRAND_NAME", "Promozia")
 NEW_PER_DAY = 3
 MAX_DEALS_PER_PAGE = 24
 

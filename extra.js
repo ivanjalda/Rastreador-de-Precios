@@ -1,4 +1,4 @@
-/* Rastreador de Precios — extras: favoritos, Mi espacio, planes, panel del dueño y asistente virtual.
+/* Promozia — extras: favoritos, Mi espacio, planes, panel del dueño y asistente virtual.
    Todo funciona sin servidor. El inicio de sesión con Google se activa al rellenar FIREBASE_CONFIG. */
 (function () {
   const FIREBASE_CONFIG = {
@@ -15,7 +15,7 @@
 
   appId: "1:898967909465:web:07a2aa2946013148ab6d48"
 
-}; // proyecto Firebase propio y gratuito de Rastreador de Precios
+}; // proyecto Firebase propio y gratuito de Promozia
   const ADMIN_EMAILS = ["community16jalda@gmail.com"];
 
   const X = {
@@ -62,7 +62,7 @@
       ok: "running", waiting: "waiting for keys", products: "Products tracked", deals: "Deals published", alerts: "-50% deals", verified: "Verified stores",
       lastRun: "Last run", byMenu: "Deals by menu", byRegion: "Deals by country", skipped: "Filtered for quality",
       sk: { store_not_verified: "store not verified", price_too_old: "price older than 48 h", no_valid_offer: "no valid offer", bad_menu: "outside menus" },
-      botTitle: "Assistant", botHi: "Hi! I'm the Price Tracker assistant. I can find deals for you or explain how we work. What do you need?",
+      botTitle: "Assistant", botHi: "Hi! I'm the Promozia assistant. I can find deals for you or explain how we work. What do you need?",
       botPh: "Type here… (e.g. «PS5», «Hugo Boss»)", send: "Send",
       chips: ["🔥 Top deals", "🛡️ Is it reliable?", "📉 Fake sales", "💎 Premium", "📬 Contact"],
       found: "Here's what I have right now:", notFound: "I have no verified deals for that right now. It's on the radar: as soon as a real price passes our filters, it will show up on the site.",

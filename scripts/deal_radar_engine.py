@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Rastreador de Precios - Motor anti falsas rebajas (España y EE. UU.).
+Promozia - Motor anti falsas rebajas (España y EE. UU.).
 
 Lee:
   data/price_history.json  -> productos reales con el historial de precios de cada tienda

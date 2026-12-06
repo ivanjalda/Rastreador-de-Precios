@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Rastreador de Precios - Avisos de Telegram (España y EE. UU.).
+Promozia - Avisos de Telegram (España y EE. UU.).
 
 Envía al canal los chollos de data/alerts.json que aún no se hayan enviado.
 Necesita dos secretos en GitHub (Settings -> Secrets and variables -> Actions):

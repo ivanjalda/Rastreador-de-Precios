@@ -2,9 +2,9 @@
   "version": 1,
   "repo": "Rastreador-de-Precios",
   "url": "https://promozia.com/",
-  "nombre": "Rastreador de Precios",
+  "nombre": "Promozia",
   "marca": {
-    "nombre": "Rastreador de Precios",
+    "nombre": "Promozia",
     "logo": "assets/logo.png",
     "colores": [
       "#fbfaf6",
