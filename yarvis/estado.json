@@ -1,0 +1,111 @@
+{
+ "negocio": "Rastreador de Precios",
+ "repo": "Rastreador-de-Precios",
+ "director": "comun",
+ "director_version": 1,
+ "actualizado": "2026-12-06T20:16:35+00:00",
+ "dominio": null,
+ "web": {
+  "responde": true,
+  "codigo": 200,
+  "boton_cobro_en_portada": false,
+  "redes_enlazadas": {
+   "instagram": false,
+   "facebook": true,
+   "tiktok": false,
+   "youtube": false,
+   "pinterest": false,
+   "threads": false
+  },
+  "url": "https://ivanjalda.github.io/Rastreador-de-Precios/"
+ },
+ "canales": {
+  "stripe": false,
+  "meta": true,
+  "threads": false,
+  "tiktok": false,
+  "youtube": false,
+  "pinterest": true,
+  "bing": false,
+  "amazon": false,
+  "google_merchant": false,
+  "correo": false,
+  "telegram": true
+ },
+ "automatizaciones": {
+  "director-yarvis.yml": [
+   "11 */3 * * *"
+  ],
+  "improve_daily.yml": [
+   "17 5 * * *"
+  ],
+  "maintenance.yml": [
+   "41 */6 * * *"
+  ],
+  "motores.yml": [
+   "23 */3 * * *"
+  ],
+  "radar_update.yml": [
+   "17 */4 * * *"
+  ],
+  "social_daily.yml": [
+   "7 9 * * *"
+  ]
+ },
+ "ejecuciones": {
+  "social_daily.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T17:48:54Z",
+   "fallos_recientes": 0
+  },
+  "improve_daily.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T14:26:26Z",
+   "fallos_recientes": 0
+  },
+  "radar_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T13:33:48Z",
+   "fallos_recientes": 3
+  },
+  "motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T12:16:01Z",
+   "fallos_recientes": 0
+  },
+  "maintenance.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T08:11:35Z",
+   "fallos_recientes": 0
+  }
+ },
+ "problemas": [
+  {
+   "gravedad": "medio",
+   "codigo": "inestable_radar_update.yml",
+   "texto": "radar_update.yml falló 3 de sus 10 últimas ejecuciones"
+  }
+ ],
+ "pendientes": [
+  {
+   "codigo": "dominio",
+   "texto": "Falta dominio propio"
+  },
+  {
+   "codigo": "cobro",
+   "texto": "Falta un sistema de cobro"
+  },
+  {
+   "codigo": "tiktok",
+   "texto": "Falta publicación automática en TikTok"
+  },
+  {
+   "codigo": "youtube",
+   "texto": "Falta publicación automática en YouTube"
+  },
+  {
+   "codigo": "bing",
+   "texto": "Falta publicación automática en Bing"
+  }
+ ]
+}
