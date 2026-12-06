@@ -19,7 +19,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://promozia.com/assets/og.png">
 <link rel="apple-touch-icon" href="assets/logo.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Promozia","url":"https://promozia.com/","logo":"https://promozia.com/assets/logo.png","parentOrganization":{"@type":"Organization","name":"Community16 LLC","address":{"@type":"PostalAddress","streetAddress":"500 4th St NW, Suite 102 #1327","addressLocality":"Albuquerque","addressRegion":"NM","postalCode":"87102","addressCountry":"US"},"email":"info@promozia.com","telephone":"+1 505 437 5675"}}},{"@type":"WebSite","name":"Promozia","alternateName":"Promozia","url":"https://promozia.com/","inLanguage":["es","en"]}]}</script>
+<link rel="manifest" href="manifest.webmanifest">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Promozia","url":"https://promozia.com/","logo":"https://promozia.com/assets/logo.png","parentOrganization":{"@type":"Organization","name":"Community16 LLC","address":{"@type":"PostalAddress","streetAddress":"500 4th St NW, Suite 102 #1327","addressLocality":"Albuquerque","addressRegion":"NM","postalCode":"87102","addressCountry":"US"},"email":"info@promozia.com","telephone":"+1 505 437 5675"}}},{"@type":"WebSite","name":"Promozia","alternateName":"Promozia","url":"https://promozia.com/","inLanguage":["en","es"],"potentialAction":{"@type":"SearchAction","target":"https://promozia.com/?q={search_term_string}","query-input":"required name=search_term_string"}}]}</script>
 <script>try{var th=localStorage.getItem("theme");if(th)document.documentElement.dataset.theme=th;}catch(e){}</script>
 <style>
 :root{
@@ -755,13 +756,17 @@ getJSON("data/telegram_bot.json",null),
 getJSON("data/affiliate.json",{})
 ]);
 CPN = (C&&C.items)||[];
+const PQ=new URLSearchParams(location.search);
+if(PQ.get("q")){ $("#q").value=PQ.get("q"); }
 NEWS = (N&&N.news)||[]; OFF = (O&&O.offers)||[]; FREE = (F&&F.items)||[];
 D.deals ||= []; D.stores ||= []; SHOW ||= {}; DIR ||= {es:[],us:[]}; AFF ||= {};
 render();
+if(new URLSearchParams(location.search).get("alerts")) openTelegram();
 }
 document.addEventListener("keydown",e=>{ if(e.key==="Escape") closeModal(); });
 init();
 </script>
 <script src="extra.js"></script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
 </body>
 </html>

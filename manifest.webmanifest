@@ -1,0 +1,16 @@
+{
+  "name": "Promozia · Best real prices, coupons & free samples",
+  "short_name": "Promozia",
+  "description": "The best real price at trusted US and Spanish stores, with coupons, promo codes and free samples. Updated every 3 hours.",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbfaf6",
+  "theme_color": "#ffffff",
+  "lang": "en-US",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    {"src": "/assets/logo-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/assets/logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

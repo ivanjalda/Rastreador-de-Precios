@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://promozia.com/sitemap.xml
+Sitemap: https://promozia.com/sitemap-us.xml
