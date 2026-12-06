@@ -238,7 +238,7 @@ muestras:["Muestras gratis","Productos que las marcas regalan para probar"],"seg
 },
 all:"Todo",anyDrop:"Cualquier bajada",orMore:" o más",
 h1:"El <span>mejor precio real</span>, cupones y muestras gratis.",
-intro:"Promozia revisa cada 3 horas las ofertas de más de 130 tiendas fiables de España y EE. UU. y te enseña solo las buenas: precios de productos y servicios por secciones, cupones, códigos descuento y muestras gratis. Gratis para ti. Con alertas personales en Telegram.",
+intro:"Promozia revisa cada 3 horas las ofertas de más de 130 tiendas fiables de EE. UU. y España y te enseña solo las buenas: precios de productos y servicios por secciones, cupones, códigos descuento y muestras gratis. Gratis para ti. Con alertas personales en Telegram.",
 k1:"Ofertas vivas",k2:"Tiendas fiables",k3:"Cosas gratis",k4:"Noticias de hoy",k5:"Actualizado",
 clocks:"⏳ Próximas campañas",live:"¡En marcha!",days:"días",hours:"horas",mins:"min",secs:"seg",
 deals:"🔥 Ofertas de hoy en tiendas fiables",dealsSub:"las más votadas y las más nuevas",verifiedDeals:"🛡️ Ofertas verificadas con historial de 90 días",
@@ -352,7 +352,7 @@ function keep(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
 
 let S = {menu:"inicio", section:null, band:0,
 lang: pick("lang", (navigator.language||"es").startsWith("es")?"es":"en"),
-region: pick("region", (navigator.language||"").endsWith("US")?"us":"es"),
+region: pick("region", /-ES$/i.test(navigator.language||"")?"es":"us"),
 theme: pick("theme","light")};
 let D = {deals:[], stores:[]}, ST = null, CAMP = [], NEWS = [], SRC = [], OFF = [], FREE = [], CPN = [], TG = null, AFF = {}, SHOW = {}, DES = null, DIR = {es:[],us:[]}, ENG = null;
 const T = () => L[S.lang];
