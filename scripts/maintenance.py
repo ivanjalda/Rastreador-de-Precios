@@ -116,7 +116,7 @@ def check_site():
     try:
         with urllib.request.urlopen(SITE + "?health=" + now().strftime("%H%M"), timeout=30) as resp:
             body = resp.read().decode("utf-8", "ignore")
-            ok = resp.status == 200 and "Rastreador" in body and "extra.js" in body
+            ok = resp.status == 200 and ("Promozia" in body or "Rastreador" in body) and "extra.js" in body
         if not ok:
             warnings.append("La web responde pero le falta contenido")
     except Exception as exc:  # noqa: BLE001
