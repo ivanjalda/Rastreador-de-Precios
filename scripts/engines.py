@@ -35,7 +35,7 @@ from email.utils import parsedate_to_datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-SITE = os.environ.get("SITE_URL", "https://ivanjalda.github.io/Rastreador-de-Precios/").rstrip("/") + "/"
+SITE = os.environ.get("SITE_URL", "https://promozia.com/").rstrip("/") + "/"
 NOW = datetime.now(timezone.utc)
 UA = "Mozilla/5.0 (compatible; RastreadorDePrecios/1.0; +%s)" % SITE
 

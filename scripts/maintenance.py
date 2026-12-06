@@ -23,7 +23,7 @@ from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-SITE = os.environ.get("SITE_URL", "https://ivanjalda.github.io/Rastreador-de-Precios/").rstrip("/") + "/"
+SITE = os.environ.get("SITE_URL", "https://promozia.com/").rstrip("/") + "/"
 REPO = os.environ.get("GITHUB_REPOSITORY", "")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 API = "https://api.github.com/repos/" + REPO

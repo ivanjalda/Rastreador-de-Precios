@@ -26,7 +26,7 @@ from html import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-SITE = os.environ.get("SITE_URL", "https://ivanjalda.github.io/Rastreador-de-Precios/").rstrip("/") + "/"
+SITE = os.environ.get("SITE_URL", "https://promozia.com/").rstrip("/") + "/"
 BRAND = os.environ.get("BRAND_NAME", "Rastreador de Precios")
 NEW_PER_DAY = 3
 MAX_DEALS_PER_PAGE = 24
