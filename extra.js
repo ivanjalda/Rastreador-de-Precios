@@ -28,7 +28,7 @@
       freeName: "Gratis", freePrice: "0 €", freeList: ["Ofertas de más de 130 tiendas fiables", "Cupones y códigos descuento", "Muestras gratis", "🔔 3 alertas personales en Telegram y un resumen al día", "Favoritos en tu espacio", "Asistente 24 h"],
       premName: "Premium", premPrice: "Próximamente", premList: ["Todo lo del plan Gratis", "🔔 Alertas ilimitadas y al instante en tu Telegram, al precio que tú elijas", "⚡ Errores de precio y chollos flash antes que nadie", "🏷️ Cupones nuevos en cuanto salen", "📈 Historial completo de precios", "🇪🇸🇺🇸 Comparación España vs EE. UU."],
       freeBtn: "Empezar gratis", premBtn: "Avísame cuando abra",
-      premNote: "Te avisaremos en cuanto Premium esté disponible.",
+      premNote: "Premium abre muy pronto. Entra gratis con tu cuenta de Google y te avisaremos por correo el primer día, con el precio de lanzamiento.", premIn: "¡Listo! Estás en la lista: te avisaremos al correo de tu cuenta en cuanto abra Premium.",
       admin: "🛠️ Panel del dueño", adminSub: "Cómo va la web, en directo",
       engines: "Motores", stores: "Tiendas", sources: "Conexiones",
       eTracker: "Rastreador de eBay", eEngine: "Motor anti falsas rebajas", eTg: "Avisos de Telegram",
@@ -60,7 +60,7 @@
       freeName: "Free", freePrice: "$0", freeList: ["Deals from 130+ trusted stores", "Coupons and promo codes", "Free samples", "🔔 3 personal Telegram alerts and a daily digest", "Favorites in your space", "24/7 assistant"],
       premName: "Premium", premPrice: "Coming soon", premList: ["Everything in Free", "🔔 Unlimited instant alerts in your Telegram, at the price you choose", "⚡ Price errors and flash deals first", "🏷️ New coupons as soon as they drop", "📈 Full price history", "🇪🇸🇺🇸 Spain vs USA comparison"],
       freeBtn: "Start free", premBtn: "Notify me when it opens",
-      premNote: "We'll let you know as soon as Premium is available.",
+      premNote: "Premium opens very soon. Sign in free with your Google account and we'll email you on day one, with the launch price.", premIn: "You're on the list! We'll email the address on your account as soon as Premium opens.",
       admin: "🛠️ Owner panel", adminSub: "How the site is doing, live",
       engines: "Engines", stores: "Stores", sources: "Connections",
       eTracker: "eBay tracker", eEngine: "Fake-sale engine", eTg: "Telegram alerts",
@@ -175,7 +175,7 @@
     return baseCard(d).replace(`${T().verified}</button></span>`, `${T().verified}</button>${btn}</span>`);
   };
 
-  window.premNotify = function () { openModal(`<h3>⭐ Premium</h3><p>${tx().premNote}</p>`); };
+  window.premNotify = function () { const t = tx(); try { localStorage.setItem("pz_premium_interest", "1"); } catch (e) {} openModal(USER ? `<h3>⭐ Premium</h3><p>${t.premIn}</p>` : `<h3>⭐ Premium</h3><p>${t.premNote}</p><button class="go" style="margin-top:14px;width:100%" onclick="closeModal();doLogin()">${t.login}</button>`); };
 
   /* ---------- planes ---------- */
   function plansHTML() {

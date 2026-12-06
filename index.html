@@ -702,8 +702,8 @@ openModal(`<h3>🔔 ${es?"Tus alertas personales en Telegram":"Your personal Tel
 } else {
 openModal(`<h3>🔔 ${es?"Alertas personales en Telegram":"Personal Telegram alerts"}</h3>
 <p>${es?"Estamos terminando de activar el bot de Promozia. Muy pronto podrás recibir en privado tus alertas de precios, cupones y muestras gratis.":"We're finishing the Promozia bot. Very soon you'll get your price, coupon and free sample alerts privately."}</p>
-<p class="meta" style="margin-top:10px">${es?"Mientras tanto, entra con tu cuenta en «Mi espacio» y guarda tus favoritos.":"Meanwhile, sign in under «My space» and save your favorites."}</p>
-<button class="go" style="margin-top:14px;width:100%" onclick="closeModal();go('me')">${es?"Ir a Mi espacio":"Go to My space"}</button>`);
+<p class="meta" style="margin-top:10px">${es?"Entra gratis con tu cuenta de Google y te avisamos por correo el día que se active, con tus favoritos guardados.":"Sign in free with your Google account and we'll email you the day it goes live, with your favorites saved."}</p>
+<button class="go" style="margin-top:14px;width:100%" onclick="closeModal();window.doLogin?doLogin():go('me')">${es?"Entrar gratis con Google":"Sign in free with Google"}</button>`);
 }
 }
 
