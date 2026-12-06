@@ -25,8 +25,8 @@
       login: "Entrar con Google", logout: "Salir", loginSoon: "El acceso con cuenta llega muy pronto. Mientras tanto, tus favoritos se guardan en este dispositivo.",
       hello: "Hola", plan: "Tu plan", free: "Gratis",
       plansTitle: "💎 Elige tu plan", plansSub: "Empieza gratis. Pásate a Premium cuando quieras más.",
-      freeName: "Gratis", freePrice: "0 €", freeList: ["Todas las ofertas verificadas", "Filtros -50% / -60% / -70%", "España y EE. UU.", "Favoritos en tu espacio", "Asistente virtual"],
-      premName: "Premium", premPrice: "Próximamente", premList: ["Todo lo del plan Gratis", "🔔 Avisos por Telegram al precio que tú elijas", "⚡ Errores de precio y chollos flash antes que nadie", "📈 Historial completo de precios", "📬 Resumen diario por correo", "🇪🇸🇺🇸 Comparación España vs EE. UU. con envío"],
+      freeName: "Gratis", freePrice: "0 €", freeList: ["Ofertas de más de 130 tiendas fiables", "Cupones y códigos descuento", "Muestras gratis", "🔔 3 alertas personales en Telegram y un resumen al día", "Favoritos en tu espacio", "Asistente 24 h"],
+      premName: "Premium", premPrice: "Próximamente", premList: ["Todo lo del plan Gratis", "🔔 Alertas ilimitadas y al instante en tu Telegram, al precio que tú elijas", "⚡ Errores de precio y chollos flash antes que nadie", "🏷️ Cupones nuevos en cuanto salen", "📈 Historial completo de precios", "🇪🇸🇺🇸 Comparación España vs EE. UU."],
       freeBtn: "Empezar gratis", premBtn: "Avísame cuando abra",
       premNote: "Te avisaremos en cuanto Premium esté disponible.",
       admin: "🛠️ Panel del dueño", adminSub: "Cómo va la web, en directo",
@@ -37,13 +37,18 @@
       sk: { store_not_verified: "tienda sin verificar", price_too_old: "precio de más de 48 h", no_valid_offer: "sin oferta válida", bad_menu: "fuera de menú" },
       botTitle: "Asistente", botHi: "¡Hola! Soy el asistente del Rastreador. Puedo buscarte ofertas o explicarte cómo funcionamos. ¿Qué necesitas?",
       botPh: "Escribe aquí… (ej. «PS5», «Hugo Boss»)", send: "Enviar",
-      chips: ["🔥 Mejores chollos", "🛡️ ¿Es fiable?", "📉 Falsas rebajas", "💎 Premium", "📬 Contacto"],
+      chips: ["🔥 Mejores chollos", "🏷️ Cupones", "🎁 Muestras gratis", "🔔 Alertas Telegram", "🛡️ ¿Es fiable?", "💎 Premium", "📬 Contacto"],
       found: "Esto es lo que tengo ahora mismo:", notFound: "Ahora mismo no tengo ofertas verificadas de eso. Lo guardo en el radar: en cuanto aparezca un precio real que pase los filtros, saldrá en la web.",
       top: "Los mejores chollos de ahora:", topEmpty: "Estamos reuniendo los primeros precios reales. ¡Vuelve pronto o guarda productos en favoritos!",
       aTrust: "Solo mostramos tiendas que cumplen 5 requisitos: empresa con datos legales, opiniones reales, pago protegido, devoluciones de al menos 14 días y plazos de envío reales. Pulsa «🛡️ Tienda verificada» en cualquier producto para ver las pruebas.",
       aFake: "Guardamos el precio real de cada producto y calculamos su media de los últimos 90 días. El % de ahorro se mide contra esa media, nunca contra el precio tachado de la tienda.",
       aPrem: "Premium te avisará por Telegram al precio que elijas, con chollos flash antes que nadie e historial completo. Abre muy pronto: mira la sección «Elige tu plan».",
-      aContact: "Puedes escribirnos a community16jalda@gmail.com.",
+      aContact: "Escríbenos a <a href=\"mailto:info@promozia.com\">info@promozia.com</a> y te respondemos lo antes posible. También puedes escribir tu duda aquí y pulsar «Enviar a una persona».",
+      aCoupon: "Tenemos los cupones y códigos descuento de hoy de tiendas fiables, en el menú «🏷️ Cupones». Si el cupón tiene código, pulsa «Copiar código» y pégalo al pagar en la tienda.",
+      aFree: "En «🎁 Gratis» tienes muestras que regalan las marcas (con el enlace para pedirlas) y webs donde la gente regala cosas de segunda mano.",
+      aTg: "Con Telegram recibes en privado las alertas de lo que tú busques: pulsa «🔔 Alertas gratis en Telegram» en el inicio. Gratis: 3 alertas y un resumen al día; Premium: ilimitadas y al instante.",
+      aBuy: "Promozia no vende ni envía productos: te llevamos a la oferta y compras directamente en la tienda, con su pago, envío y devolución. Para un pedido, escribe a la tienda donde compraste.",
+      human: "Enviar a una persona", sentOk: "¡Enviado! Te respondemos lo antes posible.", unknown: "No tengo esa respuesta todavía. Puedes enviar tu pregunta a una persona del equipo:",
       aHelp: "Puedo buscar productos (escribe una marca o un producto), enseñarte los mejores chollos o explicarte cómo verificamos tiendas y precios."
     },
     en: {
@@ -52,8 +57,8 @@
       login: "Sign in with Google", logout: "Sign out", loginSoon: "Account sign-in is coming very soon. Meanwhile your favorites are saved on this device.",
       hello: "Hi", plan: "Your plan", free: "Free",
       plansTitle: "💎 Choose your plan", plansSub: "Start free. Upgrade to Premium whenever you want more.",
-      freeName: "Free", freePrice: "$0", freeList: ["All verified deals", "-50% / -60% / -70% filters", "Spain and USA", "Favorites in your space", "Virtual assistant"],
-      premName: "Premium", premPrice: "Coming soon", premList: ["Everything in Free", "🔔 Telegram alerts at the price you choose", "⚡ Price errors and flash deals first", "📈 Full price history", "📬 Daily email digest", "🇪🇸🇺🇸 Spain vs USA comparison with shipping"],
+      freeName: "Free", freePrice: "$0", freeList: ["Deals from 130+ trusted stores", "Coupons and promo codes", "Free samples", "🔔 3 personal Telegram alerts and a daily digest", "Favorites in your space", "24/7 assistant"],
+      premName: "Premium", premPrice: "Coming soon", premList: ["Everything in Free", "🔔 Unlimited instant alerts in your Telegram, at the price you choose", "⚡ Price errors and flash deals first", "🏷️ New coupons as soon as they drop", "📈 Full price history", "🇪🇸🇺🇸 Spain vs USA comparison"],
       freeBtn: "Start free", premBtn: "Notify me when it opens",
       premNote: "We'll let you know as soon as Premium is available.",
       admin: "🛠️ Owner panel", adminSub: "How the site is doing, live",
@@ -64,13 +69,18 @@
       sk: { store_not_verified: "store not verified", price_too_old: "price older than 48 h", no_valid_offer: "no valid offer", bad_menu: "outside menus" },
       botTitle: "Assistant", botHi: "Hi! I'm the Promozia assistant. I can find deals for you or explain how we work. What do you need?",
       botPh: "Type here… (e.g. «PS5», «Hugo Boss»)", send: "Send",
-      chips: ["🔥 Top deals", "🛡️ Is it reliable?", "📉 Fake sales", "💎 Premium", "📬 Contact"],
+      chips: ["🔥 Top deals", "🏷️ Coupons", "🎁 Free samples", "🔔 Telegram alerts", "🛡️ Is it reliable?", "💎 Premium", "📬 Contact"],
       found: "Here's what I have right now:", notFound: "I have no verified deals for that right now. It's on the radar: as soon as a real price passes our filters, it will show up on the site.",
       top: "Today's top deals:", topEmpty: "We're gathering the first real prices. Come back soon or save products to favorites!",
       aTrust: "We only show stores that meet 5 requirements: legal company details, real reviews, protected payment, returns within at least 14 days and real shipping times. Tap «🛡️ Verified store» on any product to see the proof.",
       aFake: "We record each product's real price and calculate its 90-day average. Savings are measured against that average, never against the store's crossed-out price.",
       aPrem: "Premium will alert you on Telegram at the price you choose, with flash deals first and full price history. Opening very soon: see «Choose your plan».",
-      aContact: "You can write to us at community16jalda@gmail.com.",
+      aContact: "Email us at <a href=\"mailto:info@promozia.com\">info@promozia.com</a> and we will get back to you soon. You can also type your question here and tap «Send to a person».",
+      aCoupon: "Today's coupons and promo codes from trusted stores are in the «🏷️ Coupons» menu. If a coupon has a code, tap «Copy code» and paste it at checkout in the store.",
+      aFree: "In «🎁 Free» you'll find samples brands give away (with the link to request them) and sites where people give away second-hand items.",
+      aTg: "With Telegram you get private alerts for whatever you're looking for: tap «🔔 Free Telegram alerts» on the home page. Free: 3 alerts and a daily digest; Premium: unlimited and instant.",
+      aBuy: "Promozia doesn't sell or ship products: we take you to the deal and you buy directly from the store, with its payment, shipping and returns. For an order, contact the store where you bought.",
+      human: "Send to a person", sentOk: "Sent! We'll get back to you soon.", unknown: "I don't have that answer yet. You can send your question to a person on our team:",
       aHelp: "I can search products (type a brand or product), show today's top deals or explain how we verify stores and prices."
     }
   };
@@ -254,13 +264,30 @@ function answer(q) {
     if (has("chollo", "mejor", "top", "best", "deal")) { const ds = D.deals.filter((d) => d.region === S.region); if (ds.length) return t.top + "<br>" + list(ds); const os = (typeof OFF !== "undefined" ? OFF : []).filter((o) => o.region === S.region).sort((a, b) => (b.temp || 0) - (a.temp || 0)); return os.length ? t.top + "<br>" + offList(os) : t.topEmpty; }
     if (has("fiab", "estafa", "seguro", "verific", "reliab", "scam", "safe", "trust")) return t.aTrust;
     if (has("falsa", "rebaja", "media", "fake", "average", "sale")) return t.aFake;
-    if (has("premium", "telegram", "suscrip", "plan", "pagar", "subscri")) return t.aPrem;
+    if (has("cupon", "cupón", "coupon", "codigo", "código", "code", "promo")) return t.aCoupon;
+    if (has("gratis", "muestra", "free", "sample", "regal")) return t.aFree;
+    if (has("telegram", "alerta", "alert", "aviso")) return t.aTg;
+    if (has("pedido", "order", "envío", "envio", "shipping", "devol", "return", "reembolso", "refund", "comprar", "buy")) return t.aBuy;
+    if (has("premium", "suscrip", "plan", "pagar", "precio del", "subscri", "price of")) return t.aPrem;
     if (has("contact", "correo", "email", "mail")) return t.aContact;
     if (has("hola", "ayuda", "help", "hello", "hi ")) return t.aHelp;
     const words = s.split(/\s+/).filter((w) => w.length > 1);
     const ds = D.deals.filter((d) => words.every((w) => (d.name + " " + d.brand).toLowerCase().includes(w)));
-    if (ds.length) return t.found + "<br>" + list(ds); const os = (typeof OFF !== "undefined" ? OFF : []).filter((o) => o.region === S.region && words.every((w) => (o.title + " " + o.store).toLowerCase().includes(w))); return os.length ? t.found + "<br>" + offList(os) : t.notFound;
+    if (ds.length) return t.found + "<br>" + list(ds); const os = (typeof OFF !== "undefined" ? OFF : []).filter((o) => o.region === S.region && words.every((w) => (o.title + " " + o.store).toLowerCase().includes(w))); if (os.length) return t.found + "<br>" + offList(os);
+    LASTQ = q; return (words.length > 3 ? t.unknown : t.notFound + "<br>" + t.unknown) + `<br><button class="mebtn" style="margin-top:6px" onclick="sendHuman()">${t.human}</button>`;
   }
+  let LASTQ = "";
+  /* Lo que el asistente no sabe se pasa a una persona: al Telegram del equipo (si el bot está activo) o por correo */
+  window.sendHuman = function () {
+    const t = tx(), tg = (typeof TG !== "undefined" && TG) || {};
+    if (tg.worker_url) {
+      fetch(tg.worker_url.replace(/\/$/, "") + "/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ msg: LASTQ, lang: S.lang, region: S.region, page: location.href }) })
+        .then((r) => say(r.ok ? t.sentOk : t.aContact)).catch(() => say(t.aContact));
+    } else {
+      location.href = "mailto:info@promozia.com?subject=" + encodeURIComponent("Promozia") + "&body=" + encodeURIComponent(LASTQ);
+      say(t.aContact);
+    }
+  };
   function ask(q) { if (!q.trim()) return; say(esc(q), "u"); setTimeout(() => say(answer(q)), 250); }
   function botLang() {
     const t = tx();

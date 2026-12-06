@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Promozia · Ofertas reales, muestras gratis, importación segura y noticias de consumo</title>
-<meta name="description" content="Ofertas reales de tiendas fiables en España y EE. UU., actualizadas cada 3 horas: moda, tecnología, supermercado, belleza, viajes, cupones y códigos descuento, muestras gratis, importación internacional con aduanas gestionadas y cuenta atrás para las próximas rebajas.">
+<title>Promozia · El mejor precio real, cupones y muestras gratis</title>
+<meta name="description" content="Promozia: el mejor precio real en tiendas fiables de EE. UU. y España, actualizado cada 3 horas. Cupones, códigos descuento, muestras gratis y alertas personales en Telegram. The best real price, coupons and free samples.">
 <meta name="theme-color" content="#ffffff">
-<meta property="og:title" content="Promozia · Ofertas reales, no falsas rebajas e importación segura">
-<meta property="og:description" content="Ofertas reales de tiendas fiables, muestras gratis, pagos seguros con Stripe y cuenta atrás de rebajas. España y EE. UU.">
+<meta property="og:title" content="Promozia · El mejor precio real, cupones y muestras gratis">
+<meta property="og:description" content="Ofertas reales de tiendas fiables, cupones, muestras gratis y cuenta atrás de rebajas. EE. UU. y España.">
 <link rel="icon" type="image/png" href="assets/logo.png">
 <meta name="msvalidate.01" content="1303C52AFCE3F45C2C819132F1E05D2C">
 <link rel="canonical" href="https://promozia.com/">
@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://promozia.com/assets/og.png">
 <link rel="apple-touch-icon" href="assets/logo.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Promozia","url":"https://promozia.com/","logo":"https://promozia.com/assets/logo.png","parentOrganization":{"@type":"Organization","name":"Community16 LLC","address":{"@type":"PostalAddress","streetAddress":"500 4th St NW, Suite 102 #1327","addressLocality":"Albuquerque","addressRegion":"NM","postalCode":"87102","addressCountry":"US"},"email":"community16jalda@gmail.com","telephone":"+1 505 437 5675"}}},{"@type":"WebSite","name":"Promozia","alternateName":"Promozia","url":"https://promozia.com/","inLanguage":["es","en"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Promozia","url":"https://promozia.com/","logo":"https://promozia.com/assets/logo.png","parentOrganization":{"@type":"Organization","name":"Community16 LLC","address":{"@type":"PostalAddress","streetAddress":"500 4th St NW, Suite 102 #1327","addressLocality":"Albuquerque","addressRegion":"NM","postalCode":"87102","addressCountry":"US"},"email":"info@promozia.com","telephone":"+1 505 437 5675"}}},{"@type":"WebSite","name":"Promozia","alternateName":"Promozia","url":"https://promozia.com/","inLanguage":["es","en"]}]}</script>
 <script>try{var th=localStorage.getItem("theme");if(th)document.documentElement.dataset.theme=th;}catch(e){}</script>
 <style>
 :root{
@@ -86,6 +86,7 @@ aside .box{position:sticky;top:130px}
 .hero h1{font-size:clamp(26px,4vw,44px);line-height:1.12;margin-bottom:10px}
 .hero h1 span{color:var(--gold)}
 .hero p{color:var(--muted);max-width:100%;font-size:16px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.ctas button{padding:12px 18px;border-radius:999px;font-weight:800;font-size:15px}.cta1{background:linear-gradient(135deg,var(--acc2),var(--acc));color:var(--onacc);box-shadow:0 4px 14px color-mix(in srgb,var(--acc) 40%,transparent)}.cta2{background:var(--card);border:1px solid var(--acc)!important;color:var(--gold)}
 .hk{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:20px;width:100%}
 .hkp{background:var(--bg2);border-radius:14px;padding:12px 16px;width:100%}
 .hkp b{display:block;font-size:24px;color:var(--gold)}
@@ -187,7 +188,7 @@ h2 a.more{margin-left:auto;font-size:13px;color:var(--gold);font-weight:700}
 .modal li{list-style:none;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
 .modal .x{float:right;font-size:24px;color:var(--muted)}
 
-/* Pie de página con enlaces legales y pasarela protegida por Stripe de Community16 LLC */
+/* Pie de página con enlaces legales */
 footer{border-top:1px solid var(--line);margin-top:40px;padding:36px 0;color:var(--muted);font-size:13px;background:var(--card);width:100%}
 footer .cols{display:grid;grid-template-columns:1fr;gap:28px;width:100%}
 @media (min-width: 900px) {
@@ -208,7 +209,7 @@ footer a:hover{color:var(--gold)}
 <header>
 <div class="wrap">
 <div class="top">
-<a class="logo" href="#" onclick="go('inicio');return false"><img src="assets/logo.png" alt="Promozia" width="34" height="34" style="border-radius:10px"> <b>Rastreador</b>&nbsp;<i>de Precios</i></a>
+<a class="logo" href="#" onclick="go('inicio');return false"><img src="assets/logo.png" alt="Promozia" width="34" height="34" style="border-radius:10px"> <span><b>Promo</b><i>zia</i></span></a>
 <div class="search"><input id="q" type="search" oninput="render()"></div>
 <div class="tg" id="toggles"></div>
 </div>
@@ -224,7 +225,7 @@ footer a:hover{color:var(--gold)}
 
 <script>
 const L = {
-es:{title:"Promozia · Ofertas reales, muestras gratis, importación segura y noticias de consumo",search:"Busca un producto, marca, tienda o envío internacional…",
+es:{title:"Promozia · El mejor precio real, cupones y muestras gratis",search:"Busca un producto, servicio, marca o tienda…",
 menus:{inicio:"🏠 Inicio",moda:"👕 Moda",tecnologia:"💻 Tecnología",supermercado:"🛒 Supermercado",belleza:"✨ Belleza",viajes:"✈️ Viajes",internacional:"🌍 Internacional",cupones:"🏷️ Cupones",gratis:"🎁 Gratis"},
 sections:{
 mujer:["Mujer","Ropa de marca para mujer"],hombre:["Hombre","Ropa de marca para hombre"],"calzado-complementos":["Calzado y complementos","Zapatillas, bolsos, relojes…"],"outlets-ventas-privadas":["Outlets y ventas privadas","Clubes de venta y liquidaciones"],
@@ -232,12 +233,12 @@ mujer:["Mujer","Ropa de marca para mujer"],hombre:["Hombre","Ropa de marca para 
 despensa:["Despensa y básicos","Precio por kilo y por litro"],bebidas:["Bebidas","Agua, café, refrescos, bodega"],"proteinas-saludable":["Proteinas y saludable",""],"packs-ahorro":["Packs ahorro","Cuánto sale de verdad cada unidad"],liquidaciones:["Liquidaciones","Por fecha de consumo preferente"],
 "cremas-serums":["Cremas y sérums","Precio per mililitro"],alternativas:["Alternativas más baratas","Misma fórmula, menos precio"],"tratamientos-clinicas":["Tratamientos y clínicas","Bótox, rellenos, cirugías"],
 vuelos:["Vuelos","Los más baratos por destino"],"cuando-volar":["Cuándo volar y comprar","Día, hora y antelación con datos reales"],"ofertas-vuelos":["Ofertas de vuelos","Bajadas fuertes de precio"],"vuelo-hotel":["Vuelo + hotel",""],hoteles:["Hoteles",""],apartamentos:["Apartamentos y casas",""],"entradas-atracciones":["Entradas y atracciones","Parques, museos, monumentos"],
-"importacion-usa":["EE. UU. con aduanas gestionadas","Compra en EE. UU. con tasas incluidas y entrega garantizada"],"importacion-asia":["Asia y Global con envío seguro","Envíos directos auditados con protección de pago Stripe"],"garantias-aduanas":["Garantías de importación","Sin sorpresas en aduanas, despacho incluido"],
+"importacion-usa":["Tiendas internacionales","Amazon, eBay y grandes tiendas que envían a otros países"],"importacion-asia":["Desde Asia","AliExpress, Shein y Miravia"],"garantias-aduanas":["Impuestos y aduanas","Qué puede sumarse al precio y dónde consultarlo"],
 muestras:["Muestras gratis","Productos que las marcas regalan para probar"],"segunda-mano":["Regalos de segunda mano","Cosas que la gente regala en webs de segunda mano"]
 },
 all:"Todo",anyDrop:"Cualquier bajada",orMore:" o más",
-h1:"Ofertas <span>reales</span>, importación segura y sin falsas rebajas.",
-intro:"Cada 3 horas revisamos las mejores ofertas publicadas en España, EE. UU. e internacional. Garantizamos pagos protegidos a través de Stripe de Community16 LLC, despacho de aduanas gestionado y tiendas 100% fiables.",
+h1:"El <span>mejor precio real</span>, cupones y muestras gratis.",
+intro:"Promozia revisa cada 3 horas las ofertas de más de 130 tiendas fiables de España y EE. UU. y te enseña solo las buenas: precios de productos y servicios por secciones, cupones, códigos descuento y muestras gratis. Gratis para ti. Con alertas personales en Telegram.",
 k1:"Ofertas vivas",k2:"Tiendas fiables",k3:"Cosas gratis",k4:"Noticias de hoy",k5:"Actualizado",
 clocks:"⏳ Próximas campañas",live:"¡En marcha!",days:"días",hours:"horas",mins:"min",secs:"seg",
 deals:"🔥 Ofertas de hoy en tiendas fiables",dealsSub:"las más votadas y las más nuevas",verifiedDeals:"🛡️ Ofertas verificadas con historial de 90 días",
@@ -245,25 +246,25 @@ empty:"Ahora mismo no hay ofertas en esta selección. Se actualiza sola cada 3 h
 newsL:"📰 Actualidad de consumo",newsR:"🏷️ Noticias de ofertas",newsEmpty:"Las noticias se cargan en la próxima actualización.",
 cpTitle:"🏷️ Cupones de hoy",cpMore:"Ver todos los cupones →",cpSub:"códigos descuento de tiendas fiables, compartidos por la comunidad",cpEmpty:"Los cupones se cargan en la próxima actualización (cada 3 horas).",cpUse:"Usar cupón",cpCopy:"Copiar código",cpCopied:"¡Copiado!",cpComm:"Comunidades de cupones",cpCommSub:"Webs donde miles de personas comparten códigos descuento cada día.",freeTitle:"🎁 Gratis hoy",freeMore:"Ver todo lo gratis →",freeEmpty:"Las muestras gratis se cargan en la próxima actualización.",
 how:"Cómo conseguirlo",seeOffer:"Ver oferta ahora",storeTrust:"🛡️ Tienda fiable",byStore:"según la tienda",at:"en",via:"vía",
-where:"🏬 Tiendas fiables que vigilamos",whereSub:"grandes cadenas con datos legales, pago protegido por Stripe y devoluciones",liveOffers:"ofertas vivas",
+where:"🏬 Tiendas fiables que vigilamos",whereSub:"grandes cadenas con datos legales, pago protegido y devoluciones",liveOffers:"ofertas vivas",
 explore:"🧭 Explora por menú",
 prem:"⭐ Radar Premium",premSoon:"Próximamente",
-premList:["🔔 Avisos al instante del precio que tú elijas para cada producto","⚡ Errores de precio y chollos flash antes que nadie","📈 Historial completo de precios de cada producto","🇪🇸🇺🇸 Comparación España vs EE. UU. con envío incluido y aduanas gestionadas","📬 Resumen diario por correo con los mejores chollos"],
+premList:["🔔 Avisos al instante del precio que tú elijas para cada producto","⚡ Errores de precio y chollos flash antes que nadie","📈 Historial completo de precios de cada producto","🇪🇸🇺🇸 Comparación España vs EE. UU. con el envío incluido","📬 Resumen diario por correo con los mejores chollos"],
 bestAt:"Mejor precio en",avg:"media 90 días",verified:"🛡️ Tienda verificada",
 sh:"Webs donde la gente regala cosas",shSub:"Enlaces directos a la sección de regalos de cada web. Quedas con la persona que lo regala; nunca pagues por adelantado.",shLive:"Regalos publicados ahora",
-aboutTxt:"Ofertas reales de tiendas fiables y pasarela de pago segura operada por Community16 LLC vía Stripe. Actualizado cada 3 horas.",
+aboutTxt:"Promozia encuentra el mejor precio real en tiendas fiables, con cupones y muestras gratis. No vendemos ni cobramos los productos: compras directamente en la tienda. Actualizado cada 3 horas.",
 info:"Información",howStores:"Cómo elegimos las tiendas",aff:"Enlaces y fuentes",priv:"Privacidad",legal:"Aviso legal",alerts:"Avisos",tgSoon:"Canal de Telegram (muy pronto)",sources:"Fuentes",
-crit:["Empresa con datos legales visibles","Opiniones reales de clientes con buena nota","Pago protegido mediante Stripe y tarjeta","Devoluciones en al menos 14 días","Plazos de envío reales y país desde el que se envía"],
+crit:["Empresa con datos legales visibles","Opiniones reales de clientes con buena nota","Pago protegido (tarjeta o PayPal)","Devoluciones en al menos 14 días","Plazos de envío reales y país desde el que se envía"],
 critTitle:"Cómo elegimos las tiendas",critIntro:"Solo publicamos ofertas de grandes tiendas y plataformas que cumplen estos 5 puntos:",critEnd:"Las ofertas de cualquier otra tienda se descartan automáticamente.",
 howTitle:"Cómo detectamos una falsa rebaja",howTxt:"Muchas tiendas suben el precio antes de rebajarlo. Por eso guardamos el precio real de cada producto y calculamos su media de los últimos 90 días.",
 howList:["🔴 <b>Mínimo Histórico</b>: el precio de hoy es el más bajo de los últimos 90 días.","🟡 <b>Por debajo de la media</b>: más barato que su precio medio real.","🟡 <b>Más barato que en Outlet</b>: más barato que en los outlets que comparamos.","El porcentaje de ahorro aparece cuando el producto tiene al menos 30 días de historial."],
 storeChecked:"Verificada según nuestros criterios",checkedOn:"revisado el",shipsFrom:"envía desde",proof:"Ver la prueba",storeNote:"Revisamos cómo funciona la tienda en general e indicamos dónde comprobar cada punto.",
-affTxt:"Las ofertas de la comunidad enlazan a su fuente pública, con pasarela de pago segura operada por Community16 LLC a través de Stripe. Algunos enlaces pueden ser de afiliación sin coste extra para ti.",
+affTxt:"Las ofertas de la comunidad enlazan a su fuente pública (Chollometro, dealnews, Slickdeals…), donde está el enlace a la tienda. Algunos enlaces pueden ser de afiliación: si compras a través de ellos podemos recibir una comisión, sin coste extra para ti. El orden depende solo de los votos y de la fecha.",
 privTxt:"Esta web no usa cookies intrusivas. Medimos las visitas de forma anónima y protegemos tus datos bajo los estándares de Community16 LLC.",
-legalTxt:"Los precios cambian con frecuencia: el precio válido es el de la tienda en el momento de la compra. Pagos procesados de forma segura mediante Stripe por Community16 LLC.",
+legalTxt:"Los precios cambian con frecuencia: el precio válido es el de la tienda en el momento de la compra. Promozia no vende productos: la compra, el pago y el envío los gestiona cada tienda.",
 owner:"Titular",contact:"Contacto",region:{es:"España",us:"EE. UU."},day:"☀️",night:"🌙",ago:"hace",now:"ahora",
 mn:{moda:"Moda",tecnologia:"Tecnología",supermercado:"Supermercado",belleza:"Belleza",viajes:"Viajes",internacional:"Internacional",otros:"Varios"}},
-en:{title:"Promozia · Real deals, freebies, secure international shipping and consumer news",search:"Search a product, brand, store or international shipping…",
+en:{title:"Promozia · The best real price, coupons and free samples",search:"Search a product, service, brand or store…",
 menus:{inicio:"🏠 Home",moda:"👕 Fashion",tecnologia:"💻 Tech",supermercado:"🛒 Grocery",belleza:"✨ Beauty",viajes:"✈️ Travel",internacional:"🌍 International",cupones:"🏷️ Coupons",gratis:"🎁 Free"},
 sections:{
 mujer:["Women","Designer clothing for women"],hombre:["Men","Designer clothing for men"],"calzado-complementos":["Shoes & accessories","Sneakers, bags, watches…"],"outlets-ventas-privadas":["Outlets & private sales","Flash sales and clearance"],
@@ -271,12 +272,12 @@ mujer:["Women","Designer clothing for women"],hombre:["Men","Designer clothing f
 despensa:["Pantry staples","Price per kilo and per liter"],bebidas:["Drinks","Water, coffee, soda, wine"],"proteinas-saludable":["Protein & healthy",""],"packs-ahorro":["Value packs","What each unit really costs"],liquidaciones:["Clearance","Best-before date deals"],
 "cremas-serums":["Creams & serums","Price per milliliter"],alternativas:["Cheaper alternatives","Same formula, lower price"],"tratamientos-clinicas":["Treatments & clinics","Botox, fillers, surgery"],
 vuelos:["Flights","Cheapest by destination"],"cuando-volar":["When to fly & book","Day, time and lead time from real data"],"ofertas-vuelos":["Flight deals","Big price drops"],"vuelo-hotel":["Flight + hotel",""],hoteles:["Hotels",""],apartamentos:["Apartments & homes",""],"entradas-atracciones":["Tickets & attractions","Parks, museums, landmarks"],
-"importacion-usa":["US with customs managed","Buy in the US with taxes included and guaranteed delivery"],"importacion-asia":["Asia & Global with secure shipping","Direct audited shipments with Stripe payment protection"],"garantias-aduanas":["Import guarantees","No surprises at customs, clearance included"],
+"importacion-usa":["International stores","Amazon, eBay and big stores that ship abroad"],"importacion-asia":["From Asia","AliExpress, Shein and Miravia"],"garantias-aduanas":["Taxes and customs","What can be added to the price and where to check"],
 muestras:["Free samples","Products brands give away to try"],"segunda-mano":["Free second-hand stuff","Things people give away on second-hand sites"]
 },
 all:"All",anyDrop:"Any drop",orMore:" or more",
-h1:"<span>Real</span> deals, secure import and no fake sales.",
-intro:"Every 3 hours we review the best deals published in Spain, the US and internationally. Guaranteed secure payments through Stripe by Community16 LLC, managed customs clearance and 100% trusted stores.",
+h1:"The <span>best real price</span>, coupons and free samples.",
+intro:"Every 3 hours Promozia checks deals from 130+ trusted stores in the US and Spain and shows you only the good ones: prices on products and services by section, coupons, promo codes and free samples. Free for you. With personal Telegram alerts.",
 k1:"Live deals",k2:"Trusted stores",k3:"Freebies",k4:"News today",k5:"Updated",
 clocks:"⏳ Upcoming sales",live:"Live now!",days:"days",hours:"hours",mins:"min",secs:"sec",
 deals:"🔥 Today's deals from trusted stores",dealsSub:"most voted and newest",verifiedDeals:"🛡️ Verified deals with 90-day history",
@@ -284,26 +285,26 @@ empty:"No deals in this selection right now. It updates itself every 3 hours.",
 newsL:"📰 Consumer news",newsR:"🏷️ Deals news",newsEmpty:"News will load in the next update.",
 cpTitle:"🏷️ Today's coupons",cpMore:"See all coupons →",cpSub:"promo codes from trusted stores, shared by the community",cpEmpty:"Coupons will load in the next update (every 3 hours).",cpUse:"Use coupon",cpCopy:"Copy code",cpCopied:"Copied!",cpComm:"Coupon communities",cpCommSub:"Sites where thousands of people share promo codes every day.",freeTitle:"🎁 Free today",freeMore:"See all freebies →",freeEmpty:"Free samples will load in the next update.",
 how:"How to get it",seeOffer:"See deal now",storeTrust:"🛡️ Trusted store",byStore:"per store",at:"at",via:"via",
-where:"🏬 Trusted stores we watch",whereSub:"big retailers with legal details, Stripe protected payment and returns",liveOffers:"live deals",
+where:"🏬 Trusted stores we watch",whereSub:"big retailers with legal details, protected payment and returns",liveOffers:"live deals",
 explore:"🧭 Browse by menu",
 prem:"⭐ Radar Premium",premSoon:"Coming soon",
-premList:["🔔 Instant alerts at the price you choose for each product","⚡ Price errors and flash deals before anyone else","📈 Full price history for every product","🇪🇸🇺🇸 Spain vs USA comparison with shipping included and customs managed","📬 Daily email digest with the best deals"],
+premList:["🔔 Instant alerts at the price you choose for each product","⚡ Price errors and flash deals before anyone else","📈 Full price history for every product","🇪🇸🇺🇸 Spain vs USA comparison with shipping included","📬 Daily email digest with the best deals"],
 bestAt:"Best price at",avg:"90-day average",verified:"🛡️ Verified store",
 sh:"Sites where people give things away",shSub:"Direct links to each site's free section. Meet the person giving it away; never pay in advance.",shLive:"Free items posted now",
-aboutTxt:"Real deals from trusted stores and secure checkout powered by Community16 LLC via Stripe. Updated every 3 hours.",
+aboutTxt:"Promozia finds the best real price at trusted stores, with coupons and free samples. We do not sell or charge for products: you buy directly from the store. Updated every 3 hours.",
 info:"Information",howStores:"How we choose stores",aff:"Links and sources",priv:"Privacy",legal:"Legal notice",alerts:"Alerts",tgSoon:"Telegram channel (very soon)",sources:"Sources",
-crit:["Company with visible legal details","Real customer reviews with a good rating","Protected payment via Stripe and card","Returns within at least 14 days","Real shipping times and ship-from country"],
+crit:["Company with visible legal details","Real customer reviews with a good rating","Protected payment (card or PayPal)","Returns within at least 14 days","Real shipping times and ship-from country"],
 critTitle:"How we choose stores",critIntro:"We only publish deals from big stores and platforms that meet these 5 points:",critEnd:"Deals from any other store are discarded automatically.",
 howTitle:"How we spot a fake sale",howTxt:"Many stores raise the price before discounting it. That is why we record each product's real price and calculate its average over the last 90 days.",
 howList:["🔴 <b>All-time low</b>: today's price is the lowest of the last 90 days.","🟡 <b>Below average</b>: cheaper than its real average price.","🟡 <b>Cheaper than outlet</b>: cheaper than the outlets we compare.","The savings percentage appears once a product has at least 30 days of history."],
 storeChecked:"Verified by our criteria",checkedOn:"checked on",shipsFrom:"ships from",proof:"See proof",storeNote:"We review how the store works overall and show where to check each point.",
-affTxt:"Community deals link to their public source, with secure checkout powered by Community16 LLC via Stripe. Some links may be affiliate links at no extra cost to you.",
+affTxt:"Community deals link to their public source (Chollometro, dealnews, Slickdeals…), where you will find the store link. Some links may be affiliate links: if you buy through them we may earn a commission at no extra cost to you. Order depends only on votes and date.",
 privTxt:"This site uses no intrusive cookies. We measure visits anonymously and protect your data under Community16 LLC standards.",
-legalTxt:"Prices change often: the valid price is the store's price at the time of purchase. Secure payments processed via Stripe by Community16 LLC.",
+legalTxt:"Prices change often: the valid price is the store's price at the time of purchase. Promozia does not sell products: purchase, payment and shipping are handled by each store.",
 owner:"Owner",contact:"Contact",region:{es:"Spain",us:"USA"},day:"☀️",night:"🌙",ago:"",now:"now",
 mn:{moda:"Fashion",tecnologia:"Tech",supermercado:"Grocery",belleza:"Beauty",viajes:"Travel",internacional:"International",otros:"Misc"}}
 };
-const BADGE_EN = {"Mínimo Histórico":"All-time low","Por debajo de la media de 90 días":"Below 90-day average","Más barato que en Outlet":"Cheaper than outlet","Pack Ahorro Verificado":"Verified value pack","Ahorro neto con puntos":"Net savings with points","Aduanas Incluidas":"Customs Included","Envío Seguro Stripe":"Stripe Secure Shipping"};
+const BADGE_EN = {"Mínimo Histórico":"All-time low","Por debajo de la media de 90 días":"Below 90-day average","Más barato que en Outlet":"Cheaper than outlet","Pack Ahorro Verificado":"Verified value pack","Ahorro neto con puntos":"Net savings with points","Aduanas Incluidas":"Customs Included"};
 const MENU_SECTIONS = {
 moda:["mujer","hombre","calzado-complementos","outlets-ventas-privadas"],
 tecnologia:["moviles-tablets","ordenadores-componentes","gaming-consolas","tv-audio","perifericos"],
@@ -344,7 +345,7 @@ us:[
 {n:"dealnews · Coupons",u:"https://www.dealnews.com/coupons/",es:"Códigos revisados cada día por su equipo de editores.",en:"Codes checked daily by their editors."}]
 };
 const CRIT_KEYS = ["legal_company_data","real_reviews","secure_payment","returns_14_days","real_shipping_times"];
-const OWNER = "Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com · Tel: +1 505 437 5675";
+const OWNER = "Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · info@promozia.com · Tel: +1 505 437 5675";
 
 function pick(k,d){ try{ return localStorage.getItem(k)||d; }catch(e){ return d; } }
 function keep(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
@@ -353,7 +354,7 @@ let S = {menu:"inicio", section:null, band:0,
 lang: pick("lang", (navigator.language||"es").startsWith("es")?"es":"en"),
 region: pick("region", (navigator.language||"").endsWith("US")?"us":"es"),
 theme: pick("theme","light")};
-let D = {deals:[], stores:[]}, ST = null, CAMP = [], NEWS = [], SRC = [], OFF = [], FREE = [], CPN = [], SHOW = {}, DES = null, DIR = {es:[],us:[]}, ENG = null;
+let D = {deals:[], stores:[]}, ST = null, CAMP = [], NEWS = [], SRC = [], OFF = [], FREE = [], CPN = [], TG = null, AFF = {}, SHOW = {}, DES = null, DIR = {es:[],us:[]}, ENG = null;
 const T = () => L[S.lang];
 
 const $ = s => document.querySelector(s);
@@ -425,10 +426,10 @@ return h + `</div>`;
 
 function cardHTML(d){
 const t=T(), b=d.best;
-const badges = d.badges.map(x=>`<span class="bdg ${x==="Mínimo Histórico"?"hist":x.includes("Aduanas")||x.includes("Stripe")?"intl":""}">${esc(badge(x))}</span>`).join("");
+const badges = d.badges.map(x=>`<span class="bdg ${x==="Mínimo Histórico"?"hist":x.includes("Aduanas")?"intl":""}">${esc(badge(x))}</span>`).join("");
 const others = d.others.slice(0,4).map(o=>`<div><span>${esc(o.store_name)}</span><span>${money(o.price,o.currency)}${o.unit_price?` · ${o.unit_price.value}${o.unit_price.label}`:""}</span></div>`).join("");
 return `<article class="card">
-${d.saving_pct && d.saving_pct >= 50 ? `<div class="alert-banner" style="margin:0;border-radius:0;border-top:0;border-left:0;border-right:0;">🔥 <b>¡Chollo Top!</b> Ahorro superior al ${Math.round(d.saving_pct)}% verificado con Stripe de Community16 LLC.</div>` : ""}
+${d.saving_pct && d.saving_pct >= 50 ? `<div class="alert-banner" style="margin:0;border-radius:0;border-top:0;border-left:0;border-right:0;">🔥 <b>¡Chollo Top!</b> Ahorro del ${Math.round(d.saving_pct)}% frente a su precio medio de 90 días.</div>` : ""}
 ${d.image?`<div class="img" style="background-image:url('${esc(safeUrl(d.image))}')"></div>`:""}
 <div class="bd">
 ${badges?`<div class="badges">${badges}</div>`:""}
@@ -447,7 +448,7 @@ function offerHTML(o){
 const t=T();
 const img = o.image ? `<div class="img" style="background-image:url('${esc(safeUrl(o.image))}')"></div>` : `<div class="img">${MENU_EMOJI[o.menu]||"🏷️"}</div>`;
 return `<article class="card">
-${o.disc && o.disc >= 50 ? `<div class="alert-banner" style="margin:0;border-radius:0;border-top:0;border-left:0;border-right:0;">⚡ <b>¡Bajada brutal!</b> -${o.disc}% con pago seguro Stripe.</div>` : ""}
+${o.disc && o.disc >= 50 ? `<div class="alert-banner" style="margin:0;border-radius:0;border-top:0;border-left:0;border-right:0;">⚡ <b>¡Bajada brutal!</b> -${o.disc}% según la tienda.</div>` : ""}
 ${img}<div class="bd">
 <div class="badges"><span class="bdg">${esc(t.mn[o.menu]||o.menu)}</span>${o.temp?`<span class="bdg hot">🔥 ${o.temp}°</span>`:""}</div>
 <h4>${esc(o.title)}</h4>
@@ -455,6 +456,7 @@ ${img}<div class="bd">
 <span class="meta">${t.at} <b>${esc(o.store)}</b> · ${ago(o.published)}</span>
 <span><span class="seal">${t.storeTrust}</span></span>
 <a class="go" href="${esc(safeUrl(o.url))}" target="_blank" rel="nofollow sponsored noopener">⚡ ${t.seeOffer} · ${t.via} ${esc(o.source)}</a>
+${amazonLink(o)}
 </div></article>`;
 }
 
@@ -495,7 +497,7 @@ return `<div class="box"><h3>${title}</h3>${items.length?`<div class="news">${it
 function clocksHTML(){
 const t=T(), today=new Date(); today.setHours(0,0,0,0);
 const list = CAMP.filter(c=>c.region===S.region||c.region==="both").filter(c=>{
-const [y,m,d]=c.date.split("-").map(Number); const end=new Date(y,m-1,d+(c.days||1)); return end>Date.now();}).slice(0,6);
+const [y,m,d]=c.date.split("-").map(Number); const end=new Date(y,m-1,d+(c.days||1)); return end>Date.now();}).slice(0,5);
 if(!list.length) return "";
 return `<h2>${t.clocks}</h2><div class="clocks">${list.map(c=>{
 const [y,m,d]=c.date.split("-").map(Number), start=new Date(y,m-1,d);
@@ -529,11 +531,13 @@ const fr = FREE.filter(x=>x.region===S.region);
 const lang = S.region==="es"?"es":"en";
 const nNews = NEWS.filter(n=>n.lang===lang).length;
 const upd = ENG&&ENG.generated ? new Date(ENG.generated).toLocaleTimeString(S.lang==="es"?"es-ES":"en-US",{hour:"2-digit",minute:"2-digit"}) : "—";
-return `${clocksHTML()}
-<div class="layout">
-<aside class="l col">${newsBox(t.newsL,"consumo")}</aside>
-<div class="main col">
-<section class="hero"><h1>${t.h1}</h1><p>${t.intro}</p>
+return `<section class="hero" style="margin-top:18px"><h1>${t.h1}</h1><p>${t.intro}</p>
+<div class="ctas">
+<button class="cta1" onclick="openTelegram()">🔔 ${S.lang==="es"?"Alertas gratis en Telegram":"Free Telegram alerts"}</button>
+<button class="cta2" onclick="go('cupones')">🏷️ ${S.lang==="es"?"Cupones de hoy":"Today's coupons"}</button>
+<button class="cta2" onclick="go('gratis')">🎁 ${S.lang==="es"?"Muestras gratis":"Free samples"}</button>
+<button class="cta2" onclick="document.getElementById('planes')&&document.getElementById('planes').scrollIntoView({behavior:'smooth'})">⭐ ${S.lang==="es"?"Gratis y Premium":"Free & Premium"}</button>
+</div>
 <div class="hk">
 <div class="hkp"><b>${OFF.filter(o=>o.region===S.region).length}</b><span>${t.k1}</span></div>
 <div class="hkp"><b>${(DIR[S.region]||[]).length}</b><span>${t.k2}</span></div>
@@ -541,12 +545,13 @@ return `${clocksHTML()}
 <div class="hkp"><b>${nNews}</b><span>${t.k4}</span></div>
 <div class="hkp"><b>${upd}</b><span>${t.k5}</span></div>
 </div></section>
+${clocksHTML()}
+<div class="layout">
+<aside class="l col">${newsBox(t.newsL,"consumo")}</aside>
+<div class="main col">
 
-<div class="intl-banner" style="margin-top:20px">
-<h3>🌍 ${S.lang==="es"?"Compra Internacional Segura con Aduanas Incluidas":"Secure International Shopping with Customs Included"}</h3>
-<p style="font-size:14px">${S.lang==="es"?"Community16 LLC gestiona de forma transparente los envíos desde EE. UU. y Asia con pasarela de pago segura Stripe. Sin sorpresas de última hora en aduanas.":"Community16 LLC transparently manages shipments from the US and Asia with Stripe secure checkout. No surprise customs fees."}</p>
-<button class="chip on" style="align-self:flex-start;margin-top:4px" onclick="go('internacional')">${S.lang==="es"?"Ver opciones internacionales →":"View international options →"}</button>
-</div>
+
+
 
 ${barHTML()}
 ${deals.length?`<h2>${t.verifiedDeals}</h2><div class="cards">${deals.slice(0,12).map(cardHTML).join("")}</div>`:""}
@@ -589,16 +594,19 @@ return h;
 }
 
 function internacionalHTML(){
-const t=T(), sec=S.section;
-const q=qv();
-const items = D.deals.filter(d=>d.region===S.region && d.menu==="internacional" && (!sec || d.section===sec) && (!q || (d.name+" "+d.brand).toLowerCase().includes(q)));
-return `<h2 style="margin-top:22px">🌍 ${t.menus.internacional} · ${t.region[S.region]} <small>${S.lang==="es"?"Pago seguro Stripe y aduanas gestionadas por Community16 LLC":"Secure Stripe checkout and managed customs by Community16 LLC"}</small></h2>
+const t=T(), sec=S.section, q=qv(), es=S.lang==="es";
+const GROUPS={"importacion-usa":["amazon","ebay","walmart","target","bestbuy","elcorteingles"],"importacion-asia":["aliexpress","shein","miravia"]};
+const ids = sec&&GROUPS[sec] ? GROUPS[sec] : [].concat(GROUPS["importacion-usa"],GROUPS["importacion-asia"]);
+const items = OFF.filter(o=>o.region===S.region && ids.includes(o.store_id) && (!q || (o.title+" "+o.store).toLowerCase().includes(q)));
+const info = S.region==="es"
+ ? {n:"Agencia Tributaria",u:"https://www.agenciatributaria.es",es:"Las compras de fuera de la Unión Europea pueden pagar IVA y aranceles al llegar. Consulta las normas oficiales antes de comprar.",en:"Purchases from outside the EU may pay VAT and duties on arrival. Check the official rules before buying."}
+ : {n:"U.S. Customs and Border Protection",u:"https://www.cbp.gov",es:"Las compras desde otros países pueden pagar aranceles al entrar en EE. UU. Consulta las normas oficiales antes de comprar.",en:"Purchases from abroad may owe duties when entering the US. Check the official rules before buying."};
+return `<h2 style="margin-top:22px">🌍 ${t.menus.internacional} · ${t.region[S.region]} <small>${es?"ofertas de tiendas fiables que envían desde otros países":"deals from trusted stores that ship from abroad"}</small></h2>
 <div class="bar"><button class="chip ${!sec?"on":""}" onclick="go('internacional')">${t.all}</button>${MENU_SECTIONS.internacional.map(k=>`<button class="chip ${sec===k?"on":""}" onclick="go('internacional','${k}')">${t.sections[k][0]}</button>`).join("")}</div>
-<div class="intl-banner">
-<h3>🛡️ ${S.lang==="es"?"Garantía Total de Importación Community16 LLC":"Community16 LLC Total Import Guarantee"}</h3>
-<p style="font-size:14px">${S.lang==="es"?"Todos los pedidos internacionales de tecnología, moda y complementos cuentan con despacho de aduanas incluido en el precio final y pago procesado de forma segura mediante Stripe. Sin retenciones ni costes ocultos.":"All international tech, fashion and accessory orders include customs clearance in the final price and secure checkout processed via Stripe. No hidden fees."}</p>
-</div>
-${items.length?`<div class="cards">${items.map(cardHTML).join("")}</div>`:emptyMsg()}`;
+<div class="intl-banner"><h3>🧾 ${es?"Antes de comprar fuera: impuestos y aduanas":"Before buying abroad: taxes and customs"}</h3>
+<p style="font-size:14px">${esc(es?info.es:info.en)} <a href="${info.u}" target="_blank" rel="noopener" style="color:var(--blue);font-weight:700">${esc(info.n)} →</a></p>
+<p class="meta">${es?"Promozia no vende ni envía productos: compras directamente en la tienda, con sus condiciones de pago, envío y devolución.":"Promozia does not sell or ship products: you buy directly from the store, under its payment, shipping and return terms."}</p></div>
+${sec==="garantias-aduanas"?"":(items.length?`<div class="cards">${items.map(offerHTML).join("")}</div>`:emptyMsg())}`;
 }
 
 function menuHTML(){
@@ -666,6 +674,38 @@ ${(x.sources||[]).map(s=>`<div class="stat"><span>${esc(s.source)}</span><b styl
 <p class="meta" style="margin-top:6px">${new Date(x.last_run).toLocaleString(es?"es-ES":"en-US")}</p></div>`).join("")}</div>`;
 }
 
+/* Afiliación: etiquetas en data/affiliate.json (vacías hasta que el dueño se dé de alta) */
+function amazonLink(o){
+if(o.store_id==="amazon") return "";
+const tag = (AFF[o.region==="us"?"amazon_us":"amazon_es"]||"").trim();
+const host = o.region==="us"?"www.amazon.com":"www.amazon.es";
+const q = encodeURIComponent(o.title.replace(/[\[\]()|]/g," ").split(" ").slice(0,8).join(" "));
+const u = `https://${host}/s?k=${q}${tag?`&tag=${encodeURIComponent(tag)}`:""}`;
+return `<a class="meta" style="text-align:center;color:var(--gold);font-weight:700" href="${u}" target="_blank" rel="nofollow sponsored noopener">${S.lang==="es"?"Comparar precio en Amazon →":"Compare price on Amazon →"}</a>`;
+}
+/* Telegram personal: cada suscriptor abre el bot con su código y recibe sus avisos en privado */
+function tgCode(){
+let c=pick("pz_tg","");
+if(!c){ c=Array.from(crypto.getRandomValues(new Uint8Array(9))).map(b=>"abcdefghijkmnpqrstuvwxyz23456789"[b%32]).join(""); keep("pz_tg",c); }
+return c;
+}
+function openTelegram(){
+const es=S.lang==="es";
+if(TG && TG.username && TG.personal_alerts){
+const link=`https://t.me/${encodeURIComponent(TG.username)}?start=${tgCode()}_${S.region}_${S.lang}`;
+openModal(`<h3>🔔 ${es?"Tus alertas personales en Telegram":"Your personal Telegram alerts"}</h3>
+<p>${es?"Abre el bot de Promozia, pulsa «Iniciar» y escribe lo que buscas (por ejemplo «PS5» o «Nike»). Te avisaremos en privado cuando aparezca una oferta, un cupón o una muestra gratis.":"Open the Promozia bot, tap «Start» and type what you're looking for (e.g. «PS5» or «Nike»). We'll message you privately when a deal, coupon or free sample shows up."}</p>
+<ul style="margin-top:10px"><li>✅ ${es?"Gratis: hasta 3 alertas y un resumen al día":"Free: up to 3 alerts and one daily digest"}</li><li>⭐ ${es?"Premium: alertas ilimitadas y al instante":"Premium: unlimited, instant alerts"}</li></ul>
+<a class="go" style="margin-top:14px" href="${link}" target="_blank" rel="noopener">${es?"Abrir Telegram":"Open Telegram"} →</a>
+<p class="meta" style="margin-top:10px">${es?"Tus datos no se publican: se guardan de forma privada y puedes darte de baja con /baja.":"Your data is never published: it's stored privately and you can leave anytime with /stop."}</p>`);
+} else {
+openModal(`<h3>🔔 ${es?"Alertas personales en Telegram":"Personal Telegram alerts"}</h3>
+<p>${es?"Estamos terminando de activar el bot de Promozia. Muy pronto podrás recibir en privado tus alertas de precios, cupones y muestras gratis.":"We're finishing the Promozia bot. Very soon you'll get your price, coupon and free sample alerts privately."}</p>
+<p class="meta" style="margin-top:10px">${es?"Mientras tanto, entra con tu cuenta en «Mi espacio» y guarda tus favoritos.":"Meanwhile, sign in under «My space» and save your favorites."}</p>
+<button class="go" style="margin-top:14px;width:100%" onclick="closeModal();go('me')">${es?"Ir a Mi espacio":"Go to My space"}</button>`);
+}
+}
+
 function openModal(h){ $("#modalIn").innerHTML = `<button class="x" onclick="closeModal()">×</button>`+h; $("#modal").classList.add("on"); }
 function closeModal(){ $("#modal").classList.remove("on"); }
 
@@ -698,7 +738,7 @@ const h = location.hash.slice(1).split("/");
 if (MENU_SECTIONS[h[0]] || h[0]==="inicio") { S.menu = h[0]; if (h[1] && MENU_SECTIONS[h[0]]?.includes(h[1])) S.section = h[1]; }
 render();
 let O, F, N, C;
-[D, ST, CAMP, N, SRC, O, F, SHOW, DES, DIR, ENG, C] = await Promise.all([
+[D, ST, CAMP, N, SRC, O, F, SHOW, DES, DIR, ENG, C, TG, AFF] = await Promise.all([
 getJSON("data/deals.json",{deals:[],stores:[]}),
 getJSON("data/status.json",null),
 getJSON("data/campaigns.json",{campaigns:[]}).then(x=>x.campaigns||[]),
@@ -710,11 +750,13 @@ getJSON("data/showcase.json",{}),
 getJSON("data/design.json",null),
 getJSON("data/stores_directory.json",{es:[],us:[]}),
 getJSON("data/engines.json",null),
-getJSON("data/coupons.json",{items:[]})
+getJSON("data/coupons.json",{items:[]}),
+getJSON("data/telegram_bot.json",null),
+getJSON("data/affiliate.json",{})
 ]);
 CPN = (C&&C.items)||[];
 NEWS = (N&&N.news)||[]; OFF = (O&&O.offers)||[]; FREE = (F&&F.items)||[];
-D.deals ||= []; D.stores ||= []; SHOW ||= {}; DIR ||= {es:[],us:[]};
+D.deals ||= []; D.stores ||= []; SHOW ||= {}; DIR ||= {es:[],us:[]}; AFF ||= {};
 render();
 }
 document.addEventListener("keydown",e=>{ if(e.key==="Escape") closeModal(); });

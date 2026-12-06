@@ -1,7 +1,9 @@
 {
   "nota": "Imágenes oficiales de Promozia (con el logo y el nombre). La revisión automática solo deja publicar imágenes de promozia.com que estén en esta lista. Si se cambia una imagen de assets/, hay que poner aquí su nueva huella sha256.",
   "aprobadas": {
-    "83f1e295d71d709014979d3dafd5be5b4ed58787ee379d9bc7ca834840819c4f": "assets/post_es.png",
-    "90e3eb844d52cf70fd8754816fa925e3c5ee85426ecc5cedd850ab7e6d51c2a1": "assets/post_en.png"
+    "9a4f45e380e0ba31e2aa019619f5a7375a3f306021eb9e033d6b9655d6df7b2d": "assets/post_es.png",
+    "d693a5805ca865696130b0e94b139d5ef8941e87c6a24af8dca742faef18a584": "assets/post_en.png",
+    "31e2835fb72f2a6e0b1a9734439702745005b5ff589ac4d1b71e73523e9e297f": "assets/og.png",
+    "a1af1a1c9df7c7c43eb5db2e63931891d50fad76d4c4f979eb5c92ccfe50afb0": "assets/logo.png"
   }
 }

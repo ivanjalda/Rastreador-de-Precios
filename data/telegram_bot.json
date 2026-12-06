@@ -1,0 +1,6 @@
+{
+ "nota": "Bot de Telegram de Promozia para alertas personales. Cuando el dueño cree el bot con @BotFather y se despliegue cloudflare/worker.js, poner aquí su nombre (sin @), la dirección del worker y personal_alerts en true.",
+ "username": "",
+ "worker_url": "",
+ "personal_alerts": false
+}
