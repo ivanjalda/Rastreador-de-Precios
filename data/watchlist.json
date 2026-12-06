@@ -427,6 +427,48 @@
    "section": "despensa",
    "q": "Tide pods",
    "brand": ""
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "hombre",
+   "q": "Levi's 501 vaqueros",
+   "brand": "Levi's"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "hombre",
+   "q": "Levi's 501 jeans",
+   "brand": "Levi's"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "reloj Casio G-Shock",
+   "brand": "Casio"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "Casio G-Shock watch",
+   "brand": "Casio"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "mujer",
+   "q": "Calvin Klein bolso mujer",
+   "brand": "Calvin Klein"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "mujer",
+   "q": "Calvin Klein women bag",
+   "brand": "Calvin Klein"
   }
  ]
 }

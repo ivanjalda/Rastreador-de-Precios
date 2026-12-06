@@ -1,22 +1,22 @@
 {
  "engine": "motor de mejora diaria",
- "last_day": "2026-12-05",
+ "last_day": "2026-12-06",
  "today": {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "added_queries": [
-   "cápsulas Nespresso",
-   "creatina monohidrato 500g",
-   "detergente Ariel cápsulas"
+   "Levi's 501 vaqueros",
+   "reloj Casio G-Shock",
+   "Calvin Klein bolso mujer"
   ],
   "improvements": [
-   "Nuevos productos vigilados en España y EE. UU.: cápsulas Nespresso, creatina monohidrato 500g, detergente Ariel cápsulas",
+   "Nuevos productos vigilados en España y EE. UU.: Levi's 501 vaqueros, reloj Casio G-Shock, Calvin Klein bolso mujer",
    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
   ],
   "pages": 17,
   "products_tracked": 0,
   "deals_published": 0,
-  "watchlist_size": 61
+  "watchlist_size": 67
  },
  "next_steps": [
   "Conectar tiendas: eBay, Amazon, El Corte Inglés, Guess",
@@ -142,6 +142,23 @@
    "products_tracked": 0,
    "deals_published": 0,
    "watchlist_size": 61
+  },
+  {
+   "date": "2026-12-06",
+   "added_queries": [
+    "Levi's 501 vaqueros",
+    "reloj Casio G-Shock",
+    "Calvin Klein bolso mujer"
+   ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: Levi's 501 vaqueros, reloj Casio G-Shock, Calvin Klein bolso mujer",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 67
   }
  ]
 }

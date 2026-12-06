@@ -1,61 +1,62 @@
 {
- "generated": "2026-12-05T20:43:41.762618+00:00",
+ "generated": "2026-12-06T02:27:51.401534+00:00",
  "es": {
   "featured": [
-   "1f29ce335082",
    "f065327018e4",
+   "6e74c84adf12",
    "a96cbdbb4d22",
    "ff19818fed6a",
    "c2d484a561b8",
    "5b5a363e5252",
+   "a2298bbda38c",
    "1ba7af39c2b6",
    "5490d6c97088",
    "6be36f5b13bd",
-   "75283941521a",
-   "d4f06e3244b2",
-   "d1339cc29674"
+   "b41949b38ba9",
+   "75283941521a"
   ],
   "per_menu": {
    "moda": [
     "c2d484a561b8",
     "5490d6c97088",
-    "31dd3985bae8",
-    "8464c74ab5b8"
+    "b41949b38ba9",
+    "31dd3985bae8"
+   ],
+   "viajes": [
+    "a2298bbda38c",
+    "1f29ce335082",
+    "822206cf37ed",
+    "a993eabea554"
    ],
    "tecnologia": [
     "6be36f5b13bd",
-    "6c03b8d6c146",
-    "09d579a48964",
-    "d366124b8627"
+    "50acedc9181a",
+    "e1eb1e6b842a",
+    "c9e93ff7acbf"
    ],
    "supermercado": [
     "75283941521a",
     "e942458ec6b8",
     "37029cd1b8bc",
-    "4fc4a53e9f23"
-   ],
-   "viajes": [
-    "1f29ce335082",
-    "822206cf37ed",
-    "a993eabea554",
-    "b1293b6d22c0"
+    "e8498db74d75"
    ],
    "belleza": [
     "6222a0f1cdd0",
     "dc0b6c61c615",
-    "d5389eb6bb79",
-    "d43dfa3dd2cf"
+    "cc73094a33f5",
+    "2f5733aa63e0"
    ]
   },
   "free": [
+   "dc174ca2bf84",
    "b684d5922493",
    "4059469d409d",
    "2144db5ab85a",
    "c04cb2901fd7",
-   "aa83a0aac6d0",
-   "50b416b5af97"
+   "aa83a0aac6d0"
   ],
   "stores_live": [
+   "Adidas",
    "Alcampo",
    "AliExpress",
    "Amazon",
@@ -82,43 +83,43 @@
  },
  "us": {
   "featured": [
-   "91518c959156",
-   "99c40417fce8",
-   "c3f6c8b60e61",
-   "b26aecbfac17",
-   "7497379d9c88",
-   "9ad2a6455d0d",
-   "662cbf5f5ad9",
-   "44f9306aad2e",
-   "4a6d2d0fee6f",
-   "530a760b2c77",
-   "c6e665382d70",
-   "baec8aefb0ea"
+   "6a2e9ddedc30",
+   "9ba1634c80bf",
+   "f2bbdab92dac",
+   "44e76cc369e5",
+   "a87b602af400",
+   "02a531a2aeca",
+   "b49d39f9c336",
+   "5aa642b79a51",
+   "09a572a386a0",
+   "b034b7bebc80",
+   "9490dda69d74",
+   "71380ff40889"
   ],
   "per_menu": {
+   "supermercado": [
+    "6a2e9ddedc30",
+    "44e76cc369e5",
+    "b49d39f9c336",
+    "09a572a386a0"
+   ],
+   "moda": [
+    "f2bbdab92dac",
+    "a87b602af400",
+    "99ef9d5bd426",
+    "baec8aefb0ea"
+   ],
+   "belleza": [
+    "348748e34756",
+    "b26aecbfac17",
+    "7497379d9c88",
+    "44f9306aad2e"
+   ],
    "viajes": [
     "c3f6c8b60e61",
     "800d3b065c7a",
     "cd86da508e73",
     "cc544cba68b5"
-   ],
-   "belleza": [
-    "b26aecbfac17",
-    "7497379d9c88",
-    "44f9306aad2e",
-    "4002d41c8f1a"
-   ],
-   "supermercado": [
-    "530a760b2c77",
-    "91518c959156",
-    "44b8210711d0",
-    "0829fd8ca14b"
-   ],
-   "moda": [
-    "baec8aefb0ea",
-    "de4420571d3d",
-    "0ab9b3df5999",
-    "4c4cdce1962e"
    ],
    "tecnologia": [
     "8c052fcd1188",
@@ -136,7 +137,6 @@
    "124a4752c6f5"
   ],
   "stores_live": [
-   "Adidas",
    "Amazon",
    "Bath & Body Works",
    "Best Buy",
@@ -144,9 +144,6 @@
    "CVS",
    "Dick's Sporting Goods",
    "Disney Store",
-   "Dunkin'",
-   "Gap",
-   "JCPenney",
    "Kohl's",
    "Lowe's",
    "Macy's",
