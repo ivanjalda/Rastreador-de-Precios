@@ -240,6 +240,31 @@ def main():
     with open(os.path.join(ROOT, "sitemap-us.xml"), "w", encoding="utf-8") as fh:
         fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + "\n</urlset>\n")
     print("\n".join(urls))
+    if "--ping" in os.sys.argv:
+        ping_indexnow(urls, today)
+
+
+def ping_indexnow(urls, today):
+    """Avisa a Bing (IndexNow) de las páginas de EE. UU. una vez al día."""
+    import urllib.request
+    state_p = os.path.join(DATA, "indexnow_us.json")
+    try:
+        state = json.load(open(state_p, encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        state = {}
+    if state.get("last") == today:
+        return
+    key = "758161c39ccc15bedb90c902911d5baa"
+    body = json.dumps({"host": SITE.split("/")[2], "key": key, "keyLocation": SITE + key + ".txt", "urlList": urls}).encode()
+    try:
+        req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+        code = urllib.request.urlopen(req, timeout=20).status
+    except Exception as exc:  # noqa: BLE001
+        code = str(exc)[:80]
+    state = {"last": today, "result": code, "urls": len(urls)}
+    with open(state_p, "w", encoding="utf-8") as fh:
+        json.dump(state, fh, indent=1)
+    print("IndexNow:", code)
 
 
 if __name__ == "__main__":
