@@ -342,7 +342,7 @@ def build_page(lang, menu, deals, watch, today):
 {body}
 <a class="cta" href="{depth}{app_hash}" onclick="{set_pref}">{open} →</a>
 </main>
-<footer>{updated}: {today} · Community16 LLC · Albuquerque, New Mexico, USA</footer>
+<footer>{updated}: {today} · Community16 LLC · Albuquerque, New Mexico, USA · <a href="/privacidad/">Privacidad</a> · <a href="/privacy/">Privacy</a></footer>
 </div>
 </body>
 </html>
@@ -375,6 +375,9 @@ def write_sitemap(pages, today):
             % (SITE, today)]
     for p in pages:
         rows.append('  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>'
+                    % (p, today))
+    for p in (SITE + "privacidad/", SITE + "privacy/"):
+        rows.append('  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>'
                     % (p, today))
     write_text("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(rows) + "\n</urlset>\n")
