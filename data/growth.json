@@ -1,22 +1,22 @@
 {
  "engine": "motor de mejora diaria",
- "last_day": "2026-12-06",
+ "last_day": "2026-12-07",
  "today": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "added_queries": [
-   "Levi's 501 vaqueros",
-   "reloj Casio G-Shock",
-   "Calvin Klein bolso mujer"
+   "MacBook Air M3 nuevo",
+   "Logitech MX Master 3S",
+   "Sony WH-1000XM5"
   ],
   "improvements": [
-   "Nuevos productos vigilados en España y EE. UU.: Levi's 501 vaqueros, reloj Casio G-Shock, Calvin Klein bolso mujer",
+   "Nuevos productos vigilados en España y EE. UU.: MacBook Air M3 nuevo, Logitech MX Master 3S, Sony WH-1000XM5",
    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
   ],
   "pages": 17,
   "products_tracked": 0,
   "deals_published": 0,
-  "watchlist_size": 67
+  "watchlist_size": 73
  },
  "next_steps": [
   "Conectar tiendas: eBay, Amazon, El Corte Inglés, Guess",
@@ -159,6 +159,23 @@
    "products_tracked": 0,
    "deals_published": 0,
    "watchlist_size": 67
+  },
+  {
+   "date": "2026-12-07",
+   "added_queries": [
+    "MacBook Air M3 nuevo",
+    "Logitech MX Master 3S",
+    "Sony WH-1000XM5"
+   ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: MacBook Air M3 nuevo, Logitech MX Master 3S, Sony WH-1000XM5",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 73
   }
  ]
 }

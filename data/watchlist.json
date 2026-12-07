@@ -469,6 +469,48 @@
    "section": "mujer",
    "q": "Calvin Klein women bag",
    "brand": "Calvin Klein"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "ordenadores-componentes",
+   "q": "MacBook Air M3 nuevo",
+   "brand": "Apple"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "ordenadores-componentes",
+   "q": "MacBook Air M3 new",
+   "brand": "Apple"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "perifericos",
+   "q": "Logitech MX Master 3S",
+   "brand": "Logitech"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "perifericos",
+   "q": "Logitech MX Master 3S mouse",
+   "brand": "Logitech"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "tv-audio",
+   "q": "Sony WH-1000XM5",
+   "brand": "Sony"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "tv-audio",
+   "q": "Sony WH-1000XM5 headphones",
+   "brand": "Sony"
   }
  ]
 }
