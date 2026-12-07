@@ -239,7 +239,7 @@ muestras:["Muestras gratis","Productos que las marcas regalan para probar"],"seg
 },
 all:"Todo",anyDrop:"Cualquier bajada",orMore:" o más",
 h1:"El <span>mejor precio real</span>, cupones y muestras gratis.",
-intro:"Promozia revisa cada 3 horas las ofertas de más de 130 tiendas fiables de EE. UU. y España y te enseña solo las buenas: precios de productos y servicios por secciones, cupones, códigos descuento y muestras gratis. Gratis para ti. Con alertas personales en Telegram.",
+intro:"Promozia revisa cada 3 horas las ofertas de más de 130 tiendas fiables de EE. UU. y España y te enseña solo las buenas: precios de productos y servicios por secciones, cupones, códigos descuento y muestras gratis. Gratis para ti.",
 k1:"Ofertas vivas",k2:"Tiendas fiables",k3:"Cosas gratis",k4:"Noticias de hoy",k5:"Actualizado",
 clocks:"⏳ Próximas campañas",live:"¡En marcha!",days:"días",hours:"horas",mins:"min",secs:"seg",
 deals:"🔥 Ofertas de hoy en tiendas fiables",dealsSub:"las más votadas y las más nuevas",verifiedDeals:"🛡️ Ofertas verificadas con historial de 90 días",
@@ -278,7 +278,7 @@ muestras:["Free samples","Products brands give away to try"],"segunda-mano":["Fr
 },
 all:"All",anyDrop:"Any drop",orMore:" or more",
 h1:"The <span>best real price</span>, coupons and free samples.",
-intro:"Every 3 hours Promozia checks deals from 130+ trusted stores in the US and Spain and shows you only the good ones: prices on products and services by section, coupons, promo codes and free samples. Free for you. With personal Telegram alerts.",
+intro:"Every 3 hours Promozia checks deals from 130+ trusted stores in the US and Spain and shows you only the good ones: prices on products and services by section, coupons, promo codes and free samples. Free for you.",
 k1:"Live deals",k2:"Trusted stores",k3:"Freebies",k4:"News today",k5:"Updated",
 clocks:"⏳ Upcoming sales",live:"Live now!",days:"days",hours:"hours",mins:"min",secs:"sec",
 deals:"🔥 Today's deals from trusted stores",dealsSub:"most voted and newest",verifiedDeals:"🛡️ Verified deals with 90-day history",
@@ -532,9 +532,9 @@ const fr = FREE.filter(x=>x.region===S.region);
 const lang = S.region==="es"?"es":"en";
 const nNews = NEWS.filter(n=>n.lang===lang).length;
 const upd = ENG&&ENG.generated ? new Date(ENG.generated).toLocaleTimeString(S.lang==="es"?"es-ES":"en-US",{hour:"2-digit",minute:"2-digit"}) : "—";
-return `<section class="hero" style="margin-top:18px"><h1>${t.h1}</h1><p>${t.intro}</p>
+return `<section class="hero" style="margin-top:18px"><h1>${t.h1}</h1><p>${t.intro} ${TG&&TG.username&&TG.personal_alerts?(S.lang==="es"?"Con alertas personales en Telegram.":"With personal Telegram alerts."):(S.lang==="es"?"Las alertas personales en Telegram llegan muy pronto.":"Personal Telegram alerts are coming very soon.")}</p>
 <div class="ctas">
-<button class="cta1" onclick="openTelegram()">🔔 ${S.lang==="es"?"Alertas gratis en Telegram":"Free Telegram alerts"}</button>
+${TG&&TG.username&&TG.personal_alerts?`<button class="cta1" onclick="openTelegram()">🔔 ${S.lang==="es"?"Alertas gratis en Telegram":"Free Telegram alerts"}</button>`:`<button class="cta1" onclick="window.doLogin?doLogin():go('me')">👤 ${S.lang==="es"?"Entra gratis y guarda tus ofertas":"Join free and save your deals"}</button>`}
 <button class="cta2" onclick="go('cupones')">🏷️ ${S.lang==="es"?"Cupones de hoy":"Today's coupons"}</button>
 <button class="cta2" onclick="go('gratis')">🎁 ${S.lang==="es"?"Muestras gratis":"Free samples"}</button>
 <button class="cta2" onclick="document.getElementById('planes')&&document.getElementById('planes').scrollIntoView({behavior:'smooth'})">⭐ ${S.lang==="es"?"Gratis y Premium":"Free & Premium"}</button>
