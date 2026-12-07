@@ -14,6 +14,8 @@ con las ofertas, cupones y muestras REALES del día (data/offers.json, coupons.j
 
 import json
 import os
+import re
+from urllib.parse import quote
 from datetime import datetime, timezone
 from html import escape
 
@@ -21,6 +23,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 SITE = os.environ.get("SITE_URL", "https://promozia.com/").rstrip("/") + "/"
 MAX = 30
+AMZ = ""  # etiqueta de afiliado de Amazon EE. UU. (data/affiliate.json); vacía = enlace normal
 
 # slug, idioma, tipo, filtro (tienda), título, h1, descripción, slug del par en el otro idioma
 PAGES = [
@@ -69,7 +72,7 @@ PAGES = [
 T = {
     "en": {"home": "Home", "coupons": "Coupons", "free": "Free samples", "alerts": "🔔 Get free alerts", "see": "See deal",
            "get": "How to get it", "use": "Use coupon", "copy": "Copy code", "none": "There are no live deals from this store right now. Here are today's best deals from other trusted stores:",
-           "updated": "Updated", "via": "via", "at": "at", "faq": "Questions",
+           "updated": "Updated", "via": "via", "at": "at", "faq": "Questions", "cmp": "Compare price on Amazon",
            "faqs": [("Are these deals real?", "Yes. Every deal comes from a public deal community with its source link, and we only keep deals from big trusted stores. Prices can change at any time: the valid price is the store's at checkout."),
                     ("How often is this page updated?", "Every 3 hours, automatically, and the list refreshes when you open the page."),
                     ("Does Promozia sell products?", "No. Promozia finds the best real price and takes you to the store. You buy directly from the store, with its payment, shipping and returns."),
@@ -77,7 +80,7 @@ T = {
            "brand": "Promozia · The best real price, coupons and free samples", "lang_other": "Ver en español"},
     "es": {"home": "Inicio", "coupons": "Cupones", "free": "Muestras gratis", "alerts": "🔔 Alertas gratis", "see": "Ver oferta",
            "get": "Cómo conseguirla", "use": "Usar cupón", "copy": "Copiar código", "none": "Ahora mismo no hay ofertas vivas de esta tienda. Estas son las mejores de hoy en otras tiendas fiables:",
-           "updated": "Actualizado", "via": "vía", "at": "en", "faq": "Preguntas",
+           "updated": "Actualizado", "via": "vía", "at": "en", "faq": "Preguntas", "cmp": "Comparar precio en Amazon",
            "faqs": [("¿Son ofertas reales?", "Sí. Cada oferta sale de una comunidad pública de chollos con su enlace, y solo dejamos las de grandes tiendas fiables. Los precios pueden cambiar: el válido es el de la tienda al pagar."),
                     ("¿Cada cuánto se actualiza?", "Cada 3 horas, de forma automática, y la lista se refresca al abrir la página."),
                     ("¿Promozia vende productos?", "No. Promozia encuentra el mejor precio real y te lleva a la tienda. Compras directamente en la tienda, con su pago, envío y devolución."),
@@ -98,6 +101,7 @@ h1{font-size:clamp(28px,4vw,46px);margin:26px 0 8px;line-height:1.1}.lead{color:
 .card img{width:100%;aspect-ratio:16/11;object-fit:contain;background:#fff;border-radius:10px}
 .card h3{margin:0;font-size:15px;line-height:1.3}.price{font-size:22px;font-weight:800}.tag{align-self:flex-start;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:#f4ecd2;color:#8a6a10}
 .btn{margin-top:auto;display:block;text-align:center;padding:10px;border-radius:10px;background:linear-gradient(135deg,#e6c55a,#c9a227);color:#1d1a14;font-weight:800;text-decoration:none}
+.cmp{display:block;text-align:center;margin-top:8px;color:#b8901a;font-weight:700;font-size:14px;text-decoration:none}.cmp:hover{text-decoration:underline}
 .code{font-family:monospace;border:1px dashed #c9a227;border-radius:8px;padding:6px 10px;background:#fffaf0;cursor:pointer;align-self:flex-start}
 .note{background:#fff;border:1px solid #ebe3cf;border-radius:14px;padding:14px;margin-top:16px}
 details{background:#fff;border:1px solid #ebe3cf;border-radius:12px;padding:12px 14px;margin:8px 0}summary{font-weight:700;cursor:pointer}
@@ -133,6 +137,25 @@ def select(kind, store, offers, coupons, free):
     return [x for x in us(free) if x.get("kind") == "muestras"][:MAX], False
 
 
+# palabras que no describen el producto (precio, envío, nombre de la tienda) y estropean la búsqueda
+STOP = ["only", "just", "shipped", "free", "shipping", "off", "deal", "deals", "sale", "now", "today", "on", "at", "for", "from",
+        "walmart", "walmart.com", "walmart’s", "walmart's", "target", "target.com", "macy's", "macys", "kohl's", "kohls", "best", "buy", "lowe's", "walgreens",
+        "ulta", "amazon", "amazon.com", "+", "-", "–", "&", "w/", "reg", "reg.", "price", "up", "to", "is", "back", "in", "stock"]
+
+
+def amazon_words(title):
+    words = re.sub(r"[\[\]()|!,]", " ", title or "").split()
+    return [w for w in words if not re.search(r"[$€%\d]", w) and w.lower().strip(".'’") not in STOP][:8]
+
+
+def amazon_link(title, tag=None):
+    """Búsqueda en Amazon EE. UU. con las palabras del producto (sin precio ni tienda); añade la etiqueta si existe."""
+    tag = (AMZ if tag is None else tag).strip()
+    words = amazon_words(title)
+    q = "+".join(quote(w, safe="") for w in words)
+    return "https://www.amazon.com/s?k=%s%s" % (q, ("&tag=" + quote(tag, safe="")) if tag else "")
+
+
 def card(kind, x, t):
     if kind == "coupons":
         code = ('<span class="code" title="%s">%s</span>' % (t["copy"], escape(x["code"]))) if x.get("code") else ""
@@ -144,16 +167,21 @@ def card(kind, x, t):
                 '<a class="btn" href="%s" target="_blank" rel="nofollow noopener">%s →</a></article>'
                 % (escape(x.get("title", "")), escape(x.get("source", "")), escape(x.get("url", "#")), t["get"]))
     img = ('<img src="%s" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' % escape(x["image"])) if x.get("image") else ""
+    cmp = ('<a class="cmp" href="%s" target="_blank" rel="nofollow sponsored noopener">%s →</a>' % (escape(amazon_link(x.get("title", ""))), t["cmp"])
+           if x.get("store_id") != "amazon" and x.get("title") else "")
     return ('<article class="card">%s<span class="tag">%s</span><h3>%s</h3><div class="price">%s</div>'
-            '<span class="meta">%s %s · %s %s</span><a class="btn" href="%s" target="_blank" rel="nofollow sponsored noopener">%s →</a></article>'
+            '<span class="meta">%s %s · %s %s</span><a class="btn" href="%s" target="_blank" rel="nofollow sponsored noopener">%s →</a>%s</article>'
             % (img, escape(x.get("store", "")), escape(x.get("title", "")), money(x.get("price"), x.get("currency")),
-               t["at"], escape(x.get("store", "")), t["via"], escape(x.get("source", "")), escape(x.get("url", "#")), t["see"]))
+               t["at"], escape(x.get("store", "")), t["via"], escape(x.get("source", "")), escape(x.get("url", "#")), t["see"], cmp))
+
 
 
 # Refresco en el navegador con los datos del día (misma lógica que la foto fija)
 LIVE_JS = r"""<script>
-(function(){var g=document.getElementById('live');if(!g)return;var K=g.dataset.kind,S=g.dataset.store,L=g.dataset.lang;
-var T=L==='es'?{see:'Ver oferta',get:'Cómo conseguirla',use:'Usar cupón',at:'en',via:'vía'}:{see:'See deal',get:'How to get it',use:'Use coupon',at:'at',via:'via'};
+(function(){var g=document.getElementById('live');if(!g)return;var K=g.dataset.kind,S=g.dataset.store,L=g.dataset.lang,A=g.dataset.amz||'';
+var T=L==='es'?{see:'Ver oferta',get:'Cómo conseguirla',use:'Usar cupón',at:'en',via:'vía',cmp:'Comparar precio en Amazon'}:{see:'See deal',get:'How to get it',use:'Use coupon',at:'at',via:'via',cmp:'Compare price on Amazon'};
+var ST=__STOP__;
+function z(x){if(x.store_id==='amazon'||!x.title)return '';var q=String(x.title).replace(/[\[\]()|!,]/g,' ').split(/\s+/).filter(function(w){return w&&!/[$€%\d]/.test(w)&&ST.indexOf(w.toLowerCase().replace(/^[.'’]+|[.'’]+$/g,''))<0}).slice(0,8).map(encodeURIComponent).join('+');return '<a class="cmp" href="'+e('https://www.amazon.com/s?k='+q+(A?'&tag='+encodeURIComponent(A):''))+'" target="_blank" rel="nofollow sponsored noopener">'+T.cmp+' →</a>'}
 function e(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function m(v,c){return v==null?'':(c==='USD'?'$'+v.toFixed(2):v.toFixed(2).replace('.',',')+' €')}
 var f=K==='coupons'?'coupons.json':K==='free'?'free.json':'offers.json';
@@ -163,10 +191,11 @@ if(K==='hot')a.sort(function(x,y){return(y.temp||0)-(x.temp||0)});if(K==='free')
 a=a.slice(0,30);if(!a.length)return;g.innerHTML=a.map(function(x){
 if(K==='coupons')return '<article class="card"><span class="tag">'+e(x.store)+'</span><h3>'+e(x.title)+'</h3>'+(x.code?'<span class="code">'+e(x.code)+'</span>':'')+'<span class="meta">'+e(x.source)+'</span><a class="btn" href="'+e(x.url)+'" target="_blank" rel="nofollow sponsored noopener">'+T.use+' →</a></article>';
 if(K==='free')return '<article class="card"><span class="tag">🎁</span><h3>'+e(x.title)+'</h3><span class="meta">'+e(x.source)+'</span><a class="btn" href="'+e(x.url)+'" target="_blank" rel="nofollow noopener">'+T.get+' →</a></article>';
-return '<article class="card">'+(x.image?'<img src="'+e(x.image)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'')+'<span class="tag">'+e(x.store)+'</span><h3>'+e(x.title)+'</h3><div class="price">'+m(x.price,x.currency)+'</div><span class="meta">'+T.at+' '+e(x.store)+' · '+T.via+' '+e(x.source)+'</span><a class="btn" href="'+e(x.url)+'" target="_blank" rel="nofollow sponsored noopener">'+T.see+' →</a></article>'}).join('')}).catch(function(){});
+return '<article class="card">'+(x.image?'<img src="'+e(x.image)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'')+'<span class="tag">'+e(x.store)+'</span><h3>'+e(x.title)+'</h3><div class="price">'+m(x.price,x.currency)+'</div><span class="meta">'+T.at+' '+e(x.store)+' · '+T.via+' '+e(x.source)+'</span><a class="btn" href="'+e(x.url)+'" target="_blank" rel="nofollow sponsored noopener">'+T.see+' →</a>'+z(x)+'</article>'}).join('')}).catch(function(){});
 document.addEventListener('click',function(ev){var c=ev.target.closest('.code');if(c&&navigator.clipboard){navigator.clipboard.writeText(c.textContent);c.textContent='✓ '+c.textContent}});
 })();
 </script>"""
+LIVE_JS = LIVE_JS.replace("__STOP__", json.dumps(STOP, ensure_ascii=False))
 
 
 def page(p, offers, coupons, free, today):
@@ -222,7 +251,7 @@ def page(p, offers, coupons, free, today):
 <h1>{h1}</h1>
 <p class="lead">{desc}</p>
 <p class="meta">{updated}: {today} · Promozia</p>
-{note}<div class="grid" id="live" data-kind="{kind}" data-store="{store}" data-lang="{lang}">{cards}</div>
+{note}<div class="grid" id="live" data-kind="{kind}" data-store="{store}" data-lang="{lang}" data-amz="{amz}">{cards}</div>
 <h2>{faqt}</h2>{faq}
 <h2>Promozia</h2><div class="related">{rel}</div>
 </main>
@@ -235,10 +264,16 @@ def page(p, offers, coupons, free, today):
            ld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), css=CSS, home=t["home"], coupons=t["coupons"],
            free=t["free"], other=other, alerts=t["alerts"], h1=escape(h1), updated=t["updated"], today=today, note=note,
            kind="offers" if kind == "offers" else kind, store=store or "", cards=cards, faqt=t["faq"], faq=faq, rel=rel,
-           brand=t["brand"], js=LIVE_JS)
+           brand=t["brand"], js=LIVE_JS, amz=escape(AMZ))
 
 
 def main():
+    global AMZ
+    try:
+        with open(os.path.join(DATA, "affiliate.json"), encoding="utf-8") as fh:
+            AMZ = (json.load(fh).get("amazon_us") or "").strip()
+    except Exception:  # noqa: BLE001
+        AMZ = ""
     today = datetime.now(timezone.utc).date().isoformat()
     offers, coupons, free = load("offers.json", "offers"), load("coupons.json", "items"), load("free.json", "items")
     urls = []
