@@ -9,7 +9,7 @@
 (function () {
   "use strict";
   var ENDPOINT = ""; // p. ej. "https://nombre.usuario.workers.dev"  (lo activa el dueño tras desplegar el worker)
-  var POLITICA = "";
+  var POLITICA = /^es/i.test(document.documentElement.lang || "") ? "/privacidad/" : "/privacy/";
   var CLAVE = "c16_analitica";
   if (!ENDPOINT) return;
   var es = (document.documentElement.lang || "es").slice(0, 2) !== "en";
