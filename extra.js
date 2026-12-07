@@ -46,7 +46,7 @@
       aContact: "Escríbenos a <a href=\"mailto:info@promozia.com\">info@promozia.com</a> y te respondemos lo antes posible. También puedes escribir tu duda aquí y pulsar «Enviar a una persona».",
       aCoupon: "Tenemos los cupones y códigos descuento de hoy de tiendas fiables, en el menú «🏷️ Cupones». Si el cupón tiene código, pulsa «Copiar código» y pégalo al pagar en la tienda.",
       aFree: "En «🎁 Gratis» tienes muestras que regalan las marcas (con el enlace para pedirlas) y webs donde la gente regala cosas de segunda mano.",
-      aTg: "Con Telegram recibes en privado las alertas de lo que tú busques: pulsa «🔔 Alertas gratis en Telegram» en el inicio. Gratis: 3 alertas y un resumen al día; Premium: ilimitadas y al instante.",
+      aTg: "Con Telegram recibes en privado las alertas de lo que tú busques: las estamos terminando de activar: pulsa «👤 Entra gratis y guarda tus ofertas» en el inicio y te avisamos por correo el día que se abran. Gratis: 3 alertas y un resumen al día; Premium: ilimitadas y al instante.",
       aBuy: "Promozia no vende ni envía productos: te llevamos a la oferta y compras directamente en la tienda, con su pago, envío y devolución. Para un pedido, escribe a la tienda donde compraste.",
       human: "Enviar a una persona", sentOk: "¡Enviado! Te respondemos lo antes posible.", unknown: "No tengo esa respuesta todavía. Puedes enviar tu pregunta a una persona del equipo:",
       aHelp: "Puedo buscar productos (escribe una marca o un producto), enseñarte los mejores chollos o explicarte cómo verificamos tiendas y precios."
@@ -78,7 +78,7 @@
       aContact: "Email us at <a href=\"mailto:info@promozia.com\">info@promozia.com</a> and we will get back to you soon. You can also type your question here and tap «Send to a person».",
       aCoupon: "Today's coupons and promo codes from trusted stores are in the «🏷️ Coupons» menu. If a coupon has a code, tap «Copy code» and paste it at checkout in the store.",
       aFree: "In «🎁 Free» you'll find samples brands give away (with the link to request them) and sites where people give away second-hand items.",
-      aTg: "With Telegram you get private alerts for whatever you're looking for: tap «🔔 Free Telegram alerts» on the home page. Free: 3 alerts and a daily digest; Premium: unlimited and instant.",
+      aTg: "With Telegram you get private alerts for whatever you're looking for: we're finishing them now: tap «👤 Join free and save your deals» on the home page and we'll email you the day they open. Free: 3 alerts and a daily digest; Premium: unlimited and instant.",
       aBuy: "Promozia doesn't sell or ship products: we take you to the deal and you buy directly from the store, with its payment, shipping and returns. For an order, contact the store where you bought.",
       human: "Send to a person", sentOk: "Sent! We'll get back to you soon.", unknown: "I don't have that answer yet. You can send your question to a person on our team:",
       aHelp: "I can search products (type a brand or product), show today's top deals or explain how we verify stores and prices."
