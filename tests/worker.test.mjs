@@ -124,3 +124,25 @@ test("ia: apagada sin enlace AI, responde con AI y limita abusos", async () => {
   assert.equal(cleanQuestion("mira https://malo.com ya"), "mira [enlace] ya");
   assert.ok(ZIA_FACTS.includes("no des ninguno"));
 });
+
+// ---------- Alertas con precio máximo (Premium) ----------
+import { parsePriceAlert } from "../cloudflare/worker.js";
+test("precio máximo: se entiende, solo Premium y filtra", () => {
+  assert.deepEqual(parsePriceAlert("PS5 <400"), { word: "PS5", max: 400 });
+  assert.deepEqual(parsePriceAlert("ps5 hasta 399,99€"), { word: "ps5", max: 399.99 });
+  assert.deepEqual(parsePriceAlert("tv under $300"), { word: "tv", max: 300 });
+  assert.deepEqual(parsePriceAlert("iPhone 15"), { word: "iPhone 15", max: null });
+  const free = newUser(1, parseStart("a_us_es"), "now");
+  let r = handleCommand(free, "/alerta PS5 <400");
+  assert.ok(r.reply.includes("Premium") && !(r.user.max || {}).ps5);
+  const prem = newUser(2, parseStart("b_us_es"), "now"); prem.plan = "premium";
+  r = handleCommand(prem, "/alerta PS5 <400");
+  assert.equal(r.user.max.ps5, 400);
+  const feeds = { offers: [
+    { id: "x1", region: "us", title: "PS5 Slim", store: "Walmart", price: 449, currency: "USD", url: "u" },
+    { id: "x2", region: "us", title: "PS5 Digital", store: "Target", price: 379, currency: "USD", url: "u" }] };
+  const picked = pickForUser(r.user, feeds, "2026-12-08").items.map((x) => x.id);
+  assert.deepEqual(picked, ["x2"]);
+  r = handleCommand(r.user, "/quitar PS5");
+  assert.equal(r.user.max.ps5, undefined);
+});

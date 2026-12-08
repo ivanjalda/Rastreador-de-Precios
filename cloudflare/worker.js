@@ -8,7 +8,8 @@
  *  2. Cada 3 horas (cron) lee https://promozia.com/data/offers.json, coupons.json y free.json
  *     y manda a cada usuario solo lo que coincide con SUS alertas.
  *       · Gratis: hasta 3 alertas y 1 resumen al día.
- *       · Premium: alertas ilimitadas y en cada vuelta (el plan se marca cuando exista el cobro).
+ *       · Premium: alertas ilimitadas, en cada vuelta y con precio máximo
+ *         (/alerta PS5 <400 → solo avisa si cuesta 400 o menos).
  *  3. POST /contact  → el chat de la web pasa aquí las dudas que no sabe resolver y llegan
  *                       al Telegram del equipo (OWNER_CHAT_ID).
  *  5. POST /ia       → respaldo con IA del asistente Zia de la web (Cloudflare Workers AI, gratis).
@@ -46,7 +47,9 @@ const TXT = {
     region: (r) => `🌍 Ahora recibes ofertas de ${r === "us" ? "EE. UU." : "España"}.`,
     premiumOn: "⭐ ¡Ya eres Premium! Alertas ilimitadas y avisos en cada vuelta, no solo una vez al día. Gracias por apoyar Promozia.",
     bye: "Tus datos se han borrado. ¡Hasta pronto! Puedes volver cuando quieras desde promozia.com.",
-    help: "Escribe /alerta y una palabra (por ejemplo /alerta iPhone). /alertas para verlas, /baja para borrar tus datos.",
+    maxOn: (w, n) => `💎 Precio máximo: te aviso de «${w}» solo si cuesta ${n} o menos.`,
+    maxPrem: "💎 El precio máximo es de Premium. De momento te aviso de todas las ofertas de esa palabra.",
+    help: "Escribe /alerta y una palabra (por ejemplo /alerta iPhone). Con Premium, añade un precio máximo: /alerta PS5 <400. /alertas para verlas, /baja para borrar tus datos.",
     digest: "📡 Promozia · tus alertas de hoy",
     see: "Ver",
   },
@@ -59,7 +62,9 @@ const TXT = {
     region: (r) => `🌍 You'll now get deals from ${r === "us" ? "the USA" : "Spain"}.`,
     premiumOn: "⭐ You're Premium now! Unlimited alerts and updates every round, not just once a day. Thanks for supporting Promozia.",
     bye: "Your data has been deleted. See you soon! You can come back anytime from promozia.com.",
-    help: "Type /alert and a word (e.g. /alert iPhone). /alerts to see them, /stop to delete your data.",
+    maxOn: (w, n) => `💎 Price cap: I'll alert you about «${w}» only at ${n} or less.`,
+    maxPrem: "💎 Price caps are a Premium feature. For now I'll alert you about every deal for that word.",
+    help: "Type /alert and a word (e.g. /alert iPhone). With Premium, add a price cap: /alert PS5 <400. /alerts to see them, /stop to delete your data.",
     digest: "📡 Promozia · your alerts today",
     see: "See",
   },
@@ -90,17 +95,25 @@ export function handleCommand(user, text) {
   const isPrem = user.plan === "premium";
   if (["/alerta", "/alert"].includes(cmd)) {
     if (!arg) return { user, reply: t.help };
-    const w = norm(arg);
+    const pa = parsePriceAlert(arg);
+    const w = norm(pa.word);
+    if (!w) return { user, reply: t.help };
     if (!user.alerts.includes(w)) {
       if (!isPrem && user.alerts.length >= FREE_MAX_ALERTS) return { user, reply: t.limit };
       user.alerts.push(w);
     }
-    return { user, reply: t.added(arg, user.alerts.length, isPrem ? 0 : FREE_MAX_ALERTS) };
+    user.max = user.max || {};
+    if (pa.max != null && isPrem) user.max[w] = pa.max;
+    else delete user.max[w];
+    let reply = t.added(pa.word, user.alerts.length, isPrem ? 0 : FREE_MAX_ALERTS);
+    if (pa.max != null) reply += "\n" + (isPrem ? t.maxOn(pa.word, pa.max) : t.maxPrem);
+    return { user, reply };
   }
   if (["/alertas", "/alerts"].includes(cmd)) return { user, reply: t.list(user.alerts) };
   if (["/quitar", "/remove"].includes(cmd)) {
     const w = norm(arg);
     user.alerts = user.alerts.filter((a) => a !== w);
+    if (user.max) delete user.max[w];
     return { user, reply: t.removed(arg) };
   }
   if (cmd === "/region") {
@@ -116,6 +129,16 @@ export function handleCommand(user, text) {
 }
 
 /* Elige qué mandar a un usuario en esta vuelta. Devuelve {items, user} */
+/* «PS5 <400», «ps5 max 400», «ps5 hasta 400€», «ps5 under $400» → {word:"PS5", max:400}.
+   Sin marca de precio («iPhone 15») es solo una palabra. */
+export function parsePriceAlert(arg) {
+  const m = String(arg || "").match(/^(.*?)\s*(?:<=?|≤|max\.?|máx\.?|hasta|menos de|under|below|up to)\s*[$€]?\s*(\d+(?:[.,]\d{1,2})?)\s*(?:€|\$|eur|usd|dólares|dolares|euros)?\s*$/i)
+    || String(arg || "").match(/^(.*?)\s+(?:[$€]\s*(\d+(?:[.,]\d{1,2})?)|(\d+(?:[.,]\d{1,2})?)\s*(?:€|\$|eur|usd|euros|dólares|dolares))\s*$/i);
+  if (!m || !m[1].trim()) return { word: String(arg || "").trim(), max: null };
+  const n = parseFloat(String(m[2] || m[3]).replace(",", "."));
+  return { word: m[1].trim(), max: n > 0 ? n : null };
+}
+
 export function pickForUser(user, feeds, today) {
   const isPrem = user.plan === "premium";
   if (!user.alerts.length) return { items: [], user };
@@ -125,7 +148,9 @@ export function pickForUser(user, feeds, today) {
     .concat((feeds.offers || []).map((o) => ({ id: o.id, region: o.region, text: o.title, extra: o.store, price: o.price, cur: o.currency, url: o.url, kind: "🔥" })))
     .concat((feeds.coupons || []).map((c) => ({ id: c.id, region: c.region, text: c.title, extra: c.store, url: c.url, kind: "🏷️" })))
     .concat((feeds.free || []).map((f) => ({ id: f.id, region: f.region, text: f.title, extra: f.source, url: f.url, kind: "🎁" })));
-  const items = pool.filter((x) => x.region === user.region && !sent.has(x.id) && user.alerts.some((a) => norm(x.text + " " + x.extra).includes(a)));
+  const max = (isPrem && user.max) || {};
+  const fits = (x, a) => norm(x.text + " " + x.extra).includes(a) && (max[a] == null || (x.price != null && x.price <= max[a]));
+  const items = pool.filter((x) => x.region === user.region && !sent.has(x.id) && user.alerts.some((a) => fits(x, a)));
   const chosen = items.slice(0, isPrem ? 10 : 5);
   if (chosen.length) {
     user.sent = [...chosen.map((x) => x.id), ...(user.sent || [])].slice(0, 300);
@@ -299,7 +324,7 @@ Hechos (lo ÚNICO que sabes):
 - El % de ahorro se calcula contra la media real de 90 días, no contra el precio tachado.
 - Solo se muestran tiendas con datos legales, opiniones reales, pago protegido, devoluciones de 14 días o más y plazos reales.
 - Plan Gratis: todas las ofertas, cupones y muestras; hasta 3 alertas personales en Telegram y un resumen al día.
-- Premium: próximamente; alertas ilimitadas y avisos en cada vuelta. Aún no tiene precio: no des ninguno.
+- Premium: próximamente; alertas ilimitadas, avisos en cada vuelta y precio máximo por alerta (/alerta PS5 <400). Aún no tiene precio: no des ninguno.
 - Privacidad: no se venden datos ni hay cookies de publicidad; política en promozia.com/privacy y /privacidad.
 - Contacto: info@promozia.com.
 Si te preguntan algo fuera de esto (precios concretos, stock, pedidos, temas ajenos), dilo con amabilidad y ofrece «Enviar a una persona». Nunca prometas descuentos ni precios.`;
