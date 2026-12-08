@@ -11,6 +11,10 @@
  *       · Premium: alertas ilimitadas y en cada vuelta (el plan se marca cuando exista el cobro).
  *  3. POST /contact  → el chat de la web pasa aquí las dudas que no sabe resolver y llegan
  *                       al Telegram del equipo (OWNER_CHAT_ID).
+ *  5. POST /ia       → respaldo con IA del asistente Zia de la web (Cloudflare Workers AI, gratis).
+ *                       Solo se usa cuando Zia no sabe la respuesta. Responde SOLO sobre Promozia con
+ *                       los datos de abajo, en el idioma de la persona, y si no lo sabe lo dice y
+ *                       ofrece pasar la duda a una persona. Apagado sin el enlace «AI» en Cloudflare.
  *
  *  4. POST /stripe   → MOTOR 8 (ventas y cobros). Stripe avisa de un pago firmado y el plan del
  *                       suscriptor pasa a Premium; si cancela, vuelve a Gratis. Comprueba la firma
@@ -149,6 +153,7 @@ export default {
     if (request.method === "OPTIONS") return new Response(null, { headers: cors });
     if (url.pathname === "/health") return new Response("ok");
     if (url.pathname === "/stripe" && request.method === "POST") return stripeWebhook(request, env);
+    if (url.pathname === "/ia" && request.method === "POST") return askAI(request, env);
 
     if (url.pathname === "/tg" && request.method === "POST") {
       if (request.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.WEBHOOK_SECRET) return new Response("no", { status: 403 });
@@ -283,6 +288,49 @@ async function stripeWebhook(request, env) {
     await owner("⚠️ Promozia · un cobro de Premium ha fallado; Stripe lo reintentará solo.");
   }
   return new Response("ok");
+}
+
+// ================= ASISTENTE ZIA · respaldo con IA (solo datos de Promozia) =================
+export const ZIA_FACTS = `Eres Zia, la asistente de Promozia (promozia.com), de Community16 LLC (Albuquerque, NM, EE. UU.).
+Tono: cercano, positivo, breve (máximo 3 frases), sin inventar nada.
+Hechos (lo ÚNICO que sabes):
+- Promozia busca el mejor precio real, cupones y muestras gratis en más de 130 tiendas fiables de EE. UU. y España, cada 3 horas.
+- Promozia NO vende, no envía ni cobra productos: el cliente compra en la tienda, con su pago, envío, devolución y garantía. Para pedidos, hay que escribir a la tienda.
+- El % de ahorro se calcula contra la media real de 90 días, no contra el precio tachado.
+- Solo se muestran tiendas con datos legales, opiniones reales, pago protegido, devoluciones de 14 días o más y plazos reales.
+- Plan Gratis: todas las ofertas, cupones y muestras; hasta 3 alertas personales en Telegram y un resumen al día.
+- Premium: próximamente; alertas ilimitadas y avisos en cada vuelta. Aún no tiene precio: no des ninguno.
+- Privacidad: no se venden datos ni hay cookies de publicidad; política en promozia.com/privacy y /privacidad.
+- Contacto: info@promozia.com.
+Si te preguntan algo fuera de esto (precios concretos, stock, pedidos, temas ajenos), dilo con amabilidad y ofrece «Enviar a una persona». Nunca prometas descuentos ni precios.`;
+
+export function cleanQuestion(q) {
+  return String(q || "").replace(/[\u0000-\u001f]/g, " ").replace(/https?:\/\/\S+/g, "[enlace]").trim().slice(0, 300);
+}
+
+async function askAI(request, env) {
+  const h = { ...cors, "Content-Type": "application/json" };
+  if (!env.AI) return new Response(JSON.stringify({ ok: false, off: true }), { status: 503, headers: h });
+  const ip = request.headers.get("CF-Connecting-IP") || "x";
+  const rl = "ia:" + ip;
+  const n = Number((await env.PZ_USERS.get(rl)) || 0);
+  if (n >= 10) return new Response(JSON.stringify({ ok: false, slow: true }), { status: 429, headers: h });
+  await env.PZ_USERS.put(rl, String(n + 1), { expirationTtl: 600 });
+  let b = {};
+  try { b = await request.json(); } catch (e) { /* vacío */ }
+  const q = cleanQuestion(b.q);
+  if (!q) return new Response(JSON.stringify({ ok: false }), { status: 400, headers: h });
+  const lang = b.lang === "es" ? "español" : "English";
+  try {
+    const r = await env.AI.run("@cf/meta/llama-3.1-8b-instruct", {
+      messages: [{ role: "system", content: ZIA_FACTS + `\nResponde en ${lang}.` }, { role: "user", content: q }],
+      max_tokens: 180,
+    });
+    const text = String((r && r.response) || "").trim().slice(0, 600);
+    return new Response(JSON.stringify({ ok: !!text, text }), { headers: h });
+  } catch (e) {
+    return new Response(JSON.stringify({ ok: false }), { status: 502, headers: h });
+  }
 }
 
 // ================= ANALÍTICA ANÓNIMA CON CONSENTIMIENTO (kit Community16) =================

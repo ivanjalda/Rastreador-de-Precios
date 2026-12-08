@@ -106,3 +106,21 @@ test("stripe: paga antes de abrir el bot → Premium al hacer /start", async () 
   await worker.fetch(tgReq("/start zzz_es_es", "S", 8), e);
   assert.equal((await e.PZ_USERS.get("user:8", "json")).plan, "premium");
 });
+
+// ---------- Asistente Zia · respaldo con IA (en seco) ----------
+import { cleanQuestion, ZIA_FACTS } from "../cloudflare/worker.js";
+const iaReq = (q, ip = "1.1.1.1") => new Request("https://w/ia", { method: "POST", headers: { "CF-Connecting-IP": ip }, body: JSON.stringify({ q, lang: "es" }) });
+
+test("ia: apagada sin enlace AI, responde con AI y limita abusos", async () => {
+  const e = env();
+  assert.equal((await worker.fetch(iaReq("hola"), e)).status, 503);
+  const vistos = [];
+  e.AI = { async run(model, inp) { vistos.push(inp.messages[0].content); return { response: "Promozia no vende productos." }; } };
+  const r = await (await worker.fetch(iaReq("¿Vendéis vosotros?"), e)).json();
+  assert.equal(r.ok, true);
+  assert.ok(vistos[0].includes("NO vende") && vistos[0].includes("español"));
+  for (let i = 0; i < 9; i++) await worker.fetch(iaReq("x"), e);
+  assert.equal((await worker.fetch(iaReq("x"), e)).status, 429);
+  assert.equal(cleanQuestion("mira https://malo.com ya"), "mira [enlace] ya");
+  assert.ok(ZIA_FACTS.includes("no des ninguno"));
+});
