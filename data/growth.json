@@ -1,22 +1,23 @@
 {
  "engine": "motor de mejora diaria",
- "last_day": "2026-12-07",
+ "last_day": "2026-12-08",
  "today": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "added_queries": [
-   "MacBook Air M3 nuevo",
-   "Logitech MX Master 3S",
-   "Sony WH-1000XM5"
+   "té matcha en polvo",
+   "JBL Charge 5",
+   "CeraVe crema hidratante"
   ],
   "improvements": [
-   "Nuevos productos vigilados en España y EE. UU.: MacBook Air M3 nuevo, Logitech MX Master 3S, Sony WH-1000XM5",
+   "Lista de productos limpiada: 1 búsquedas repetidas o mal escritas quitadas",
+   "Nuevos productos vigilados en España y EE. UU.: té matcha en polvo, JBL Charge 5, CeraVe crema hidratante",
    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
   ],
   "pages": 17,
   "products_tracked": 0,
   "deals_published": 0,
-  "watchlist_size": 73
+  "watchlist_size": 78
  },
  "next_steps": [
   "Conectar tiendas: eBay, Amazon, El Corte Inglés, Guess",
@@ -176,6 +177,24 @@
    "products_tracked": 0,
    "deals_published": 0,
    "watchlist_size": 73
+  },
+  {
+   "date": "2026-12-08",
+   "added_queries": [
+    "té matcha en polvo",
+    "JBL Charge 5",
+    "CeraVe crema hidratante"
+   ],
+   "improvements": [
+    "Lista de productos limpiada: 1 búsquedas repetidas o mal escritas quitadas",
+    "Nuevos productos vigilados en España y EE. UU.: té matcha en polvo, JBL Charge 5, CeraVe crema hidratante",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 78
   }
  ]
 }
