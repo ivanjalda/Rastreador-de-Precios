@@ -35,14 +35,16 @@
       ok: "funcionando", waiting: "esperando claves", products: "Productos en seguimiento", deals: "Ofertas publicadas", alerts: "Chollos -50%", verified: "Tiendas verificadas",
       lastRun: "Última vuelta", byMenu: "Ofertas por menú", byRegion: "Ofertas por país", skipped: "Filtradas por calidad",
       sk: { store_not_verified: "tienda sin verificar", price_too_old: "precio de más de 48 h", no_valid_offer: "sin oferta válida", bad_menu: "fuera de menú" },
-      botTitle: "Asistente", botHi: "¡Hola! Soy el asistente del Rastreador. Puedo buscarte ofertas o explicarte cómo funcionamos. ¿Qué necesitas?",
+      botTitle: "Zia · tu asistente de Promozia", botHi: "¡Hola! Soy Zia, la asistente de Promozia 👋 Te ayudo a pagar menos: busco el mejor precio real, cupones de una tienda o muestras gratis. Escribe un producto o una tienda (por ejemplo «PS5» o «cupón Nike») o elige abajo.",
       botPh: "Escribe aquí… (ej. «PS5», «Hugo Boss»)", send: "Enviar",
-      chips: ["🔥 Mejores chollos", "🏷️ Cupones", "🎁 Muestras gratis", "🔔 Alertas Telegram", "🛡️ ¿Es fiable?", "💎 Premium", "📬 Contacto"],
+      chips: ["🚀 ¿Cómo empiezo?", "🔥 Mejores chollos", "🏷️ Cupones", "🎁 Muestras gratis", "🔔 Alertas Telegram", "🛡️ ¿Es fiable?", "💎 Premium", "📬 Contacto"],
+      aStart: "Es muy fácil:<br>1️⃣ Elige tu país arriba (🇺🇸 EE. UU. o 🇪🇸 España).<br>2️⃣ Busca un producto o entra en un menú (moda, tecnología, súper…). Cada oferta enseña el precio real y la tienda.<br>3️⃣ Pulsa la oferta y compras directamente en la tienda. Guarda con «☆» lo que quieras seguir y entra gratis para tenerlo en «👤 Mi espacio».",
+      cpFound: "Cupones y códigos de hoy que coinciden:", frFound: "Cosas gratis de hoy:", aPriv: "Tus datos están a salvo: no vendemos datos y no usamos cookies de publicidad. Lo tienes todo explicado en la <a href=\"/privacidad/\">política de privacidad</a>.", regionSet: "Hecho, ahora te enseño ofertas de",
       found: "Esto es lo que tengo ahora mismo:", notFound: "Ahora mismo no tengo ofertas verificadas de eso. Lo guardo en el radar: en cuanto aparezca un precio real que pase los filtros, saldrá en la web.",
       top: "Los mejores chollos de ahora:", topEmpty: "Estamos reuniendo los primeros precios reales. ¡Vuelve pronto o guarda productos en favoritos!",
       aTrust: "Solo mostramos tiendas que cumplen 5 requisitos: empresa con datos legales, opiniones reales, pago protegido, devoluciones de al menos 14 días y plazos de envío reales. Pulsa «🛡️ Tienda verificada» en cualquier producto para ver las pruebas.",
       aFake: "Guardamos el precio real de cada producto y calculamos su media de los últimos 90 días. El % de ahorro se mide contra esa media, nunca contra el precio tachado de la tienda.",
-      aPrem: "Premium te avisará por Telegram al precio que elijas, con chollos flash antes que nadie e historial completo. Abre muy pronto: mira la sección «Elige tu plan».",
+      aPrem: "Premium abrirá muy pronto: alertas ilimitadas en tu Telegram y avisos en cada vuelta (cada 3 horas), no solo un resumen al día. Pulsa «Avísame» en «Elige tu plan» y te escribimos el día que abra. El plan Gratis ya incluye todas las ofertas, cupones y muestras.",
       aContact: "Escríbenos a <a href=\"mailto:info@promozia.com\">info@promozia.com</a> y te respondemos lo antes posible. También puedes escribir tu duda aquí y pulsar «Enviar a una persona».",
       aCoupon: "Tenemos los cupones y códigos descuento de hoy de tiendas fiables, en el menú «🏷️ Cupones». Si el cupón tiene código, pulsa «Copiar código» y pégalo al pagar en la tienda.",
       aFree: "En «🎁 Gratis» tienes muestras que regalan las marcas (con el enlace para pedirlas) y webs donde la gente regala cosas de segunda mano.",
@@ -67,14 +69,16 @@
       ok: "running", waiting: "waiting for keys", products: "Products tracked", deals: "Deals published", alerts: "-50% deals", verified: "Verified stores",
       lastRun: "Last run", byMenu: "Deals by menu", byRegion: "Deals by country", skipped: "Filtered for quality",
       sk: { store_not_verified: "store not verified", price_too_old: "price older than 48 h", no_valid_offer: "no valid offer", bad_menu: "outside menus" },
-      botTitle: "Assistant", botHi: "Hi! I'm the Promozia assistant. I can find deals for you or explain how we work. What do you need?",
+      botTitle: "Zia · your Promozia assistant", botHi: "Hi! I'm Zia, Promozia's assistant 👋 I help you pay less: I find the best real price, a store's coupons or free samples. Type a product or a store (e.g. «PS5» or «Nike coupon») or pick below.",
       botPh: "Type here… (e.g. «PS5», «Hugo Boss»)", send: "Send",
-      chips: ["🔥 Top deals", "🏷️ Coupons", "🎁 Free samples", "🔔 Telegram alerts", "🛡️ Is it reliable?", "💎 Premium", "📬 Contact"],
+      chips: ["🚀 How do I start?", "🔥 Top deals", "🏷️ Coupons", "🎁 Free samples", "🔔 Telegram alerts", "🛡️ Is it reliable?", "💎 Premium", "📬 Contact"],
+      aStart: "It's easy:<br>1️⃣ Pick your country at the top (🇺🇸 USA or 🇪🇸 Spain).<br>2️⃣ Search a product or open a menu (fashion, tech, grocery…). Every deal shows the real price and the store.<br>3️⃣ Tap the deal and buy directly from the store. Save what you want to follow with «☆» and join free to keep it in «👤 My space».",
+      cpFound: "Today's matching coupons and codes:", frFound: "Today's freebies:", aPriv: "Your data is safe: we don't sell data and we don't use advertising cookies. Everything is explained in our <a href=\"/privacy/\">privacy policy</a>.", regionSet: "Done, now showing deals from",
       found: "Here's what I have right now:", notFound: "I have no verified deals for that right now. It's on the radar: as soon as a real price passes our filters, it will show up on the site.",
       top: "Today's top deals:", topEmpty: "We're gathering the first real prices. Come back soon or save products to favorites!",
       aTrust: "We only show stores that meet 5 requirements: legal company details, real reviews, protected payment, returns within at least 14 days and real shipping times. Tap «🛡️ Verified store» on any product to see the proof.",
       aFake: "We record each product's real price and calculate its 90-day average. Savings are measured against that average, never against the store's crossed-out price.",
-      aPrem: "Premium will alert you on Telegram at the price you choose, with flash deals first and full price history. Opening very soon: see «Choose your plan».",
+      aPrem: "Premium opens very soon: unlimited alerts in your Telegram and updates every round (every 3 hours), not just a daily digest. Tap «Notify me» in «Choose your plan» and we'll email you the day it opens. The Free plan already includes every deal, coupon and sample.",
       aContact: "Email us at <a href=\"mailto:info@promozia.com\">info@promozia.com</a> and we will get back to you soon. You can also type your question here and tap «Send to a person».",
       aCoupon: "Today's coupons and promo codes from trusted stores are in the «🏷️ Coupons» menu. If a coupon has a code, tap «Copy code» and paste it at checkout in the store.",
       aFree: "In «🎁 Free» you'll find samples brands give away (with the link to request them) and sites where people give away second-hand items.",
@@ -261,6 +265,22 @@
 function answer(q) {
     const t = tx(), s = q.toLowerCase();
     const has = (...w) => w.some((x) => s.includes(x));
+    if (has("empiez", "empez", "funciona", "start", "how does", "how do", "cómo uso", "como uso")) return t.aStart;
+    if (has("privacid", "privacy", "mis datos", "my data", "cookie")) return t.aPriv;
+    const toUS = /\b(usa|eeuu|ee\. ?uu\.?|estados unidos|united states|us)\b/.test(s), toES = /\b(españa|espana|spain)\b/.test(s);
+    if ((toUS || toES) && !(toUS && toES) && s.split(/\s+/).length <= 4) { S.region = toUS ? "us" : "es"; try { render(); } catch (e) {} return t.regionSet + " " + (toUS ? "🇺🇸" : "🇪🇸") + "."; }
+    const stripW = (w) => s.replace(new RegExp("\\b(" + w + ")\\b", "g"), " ").split(/\s+/).filter((x) => x.length > 1);
+    if (has("cupon", "cupón", "coupon", "codigo", "código", "code", "promo")) {
+      const ws = stripW("cupones|cupón|cupon|coupons|coupon|codigos|códigos|codigo|código|code|codes|promo|de|para|for|en|at|hay|any");
+      const cs = (typeof CPN !== "undefined" ? CPN : []).filter((c) => c.region === S.region && ws.length && ws.every((w) => (c.store + " " + c.title).toLowerCase().includes(w)));
+      if (cs.length) return t.cpFound + "<br>" + cs.slice(0, 5).map((c) => `• <a href="${esc(safeUrl(c.url))}" target="_blank" rel="nofollow noopener">${esc(c.title)}</a>${c.code ? ` · <b>${esc(c.code)}</b>` : ""} · ${esc(c.store)}`).join("<br>");
+      return t.aCoupon;
+    }
+    if (has("gratis", "muestra", "free", "sample", "regal")) {
+      const fs = (typeof FREE !== "undefined" ? FREE : []).filter((f) => f.region === S.region);
+      if (fs.length) return t.aFree + "<br><br>" + t.frFound + "<br>" + fs.slice(0, 4).map((f) => `• <a href="${esc(safeUrl(f.url))}" target="_blank" rel="nofollow noopener">${esc(f.title)}</a>`).join("<br>");
+      return t.aFree;
+    }
     if (has("chollo", "mejor", "top", "best", "deal")) { const ds = D.deals.filter((d) => d.region === S.region); if (ds.length) return t.top + "<br>" + list(ds); const os = (typeof OFF !== "undefined" ? OFF : []).filter((o) => o.region === S.region).sort((a, b) => (b.temp || 0) - (a.temp || 0)); return os.length ? t.top + "<br>" + offList(os) : t.topEmpty; }
     if (has("fiab", "estafa", "seguro", "verific", "reliab", "scam", "safe", "trust")) return t.aTrust;
     if (has("falsa", "rebaja", "media", "fake", "average", "sale")) return t.aFake;
