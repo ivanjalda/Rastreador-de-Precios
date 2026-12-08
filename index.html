@@ -455,6 +455,7 @@ ${img}<div class="bd">
 <div class="badges"><span class="bdg">${esc(t.mn[o.menu]||o.menu)}</span>${o.temp?`<span class="bdg hot">🔥 ${o.temp}°</span>`:""}</div>
 <h4>${esc(o.title)}</h4>
 <div class="best"><span class="price">${o.price!=null?money(o.price,o.currency):""}</span>${o.disc?`<span class="save" title="${t.byStore}">-${o.disc}%</span>`:""}</div>
+${o.low!=null&&o.price!=null&&o.first_seen&&(Date.now()-new Date(o.first_seen))>864e5?`<span class="meta">📉 ${o.low<o.price?(S.lang==="es"?"Lo vimos más barato: ":"We saw it lower: ")+money(o.low,o.currency):(S.lang==="es"?"Es el precio más bajo que hemos visto":"Lowest price we've seen")} · ${S.lang==="es"?"lo seguimos desde el":"tracked since"} ${new Date(o.first_seen).toLocaleDateString(S.lang==="es"?"es-ES":"en-US",{day:"numeric",month:"short"})}</span>`:""}
 <span class="meta">${t.at} <b>${esc(o.store)}</b> · ${ago(o.published)}${o.last_seen?` · ✔ ${S.lang==="es"?"vista en la fuente":"seen at source"} ${ago(o.last_seen)}`:""}</span>
 <span><span class="seal">${t.storeTrust}</span></span>
 <a class="go" href="${esc(safeUrl(o.url))}" target="_blank" rel="nofollow sponsored noopener">⚡ ${t.seeOffer} · ${t.via} ${esc(o.source)}</a>
