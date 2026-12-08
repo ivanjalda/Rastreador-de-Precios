@@ -244,6 +244,10 @@ def build_page(lang, menu, deals, watch, today):
     is_home = menu is None
     mname = "" if is_home else t["names"][menu]
     title = (t["home_title"] if is_home else t["title"]).format(m=mname.lower() if lang == "es" else mname, b=BRAND)
+    if len(title) > 70:  # títulos de 70 caracteres como mucho (Google corta los largos)
+        title = title.replace(" | " + BRAND, "")
+    if len(title) > 70 and ":" in title:
+        title = title.split(":")[0]
     desc = t["desc"].format(m=mname.lower() if lang == "es" else mname) if not is_home else t["home_lead"]
     h1 = t["home_h1"] if is_home else t["h1"].format(m=mname.lower() if lang == "es" else mname)
     url = page_url(lang, menu)
