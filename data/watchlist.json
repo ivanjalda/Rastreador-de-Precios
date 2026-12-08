@@ -506,11 +506,46 @@
    "brand": "Sony"
   },
   {
+   "region": "es",
+   "menu": "supermercado",
+   "section": "bebidas",
+   "q": "té matcha en polvo",
+   "brand": ""
+  },
+  {
+   "region": "us",
+   "menu": "supermercado",
+   "section": "bebidas",
+   "q": "matcha green tea powder",
+   "brand": ""
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "tv-audio",
+   "q": "JBL Charge 5",
+   "brand": "JBL"
+  },
+  {
    "region": "us",
    "menu": "tecnologia",
    "section": "tv-audio",
-   "q": "Sony WH-1000XM5 headphones",
-   "brand": "Sony"
+   "q": "JBL Charge 5 speaker",
+   "brand": "JBL"
+  },
+  {
+   "region": "es",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "CeraVe crema hidratante",
+   "brand": "CeraVe"
+  },
+  {
+   "region": "us",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "CeraVe moisturizing cream",
+   "brand": "CeraVe"
   }
  ]
 }
