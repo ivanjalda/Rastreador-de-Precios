@@ -228,7 +228,7 @@ def page(p, offers, coupons, free, today):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title} | Promozia</title>
+<title>{title_tag}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">
 {alt}<meta property="og:type" content="website">
@@ -255,16 +255,16 @@ def page(p, offers, coupons, free, today):
 <h2>{faqt}</h2>{faq}
 <h2>Promozia</h2><div class="related">{rel}</div>
 </main>
-<footer>{brand} · Community16 LLC · Albuquerque, New Mexico, USA · info@promozia.com</footer>
+<footer>{brand} · Community16 LLC · Albuquerque, New Mexico, USA · info@promozia.com · <a href="{depth}{privacy}/">{privlabel}</a></footer>
 </div>
 {js}
 </body>
 </html>
-""".format(lang=lang, title=escape(title), desc=escape(desc), url=url, alt=alt, site=SITE, depth=depth,
+""".format(lang=lang, title_tag=escape(title + " | Promozia" if len(title) <= 59 else title), title=escape(title), desc=escape(desc), url=url, alt=alt, site=SITE, depth=depth,
            ld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), css=CSS, home=t["home"], coupons=t["coupons"],
            free=t["free"], other=other, alerts=t["alerts"], h1=escape(h1), updated=t["updated"], today=today, note=note,
            kind="offers" if kind == "offers" else kind, store=store or "", cards=cards, faqt=t["faq"], faq=faq, rel=rel,
-           brand=t["brand"], js=LIVE_JS, amz=escape(AMZ))
+           brand=t["brand"], js=LIVE_JS, privacy="privacidad" if lang == "es" else "privacy", privlabel="Privacidad" if lang == "es" else "Privacy", amz=escape(AMZ))
 
 
 def main():
@@ -283,6 +283,7 @@ def main():
         with open(path, "w", encoding="utf-8") as fh:
             fh.write(page(p, offers, coupons, free, today))
         urls.append(SITE + p[0] + "/")
+    urls += [SITE + "privacy/", SITE + "privacidad/", SITE + "us/", SITE + "us/es/"]  # páginas legales
     rows = "\n".join("  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>" % (u, today) for u in urls)
     with open(os.path.join(ROOT, "sitemap-us.xml"), "w", encoding="utf-8") as fh:
         fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + "\n</urlset>\n")

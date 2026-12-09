@@ -41,6 +41,11 @@ from datetime import datetime, timedelta, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import social_review as rv  # noqa: E402
 
+try:  # motor de viralidad (opcional: si no hay datos reales o falla, todo sigue igual que antes)
+    import viralidad as vi  # noqa: E402
+except Exception:  # noqa: BLE001
+    vi = None
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.environ.get("SOCIAL_DATA_DIR") or os.path.join(ROOT, "data")
 SITE = os.environ.get("SITE_URL", "https://promozia.com/").rstrip("/") + "/"
@@ -216,6 +221,11 @@ def review_ctx(q, log, exclude_id=None):
 def pick_post(state, skip_keys):
     deals = load("deals.json", {"deals": []}).get("deals", [])
     posted = set(state.get("posted_deals", []))
+    # Viralidad: si los datos reales dicen que otro formato funciona mejor, se le da prioridad
+    # (2 de cada 3 días; el resto se prueba lo de siempre para seguir aprendiendo).
+    pref = vi.formato_preferido() if vi else None
+    if pref in ("marketing", "tip"):
+        deals = []
     for d in deals:
         key = "%s|%s" % (d["id"], d["best"]["price"])
         if key in posted or key in skip_keys or not d.get("saving_pct") or not d.get("image"):
@@ -236,7 +246,7 @@ def pick_post(state, skip_keys):
     mk = load("marketing.json", {})
     today = now_utc().date().isoformat()
     key = "mk-" + today
-    if mk.get("date") == today and (mk.get("post_es") or mk.get("post_en")) and key not in skip_keys:
+    if pref != "tip" and mk.get("date") == today and (mk.get("post_es") or mk.get("post_en")) and key not in skip_keys:
         # si falta un idioma, la revisión lo detecta (no se copia un idioma en el otro)
         es = (mk.get("post_es") or "") + "\n\n" + mk.get("hashtags_es", "")
         en = (mk.get("post_en") or "") + "\n\n" + mk.get("hashtags_en", "")
@@ -450,6 +460,8 @@ def prepare_today(q, log, state):
         tell_owner("⛔ Promozia: hoy no publico «%s».\nMotivo: %s." % (post["title"][:80], "; ".join(reasons[:3])))
         return it
     when = now + timedelta(hours=VETO_HOURS)
+    if vi:
+        when = vi.ajustar_hora(when)   # misma espera mínima de 2 h; solo se retrasa a la franja que mejor funciona
     head = ("👀 Promozia · Publicación revisada ✅\n"
             "Saldrá sola a partir del %s (hora de España) en: %s.\n"
             "Si NO quieres que salga, pulsa el botón.\n— — —\n" % (es_time(when), ", ".join(nets)))

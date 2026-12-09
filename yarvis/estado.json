@@ -3,7 +3,7 @@
  "repo": "Rastreador-de-Precios",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-07T02:29:03+00:00",
+ "actualizado": "2026-12-09T03:44:31+00:00",
  "dominio": "promozia.com",
  "web": {
   "responde": true,
@@ -29,7 +29,7 @@
   "bing": false,
   "amazon": false,
   "google_merchant": false,
-  "correo": false,
+  "correo": true,
   "telegram": true
  },
  "automatizaciones": {
@@ -42,11 +42,17 @@
   "maintenance.yml": [
    "41 */6 * * *"
   ],
+  "motores-diarios.yml": [
+   "47 6 * * *"
+  ],
   "motores.yml": [
    "23 */3 * * *"
   ],
   "radar_update.yml": [
    "17 */4 * * *"
+  ],
+  "semanal.yml": [
+   "23 8 * * 1"
   ],
   "social_daily.yml": [
    "7 9 * * *"
@@ -55,32 +61,42 @@
  "ejecuciones": {
   "radar_update.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T22:48:35Z",
-   "fallos_recientes": 2
+   "fecha": "2026-12-09T01:52:37Z",
+   "fallos_recientes": 1
+  },
+  "social_daily.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T21:18:39Z",
+   "fallos_recientes": 0
+  },
+  "motores-diarios.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T19:07:38Z",
+   "fallos_recientes": 0
   },
   "maintenance.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T20:55:36Z",
+   "fecha": "2026-12-08T19:04:01Z",
    "fallos_recientes": 0
   },
   "motores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T20:45:07Z",
+   "fecha": "2026-12-08T18:50:12Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T20:16:40Z",
-   "fallos_recientes": 0
-  },
-  "social_daily.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-06T17:48:54Z",
+   "fecha": "2026-12-08T18:10:17Z",
    "fallos_recientes": 0
   },
   "improve_daily.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T14:26:26Z",
+   "fecha": "2026-12-08T16:45:10Z",
+   "fallos_recientes": 0
+  },
+  "semanal.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T15:51:22Z",
    "fallos_recientes": 0
   }
  },
