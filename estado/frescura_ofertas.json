@@ -1,0 +1,13 @@
+{
+ "estado": "aviso",
+ "resumen": "Ofertas generadas hace 14 h · 8 motores de datos con más de 12 h sin correr: precios, noticias, gratis",
+ "acciones": [
+  "Revisar el motor de datos «precios» (14 h sin correr)"
+ ],
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Analista de Precios y Ofertas",
+ "motor": "frescura_ofertas",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
+}

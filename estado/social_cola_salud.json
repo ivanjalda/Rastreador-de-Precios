@@ -1,0 +1,13 @@
+{
+ "estado": "ok",
+ "resumen": "0 en cola · 0 vetadas · últimas 10 ejecuciones: 10 sin publicar",
+ "acciones": [
+  "Revisar por qué 10 de las últimas 10 ejecuciones no publicaron (¿faltan tokens de Meta?)"
+ ],
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Cumplimiento y Afiliación",
+ "motor": "social_cola_salud",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Cumplimiento y Afiliación"
+}

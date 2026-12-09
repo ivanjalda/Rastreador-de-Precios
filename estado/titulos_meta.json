@@ -1,0 +1,32 @@
+{
+ "estado": "ok",
+ "resumen": "41 páginas revisadas · 4 avisos de longitud/vacíos · 0 títulos duplicados",
+ "acciones": [],
+ "detalle": {
+  "problemas": [
+   [
+    "en/coupons/index.html",
+    "título largo (74)"
+   ],
+   [
+    "en/free/index.html",
+    "título largo (76)"
+   ],
+   [
+    "es/gratis/index.html",
+    "título largo (80)"
+   ],
+   [
+    "es/cupones/index.html",
+    "título largo (84)"
+   ]
+  ],
+  "duplicados": []
+ },
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Jefa de SEO y Páginas de Tienda",
+ "motor": "titulos_meta",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Jefa de SEO y Páginas de Tienda"
+}

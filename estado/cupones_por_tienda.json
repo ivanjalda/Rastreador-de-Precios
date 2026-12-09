@@ -1,0 +1,71 @@
+{
+ "resumen": "Tiendas con más cupones hoy: Amazon 6, IKEA 3, AliExpress 2, Ulta Beauty 2",
+ "detalle": [
+  [
+   [
+    "us",
+    "Amazon"
+   ],
+   6
+  ],
+  [
+   [
+    "es",
+    "IKEA"
+   ],
+   3
+  ],
+  [
+   [
+    "es",
+    "AliExpress"
+   ],
+   2
+  ],
+  [
+   [
+    "us",
+    "Ulta Beauty"
+   ],
+   2
+  ],
+  [
+   [
+    "us",
+    "Old Navy"
+   ],
+   1
+  ],
+  [
+   [
+    "us",
+    "Petco"
+   ],
+   1
+  ],
+  [
+   [
+    "us",
+    "Nike"
+   ],
+   1
+  ],
+  [
+   [
+    "es",
+    "Fnac"
+   ],
+   1
+  ]
+ ],
+ "acciones": [
+  "Crear página «Amazon coupon codes» con los 6 cupones vivos"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Jefa de SEO y Páginas de Tienda",
+ "motor": "cupones_por_tienda",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Jefa de SEO y Páginas de Tienda"
+}

@@ -1,0 +1,31 @@
+{
+ "estado": "aviso",
+ "resumen": "16 páginas de contenido sin el aviso requerido",
+ "acciones": [
+  "Añadir el aviso a en/index.html, en/beauty/index.html, en/tech/index.html"
+ ],
+ "detalle": [
+  "en/index.html",
+  "en/beauty/index.html",
+  "en/tech/index.html",
+  "en/fashion/index.html",
+  "en/grocery/index.html",
+  "en/coupons/index.html",
+  "en/free/index.html",
+  "en/travel/index.html",
+  "es/index.html",
+  "es/tecnologia/index.html",
+  "es/belleza/index.html",
+  "es/supermercado/index.html",
+  "es/gratis/index.html",
+  "es/viajes/index.html",
+  "es/moda/index.html",
+  "es/cupones/index.html"
+ ],
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Cumplimiento y Afiliación",
+ "motor": "disclaimers",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Cumplimiento y Afiliación"
+}

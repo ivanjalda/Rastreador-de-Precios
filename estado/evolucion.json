@@ -1,0 +1,54 @@
+{
+ "estado": "ok",
+ "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
+ "sustituciones": [
+  {
+   "unidad": "radar_update.yml",
+   "tipo": "workflow",
+   "score": 86,
+   "area": "Ventas y conversión",
+   "punto_flojo": "fiab",
+   "reforma": "Arreglar primero la fiabilidad: revisar el último error, añadir reintentos y degradar con elegancia si falla la fuente.",
+   "sustitutos": [
+    {
+     "id": "prueba_titulares",
+     "idea": "Probar dos titulares por página clave y quedarse con el que más clics lleva al botón principal"
+    },
+    {
+     "id": "objeciones_faq",
+     "idea": "Convertir las dudas más repetidas del asistente en preguntas frecuentes visibles junto al botón de compra"
+    },
+    {
+     "id": "etiquetas_afiliado_auto",
+     "idea": "Comprobar cada día que todo enlace a Amazon/tienda con programa lleve su etiqueta de afiliación y su aviso"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  }
+ ],
+ "huecos": [],
+ "cobertura_por_area": {
+  "SEO y páginas nuevas": 24,
+  "Ventas y conversión": 25,
+  "Captación por email": 13,
+  "Redes sociales": 25,
+  "Marketplaces y afiliados": 10,
+  "Comunidad y soporte": 10,
+  "Datos y producto": 17,
+  "Calidad y cumplimiento": 16,
+  "Fiabilidad y coste": 98,
+  "Analítica y competencia": 4,
+  "Retención y recuperación": 4,
+  "Mercados e idiomas": 4
+ },
+ "solo_propone": true,
+ "acciones": [
+  "Revisar propuestas/evolucion.md: 1 sustituciones y 0 motores nuevos"
+ ],
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Analista de Precios y Ofertas",
+ "motor": "evolucion",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
+}

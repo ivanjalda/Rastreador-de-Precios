@@ -1,0 +1,99 @@
+{
+ "estado": "aviso",
+ "resumen": "21 páginas con problemas de encabezados de 41",
+ "detalle": [
+  [
+   "index.html",
+   "H1=2"
+  ],
+  [
+   "us/free-samples-by-mail/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/coupon-codes-today/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/holiday-deals/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/walmart-deals-today/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/es/ofertas-walmart-hoy/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/es/ofertas-target-hoy/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/es/ofertas-macys-hoy/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/es/cupones-de-descuento/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/es/muestras-gratis-por-correo/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/es/ofertas-amazon-hoy/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/es/ofertas-navidad/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/target-deals-today/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/kohls-deals-today/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/macys-deals-today/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/amazon-deals-today/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/lowes-deals-today/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/nike-deals-today/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/walgreens-deals-today/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/best-buy-deals-today/index.html",
+   "salto de nivel"
+  ],
+  [
+   "us/ulta-deals-today/index.html",
+   "salto de nivel"
+  ]
+ ],
+ "acciones": [
+  "Corregir encabezados de index.html"
+ ],
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Jefa de SEO y Páginas de Tienda",
+ "motor": "encabezados",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Jefa de SEO y Páginas de Tienda"
+}

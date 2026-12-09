@@ -1,0 +1,16 @@
+{
+ "propuestos": {
+  "prueba_titulares": {
+   "fecha": "2026-12-09",
+   "idea": "Probar dos titulares por página clave y quedarse con el que más clics lleva al botón principal"
+  },
+  "objeciones_faq": {
+   "fecha": "2026-12-09",
+   "idea": "Convertir las dudas más repetidas del asistente en preguntas frecuentes visibles junto al botón de compra"
+  },
+  "etiquetas_afiliado_auto": {
+   "fecha": "2026-12-09",
+   "idea": "Comprobar cada día que todo enlace a Amazon/tienda con programa lleve su etiqueta de afiliación y su aviso"
+  }
+ }
+}

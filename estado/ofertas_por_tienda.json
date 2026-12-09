@@ -1,0 +1,55 @@
+{
+ "resumen": "Tiendas con más ofertas vivas: es/Amazon 295, us/Amazon 120, us/Walmart 25, es/Miravia 19, es/AliExpress 15",
+ "detalle": [
+  [
+   "es/Amazon",
+   295
+  ],
+  [
+   "us/Amazon",
+   120
+  ],
+  [
+   "us/Walmart",
+   25
+  ],
+  [
+   "es/Miravia",
+   19
+  ],
+  [
+   "es/AliExpress",
+   15
+  ],
+  [
+   "es/Decathlon",
+   10
+  ],
+  [
+   "es/El Corte Inglés",
+   9
+  ],
+  [
+   "us/Walgreens",
+   7
+  ],
+  [
+   "es/Zalando",
+   7
+  ],
+  [
+   "us/Lowe's",
+   6
+  ]
+ ],
+ "acciones": [
+  "Pedir la etiqueta de afiliación de Amazon (295 ofertas vivas)"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Jefe de Monetización",
+ "motor": "ofertas_por_tienda",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Jefe de Monetización"
+}

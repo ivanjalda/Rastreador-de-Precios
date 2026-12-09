@@ -1,0 +1,17 @@
+{
+ "estado": "ok",
+ "resumen": "18 búsquedas objetivo: 13 cubiertas · 5 sin página",
+ "acciones": [
+  "Crear página para «costco deals this week»"
+ ],
+ "metricas": {
+  "cubiertas": 13,
+  "huecos": 5
+ },
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Jefa de SEO y Páginas de Tienda",
+ "motor": "seo_brechas",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Jefa de SEO y Páginas de Tienda"
+}
