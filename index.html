@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Promozia · El mejor precio real, cupones y muestras gratis</title>
-<meta name="description" content="Promozia: el mejor precio real, cupones y muestras gratis en 130+ tiendas fiables de EE. UU. y España, cada 3 horas. Best real prices, coupons and free samples.">
+<title id="og-title">Promozia · El mejor precio real, cupones y muestras gratis</title>
+<meta name="description" id="og-desc" content="Promozia: el mejor precio real, cupones y muestras gratis en 130+ tiendas fiables de EE. UU. y España, cada 3 horas. Best real prices, coupons and free samples.">
 <meta name="theme-color" content="#ffffff">
-<meta property="og:title" content="Promozia · El mejor precio real, cupones y muestras gratis">
-<meta property="og:description" content="Ofertas reales de tiendas fiables, cupones, muestras gratis y cuenta atrás de rebajas. EE. UU. y España.">
+<meta property="og:title" id="og-title-meta" content="Promozia · El mejor precio real, cupones y muestras gratis">
+<meta property="og:description" id="og-desc-meta" content="Ofertas reales de tiendas fiables, cupones, muestras gratis y cuenta atrás de rebajas. EE. UU. y España.">
 <link rel="icon" type="image/png" href="assets/logo.png">
 <meta name="msvalidate.01" content="1303C52AFCE3F45C2C819132F1E05D2C">
 <link rel="canonical" href="https://promozia.com/">
 <link rel="alternate" hreflang="es" href="https://promozia.com/es/">
 <link rel="alternate" hreflang="en" href="https://promozia.com/en/">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://promozia.com/">
-<meta property="og:image" content="https://promozia.com/assets/og.png">
+<meta property="og:url" id="og-url-meta" content="https://promozia.com/">
+<meta property="og:image" id="og-img-meta" content="https://promozia.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://promozia.com/assets/og.png">
 <link rel="apple-touch-icon" href="assets/logo.png">
@@ -375,6 +375,29 @@ try{ const r = await fetch(p+"?v="+Date.now()); if(!r.ok) throw 0; return await 
 catch(e){ return def; }
 }
 
+function updateMetaTags() {
+  const t = T();
+  let pageTitle = t.title;
+  let pageDesc = t.intro;
+  let pageImg = "https://promozia.com/assets/og.png";
+
+  if (S.menu !== "inicio") {
+    const menuName = t.menus[S.menu] ? t.menus[S.menu].replace(/^[^\w\s]+/, "").trim() : S.menu;
+    const secName = S.section && t.sections[S.section] ? " - " + t.sections[S.section][0] : "";
+    pageTitle = `${menuName}${secName} · ${t.title}`;
+    pageDesc = S.section && t.sections[S.section] && t.sections[S.section][1] ? t.sections[S.section][1] : `${menuName} - ${t.intro}`;
+  }
+
+  const currentUrl = `https://promozia.com/#${S.menu}${S.section ? '/' + S.section : ''}`;
+
+  if($("#og-title")) $("#og-title").textContent = pageTitle;
+  if($("#og-desc")) $("#og-desc").setAttribute("content", pageDesc);
+  if($("#og-title-meta")) $("#og-title-meta").setAttribute("content", pageTitle);
+  if($("#og-desc-meta")) $("#og-desc-meta").setAttribute("content", pageDesc);
+  if($("#og-url-meta")) $("#og-url-meta").setAttribute("content", currentUrl);
+  if($("#og-img-meta")) $("#og-img-meta").setAttribute("content", pageImg);
+}
+
 function go(menu, section=null){
 S.menu = menu; S.section = section;
 history.replaceState(null,"","#"+menu+(section?"/"+section:""));
@@ -665,6 +688,7 @@ $("#app").innerHTML = S.menu==="inicio" ? homeHTML() : menuHTML();
 $("#foot").innerHTML = footHTML();
 const sb = $("#season");
 if (DES && (DES.banner_es||DES.banner_en)) { sb.hidden=false; sb.style.background=DES.highlight||""; sb.textContent = `${DES.emoji||""} ${S.lang==="es"?DES.banner_es:DES.banner_en}`; }
+updateMetaTags();
 tick();
 }
 
