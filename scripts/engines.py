@@ -651,8 +651,8 @@ def engine_design(campaigns):
         ((7, 1), (8, 31), "verano", "☀️", "#e08a00", "Rebajas de verano y viajes al mejor precio",
          "Summer sales and travel at the best price"),
     ]
-    pick = ("normal", "✨", "#c9a227", "Ofertas reales de tiendas fiables, actualizadas cada 3 horas",
-            "Real deals from trusted stores, updated every 3 hours")
+    pick = ("normal", "✨", "#c9a227", "Ofertas reales de tiendas fiables, actualizadas cada día",
+            "Real deals from trusted stores, updated every day")
     for a, b, *rest in themes:
         if a <= md <= b:
             pick = tuple(rest)
