@@ -248,7 +248,7 @@ def main():
         with open(path, "w", encoding="utf-8") as fh:
             fh.write(page(p, offers, coupons, free, today))
         urls.append(SITE + p[0] + "/")
-    urls += [SITE + "privacy/", SITE + "privacidad/"]  # páginas legales
+    urls += [SITE + "privacy/", SITE + "privacidad/", SITE + "us/", SITE + "us/es/"]  # páginas legales
     rows = "\n".join("  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>" % (u, today) for u in urls)
     with open(os.path.join(ROOT, "sitemap-us.xml"), "w", encoding="utf-8") as fh:
         fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + "\n</urlset>\n")

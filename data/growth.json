@@ -1,23 +1,22 @@
 {
  "engine": "motor de mejora diaria",
- "last_day": "2026-12-08",
+ "last_day": "2026-12-09",
  "today": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "added_queries": [
-   "té matcha en polvo",
-   "JBL Charge 5",
-   "CeraVe crema hidratante"
+   "New Balance 530",
+   "Hugo Boss camisa hombre",
+   "Guess bolso mujer"
   ],
   "improvements": [
-   "Lista de productos limpiada: 1 búsquedas repetidas o mal escritas quitadas",
-   "Nuevos productos vigilados en España y EE. UU.: té matcha en polvo, JBL Charge 5, CeraVe crema hidratante",
+   "Nuevos productos vigilados en España y EE. UU.: New Balance 530, Hugo Boss camisa hombre, Guess bolso mujer",
    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
   ],
   "pages": 17,
   "products_tracked": 0,
   "deals_published": 0,
-  "watchlist_size": 78
+  "watchlist_size": 84
  },
  "next_steps": [
   "Conectar tiendas: eBay, Amazon, El Corte Inglés, Guess",
@@ -195,6 +194,23 @@
    "products_tracked": 0,
    "deals_published": 0,
    "watchlist_size": 78
+  },
+  {
+   "date": "2026-12-09",
+   "added_queries": [
+    "New Balance 530",
+    "Hugo Boss camisa hombre",
+    "Guess bolso mujer"
+   ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: New Balance 530, Hugo Boss camisa hombre, Guess bolso mujer",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 84
   }
  ]
 }

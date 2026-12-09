@@ -56,6 +56,14 @@ TXT = {
         "home_h1": "Ofertas reales, sin rebajas falsas",
         "home_lead": "Moda, tecnología, supermercado, belleza y viajes. "
                      "Cada precio se compara con su media real de 90 días.",
+        "lead_live": "Las mejores ofertas de hoy en tiendas fiables, encontradas por comunidades de "
+                     "ofertas y revisadas cada 3 horas. Mientras reunimos 90 días de historial de "
+                     "precios, compra siempre en la tienda y comprueba allí el precio final.",
+        "desc_live": "Ofertas de {m} de hoy en tiendas fiables, revisadas cada 3 horas. Cupones y "
+                     "muestras gratis en España y EE. UU.",
+        "home_lead_live": "Moda, tecnología, supermercado, belleza y viajes: las mejores ofertas de hoy "
+                          "en tiendas fiables, revisadas cada 3 horas.",
+        "alerts": "🔔 Únete gratis: avisos de ofertas muy pronto",
     },
     "en": {
         "region": "us", "locale": "en_US", "home": "Home",
@@ -78,6 +86,14 @@ TXT = {
         "home_h1": "Real deals, no fake sales",
         "home_lead": "Fashion, tech, grocery, beauty and travel. "
                      "Every price is checked against its real 90-day average.",
+        "lead_live": "Today's best deals from trusted stores, found by deal communities and "
+                     "checked every 3 hours. While we build 90 days of price history, always "
+                     "check the final price at the store.",
+        "desc_live": "Today's {m} deals from trusted US stores, checked every 3 hours. "
+                     "Coupons and free samples too.",
+        "home_lead_live": "Fashion, tech, grocery, beauty and travel: today's best deals from "
+                          "trusted stores, checked every 3 hours.",
+        "alerts": "🔔 Join free: deal alerts coming soon",
     },
 }
 
@@ -295,6 +311,9 @@ def build_page(lang, menu, deals, watch, today):
                              '<a class="btn" href="%s" target="_blank" rel="nofollow noopener">%s</a></article>'
                              % (escape(o.get("title", "")), money(o.get("price"), o.get("currency"), lang) if o.get("price") else "",
                                 escape(o.get("store", "")), escape(o.get("source", "")), escape(o.get("url", "#")), t["go"]))
+    live = bool(cards) and not mine  # ofertas de comunidades, sin historial de 90 días
+    if live:
+        desc = t["home_lead_live"] if is_home else t["desc_live"].format(m=mname.lower() if lang == "es" else mname)
     if cards:
         body = '<h2>%s</h2><div class="grid">%s</div>' % (t["deals"], "".join(cards))
     else:
@@ -343,6 +362,7 @@ def build_page(lang, menu, deals, watch, today):
 <main>
 <h1>{h1}</h1>
 <p class="lead">{lead}</p>
+<p><a class="cta" href="{depth}?alerts=1&amp;region={region}&amp;lang={lang}" onclick="{set_pref}">{alerts}</a></p>
 {body}
 <a class="cta" href="{depth}{app_hash}" onclick="{set_pref}">{open} →</a>
 </main>
@@ -353,7 +373,9 @@ def build_page(lang, menu, deals, watch, today):
 """.format(lang=lang, title=escape(title), desc=escape(desc), url=url, other=other,
            other_url=page_url(other, menu), site=SITE, locale=t["locale"], depth=depth,
            ld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), css=CSS, brand=escape(BRAND),
-           nav="".join(nav), h1=escape(h1), lead=escape(t["lead"] if not is_home else t["home_lead"]),
+           nav="".join(nav), h1=escape(h1), lead=escape((t["lead_live"] if live else t["lead"]) if not is_home
+                        else (t["home_lead_live"] if live else t["home_lead"])),
+           region=region, alerts=escape(t["alerts"]),
            body=body, app_hash=app_hash, set_pref=set_pref, open=t["open"],
            updated=t["updated"], today=today)
 

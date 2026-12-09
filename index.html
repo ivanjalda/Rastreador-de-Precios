@@ -116,7 +116,7 @@ h2 a.more{margin-left:auto;font-size:13px;color:var(--gold);font-weight:700}
 }
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s;width:100%}
 .card:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(60,45,10,.14)}
-.card .img{aspect-ratio:16/11;background:#fff center/contain no-repeat;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:42px;background-color:#fff;width:100%}
+.card .img img{width:100%;height:100%;object-fit:contain;display:block}.card .img{aspect-ratio:16/11;overflow:hidden;background:#fff center/contain no-repeat;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:42px;background-color:#fff;width:100%}
 .card .bd{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1;width:100%}
 .badges{display:flex;flex-wrap:wrap;gap:6px}
 .bdg{font-size:11px;font-weight:700;padding:4px 9px;border-radius:6px;background:color-mix(in srgb,var(--acc) 18%,transparent);color:var(--gold)}
@@ -447,14 +447,15 @@ ${others?`<div class="others">${others}</div>`:""}
 
 function offerHTML(o){
 const t=T();
-const img = o.image ? `<div class="img" style="background-image:url('${esc(safeUrl(o.image))}')"></div>` : `<div class="img">${MENU_EMOJI[o.menu]||"🏷️"}</div>`;
+const emo = MENU_EMOJI[o.menu]||"🏷️";
+const img = o.image ? `<div class="img"><img src="${esc(safeUrl(o.image))}" alt="${esc(o.title)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.textContent='${emo}'"></div>` : `<div class="img">${emo}</div>`;
 return `<article class="card">
 ${o.disc && o.disc >= 50 ? `<div class="alert-banner" style="margin:0;border-radius:0;border-top:0;border-left:0;border-right:0;">⚡ <b>¡Bajada brutal!</b> -${o.disc}% según la tienda.</div>` : ""}
 ${img}<div class="bd">
 <div class="badges"><span class="bdg">${esc(t.mn[o.menu]||o.menu)}</span>${o.temp?`<span class="bdg hot">🔥 ${o.temp}°</span>`:""}</div>
 <h4>${esc(o.title)}</h4>
 <div class="best"><span class="price">${o.price!=null?money(o.price,o.currency):""}</span>${o.disc?`<span class="save" title="${t.byStore}">-${o.disc}%</span>`:""}</div>
-<span class="meta">${t.at} <b>${esc(o.store)}</b> · ${ago(o.published)}</span>
+<span class="meta">${t.at} <b>${esc(o.store)}</b> · ${ago(o.published)}${o.last_seen?` · ✔ ${S.lang==="es"?"vista en la fuente":"seen at source"} ${ago(o.last_seen)}`:""}</span>
 <span><span class="seal">${t.storeTrust}</span></span>
 <a class="go" href="${esc(safeUrl(o.url))}" target="_blank" rel="nofollow sponsored noopener">⚡ ${t.seeOffer} · ${t.via} ${esc(o.source)}</a>
 ${amazonLink(o)}
@@ -636,6 +637,7 @@ return `<div><h5>📡 Promozia</h5><p>${t.aboutTxt}</p><p style="margin-top:12px
 <div><h5>${t.info}</h5>
 <a href="#" onclick="showCriteria();return false">${t.howStores}</a>
 <a href="#" onclick="showLegal('aff');return false">${t.aff}</a>
+<a href="${S.lang==="es"?"us/es/":"us/"}">🇺🇸 ${S.lang==="es"?"Ofertas de EE. UU.":"US deals"}</a>
 <a href="${S.lang==="es"?"privacidad/":"privacy/"}">${t.priv} · cookies</a>
 <a href="#" onclick="showLegal('legal');return false">${t.legal}</a>
 <a href="${S.lang==="es"?"privacidad/":"privacy/"}">${S.lang==="es"?"Política de privacidad completa":"Full privacy policy"}</a></div>
@@ -759,6 +761,8 @@ getJSON("data/affiliate.json",{})
 CPN = (C&&C.items)||[];
 const PQ=new URLSearchParams(location.search);
 if(PQ.get("q")){ $("#q").value=PQ.get("q"); }
+if(["es","us"].includes(PQ.get("region"))){ S.region=PQ.get("region"); keep("region",S.region); }
+if(["es","en"].includes(PQ.get("lang"))){ S.lang=PQ.get("lang"); keep("lang",S.lang); }
 NEWS = (N&&N.news)||[]; OFF = (O&&O.offers)||[]; FREE = (F&&F.items)||[];
 D.deals ||= []; D.stores ||= []; SHOW ||= {}; DIR ||= {es:[],us:[]}; AFF ||= {};
 render();
