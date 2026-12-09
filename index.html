@@ -637,6 +637,7 @@ return `<div><h5>📡 Promozia</h5><p>${t.aboutTxt}</p><p style="margin-top:12px
 <div><h5>${t.info}</h5>
 <a href="#" onclick="showCriteria();return false">${t.howStores}</a>
 <a href="#" onclick="showLegal('aff');return false">${t.aff}</a>
+<a href="${S.lang==="es"?"us/es/":"us/"}">🇺🇸 ${S.lang==="es"?"Ofertas de EE. UU.":"US deals"}</a>
 <a href="${S.lang==="es"?"privacidad/":"privacy/"}">${t.priv} · cookies</a>
 <a href="#" onclick="showLegal('legal');return false">${t.legal}</a>
 <a href="${S.lang==="es"?"privacidad/":"privacy/"}">${S.lang==="es"?"Política de privacidad completa":"Full privacy policy"}</a></div>
@@ -760,6 +761,8 @@ getJSON("data/affiliate.json",{})
 CPN = (C&&C.items)||[];
 const PQ=new URLSearchParams(location.search);
 if(PQ.get("q")){ $("#q").value=PQ.get("q"); }
+if(["es","us"].includes(PQ.get("region"))){ S.region=PQ.get("region"); keep("region",S.region); }
+if(["es","en"].includes(PQ.get("lang"))){ S.lang=PQ.get("lang"); keep("lang",S.lang); }
 NEWS = (N&&N.news)||[]; OFF = (O&&O.offers)||[]; FREE = (F&&F.items)||[];
 D.deals ||= []; D.stores ||= []; SHOW ||= {}; DIR ||= {es:[],us:[]}; AFF ||= {};
 render();
