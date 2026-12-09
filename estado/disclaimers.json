@@ -2,25 +2,25 @@
  "estado": "aviso",
  "resumen": "16 páginas de contenido sin el aviso requerido",
  "acciones": [
-  "Añadir el aviso a en/index.html, en/beauty/index.html, en/tech/index.html"
+  "Añadir el aviso a es/index.html, es/gratis/index.html, es/viajes/index.html"
  ],
  "detalle": [
-  "en/index.html",
-  "en/beauty/index.html",
-  "en/tech/index.html",
-  "en/fashion/index.html",
-  "en/grocery/index.html",
-  "en/coupons/index.html",
-  "en/free/index.html",
-  "en/travel/index.html",
   "es/index.html",
-  "es/tecnologia/index.html",
-  "es/belleza/index.html",
-  "es/supermercado/index.html",
   "es/gratis/index.html",
   "es/viajes/index.html",
+  "es/cupones/index.html",
+  "es/tecnologia/index.html",
+  "es/belleza/index.html",
   "es/moda/index.html",
-  "es/cupones/index.html"
+  "es/supermercado/index.html",
+  "en/index.html",
+  "en/free/index.html",
+  "en/tech/index.html",
+  "en/beauty/index.html",
+  "en/coupons/index.html",
+  "en/travel/index.html",
+  "en/grocery/index.html",
+  "en/fashion/index.html"
  ],
  "segundos": 0.0,
  "ventas": false,

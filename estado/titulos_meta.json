@@ -5,20 +5,20 @@
  "detalle": {
   "problemas": [
    [
-    "en/coupons/index.html",
-    "título largo (74)"
-   ],
-   [
-    "en/free/index.html",
-    "título largo (76)"
-   ],
-   [
     "es/gratis/index.html",
     "título largo (80)"
    ],
    [
     "es/cupones/index.html",
     "título largo (84)"
+   ],
+   [
+    "en/free/index.html",
+    "título largo (76)"
+   ],
+   [
+    "en/coupons/index.html",
+    "título largo (74)"
    ]
   ],
   "duplicados": []

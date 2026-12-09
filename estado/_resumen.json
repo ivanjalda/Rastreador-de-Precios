@@ -1,45 +1,20 @@
 {
  "fecha": "2026-12-09",
- "motores_hoy": 84,
- "ok": 65,
- "avisos": 19,
+ "motores_hoy": 61,
+ "ok": 45,
+ "avisos": 16,
  "errores": 0,
- "segundos": 20.4,
+ "segundos": 15.4,
  "aplicados": [
   "INFORME_AL_DIRECTOR.md",
-  "MOTORES.md",
-  "ROLES.md",
-  "llms.txt"
+  "MOTORES.md"
  ],
  "propuestas": [
   "propuestas/afiliados_socios.md",
-  "propuestas/alianzas_comunidades.md",
-  "propuestas/backlinks_prospectos.md",
   "propuestas/calendario_estacional.md",
   "propuestas/cro_paginas.md",
-  "propuestas/cta_variantes.md",
-  "propuestas/directorios_gratis.md",
-  "propuestas/email_bienvenida.md",
-  "propuestas/email_reactivacion.md",
-  "propuestas/faq_pendientes.md",
-  "propuestas/instagram_carruseles.md",
-  "propuestas/lead_magnets.md",
-  "propuestas/linkedin_post.md",
-  "propuestas/newsletter_semanal.md",
   "propuestas/ofertas_estrella_redes.md",
-  "propuestas/pinterest_pines.md",
-  "propuestas/premium_alertas_plan.md",
-  "propuestas/prensa_pitches.md",
-  "propuestas/reddit_quora.md",
-  "propuestas/referidos_propuesta.md",
-  "propuestas/resenas_reales.md",
-  "propuestas/seo_brechas.md",
-  "propuestas/telegram_canal_plan.md",
-  "propuestas/tiktok_ganchos.md",
-  "propuestas/x_hilos.md",
-  "propuestas/youtube_guiones.md"
+  "propuestas/telegram_canal_plan.md"
  ],
- "ia": {
-  "claves_disponibles": 0
- }
+ "ia": {}
 }

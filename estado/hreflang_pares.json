@@ -6,31 +6,15 @@
   "rotos": [],
   "sin_reciproco": [
    [
-    "https://promozia.com/en/beauty/",
+    "https://promozia.com/es/gratis/",
     "https://promozia.com/"
    ],
    [
-    "https://promozia.com/en/tech/",
+    "https://promozia.com/es/viajes/",
     "https://promozia.com/"
    ],
    [
-    "https://promozia.com/en/fashion/",
-    "https://promozia.com/"
-   ],
-   [
-    "https://promozia.com/en/grocery/",
-    "https://promozia.com/"
-   ],
-   [
-    "https://promozia.com/en/coupons/",
-    "https://promozia.com/"
-   ],
-   [
-    "https://promozia.com/en/free/",
-    "https://promozia.com/"
-   ],
-   [
-    "https://promozia.com/en/travel/",
+    "https://promozia.com/es/cupones/",
     "https://promozia.com/"
    ],
    [
@@ -42,28 +26,44 @@
     "https://promozia.com/"
    ],
    [
-    "https://promozia.com/es/supermercado/",
-    "https://promozia.com/"
-   ],
-   [
-    "https://promozia.com/es/gratis/",
-    "https://promozia.com/"
-   ],
-   [
-    "https://promozia.com/es/viajes/",
-    "https://promozia.com/"
-   ],
-   [
     "https://promozia.com/es/moda/",
     "https://promozia.com/"
    ],
    [
-    "https://promozia.com/es/cupones/",
+    "https://promozia.com/es/supermercado/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/en/free/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/en/tech/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/en/beauty/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/en/coupons/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/en/travel/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/en/grocery/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/en/fashion/",
     "https://promozia.com/"
    ]
   ]
  },
- "segundos": 0.0,
+ "segundos": 0.2,
  "ventas": false,
  "rol": "Jefa de SEO y Páginas de Tienda",
  "motor": "hreflang_pares",

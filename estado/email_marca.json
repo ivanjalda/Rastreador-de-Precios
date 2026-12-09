@@ -1,12 +1,8 @@
 {
- "estado": "aviso",
- "resumen": "Correos visibles: {'info@promozia.com': 24, 'community16jalda@gmail.com': 6} · personales en páginas: 6",
- "acciones": [
-  "Cambiar el correo personal por info@promozia.com en privacy/index.html"
- ],
- "dueno": [
-  "Aparece un gmail personal en privacy/index.html: debe ser info@promozia.com"
- ],
+ "estado": "ok",
+ "resumen": "Correos visibles: {'info@promozia.com': 30} · personales en páginas: 0",
+ "acciones": [],
+ "dueno": [],
  "segundos": 0.1,
  "ventas": false,
  "rol": "Cumplimiento y Afiliación",

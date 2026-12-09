@@ -11,6 +11,10 @@
   "etiquetas_afiliado_auto": {
    "fecha": "2026-12-09",
    "idea": "Comprobar cada día que todo enlace a Amazon/tienda con programa lleve su etiqueta de afiliación y su aviso"
+  },
+  "ofertas_de_entrada": {
+   "fecha": "2026-12-09",
+   "idea": "Diseñar una oferta de entrada gratuita que lleve al plan de pago (solo propuesta, sin tocar precios)"
   }
  }
 }
