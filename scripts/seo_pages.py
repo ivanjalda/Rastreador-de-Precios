@@ -217,7 +217,7 @@ def page(p, offers, coupons, free, today):
 <body>
 <div class="wrap">
 <header><a href="{depth}"><img src="{depth}assets/logo.png" alt="Promozia"></a><a class="brand" href="{depth}">Promo<i>zia</i></a>
-<nav><a href="{depth}">{home}</a><a href="{depth}#cupones">{coupons}</a><a href="{depth}#gratis">{free}</a>{other}<a class="cta" href="{depth}?alerts=1">{alerts}</a></nav></header>
+<nav><a href="{depth}?region=us&amp;lang={lang}">{home}</a><a href="{depth}?region=us&amp;lang={lang}#cupones">{coupons}</a><a href="{depth}?region=us&amp;lang={lang}#gratis">{free}</a>{other}<a class="cta" href="{depth}?alerts=1&amp;region=us&amp;lang={lang}">{alerts}</a></nav></header>
 <main>
 <h1>{h1}</h1>
 <p class="lead">{desc}</p>
