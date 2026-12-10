@@ -24,7 +24,7 @@ jobs:
         env:
           FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
         run: python scripts/growth.py
-      - name: Salud de la web (enlaces internos, SEO, datos para Google, peso y certificado)
+      - name: Caducidad del candado HTTPS (motores_web.py)
         continue-on-error: true
         run: python scripts/motores_web.py
       - name: Guardar

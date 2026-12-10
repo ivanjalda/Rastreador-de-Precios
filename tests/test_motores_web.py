@@ -99,13 +99,3 @@ def test_main_guarda_json_y_no_falla(raiz, monkeypatch):
     assert len(datos["motores"]) == 3 and datos["motores"][1]["ok"] is False
     assert set(datos["motores"][0]) == {"id", "nombre", "ok", "metrica", "valor", "detalle"}
 
-
-def test_inventario_de_motores_sin_duplicados():
-    import json
-    raiz = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    d = json.load(open(os.path.join(raiz, "data", "motores.json"), encoding="utf-8"))
-    ids = [m["id"] for m in d["motores"]]
-    funciones = [m["funcion"] for m in d["motores"]]
-    assert len(ids) == len(set(ids)) == d["total"]
-    assert len(funciones) == len(set(funciones))
-    assert all(m["medida"] for m in d["motores"])

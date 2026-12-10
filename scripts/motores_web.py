@@ -349,8 +349,9 @@ def motor_certificado_dominio():
 
 
 # ---------------------------------------------------------------- principal
-MOTORES = [motor_enlaces_internos, motor_seo_paginas, motor_datos_estructurados,
-           motor_peso_web, motor_certificado_dominio]
+# Solo el certificado: enlaces, SEO, JSON-LD y peso ya los vigilan los motores 24, 25, 28, 30 y 40
+# del equipo Radar (motores/). Las demás funciones se quedan para pruebas y uso a mano.
+MOTORES = [motor_certificado_dominio]
 
 
 def main():

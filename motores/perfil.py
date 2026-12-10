@@ -117,6 +117,12 @@ def _l(id, rol, desc, fuente, freq, estado="activo", ventas=False):
 
 
 LEGACY = [
+    _l("enlaces_vivos", R["dat"], "Quita ofertas, cupones y gratis cuyo enlace da «no existe» dos veces seguidas (motores_datos.py)", "enlaces de las tiendas", "cada 3 h (motores.yml)", ventas=True),
+    _l("quitar_duplicados", R["dat"], "Deja solo la oferta más reciente cuando sale repetida (motores_datos.py)", "data/offers.json", "cada 3 h (motores.yml)"),
+    _l("quitar_cupones_caducados", R["dat"], "Quita cupones de más de 7 días o marcados como caducados (motores_datos.py)", "data/coupons.json", "cada 3 h (motores.yml)", ventas=True),
+    _l("ofertas_sin_foto", R["dat"], "Mide las ofertas sin foto y pone el logo de la tienda si existe (motores_datos.py)", "ofertas + directorio de tiendas", "cada 3 h (motores.yml)"),
+    _l("etiqueta_temporada", R["dat"], "Marca las ofertas de la campaña activa (motores_datos.py)", "ofertas + campañas", "cada 3 h (motores.yml)", ventas=True),
+    _l("certificado_https", R["ing"], "Días que faltan para que caduque el candado HTTPS de promozia.com (motores_web.py)", "promozia.com", "diaria (improve_daily.yml)"),
     _l("ofertas_precios", R["dat"], "Reúne ofertas vivas de tiendas fiables y retira las que caducan (engines.py · precios)", "feeds públicos de ofertas", "cada 3 h (motores.yml)", ventas=True),
     _l("noticias_consumo", R["ed"], "120 noticias reales de consumo con su fuente (engines.py · noticias)", "RSS y Google News", "cada 3 h (motores.yml)"),
     _l("muestras_gratis", R["dat"], "Muestras y cosas gratis vivas, retira las caducadas (engines.py · gratis)", "feeds públicos", "cada 3 h (motores.yml)", ventas=True),
