@@ -588,6 +588,48 @@
    "section": "mujer",
    "q": "Guess women handbag",
    "brand": "Guess"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "moviles-tablets",
+   "q": "Apple Watch Series 10",
+   "brand": "Apple"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "moviles-tablets",
+   "q": "Apple Watch Series 10",
+   "brand": "Apple"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "gaming-consolas",
+   "q": "mando DualSense PS5",
+   "brand": "Sony"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "gaming-consolas",
+   "q": "PS5 DualSense controller",
+   "brand": "Sony"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "perifericos",
+   "q": "Kindle Paperwhite",
+   "brand": "Amazon"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "perifericos",
+   "q": "Kindle Paperwhite",
+   "brand": "Amazon"
   }
  ]
 }

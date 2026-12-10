@@ -1,27 +1,28 @@
 {
  "engine": "motor de mejora diaria",
- "last_day": "2026-12-09",
+ "last_day": "2026-12-10",
  "today": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "added_queries": [
-   "New Balance 530",
-   "Hugo Boss camisa hombre",
-   "Guess bolso mujer"
+   "Apple Watch Series 10",
+   "mando DualSense PS5",
+   "Kindle Paperwhite"
   ],
   "improvements": [
-   "Nuevos productos vigilados en España y EE. UU.: New Balance 530, Hugo Boss camisa hombre, Guess bolso mujer",
+   "Nuevos productos vigilados en España y EE. UU.: Apple Watch Series 10, mando DualSense PS5, Kindle Paperwhite",
    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
   ],
   "pages": 17,
   "products_tracked": 0,
   "deals_published": 0,
-  "watchlist_size": 84
+  "watchlist_size": 90
  },
  "next_steps": [
   "Conectar tiendas: eBay, Amazon, El Corte Inglés, Guess",
   "Menús todavía sin ofertas: moda, tecnologia, supermercado, belleza, viajes",
-  "Verificar la primera tienda para empezar a publicar ofertas"
+  "Verificar la primera tienda para empezar a publicar ofertas",
+  "Revisar avisos del mantenimiento"
  ],
  "history": [
   {
@@ -211,6 +212,23 @@
    "products_tracked": 0,
    "deals_published": 0,
    "watchlist_size": 84
+  },
+  {
+   "date": "2026-12-10",
+   "added_queries": [
+    "Apple Watch Series 10",
+    "mando DualSense PS5",
+    "Kindle Paperwhite"
+   ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: Apple Watch Series 10, mando DualSense PS5, Kindle Paperwhite",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 90
   }
  ]
 }
