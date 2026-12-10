@@ -1,0 +1,13 @@
+{
+ "estado": "aviso",
+ "resumen": "Suscriptores: modo seco · pendiente: bot de Telegram sin crear; almacén de altas en seco: falta BREVO_API_KEY",
+ "dueno": [
+  "Crear el bot de Telegram con @BotFather y dar su nombre para activar alertas personales"
+ ],
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Alertas y Email",
+ "motor": "suscriptores_estado",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Responsable de Alertas y Email"
+}

@@ -1,0 +1,12 @@
+{
+ "estado": "ok",
+ "resumen": "0 ofertas con precio o descuento sospechoso",
+ "detalle": [],
+ "acciones": [],
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Cumplimiento y Afiliación",
+ "motor": "precios_sospechosos",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Cumplimiento y Afiliación"
+}

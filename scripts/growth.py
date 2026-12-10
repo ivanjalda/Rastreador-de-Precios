@@ -57,12 +57,12 @@ TXT = {
         "home_lead": "Moda, tecnología, supermercado, belleza y viajes. "
                      "Cada precio se compara con su media real de 90 días.",
         "lead_live": "Las mejores ofertas de hoy en tiendas fiables, encontradas por comunidades de "
-                     "ofertas y revisadas cada 3 horas. Mientras reunimos 90 días de historial de "
+                     "ofertas y revisadas cada día. Mientras reunimos 90 días de historial de "
                      "precios, compra siempre en la tienda y comprueba allí el precio final.",
-        "desc_live": "Ofertas de {m} de hoy en tiendas fiables, revisadas cada 3 horas. Cupones y "
+        "desc_live": "Ofertas de {m} de hoy en tiendas fiables, revisadas cada día. Cupones y "
                      "muestras gratis en España y EE. UU.",
         "home_lead_live": "Moda, tecnología, supermercado, belleza y viajes: las mejores ofertas de hoy "
-                          "en tiendas fiables, revisadas cada 3 horas.",
+                          "en tiendas fiables, revisadas cada día.",
         "alerts": "🔔 Únete gratis: avisos de ofertas muy pronto",
     },
     "en": {
@@ -87,12 +87,12 @@ TXT = {
         "home_lead": "Fashion, tech, grocery, beauty and travel. "
                      "Every price is checked against its real 90-day average.",
         "lead_live": "Today's best deals from trusted stores, found by deal communities and "
-                     "checked every 3 hours. While we build 90 days of price history, always "
+                     "checked every day. While we build 90 days of price history, always "
                      "check the final price at the store.",
-        "desc_live": "Today's {m} deals from trusted US stores, checked every 3 hours. "
+        "desc_live": "Today's {m} deals from trusted US stores, checked every day. "
                      "Coupons and free samples too.",
         "home_lead_live": "Fashion, tech, grocery, beauty and travel: today's best deals from "
-                          "trusted stores, checked every 3 hours.",
+                          "trusted stores, checked every day.",
         "alerts": "🔔 Join free: deal alerts coming soon",
     },
 }

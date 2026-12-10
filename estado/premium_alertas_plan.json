@@ -1,0 +1,13 @@
+{
+ "resumen": "Plan Premium propuesto (3 precios a probar)",
+ "dueno": [
+  "Decidir si se lanza Premium y qué precio se prueba (propuestas/premium_alertas_plan.md)"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Jefe de Monetización",
+ "motor": "premium_alertas_plan",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Jefe de Monetización"
+}
