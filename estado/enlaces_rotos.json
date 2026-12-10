@@ -1,0 +1,56 @@
+{
+ "estado": "aviso",
+ "resumen": "632 enlaces internos revisados · 12 destinos rotos",
+ "acciones": [
+  "Arreglar enlace roto ${esc(safeUrl(b.url))} (en index.html)",
+  "Arreglar enlace roto ${esc(safeUrl(o.url))} (en index.html)",
+  "Arreglar enlace roto ${esc(safeUrl(x.url))} (en index.html)"
+ ],
+ "detalle": {
+  "${esc(safeUrl(b.url))}": [
+   "index.html"
+  ],
+  "${esc(safeUrl(o.url))}": [
+   "index.html"
+  ],
+  "${esc(safeUrl(x.url))}": [
+   "index.html"
+  ],
+  "${esc(safeUrl(c.url))}": [
+   "index.html"
+  ],
+  "${esc(x.u)}": [
+   "index.html",
+   "index.html"
+  ],
+  "${esc(safeUrl(n.url))}": [
+   "index.html"
+  ],
+  "${esc(safeUrl(s.url))}": [
+   "index.html"
+  ],
+  "${info.u}": [
+   "index.html"
+  ],
+  "${S.lang===": [
+   "index.html",
+   "index.html",
+   "index.html"
+  ],
+  "${u}": [
+   "index.html"
+  ],
+  "${link}": [
+   "index.html"
+  ],
+  "${esc(safeUrl(c.source))}": [
+   "index.html"
+  ]
+ },
+ "segundos": 0.3,
+ "ventas": false,
+ "rol": "Ingeniería Web",
+ "motor": "enlaces_rotos",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Ingeniería Web"
+}

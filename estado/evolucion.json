@@ -1,0 +1,46 @@
+{
+ "estado": "ok",
+ "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
+ "sustituciones": [
+  {
+   "unidad": "radar_update.yml",
+   "tipo": "workflow",
+   "score": 86,
+   "area": "Ventas y conversión",
+   "punto_flojo": "fiab",
+   "reforma": "Arreglar primero la fiabilidad: revisar el último error, añadir reintentos y degradar con elegancia si falla la fuente.",
+   "sustitutos": [
+    {
+     "id": "ofertas_de_entrada",
+     "idea": "Diseñar una oferta de entrada gratuita que lleve al plan de pago (solo propuesta, sin tocar precios)"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  }
+ ],
+ "huecos": [],
+ "cobertura_por_area": {
+  "SEO y páginas nuevas": 48,
+  "Ventas y conversión": 67,
+  "Captación por email": 23,
+  "Redes sociales": 45,
+  "Marketplaces y afiliados": 24,
+  "Comunidad y soporte": 19,
+  "Datos y producto": 67,
+  "Calidad y cumplimiento": 52,
+  "Fiabilidad y coste": 138,
+  "Analítica y competencia": 8,
+  "Retención y recuperación": 7,
+  "Mercados e idiomas": 10
+ },
+ "solo_propone": true,
+ "acciones": [
+  "Revisar propuestas/evolucion.md: 1 sustituciones y 0 motores nuevos"
+ ],
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Analista de Precios y Ofertas",
+ "motor": "evolucion",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
+}

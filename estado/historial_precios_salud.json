@@ -1,0 +1,13 @@
+{
+ "estado": "aviso",
+ "resumen": "0 productos con historial de precios · 0 ofertas con ahorro medido contra la media real",
+ "acciones": [
+  "Revisar por qué price_history.json está vacío: sin historial no hay «ahorro real contra 90 días»"
+ ],
+ "segundos": 0.0,
+ "ventas": false,
+ "rol": "Analista de Precios y Ofertas",
+ "motor": "historial_precios_salud",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
+}

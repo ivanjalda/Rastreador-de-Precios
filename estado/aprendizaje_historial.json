@@ -1,0 +1,908 @@
+{
+ "fecha": "2026-12-09",
+ "ventana": 30,
+ "motores": {
+  "accesibilidad": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "0c4938e7dd",
+    "v": 0,
+    "r": "0 fallos básicos en 41 páginas: {'enlaces vacíos': 0, 'botones sin texto': 0, 'inputs sin label': 0}"
+   }
+  ],
+  "actions_salud": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 1.3,
+    "a": 0,
+    "h": "d55c2f3845",
+    "v": 0,
+    "r": "60 ejecuciones recientes · 0 fallidas en 24 h"
+   }
+  ],
+  "afiliacion_aviso_visible": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.1,
+    "a": 1,
+    "h": "72b36254b2",
+    "v": 0,
+    "r": "36 páginas con enlaces a tiendas sin aviso de afiliación visible"
+   }
+  ],
+  "afiliacion_pendiente": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "ca14b3e6db",
+    "v": 1,
+    "r": "Etiquetas de Amazon activas: 0 de 2 · ofertas de Amazon vivas que podrían llevar comisión: 415"
+   }
+  ],
+  "afiliados_socios": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "7d71501e8e",
+    "v": 1,
+    "r": "5 tipos de socio con plantilla"
+   }
+  ],
+  "alianzas_comunidades": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "5b3f0384b9",
+    "v": 1,
+    "r": "3 tipos de comunidad"
+   }
+  ],
+  "alt_imagenes": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "2726eb41b9",
+    "v": 1,
+    "r": "0 imágenes sin alt arregladas en 0 páginas · quedan 0 en el resto del sitio"
+   }
+  ],
+  "backlinks_prospectos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "a0f09f243b",
+    "v": 1,
+    "r": "4 tipos de sitio para enlaces"
+   }
+  ],
+  "calendario_estacional": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "76c7c2a264",
+    "v": 1,
+    "r": "Próxima fecha: Navidad (en 6 días)"
+   }
+  ],
+  "calidad_ofertas": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "4779f86db0",
+    "v": 0,
+    "r": "600 ofertas revisadas · {'sin imagen': 108, 'sin precio': 39} · 0 títulos duplicados"
+   }
+  ],
+  "campanas_proximas": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "a4efabb185",
+    "v": 1,
+    "r": "Próximas campañas: Navidad (1d), Reyes Magos (1d), San Valentín (1d), Rebajas de Presidents' Day (1d), Día del Padre (1d)"
+   }
+  ],
+  "canonical_og": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "a2512f4aa1",
+    "v": 1,
+    "r": "8 carencias de compartición en 41 páginas: {'og:title': 2, 'og:image': 2, 'twitter:card': 4}"
+   }
+  ],
+  "claims_cumplimiento": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.2,
+    "a": 0,
+    "h": "0b46e5e1f0",
+    "v": 0,
+    "r": "42 archivos revisados · 0 con frases que parecen promesa de ganancias o garantía"
+   }
+  ],
+  "cobertura_legal": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "6625abf24b",
+    "v": 0,
+    "r": "Páginas legales presentes · 1 páginas sin enlace legal"
+   }
+  ],
+  "consultas_nuevas": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "199b71fb6d",
+    "v": 1,
+    "r": "10 marcas/palabras frecuentes sin consulta propia: Amazon, Shipped, Just, Only, Walmart, Prime"
+   }
+  ],
+  "contenido_delgado": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "52557fe891",
+    "v": 0,
+    "r": "0 páginas con menos de 80 palabras (la más corta: -)"
+   }
+  ],
+  "contenido_mixto": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "8349fdbcce",
+    "v": 0,
+    "r": "0 páginas con recursos http:// inseguros"
+   }
+  ],
+  "cro_paginas": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 2,
+    "h": "ceb9205db4",
+    "v": 1,
+    "r": "8 páginas clave puntuadas; la más floja: en/coupons/index.html (62/100)"
+   }
+  ],
+  "cta_variantes": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "6b4cf6b271",
+    "v": 1,
+    "r": "Variantes para 4 páginas clave"
+   }
+  ],
+  "cupones_calidad": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "39975fc42b",
+    "v": 1,
+    "r": "23 cupones vivos · 23 sin código (son ofertas con enlace) · tiendas con más cupones: Amazon 7, IKEA 3, AliExpress 3"
+   }
+  ],
+  "cupones_por_tienda": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "ff36f44687",
+    "v": 1,
+    "r": "Tiendas con más cupones hoy: Amazon 6, IKEA 3, AliExpress 2, Ulta Beauty 2"
+   }
+  ],
+  "dimensiones_imagen": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "f054fda9fd",
+    "v": 0,
+    "r": "149 imágenes · 148 sin ancho/alto · 39 sin carga diferida"
+   }
+  ],
+  "directorios_gratis": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "b217d2ff38",
+    "v": 1,
+    "r": "7 directorios con fichas"
+   }
+  ],
+  "disclaimers": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "166187b052",
+    "v": 0,
+    "r": "16 páginas de contenido sin el aviso requerido"
+   }
+  ],
+  "duplicados_texto": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "a4c3339735",
+    "v": 0,
+    "r": "0 grupos de páginas con texto idéntico"
+   }
+  ],
+  "email_bienvenida": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "7fad649e23",
+    "v": 1,
+    "r": "Secuencia de 5 correos (plantilla). No se envía: Brevo la carga el dueño."
+   }
+  ],
+  "email_marca": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "7a926e8ab2",
+    "v": 0,
+    "r": "Correos visibles: {'info@promozia.com': 30} · personales en páginas: 0"
+   }
+  ],
+  "email_reactivacion": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "85027f708f",
+    "v": 1,
+    "r": "3 correos de reactivación 30/60/90 días preparados"
+   }
+  ],
+  "encabezados": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "211139139f",
+    "v": 0,
+    "r": "21 páginas con problemas de encabezados de 41"
+   }
+  ],
+  "enlaces_externos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 3.5,
+    "a": 0,
+    "h": "74ccfc224b",
+    "v": 0,
+    "r": "12 de 357 enlaces externos probados · 0 rotos"
+   }
+  ],
+  "enlaces_rotos": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.3,
+    "a": 3,
+    "h": "8938305d87",
+    "v": 0,
+    "r": "632 enlaces internos revisados · 12 destinos rotos"
+   }
+  ],
+  "faq_pendientes": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 2,
+    "h": "7be2138a5d",
+    "v": 1,
+    "r": "1 preguntas frecuentes sin respuesta en la web"
+   }
+  ],
+  "favicon_manifest": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "b4312e7fd2",
+    "v": 0,
+    "r": "Faltan: favicon, 404.html"
+   }
+  ],
+  "frescura_ofertas": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "6196a684fd",
+    "v": 0,
+    "r": "Ofertas generadas hace 14 h · 8 motores de datos con más de 12 h sin correr: precios, noticias, gratis"
+   }
+  ],
+  "fuentes_estado": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "f96bc3386c",
+    "v": 0,
+    "r": "7 fuentes · 7 con estado distinto de activo: eBay, Amazon, El Corte Inglés"
+   }
+  ],
+  "historial_precios_salud": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "ca6d423375",
+    "v": 0,
+    "r": "0 productos con historial de precios · 0 ofertas con ahorro medido contra la media real"
+   }
+  ],
+  "hreflang_pares": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.2,
+    "a": 0,
+    "h": "bc11ffcbcd",
+    "v": 0,
+    "r": "35 páginas con hreflang de 41 · 0 destinos inexistentes · 14 sin recíproco"
+   }
+  ],
+  "huecos_categoria_region": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "6a3c1dc3f2",
+    "v": 1,
+    "r": "3 combinaciones menú×región con menos de 20 ofertas: us/viajes=5, es/viajes=11, us/belleza=19"
+   }
+  ],
+  "i18n_pares": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "a6ee7e87c0",
+    "v": 0,
+    "r": "20 páginas sin hreflang · 0 hreflang a páginas inexistentes"
+   }
+  ],
+  "instagram_carruseles": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "c01b5d9582",
+    "v": 1,
+    "r": "3 carruseles preparados sobre Tommy Hilfiger Vestido Acampanado Mujer (Pack de 1) - TALLA S la de mayor descue (33.2 EUR en Amazon); Set de "
+   }
+  ],
+  "json_publicos_salud": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.5,
+    "a": 0,
+    "h": "3d8c443697",
+    "v": 0,
+    "r": "31 JSON revisados · 0 inválidos · 0 con fecha de hace más de 3 días"
+   }
+  ],
+  "lead_magnets": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "66b9386c18",
+    "v": 1,
+    "r": "4 imanes propuestos"
+   }
+  ],
+  "linkedin_post": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 2,
+    "h": "cf44de762e",
+    "v": 1,
+    "r": "2 publicaciones (plantilla)"
+   }
+  ],
+  "llms_txt": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "16e8e919d6",
+    "v": 1,
+    "r": "llms.txt al día con 25 páginas clave"
+   }
+  ],
+  "mapa_enlaces_internos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "a5c95641e7",
+    "v": 1,
+    "r": "Enlaces entrantes en páginas clave: [(0, 'us/index.html'), (9, 'en/coupons/index.html'), (9, 'en/free/index.html'), (9, 'en/index.html'), (9"
+   }
+  ],
+  "motores_datos_salud": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "efa580b6b0",
+    "v": 0,
+    "r": "8 motores de datos (0 con error) · entradas 0 → ofertas 0 · descartes {'store_not_verified': 0, 'price_too_old': 0, 'no_valid_offer': 0, 'ba"
+   }
+  ],
+  "muestras_gratis_calidad": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "14594dcb64",
+    "v": 1,
+    "r": "149 cosas gratis · por región {'es': 71, 'us': 78} · por tipo {'muestras': 149}"
+   }
+  ],
+  "newsletter_semanal": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "14a76478a1",
+    "v": 1,
+    "r": "Boletín semanal (plantilla) con Ravensburger - Puzzle 1000 Piezas Pokémon,formato 70x50, ideal como regalo origi (11.76 EUR en Amazon); 6X R"
+   }
+  ],
+  "noindex_accidental": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "47e19e1cc7",
+    "v": 0,
+    "r": "0 páginas de contenido con noindex"
+   }
+  ],
+  "noticias_cobertura": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "04b481b437",
+    "v": 0,
+    "r": "120 noticias · idiomas {'es': 60, 'en': 60} · 81 fuentes · 0 duplicadas"
+   }
+  ],
+  "ofertas_estrella_redes": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "a472c3120f",
+    "v": 1,
+    "r": "5 ofertas estrella: Bizak - Interferencias Juego d; Karak – Juego de Mesa Familiar; Tefal Ingenio Emotion - Juego "
+   }
+  ],
+  "ofertas_por_tienda": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "3cfbf6272d",
+    "v": 1,
+    "r": "Tiendas con más ofertas vivas: es/Amazon 295, us/Amazon 120, us/Walmart 25, es/Miravia 19, es/AliExpress 15"
+   }
+  ],
+  "organizacion_schema": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "3a8b7d9f9d",
+    "v": 1,
+    "r": "Tipos en portada: ['Organization', 'PostalAddress', 'SearchAction', 'WebSite']"
+   }
+  ],
+  "paginas_huerfanas": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "d0c603f607",
+    "v": 0,
+    "r": "0 páginas sin ningún enlace interno entrante de 41"
+   }
+  ],
+  "paginas_tienda_us": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "bf12b68e0a",
+    "v": 1,
+    "r": "14 páginas de tienda de EE. UU. creadas · 54 tiendas del directorio sin página (p. ej. Costco, Sam's Club, Apple, Samsung)"
+   }
+  ],
+  "palabras_clave_ofertas": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "06ac4a77d1",
+    "v": 1,
+    "r": "Búsquedas candidatas hoy: «invicta pro diver oferta», «pack de 3 oferta», «up to 50 oferta», «samsung galaxy tab oferta», «pack de 10 oferta"
+   }
+  ],
+  "paridad_es_us": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "2af33f0c7d",
+    "v": 1,
+    "r": "Reparto ES/EE. UU.: {'ofertas': {'es': 393, 'us': 207}, 'cupones': {'es': 9, 'us': 14}, 'gratis': {'es': 71, 'us': 78}}"
+   }
+  ],
+  "peso_paginas": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.4,
+    "a": 0,
+    "h": "c1f7352d13",
+    "v": 0,
+    "r": "14 imágenes (0 de más de 400 KB) · JSON más pesado: data/offers.json (554 KB) · HTML más pesado: index.html (64 KB)"
+   }
+  ],
+  "pinterest_pines": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "23f4bb2416",
+    "v": 1,
+    "r": "7 pines preparados (plantilla) con temas: Reloj FOSSIL Caja de Acero 50 mm, pulsera de acero 24 mm (83.59 EUR en Amazon); Komfortec Juego de"
+   }
+  ],
+  "precios_sospechosos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "dd46ac7210",
+    "v": 0,
+    "r": "0 ofertas con precio o descuento sospechoso"
+   }
+  ],
+  "premium_alertas_plan": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "993127952c",
+    "v": 1,
+    "r": "Plan Premium propuesto (3 precios a probar)"
+   }
+  ],
+  "prensa_pitches": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "b66d5e74d2",
+    "v": 1,
+    "r": "3 ángulos de prensa (plantilla)"
+   }
+  ],
+  "pricing_propuesta": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "f9de50f9e2",
+    "v": 1,
+    "r": "Este negocio no vende plan propio (ingresa por afiliación): sin propuesta de precio"
+   }
+  ],
+  "reddit_quora": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.1,
+    "a": 2,
+    "h": "0a6108feb1",
+    "v": 1,
+    "r": "4 borradores de foro (plantilla)"
+   }
+  ],
+  "referidos_propuesta": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "73b0ea5ea3",
+    "v": 1,
+    "r": "Propuesta de referidos sin dinero"
+   }
+  ],
+  "resenas_reales": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "72770ecf9a",
+    "v": 1,
+    "r": "0 opiniones válidas de 0 en data/opiniones.json"
+   }
+  ],
+  "robots_ia": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "304ee3b2ad",
+    "v": 1,
+    "r": "robots.txt presente · sitemap declarado: sí · rastreadores de IA bloqueados: ninguno"
+   }
+  ],
+  "schema_json": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "ce8f064066",
+    "v": 0,
+    "r": "41 bloques JSON-LD · 0 inválidos · tipos: {'CollectionPage': 38, 'BreadcrumbList': 22, 'FAQPage': 20, 'ItemList': 20, 'WebPage': 2, 'Organiz"
+   }
+  ],
+  "secretos_pii": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.9,
+    "a": 1,
+    "h": "9e7fac18bc",
+    "v": 0,
+    "r": "2 archivos con posibles secretos o correos personales (valores NO mostrados)"
+   }
+  ],
+  "seo_brechas": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "95ed8fec9d",
+    "v": 1,
+    "r": "18 búsquedas objetivo: 13 cubiertas · 5 sin página"
+   }
+  ],
+  "sitemap_cobertura": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.2,
+    "a": 0,
+    "h": "b1d949ea64",
+    "v": 1,
+    "r": "41 URLs en sitemap · 0 páginas del repo sin entrada · 0 entradas sin archivo · robots ok"
+   }
+  ],
+  "sitemap_reparar": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "64bf7d9021",
+    "v": 1,
+    "r": "Sitemap completo"
+   }
+  ],
+  "social_cola_salud": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "6f8c45162a",
+    "v": 0,
+    "r": "0 en cola · 0 vetadas · últimas 10 ejecuciones: 10 sin publicar"
+   }
+  ],
+  "suscriptores_estado": [
+   {
+    "f": "2026-12-09",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "a2757ad202",
+    "v": 1,
+    "r": "Suscriptores: modo seco · pendiente: bot de Telegram sin crear; almacén de altas en seco: falta BREVO_API_KEY"
+   }
+  ],
+  "telegram_canal_plan": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "b8bcf6185a",
+    "v": 1,
+    "r": "7 mensajes de canal preparados"
+   }
+  ],
+  "tiendas_directorio": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "a8d488159e",
+    "v": 1,
+    "r": "131 tiendas en el directorio · 54 con ofertas hoy · 77 sin ofertas"
+   }
+  ],
+  "tiktok_ganchos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.2,
+    "a": 2,
+    "h": "fd82dda2d8",
+    "v": 1,
+    "r": "5 guiones (plantilla) sobre Invicta Pro Diver Stainless Steel Men's Quartz Watch - 43mm (50.43 EUR en Amazon); Portabebé Ergobaby Away (32.4"
+   }
+  ],
+  "titulos_meta": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "74dceebf26",
+    "v": 0,
+    "r": "41 páginas revisadas · 4 avisos de longitud/vacíos · 0 títulos duplicados"
+   }
+  ],
+  "uptime_urls": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 1.8,
+    "a": 0,
+    "h": "7debe91b9f",
+    "v": 0,
+    "r": "9/9 direcciones responden 200"
+   }
+  ],
+  "viralidad_lectura": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "3660cd3856",
+    "v": 1,
+    "r": "Viralidad en modo «seco»: 0 medidas de 0 · recomendación: ninguna todavía (faltan publicaciones medidas)"
+   }
+  ],
+  "x_hilos": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "157d9540bf",
+    "v": 1,
+    "r": "2 hilos preparados: Amazon Echo Show 8 (última generación): pantalla HD de 8,7\" con audio espacial ( (109.99 EUR en Amazon); Cómo entrenar a"
+   }
+  ],
+  "youtube_guiones": [
+   {
+    "f": "2026-12-09",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "6bbe5a792d",
+    "v": 1,
+    "r": "Guion largo sobre «Bizak - Interferencias Juego de Mesa a Partir de 8 Años, Divertido y Rápido Jueg» + 3 Shorts"
+   }
+  ]
+ }
+}

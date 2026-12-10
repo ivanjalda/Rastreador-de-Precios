@@ -1,0 +1,65 @@
+{
+ "resumen": "Próximas campañas: Navidad (1d), Reyes Magos (1d), San Valentín (1d), Rebajas de Presidents' Day (1d), Día del Padre (1d)",
+ "detalle": [
+  {
+   "id": "navidad-2026",
+   "region": "both",
+   "date": "2026-12-25",
+   "days": 1,
+   "emoji": "🎄",
+   "name_es": "Navidad",
+   "name_en": "Christmas",
+   "live": false
+  },
+  {
+   "id": "reyes-2027",
+   "region": "es",
+   "date": "2027-01-06",
+   "days": 1,
+   "emoji": "👑",
+   "name_es": "Reyes Magos",
+   "name_en": "Three Kings Day (Spain)",
+   "live": false
+  },
+  {
+   "id": "san-valentin-2027",
+   "region": "both",
+   "date": "2027-02-14",
+   "days": 1,
+   "emoji": "💝",
+   "name_es": "San Valentín",
+   "name_en": "Valentine's Day",
+   "live": false
+  },
+  {
+   "id": "presidents-day-2027",
+   "region": "us",
+   "date": "2027-02-15",
+   "days": 1,
+   "emoji": "🇺🇸",
+   "name_es": "Rebajas de Presidents' Day",
+   "name_en": "Presidents' Day sales",
+   "live": false
+  },
+  {
+   "id": "dia-padre-es-2027",
+   "region": "es",
+   "date": "2027-03-19",
+   "days": 1,
+   "emoji": "👔",
+   "name_es": "Día del Padre",
+   "name_en": "Father's Day (Spain)",
+   "live": false
+  }
+ ],
+ "acciones": [
+  "Preparar la página y 3 publicaciones para Navidad (en 1 días)"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Jefe de Crecimiento y Afiliados",
+ "motor": "campanas_proximas",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Jefe de Crecimiento y Afiliados"
+}

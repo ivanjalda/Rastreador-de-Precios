@@ -13,14 +13,14 @@ import seo_pages as sp  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TXT = {
     "en": {"title": "Promozia USA: Real Deals, Coupons and Free Samples Today", "h1": "Best real deals in the USA today",
-           "lead": "Real prices from 64 trusted US stores, checked every 3 hours. Promozia doesn't sell anything: you buy directly from the store.",
+           "lead": "Real prices from 64 trusted US stores, checked every day. Promozia doesn't sell anything: you buy directly from the store.",
            "cta": "Open Promozia (free)", "alerts": "Get free price alerts", "other": "En español", "home": "Home",
-           "desc": "Real deals, coupon codes and free samples from trusted US stores, checked every 3 hours.",
+           "desc": "Real deals, coupon codes and free samples from trusted US stores, checked every day.",
            "sec_s": "Deals by store", "sec_t": "Coupons, freebies and seasons", "privacy": "Privacy"},
     "es": {"title": "Promozia EE. UU.: ofertas reales, cupones y muestras gratis hoy", "h1": "Las mejores ofertas reales de EE. UU. hoy",
-           "lead": "Precios reales de 64 tiendas fiables de EE. UU., revisados cada 3 horas. Promozia no vende nada: compras directamente en la tienda.",
+           "lead": "Precios reales de 64 tiendas fiables de EE. UU., revisados cada día. Promozia no vende nada: compras directamente en la tienda.",
            "cta": "Abrir Promozia (gratis)", "alerts": "Alertas de precio gratis", "other": "In English", "home": "Inicio",
-           "desc": "Ofertas reales, cupones y muestras gratis de tiendas fiables de EE. UU., revisadas cada 3 horas.",
+           "desc": "Ofertas reales, cupones y muestras gratis de tiendas fiables de EE. UU., revisadas cada día.",
            "sec_s": "Ofertas por tienda", "sec_t": "Cupones, gratis y temporadas", "privacy": "Privacidad"},
 }
 

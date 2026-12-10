@@ -77,6 +77,17 @@
         "rechazadas_al_publicar": [],
         "indexnow_bing": "ok"
       }
+    },
+    {
+      "date": "2026-12-10T00:00:15.021618+00:00",
+      "queue": true,
+      "post": null,
+      "published": false,
+      "results": {
+        "publicadas": [],
+        "rechazadas_al_publicar": [],
+        "indexnow_bing": "ok"
+      }
     }
   ]
 }

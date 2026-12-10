@@ -1,0 +1,35 @@
+{
+ "estado": "aviso",
+ "resumen": "36 páginas con enlaces a tiendas sin aviso de afiliación visible",
+ "detalle": [
+  "es/index.html",
+  "es/gratis/index.html",
+  "es/viajes/index.html",
+  "es/cupones/index.html",
+  "es/tecnologia/index.html",
+  "es/belleza/index.html",
+  "es/moda/index.html",
+  "es/supermercado/index.html",
+  "us/es/ofertas-target-hoy/index.html",
+  "us/es/cupones-de-descuento/index.html",
+  "us/es/muestras-gratis-por-correo/index.html",
+  "us/es/ofertas-macys-hoy/index.html",
+  "us/es/ofertas-navidad/index.html",
+  "us/es/ofertas-amazon-hoy/index.html",
+  "us/es/ofertas-walmart-hoy/index.html",
+  "us/best-buy-deals-today/index.html",
+  "us/walmart-deals-today/index.html",
+  "us/lowes-deals-today/index.html",
+  "us/kohls-deals-today/index.html",
+  "us/amazon-deals-today/index.html"
+ ],
+ "acciones": [
+  "Añadir aviso de afiliación a es/index.html"
+ ],
+ "segundos": 0.1,
+ "ventas": false,
+ "rol": "Cumplimiento y Afiliación",
+ "motor": "afiliacion_aviso_visible",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Cumplimiento y Afiliación"
+}

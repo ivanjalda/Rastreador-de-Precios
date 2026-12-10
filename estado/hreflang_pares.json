@@ -1,0 +1,72 @@
+{
+ "estado": "aviso",
+ "resumen": "35 páginas con hreflang de 41 · 0 destinos inexistentes · 14 sin recíproco",
+ "acciones": [],
+ "detalle": {
+  "rotos": [],
+  "sin_reciproco": [
+   [
+    "https://promozia.com/es/gratis/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/es/viajes/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/es/cupones/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/es/tecnologia/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/es/belleza/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/es/moda/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/es/supermercado/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/en/free/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/en/tech/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/en/beauty/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/en/coupons/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/en/travel/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/en/grocery/",
+    "https://promozia.com/"
+   ],
+   [
+    "https://promozia.com/en/fashion/",
+    "https://promozia.com/"
+   ]
+  ]
+ },
+ "segundos": 0.2,
+ "ventas": false,
+ "rol": "Jefa de SEO y Páginas de Tienda",
+ "motor": "hreflang_pares",
+ "fecha": "2026-12-09",
+ "firma": "— Equipo Radar · Promozia, Jefa de SEO y Páginas de Tienda"
+}
