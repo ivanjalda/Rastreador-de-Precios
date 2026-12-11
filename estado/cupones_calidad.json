@@ -1,17 +1,17 @@
 {
- "resumen": "23 cupones vivos · 23 sin código (son ofertas con enlace) · tiendas con más cupones: Amazon 7, IKEA 3, AliExpress 3",
+ "resumen": "12 cupones vivos · 12 sin código (son ofertas con enlace) · tiendas con más cupones: IKEA 3, Target 1, Adidas 1",
  "acciones": [
-  "Crear página de cupones de Amazon (7 vivos)"
+  "Crear página de cupones de IKEA (3 vivos)"
  ],
  "metricas": {
-  "cupones": 23,
-  "sin_codigo": 23
+  "cupones": 12,
+  "sin_codigo": 12
  },
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Analista de Precios y Ofertas",
  "motor": "cupones_calidad",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
 }

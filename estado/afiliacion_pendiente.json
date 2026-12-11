@@ -1,8 +1,8 @@
 {
  "estado": "aviso",
- "resumen": "Etiquetas de Amazon activas: 0 de 2 · ofertas de Amazon vivas que podrían llevar comisión: 415",
+ "resumen": "Etiquetas de Amazon activas: 0 de 2 · ofertas de Amazon vivas que podrían llevar comisión: 385",
  "acciones": [
-  "Activar Amazon Associates (gratis): 415 ofertas vivas ya enlazan a Amazon"
+  "Activar Amazon Associates (gratis): 385 ofertas vivas ya enlazan a Amazon"
  ],
  "dueno": [
   "Darse de alta en Amazon Associates ES y US y pegar las etiquetas en data/affiliate.json (hoy vacías)"
@@ -11,6 +11,6 @@
  "ventas": true,
  "rol": "Jefe de Monetización",
  "motor": "afiliacion_pendiente",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Radar · Promozia, Jefe de Monetización"
 }

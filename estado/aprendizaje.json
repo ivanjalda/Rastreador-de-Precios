@@ -114,7 +114,7 @@
   {
    "id": "social_daily.yml",
    "tipo": "workflow",
-   "n": 10,
+   "n": 12,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -127,7 +127,7 @@
   {
    "id": "director-yarvis.yml",
    "tipo": "workflow",
-   "n": 6,
+   "n": 8,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -140,7 +140,7 @@
   {
    "id": "improve_daily.yml",
    "tipo": "workflow",
-   "n": 10,
+   "n": 11,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -153,7 +153,7 @@
   {
    "id": "maintenance.yml",
    "tipo": "workflow",
-   "n": 17,
+   "n": 19,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -166,7 +166,7 @@
   {
    "id": "motores.yml",
    "tipo": "workflow",
-   "n": 23,
+   "n": 25,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -190,10 +190,10 @@
    "minutos_medios": 0.2
   }
  ],
- "segundos": 13.5,
+ "segundos": 9.4,
  "ventas": false,
  "rol": "Analista de Precios y Ofertas",
  "motor": "aprendizaje",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
 }

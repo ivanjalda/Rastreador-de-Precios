@@ -9,12 +9,7 @@
    "area": "Ventas y conversión",
    "punto_flojo": "fiab",
    "reforma": "Arreglar primero la fiabilidad: revisar el último error, añadir reintentos y degradar con elegancia si falla la fuente.",
-   "sustitutos": [
-    {
-     "id": "ofertas_de_entrada",
-     "idea": "Diseñar una oferta de entrada gratuita que lleve al plan de pago (solo propuesta, sin tocar precios)"
-    }
-   ],
+   "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
  ],
@@ -41,6 +36,6 @@
  "ventas": false,
  "rol": "Analista de Precios y Ofertas",
  "motor": "evolucion",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
 }

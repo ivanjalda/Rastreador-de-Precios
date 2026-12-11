@@ -1,19 +1,19 @@
 {
  "estado": "ok",
- "resumen": "14 imágenes (0 de más de 400 KB) · JSON más pesado: data/offers.json (554 KB) · HTML más pesado: index.html (64 KB)",
+ "resumen": "14 imágenes (0 de más de 400 KB) · JSON más pesado: data/offers.json (617 KB) · HTML más pesado: index.html (65 KB)",
  "acciones": [],
  "detalle": {
   "json": [
    [
-    554,
+    617,
     "data/offers.json"
    ],
    [
-    98,
+    128,
     "data/free.json"
    ],
    [
-    67,
+    65,
     "data/news.json"
    ],
    [
@@ -21,12 +21,12 @@
     "data/stores_directory.json"
    ],
    [
-    11,
+    12,
     "data/watchlist.json"
    ],
    [
-    11,
-    "data/coupons.json"
+    7,
+    "data/growth.json"
    ]
   ],
   "imagenes": []
@@ -35,6 +35,6 @@
  "ventas": false,
  "rol": "Ingeniería Web",
  "motor": "peso_paginas",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Radar · Promozia, Ingeniería Web"
 }

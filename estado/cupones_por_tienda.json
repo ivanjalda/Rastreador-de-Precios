@@ -1,13 +1,6 @@
 {
- "resumen": "Tiendas con más cupones hoy: Amazon 6, IKEA 3, AliExpress 2, Ulta Beauty 2",
+ "resumen": "Tiendas con más cupones hoy: IKEA 3, Target 1, Adidas 1, Old Navy 1",
  "detalle": [
-  [
-   [
-    "us",
-    "Amazon"
-   ],
-   6
-  ],
   [
    [
     "es",
@@ -17,22 +10,29 @@
   ],
   [
    [
-    "es",
-    "AliExpress"
+    "us",
+    "Target"
    ],
-   2
+   1
   ],
   [
    [
     "us",
-    "Ulta Beauty"
+    "Adidas"
    ],
-   2
+   1
   ],
   [
    [
     "us",
     "Old Navy"
+   ],
+   1
+  ],
+  [
+   [
+    "es",
+    "AliExpress"
    ],
    1
   ],
@@ -46,26 +46,26 @@
   [
    [
     "us",
-    "Nike"
+    "Ulta Beauty"
    ],
    1
   ],
   [
    [
-    "es",
-    "Fnac"
+    "us",
+    "Amazon"
    ],
    1
   ]
  ],
  "acciones": [
-  "Crear página «Amazon coupon codes» con los 6 cupones vivos"
+  "Crear página «IKEA coupon codes» con los 3 cupones vivos"
  ],
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO y Páginas de Tienda",
  "motor": "cupones_por_tienda",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-11",
  "firma": "— Equipo Radar · Promozia, Jefa de SEO y Páginas de Tienda"
 }
