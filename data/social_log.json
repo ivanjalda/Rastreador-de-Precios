@@ -88,6 +88,17 @@
         "rechazadas_al_publicar": [],
         "indexnow_bing": "ok"
       }
+    },
+    {
+      "date": "2026-12-11T02:32:40.816606+00:00",
+      "queue": true,
+      "post": null,
+      "published": false,
+      "results": {
+        "publicadas": [],
+        "rechazadas_al_publicar": [],
+        "indexnow_bing": "ok"
+      }
     }
   ]
 }
