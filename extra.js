@@ -308,7 +308,18 @@ function answer(q) {
       say(t.aContact);
     }
   };
-  function ask(q) { if (!q.trim()) return; say(esc(q), "u"); setTimeout(() => say(answer(q)), 250); }
+  function ask(q) {
+    if (!q.trim()) return; say(esc(q), "u");
+    const r = answer(q), tg = (typeof TG !== "undefined" && TG) || {};
+    // Si Zia no lo sabe y la IA de respaldo está encendida, pregunta a la IA (solo datos de Promozia)
+    if (LASTQ === q && tg.worker_url && tg.ai) {
+      fetch(tg.worker_url.replace(/\/$/, "") + "/ia", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ q, lang: S.lang }) })
+        .then((x) => x.json()).then((j) => say(j.ok ? esc(j.text) + `<br><button class="mebtn" style="margin-top:6px" onclick="sendHuman()">${tx().human}</button>` : r))
+        .catch(() => say(r));
+      return;
+    }
+    setTimeout(() => say(r), 250);
+  }
   function botLang() {
     const t = tx();
     $("#botT").textContent = "🤖 " + t.botTitle; $("#botI").placeholder = t.botPh; $("#botS").textContent = t.send;
