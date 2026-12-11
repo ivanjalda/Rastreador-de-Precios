@@ -630,6 +630,48 @@
    "section": "perifericos",
    "q": "Kindle Paperwhite",
    "brand": "Amazon"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "ordenadores-componentes",
+   "q": "monitor LG UltraGear 27",
+   "brand": "LG"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "ordenadores-componentes",
+   "q": "LG UltraGear 27 monitor",
+   "brand": "LG"
+  },
+  {
+   "region": "es",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "ISDIN Fusion Water SPF 50",
+   "brand": "ISDIN"
+  },
+  {
+   "region": "us",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "ISDIN Eryfotona SPF 50",
+   "brand": "ISDIN"
+  },
+  {
+   "region": "es",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "Clinique Moisture Surge",
+   "brand": "Clinique"
+  },
+  {
+   "region": "us",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "Clinique Moisture Surge",
+   "brand": "Clinique"
   }
  ]
 }
