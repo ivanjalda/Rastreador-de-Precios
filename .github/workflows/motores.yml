@@ -35,6 +35,9 @@ jobs:
         run: python scripts/social_poster.py --solo-cola
       - name: Motores (precios, noticias, gratis, escaparate, diseño, atracción y marketing)
         run: python scripts/engines.py
+      - name: Calidad de datos (enlaces vivos, duplicados, cupones caducados, imágenes y temporada)
+        continue-on-error: true
+        run: python scripts/motores_datos.py
       - name: Refrescar páginas para Google con lo nuevo
         env:
           FORCE: "1"
