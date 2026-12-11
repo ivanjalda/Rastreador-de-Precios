@@ -3,7 +3,7 @@
  "repo": "Rastreador-de-Precios",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-10T09:30:23+00:00",
+ "actualizado": "2026-12-11T05:48:36+00:00",
  "dominio": "promozia.com",
  "web": {
   "responde": true,
@@ -65,49 +65,49 @@
   ]
  },
  "ejecuciones": {
-  "radar_update.yml": {
+  "equipo-radar.yml": {
    "resultado": "success",
-   "fecha": "2026-12-10T08:51:46Z",
-   "fallos_recientes": 0
-  },
-  "maintenance.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T03:39:46Z",
+   "fecha": "2026-12-11T03:50:45Z",
    "fallos_recientes": 0
   },
   "social_daily.yml": {
    "resultado": "success",
-   "fecha": "2026-12-10T00:00:21Z",
+   "fecha": "2026-12-11T02:32:47Z",
    "fallos_recientes": 0
   },
   "motores-diarios.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T21:47:29Z",
+   "fecha": "2026-12-10T23:35:55Z",
    "fallos_recientes": 0
   },
-  "motores.yml": {
+  "radar_update.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T21:25:57Z",
+   "fecha": "2026-12-10T23:33:06Z",
    "fallos_recientes": 0
   },
-  "director-yarvis.yml": {
+  "maintenance.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T20:45:04Z",
-   "fallos_recientes": 0
-  },
-  "equipo-radar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T19:57:34Z",
-   "fallos_recientes": 0
-  },
-  "improve_daily.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T18:59:41Z",
+   "fecha": "2026-12-10T23:32:57Z",
    "fallos_recientes": 0
   },
   "asistente.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T17:07:37Z",
+   "fecha": "2026-12-10T21:18:22Z",
+   "fallos_recientes": 0
+  },
+  "improve_daily.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T20:55:06Z",
+   "fallos_recientes": 0
+  },
+  "motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T14:38:26Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T09:30:31Z",
    "fallos_recientes": 0
   },
   "semanal.yml": {
