@@ -375,6 +375,7 @@ def engine_offers():
             "published": when.isoformat(), "first_seen": prev.get("first_seen", NOW.isoformat()),
             "last_seen": NOW.isoformat(),
         }
+        item.update(low_price(prev, price))
         if COUPON_RX.search(title):
             COUPONS_FROM_OFFERS.append({"id": oid, "region": region, "title": item["title"], "store": store["name"],
                                         "store_id": store["id"], "code": "", "url": e["link"], "image": item["image"],
@@ -408,6 +409,14 @@ def engine_offers():
            "%d live deals from trusted stores (%d new, %d expired removed)" % (len(offers), fresh, removed),
            log, skipped=skipped)
     return offers
+
+
+def low_price(prev, price):
+    """Precio más bajo que Promozia ha visto para esta misma oferta y cuándo (solo datos propios)."""
+    low, when = prev.get("low"), prev.get("low_at")
+    if price is not None and (low is None or price < low):
+        return {"low": price, "low_at": NOW.isoformat()}
+    return {"low": low, "low_at": when} if low is not None else {}
 
 
 # ---------------------------------------------------------------- 2) noticias
