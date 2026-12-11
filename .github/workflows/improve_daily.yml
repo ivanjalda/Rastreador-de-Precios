@@ -20,6 +20,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Estudio diario de la competencia (motor 5)
+        continue-on-error: true
+        run: python scripts/estudio_competencia.py
       - name: Mejorar la web (más productos, páginas para Google, revisión de calidad)
         env:
           FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
