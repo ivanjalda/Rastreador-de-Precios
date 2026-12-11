@@ -420,13 +420,26 @@ def gnews(q, lang):
 
 NEWS_FEEDS = [
     {"name": "Compradiccion", "url": "https://www.compradiccion.com/feedburner.xml", "lang": "es", "kind": "ofertas"},
-    {"name": "Google Noticias · ofertas", "url": gnews("ofertas rebajas when:3d", "es"), "lang": "es", "kind": "ofertas"},
-    {"name": "Google Noticias · consumo", "url": gnews("consumo precios when:3d", "es"), "lang": "es", "kind": "consumo"},
-    {"name": "Google Noticias · supermercados", "url": gnews("supermercados precios when:3d", "es"), "lang": "es", "kind": "consumo"},
+    {"name": "Google Noticias · ofertas", "url": gnews("ofertas rebajas España when:3d", "es"), "lang": "es", "kind": "ofertas"},
+    {"name": "Google Noticias · consumo", "url": gnews("consumo precios España when:3d", "es"), "lang": "es", "kind": "consumo"},
+    {"name": "Google Noticias · supermercados", "url": gnews("supermercados precios España when:3d", "es"), "lang": "es", "kind": "consumo"},
     {"name": "Google News · deals", "url": gnews("best deals sale when:3d", "en"), "lang": "en", "kind": "ofertas"},
     {"name": "Google News · consumer", "url": gnews("consumer prices shopping when:3d", "en"), "lang": "en", "kind": "consumo"},
     {"name": "Retail Dive", "url": "https://www.retaildive.com/feeds/news/", "lang": "en", "kind": "consumo", "optional": True},
 ]
+
+
+# Google Noticias en español mezcla medios de Latinoamérica; Promozia en español es para España.
+LATAM_RX = re.compile(r"\b(m[eé]xic\w*|argentin\w*|colombi\w*|per[uú]|chile\w*|venezol\w*|venezuela|ecuador\w*|uruguay\w*|"
+                      r"paraguay\w*|bolivi\w*|guatemal\w*|hondur\w*|salvador\w*|nicaragu\w*|costa rica|panam[aá]|"
+                      r"dominican\w*|puerto ric\w*|cuba\w*|rd\$|soriana|chedraui|aurrer[aá]|liverpool|coppel|elektra|"
+                      r"profeco|buen fin|cdmx|canasta b[aá]sica|pesos|bogot[aá]|lima|santiago de chile|buenos aires|nea|"
+                      r"walmart|sam's|caracas|frescura|quincena|aguinaldo|d[oó]lares|colones|soles|bol[ií]vares|guadalajara|"
+                      r"monterrey|medell[ií]n|quito|asunci[oó]n|montevideo|misiones|pernil|rappi|best buy|mercado libre|oxxo)\b|\$\s?\d", re.I)
+
+
+def is_latam(title, source):
+    return bool(LATAM_RX.search("%s %s" % (title or "", source or "")))
 
 
 def engine_news():
@@ -441,6 +454,8 @@ def engine_news():
         m = re.match(r"^(.*) - ([^-]{2,60})$", title)
         if m and "google" in f["url"]:
             title, source = m.group(1).strip(), m.group(2).strip()
+        if f["lang"] == "es" and is_latam(title, source):
+            continue
         key = norm(title)[:80]
         nid = uid(key)
         if any(norm(x["title"])[:80] == key for x in items.values()):
@@ -449,6 +464,8 @@ def engine_news():
                       "source": source, "date": when.isoformat()}
     for nid, n in old.items():
         d = parse_date(n.get("date"))
+        if n.get("lang") == "es" and is_latam(n.get("title"), n.get("source")):
+            continue
         if nid not in items and d and NOW - d < timedelta(days=3):
             items[nid] = n
     news = sorted(items.values(), key=lambda n: n["date"], reverse=True)
