@@ -1,22 +1,22 @@
 {
  "engine": "motor de mejora diaria",
- "last_day": "2026-12-11",
+ "last_day": "2026-12-12",
  "today": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "added_queries": [
-   "monitor LG UltraGear 27",
-   "ISDIN Fusion Water SPF 50",
-   "Clinique Moisture Surge"
+   "Ray-Ban Wayfarer",
+   "Nike Air Force 1",
+   "Ralph Lauren polo hombre"
   ],
   "improvements": [
-   "Nuevos productos vigilados en España y EE. UU.: monitor LG UltraGear 27, ISDIN Fusion Water SPF 50, Clinique Moisture Surge",
+   "Nuevos productos vigilados en España y EE. UU.: Ray-Ban Wayfarer, Nike Air Force 1, Ralph Lauren polo hombre",
    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
   ],
   "pages": 17,
   "products_tracked": 0,
   "deals_published": 0,
-  "watchlist_size": 96
+  "watchlist_size": 102
  },
  "next_steps": [
   "Conectar tiendas: eBay, Amazon, El Corte Inglés, Guess",
@@ -246,6 +246,23 @@
    "products_tracked": 0,
    "deals_published": 0,
    "watchlist_size": 96
+  },
+  {
+   "date": "2026-12-12",
+   "added_queries": [
+    "Ray-Ban Wayfarer",
+    "Nike Air Force 1",
+    "Ralph Lauren polo hombre"
+   ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: Ray-Ban Wayfarer, Nike Air Force 1, Ralph Lauren polo hombre",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 102
   }
  ]
 }

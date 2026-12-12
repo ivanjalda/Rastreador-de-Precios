@@ -672,6 +672,48 @@
    "section": "cremas-serums",
    "q": "Clinique Moisture Surge",
    "brand": "Clinique"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "Ray-Ban Wayfarer",
+   "brand": "Ray-Ban"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "Ray-Ban Wayfarer sunglasses",
+   "brand": "Ray-Ban"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "Nike Air Force 1",
+   "brand": "Nike"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "Nike Air Force 1 sneakers",
+   "brand": "Nike"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "hombre",
+   "q": "Ralph Lauren polo hombre",
+   "brand": "Ralph Lauren"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "hombre",
+   "q": "Ralph Lauren polo men",
+   "brand": "Ralph Lauren"
   }
  ]
 }
