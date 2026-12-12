@@ -1,7 +1,7 @@
 {
- "resumen": "184 cosas gratis · por región {'es': 102, 'us': 82} · por tipo {'muestras': 184}",
+ "resumen": "192 cosas gratis · por región {'us': 87, 'es': 105} · por tipo {'muestras': 192}",
  "metricas": {
-  "total": 184
+  "total": 192
  },
  "acciones": [
   "Preparar boletín «gratis de la semana» con 5 muestras de EE. UU."
@@ -11,6 +11,6 @@
  "ventas": true,
  "rol": "Analista de Precios y Ofertas",
  "motor": "muestras_gratis_calidad",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
 }

@@ -11,11 +11,11 @@
   ],
   [
    "es",
-   "Xiaomi"
+   "Samsung"
   ],
   [
    "es",
-   "Alcampo"
+   "Xiaomi"
   ],
   [
    "es",
@@ -43,11 +43,7 @@
   ],
   [
    "es",
-   "Sephora"
-  ],
-  [
-   "es",
-   "Notino"
+   "Sprinter"
   ],
   [
    "es",
@@ -59,6 +55,14 @@
   ],
   [
    "es",
+   "AliExpress"
+  ],
+  [
+   "es",
+   "eBay"
+  ],
+  [
+   "es",
    "Shein"
   ],
   [
@@ -67,7 +71,7 @@
   ],
   [
    "es",
-   "Epic Games Store"
+   "Ryanair"
   ],
   [
    "es",
@@ -92,10 +96,6 @@
   [
    "es",
    "eDreams"
-  ],
-  [
-   "es",
-   "Logitravel"
   ],
   [
    "es",
@@ -130,6 +130,6 @@
  "ventas": true,
  "rol": "Jefe de Crecimiento y Afiliados",
  "motor": "tiendas_directorio",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Radar · Promozia, Jefe de Crecimiento y Afiliados"
 }

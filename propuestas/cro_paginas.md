@@ -1,10 +1,10 @@
 # CRO: puntuación de páginas clave
 
-> borrador de ventas · Equipo Radar · Promozia · generado el 2026-12-11
+> borrador de ventas · Equipo Radar · Promozia · generado el 2026-12-12
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ## Páginas clave (peor primero)
-- en/coupons/index.html: 62/100 — falta: preguntas frecuentes, contacto, aviso
+- en/coupons/index.html: 50/100 — falta: prueba (datos/cifras), preguntas frecuentes, contacto, aviso
 - en/free/index.html: 62/100 — falta: preguntas frecuentes, contacto, aviso
 - en/index.html: 62/100 — falta: preguntas frecuentes, contacto, aviso
 - us/index.html: 62/100 — falta: prueba (datos/cifras), preguntas frecuentes, aviso

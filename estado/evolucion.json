@@ -3,13 +3,22 @@
  "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
   {
-   "unidad": "radar_update.yml",
+   "unidad": "motores-diarios.yml",
    "tipo": "workflow",
-   "score": 86,
-   "area": "Ventas y conversión",
-   "punto_flojo": "fiab",
-   "reforma": "Arreglar primero la fiabilidad: revisar el último error, añadir reintentos y degradar con elegancia si falla la fuente.",
-   "sustitutos": [],
+   "score": 70,
+   "area": "Redes sociales",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "reciclaje_contenido",
+     "idea": "Reciclar las 5 mejores publicaciones del mes en otro formato (carrusel a vídeo corto, hilo a Pinterest)"
+    },
+    {
+     "id": "hora_optima",
+     "idea": "Ajustar las horas de publicación a lo que midió viralidad en las últimas 4 semanas"
+    }
+   ],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
  ],
@@ -17,8 +26,8 @@
  "cobertura_por_area": {
   "SEO y páginas nuevas": 48,
   "Ventas y conversión": 67,
-  "Captación por email": 23,
-  "Redes sociales": 45,
+  "Captación por email": 24,
+  "Redes sociales": 46,
   "Marketplaces y afiliados": 24,
   "Comunidad y soporte": 19,
   "Datos y producto": 67,
@@ -36,6 +45,6 @@
  "ventas": false,
  "rol": "Analista de Precios y Ofertas",
  "motor": "evolucion",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
 }

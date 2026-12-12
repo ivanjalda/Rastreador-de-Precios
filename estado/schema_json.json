@@ -2,10 +2,10 @@
  "estado": "ok",
  "resumen": "41 bloques JSON-LD · 0 inválidos · tipos: {'CollectionPage': 38, 'BreadcrumbList': 22, 'FAQPage': 20, 'ItemList': 20, 'WebPage': 2, 'Organization': 1}",
  "acciones": [],
- "segundos": 0.3,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Jefa de SEO y Páginas de Tienda",
  "motor": "schema_json",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Radar · Promozia, Jefa de SEO y Páginas de Tienda"
 }

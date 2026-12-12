@@ -2,10 +2,10 @@
  "ventana_ejecuciones": 30,
  "minimo_para_puntuar": 5,
  "fuente_workflows": "API de GitHub Actions",
- "resumen": "92 unidades vigiladas (82 motores + 10 workflows) · 6 puntuadas · 86 nuevas sin datos suficientes · puntuación media 94 · 10 % peor: radar_update.yml",
+ "resumen": "92 unidades vigiladas (82 motores + 10 workflows) · 7 puntuadas · 85 nuevas sin datos suficientes · puntuación media 91 · 10 % peor: motores-diarios.yml",
  "estado": "ok",
  "unidades": 92,
- "evaluadas": 6,
+ "evaluadas": 7,
  "nuevas": [
   "accesibilidad",
   "actions_salud",
@@ -91,22 +91,21 @@
   "youtube_guiones",
   "asistente.yml",
   "equipo-radar.yml",
-  "motores-diarios.yml",
   "semanal.yml"
  ],
- "media": 94,
+ "media": 91,
  "bottom10": [
   {
-   "id": "radar_update.yml",
+   "id": "motores-diarios.yml",
    "tipo": "workflow",
-   "n": 30,
-   "score": 86,
-   "fiab": 0.8,
-   "prod": 1.0,
+   "n": 5,
+   "score": 70,
+   "fiab": 1.0,
+   "prod": 0.0,
    "efic": 1.0,
-   "valor": 0.5,
-   "nivel": "alto",
-   "nombre": "Rastreador de precios",
+   "valor": 1.0,
+   "nivel": "medio",
+   "nombre": "Motores del kit (suscriptores y viralidad)",
    "minutos_medios": 0.2
   }
  ],
@@ -114,7 +113,7 @@
   {
    "id": "social_daily.yml",
    "tipo": "workflow",
-   "n": 12,
+   "n": 13,
    "score": 100,
    "fiab": 1.0,
    "prod": 1.0,
@@ -127,7 +126,7 @@
   {
    "id": "director-yarvis.yml",
    "tipo": "workflow",
-   "n": 8,
+   "n": 10,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -140,7 +139,7 @@
   {
    "id": "improve_daily.yml",
    "tipo": "workflow",
-   "n": 11,
+   "n": 12,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -153,7 +152,7 @@
   {
    "id": "maintenance.yml",
    "tipo": "workflow",
-   "n": 19,
+   "n": 20,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -166,7 +165,7 @@
   {
    "id": "motores.yml",
    "tipo": "workflow",
-   "n": 25,
+   "n": 27,
    "score": 95,
    "fiab": 1.0,
    "prod": 1.0,
@@ -188,12 +187,25 @@
    "nivel": "alto",
    "nombre": "Rastreador de precios",
    "minutos_medios": 0.2
+  },
+  {
+   "id": "motores-diarios.yml",
+   "tipo": "workflow",
+   "n": 5,
+   "score": 70,
+   "fiab": 1.0,
+   "prod": 0.0,
+   "efic": 1.0,
+   "valor": 1.0,
+   "nivel": "medio",
+   "nombre": "Motores del kit (suscriptores y viralidad)",
+   "minutos_medios": 0.2
   }
  ],
- "segundos": 9.4,
+ "segundos": 13.4,
  "ventas": false,
  "rol": "Analista de Precios y Ofertas",
  "motor": "aprendizaje",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
 }

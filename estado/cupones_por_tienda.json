@@ -1,17 +1,31 @@
 {
- "resumen": "Tiendas con más cupones hoy: IKEA 3, Target 1, Adidas 1, Old Navy 1",
+ "resumen": "Tiendas con más cupones hoy: Amazon 2, Carrefour 2, Amazon 2, Zalando 1",
  "detalle": [
   [
    [
     "es",
-    "IKEA"
+    "Amazon"
    ],
-   3
+   2
+  ],
+  [
+   [
+    "es",
+    "Carrefour"
+   ],
+   2
   ],
   [
    [
     "us",
-    "Target"
+    "Amazon"
+   ],
+   2
+  ],
+  [
+   [
+    "es",
+    "Zalando"
    ],
    1
   ],
@@ -24,22 +38,8 @@
   ],
   [
    [
-    "us",
-    "Old Navy"
-   ],
-   1
-  ],
-  [
-   [
     "es",
-    "AliExpress"
-   ],
-   1
-  ],
-  [
-   [
-    "us",
-    "Petco"
+    "MediaMarkt"
    ],
    1
   ],
@@ -53,19 +53,19 @@
   [
    [
     "us",
-    "Amazon"
+    "Target"
    ],
    1
   ]
  ],
  "acciones": [
-  "Crear página «IKEA coupon codes» con los 3 cupones vivos"
+  "Crear página «Amazon coupon codes» con los 2 cupones vivos"
  ],
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO y Páginas de Tienda",
  "motor": "cupones_por_tienda",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Radar · Promozia, Jefa de SEO y Páginas de Tienda"
 }

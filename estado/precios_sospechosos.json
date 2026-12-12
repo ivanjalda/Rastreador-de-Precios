@@ -1,20 +1,12 @@
 {
- "estado": "aviso",
- "resumen": "1 ofertas con precio o descuento sospechoso",
- "detalle": [
-  [
-   "Woot December Best Sellers: Up to 99% off + free s",
-   null,
-   99
-  ]
- ],
- "acciones": [
-  "Revisar a mano: Woot December Best Sellers: Up to 99% off + free s (None)"
- ],
+ "estado": "ok",
+ "resumen": "0 ofertas con precio o descuento sospechoso",
+ "detalle": [],
+ "acciones": [],
  "segundos": 0.0,
  "ventas": false,
  "rol": "Cumplimiento y Afiliación",
  "motor": "precios_sospechosos",
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "firma": "— Equipo Radar · Promozia, Cumplimiento y Afiliación"
 }

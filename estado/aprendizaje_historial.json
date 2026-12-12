@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "ventana": 30,
  "motores": {
   "accesibilidad": [
@@ -16,6 +16,15 @@
     "f": "2026-12-11",
     "e": "ok",
     "s": 0.1,
+    "a": 0,
+    "h": "0c4938e7dd",
+    "v": 0,
+    "r": "0 fallos básicos en 41 páginas: {'enlaces vacíos': 0, 'botones sin texto': 0, 'inputs sin label': 0}"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
     "a": 0,
     "h": "0c4938e7dd",
     "v": 0,
@@ -40,6 +49,15 @@
     "h": "d55c2f3845",
     "v": 0,
     "r": "60 ejecuciones recientes · 0 fallidas en 24 h"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 1.2,
+    "a": 0,
+    "h": "d55c2f3845",
+    "v": 0,
+    "r": "60 ejecuciones recientes · 0 fallidas en 24 h"
    }
   ],
   "afiliacion_aviso_visible": [
@@ -54,6 +72,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "72b36254b2",
+    "v": 0,
+    "r": "36 páginas con enlaces a tiendas sin aviso de afiliación visible"
+   },
+   {
+    "f": "2026-12-12",
     "e": "aviso",
     "s": 0.0,
     "a": 1,
@@ -80,6 +107,15 @@
     "h": "4b5b0a4433",
     "v": 1,
     "r": "Etiquetas de Amazon activas: 0 de 2 · ofertas de Amazon vivas que podrían llevar comisión: 385"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "0211b4234d",
+    "v": 1,
+    "r": "Etiquetas de Amazon activas: 0 de 2 · ofertas de Amazon vivas que podrían llevar comisión: 358"
    }
   ],
   "afiliados_socios": [
@@ -116,6 +152,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "2726eb41b9",
+    "v": 1,
+    "r": "0 imágenes sin alt arregladas en 0 páginas · quedan 0 en el resto del sitio"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -164,6 +209,15 @@
     "h": "63f8c37b78",
     "v": 0,
     "r": "600 ofertas revisadas · {'sin imagen': 98, 'sin precio': 46, 'título corto': 1} · 53 títulos duplicados"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "9e4d71d708",
+    "v": 0,
+    "r": "600 ofertas revisadas · {'sin imagen': 109, 'sin precio': 52} · 68 títulos duplicados"
    }
   ],
   "campanas_proximas": [
@@ -178,6 +232,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "a4efabb185",
+    "v": 1,
+    "r": "Próximas campañas: Navidad (1d), Reyes Magos (1d), San Valentín (1d), Rebajas de Presidents' Day (1d), Día del Padre (1d)"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 1,
@@ -204,6 +267,15 @@
     "h": "a2512f4aa1",
     "v": 1,
     "r": "8 carencias de compartición en 41 páginas: {'og:title': 2, 'og:image': 2, 'twitter:card': 4}"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "a2512f4aa1",
+    "v": 1,
+    "r": "8 carencias de compartición en 41 páginas: {'og:title': 2, 'og:image': 2, 'twitter:card': 4}"
    }
   ],
   "claims_cumplimiento": [
@@ -224,6 +296,15 @@
     "h": "0b46e5e1f0",
     "v": 0,
     "r": "42 archivos revisados · 0 con frases que parecen promesa de ganancias o garantía"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.3,
+    "a": 0,
+    "h": "0b46e5e1f0",
+    "v": 0,
+    "r": "42 archivos revisados · 0 con frases que parecen promesa de ganancias o garantía"
    }
   ],
   "cobertura_legal": [
@@ -238,6 +319,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "6625abf24b",
+    "v": 0,
+    "r": "Páginas legales presentes · 1 páginas sin enlace legal"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -264,6 +354,15 @@
     "h": "5737e4b697",
     "v": 1,
     "r": "10 marcas/palabras frecuentes sin consulta propia: Shipped, Just, Prime, Only, Walmart, Negro"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "7f3e25eebb",
+    "v": 1,
+    "r": "10 marcas/palabras frecuentes sin consulta propia: Shipped, Only, Just, Gift, Bluetooth, Unisex"
    }
   ],
   "contenido_delgado": [
@@ -278,6 +377,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "52557fe891",
+    "v": 0,
+    "r": "0 páginas con menos de 80 palabras (la más corta: -)"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -304,6 +412,15 @@
     "h": "8349fdbcce",
     "v": 0,
     "r": "0 páginas con recursos http:// inseguros"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "8349fdbcce",
+    "v": 0,
+    "r": "0 páginas con recursos http:// inseguros"
    }
   ],
   "cro_paginas": [
@@ -324,6 +441,15 @@
     "h": "ceb9205db4",
     "v": 1,
     "r": "8 páginas clave puntuadas; la más floja: en/coupons/index.html (62/100)"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.1,
+    "a": 2,
+    "h": "f78ac84cbc",
+    "v": 1,
+    "r": "8 páginas clave puntuadas; la más floja: en/coupons/index.html (50/100)"
    }
   ],
   "cta_variantes": [
@@ -355,6 +481,15 @@
     "h": "2671b4d864",
     "v": 1,
     "r": "12 cupones vivos · 12 sin código (son ofertas con enlace) · tiendas con más cupones: IKEA 3, Target 1, Adidas 1"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "81cbde6d38",
+    "v": 1,
+    "r": "13 cupones vivos · 13 sin código (son ofertas con enlace) · tiendas con más cupones: Amazon 4, Carrefour 2, Zalando 1"
    }
   ],
   "cupones_por_tienda": [
@@ -375,6 +510,15 @@
     "h": "6411645d94",
     "v": 1,
     "r": "Tiendas con más cupones hoy: IKEA 3, Target 1, Adidas 1, Old Navy 1"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "242bde78a6",
+    "v": 1,
+    "r": "Tiendas con más cupones hoy: Amazon 2, Carrefour 2, Amazon 2, Zalando 1"
    }
   ],
   "dimensiones_imagen": [
@@ -389,6 +533,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "f054fda9fd",
+    "v": 0,
+    "r": "149 imágenes · 148 sin ancho/alto · 39 sin carga diferida"
+   },
+   {
+    "f": "2026-12-12",
     "e": "aviso",
     "s": 0.0,
     "a": 0,
@@ -426,6 +579,15 @@
     "h": "166187b052",
     "v": 0,
     "r": "16 páginas de contenido sin el aviso requerido"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 0.1,
+    "a": 1,
+    "h": "166187b052",
+    "v": 0,
+    "r": "16 páginas de contenido sin el aviso requerido"
    }
   ],
   "duplicados_texto": [
@@ -440,6 +602,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "a4c3339735",
+    "v": 0,
+    "r": "0 grupos de páginas con texto idéntico"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -477,6 +648,15 @@
     "h": "7a926e8ab2",
     "v": 0,
     "r": "Correos visibles: {'info@promozia.com': 30} · personales en páginas: 0"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "7a926e8ab2",
+    "v": 0,
+    "r": "Correos visibles: {'info@promozia.com': 30} · personales en páginas: 0"
    }
   ],
   "email_reactivacion": [
@@ -502,6 +682,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "211139139f",
+    "v": 0,
+    "r": "21 páginas con problemas de encabezados de 41"
+   },
+   {
+    "f": "2026-12-12",
     "e": "aviso",
     "s": 0.0,
     "a": 1,
@@ -539,6 +728,15 @@
     "h": "8938305d87",
     "v": 0,
     "r": "632 enlaces internos revisados · 12 destinos rotos"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 0.4,
+    "a": 3,
+    "h": "8938305d87",
+    "v": 0,
+    "r": "632 enlaces internos revisados · 12 destinos rotos"
    }
   ],
   "faq_pendientes": [
@@ -570,6 +768,15 @@
     "h": "b4312e7fd2",
     "v": 0,
     "r": "Faltan: favicon, 404.html"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "b4312e7fd2",
+    "v": 0,
+    "r": "Faltan: favicon, 404.html"
    }
   ],
   "frescura_ofertas": [
@@ -590,6 +797,15 @@
     "h": "02d63a5803",
     "v": 0,
     "r": "Ofertas generadas hace 13 h · 8 motores de datos con más de 12 h sin correr: precios, noticias, gratis"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "97bc9aa6c0",
+    "v": 0,
+    "r": "Ofertas generadas hace 1 h · 0 motores de datos con más de 12 h sin correr"
    }
   ],
   "fuentes_estado": [
@@ -604,6 +820,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "f96bc3386c",
+    "v": 0,
+    "r": "7 fuentes · 7 con estado distinto de activo: eBay, Amazon, El Corte Inglés"
+   },
+   {
+    "f": "2026-12-12",
     "e": "aviso",
     "s": 0.0,
     "a": 0,
@@ -630,6 +855,15 @@
     "h": "ca6d423375",
     "v": 0,
     "r": "0 productos con historial de precios · 0 ofertas con ahorro medido contra la media real"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "ca6d423375",
+    "v": 0,
+    "r": "0 productos con historial de precios · 0 ofertas con ahorro medido contra la media real"
    }
   ],
   "hreflang_pares": [
@@ -646,6 +880,15 @@
     "f": "2026-12-11",
     "e": "aviso",
     "s": 0.1,
+    "a": 0,
+    "h": "bc11ffcbcd",
+    "v": 0,
+    "r": "35 páginas con hreflang de 41 · 0 destinos inexistentes · 14 sin recíproco"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 0.2,
     "a": 0,
     "h": "bc11ffcbcd",
     "v": 0,
@@ -670,6 +913,15 @@
     "h": "4fae664499",
     "v": 1,
     "r": "3 combinaciones menú×región con menos de 20 ofertas: us/viajes=2, us/moda=17, es/viajes=19"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "61dcd9704b",
+    "v": 1,
+    "r": "2 combinaciones menú×región con menos de 20 ofertas: us/viajes=5, us/tecnologia=15"
    }
   ],
   "i18n_pares": [
@@ -684,6 +936,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "a6ee7e87c0",
+    "v": 0,
+    "r": "20 páginas sin hreflang · 0 hreflang a páginas inexistentes"
+   },
+   {
+    "f": "2026-12-12",
     "e": "aviso",
     "s": 0.0,
     "a": 1,
@@ -721,6 +982,15 @@
     "h": "3d8c443697",
     "v": 0,
     "r": "31 JSON revisados · 0 inválidos · 0 con fecha de hace más de 3 días"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.5,
+    "a": 1,
+    "h": "9afbb8d741",
+    "v": 0,
+    "r": "31 JSON revisados · 0 inválidos · 2 con fecha de hace más de 3 días: data/suscriptores.json, data/viralidad.json"
    }
   ],
   "lead_magnets": [
@@ -763,6 +1033,15 @@
     "h": "16e8e919d6",
     "v": 1,
     "r": "llms.txt al día con 25 páginas clave"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "16e8e919d6",
+    "v": 1,
+    "r": "llms.txt al día con 25 páginas clave"
    }
   ],
   "mapa_enlaces_internos": [
@@ -777,6 +1056,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "a5c95641e7",
+    "v": 1,
+    "r": "Enlaces entrantes en páginas clave: [(0, 'us/index.html'), (9, 'en/coupons/index.html'), (9, 'en/free/index.html'), (9, 'en/index.html'), (9"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 1,
@@ -803,6 +1091,15 @@
     "h": "efa580b6b0",
     "v": 0,
     "r": "8 motores de datos (0 con error) · entradas 0 → ofertas 0 · descartes {'store_not_verified': 0, 'price_too_old': 0, 'no_valid_offer': 0, 'ba"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "efa580b6b0",
+    "v": 0,
+    "r": "8 motores de datos (0 con error) · entradas 0 → ofertas 0 · descartes {'store_not_verified': 0, 'price_too_old': 0, 'no_valid_offer': 0, 'ba"
    }
   ],
   "muestras_gratis_calidad": [
@@ -823,6 +1120,15 @@
     "h": "e25bfc1bec",
     "v": 1,
     "r": "184 cosas gratis · por región {'es': 102, 'us': 82} · por tipo {'muestras': 184}"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "c77f28ecc0",
+    "v": 1,
+    "r": "192 cosas gratis · por región {'us': 87, 'es': 105} · por tipo {'muestras': 192}"
    }
   ],
   "newsletter_semanal": [
@@ -834,6 +1140,15 @@
     "h": "14a76478a1",
     "v": 1,
     "r": "Boletín semanal (plantilla) con Ravensburger - Puzzle 1000 Piezas Pokémon,formato 70x50, ideal como regalo origi (11.76 EUR en Amazon); 6X R"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "e27c98735c",
+    "v": 1,
+    "r": "Boletín semanal (plantilla) con Amazon Basics Juego de 36 Llaves Allen Hexagonales, Acero Cromo-Vanadio, Tamaños (10.63 EUR en Amazon); Yumo"
    }
   ],
   "noindex_accidental": [
@@ -848,6 +1163,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "47e19e1cc7",
+    "v": 0,
+    "r": "0 páginas de contenido con noindex"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -874,6 +1198,15 @@
     "h": "d0ef82a615",
     "v": 0,
     "r": "120 noticias · idiomas {'es': 60, 'en': 60} · 80 fuentes · 1 duplicadas"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "11ae059d6b",
+    "v": 0,
+    "r": "120 noticias · idiomas {'es': 60, 'en': 60} · 84 fuentes · 0 duplicadas"
    }
   ],
   "ofertas_estrella_redes": [
@@ -894,6 +1227,15 @@
     "h": "1f3561ff95",
     "v": 1,
     "r": "5 ofertas estrella: 2 mancuernas 10kg; Carlsberg Pilsner Pack Regalo ; Nioh 3 - Juego PS5 - Version E"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "609c57cd81",
+    "v": 1,
+    "r": "5 ofertas estrella: Victorinox Classic SD Navaja S; Aceite de oliva virgen extra M; Halo: Campaign Evolved Xbox Se"
    }
   ],
   "ofertas_por_tienda": [
@@ -914,6 +1256,15 @@
     "h": "c42e30e26b",
     "v": 1,
     "r": "Tiendas con más ofertas vivas: es/Amazon 258, us/Amazon 127, us/Walmart 26, es/PcComponentes 23, es/Fnac 16"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "a5a2a2bcd5",
+    "v": 1,
+    "r": "Tiendas con más ofertas vivas: es/Amazon 268, us/Amazon 90, es/MediaMarkt 30, es/El Corte Inglés 23, es/Carrefour 21"
    }
   ],
   "organizacion_schema": [
@@ -928,6 +1279,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "3a8b7d9f9d",
+    "v": 1,
+    "r": "Tipos en portada: ['Organization', 'PostalAddress', 'SearchAction', 'WebSite']"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -954,6 +1314,15 @@
     "h": "d0c603f607",
     "v": 0,
     "r": "0 páginas sin ningún enlace interno entrante de 41"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "d0c603f607",
+    "v": 0,
+    "r": "0 páginas sin ningún enlace interno entrante de 41"
    }
   ],
   "paginas_tienda_us": [
@@ -968,6 +1337,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "bf12b68e0a",
+    "v": 1,
+    "r": "14 páginas de tienda de EE. UU. creadas · 54 tiendas del directorio sin página (p. ej. Costco, Sam's Club, Apple, Samsung)"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 1,
@@ -994,6 +1372,15 @@
     "h": "4aaf56637f",
     "v": 1,
     "r": "Búsquedas candidatas hoy: «bath body works oferta», «4 días en oferta», «kiko milano set oferta», «fossil reloj nate oferta», «signal pasta "
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "d697203b69",
+    "v": 1,
+    "r": "Búsquedas candidatas hoy: «smartbox caja regalo oferta», «coronel tapioca carteras oferta», «dick s sporting oferta», «up to 50 oferta», «ni"
    }
   ],
   "paridad_es_us": [
@@ -1014,6 +1401,15 @@
     "h": "f9d9f23d4e",
     "v": 1,
     "r": "Reparto ES/EE. UU.: {'ofertas': {'es': 373, 'us': 227}, 'cupones': {'us': 7, 'es': 5}, 'gratis': {'es': 102, 'us': 82}}"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "0817578f1c",
+    "v": 1,
+    "r": "Reparto ES/EE. UU.: {'ofertas': {'es': 410, 'us': 190}, 'cupones': {'es': 8, 'us': 5}, 'gratis': {'us': 87, 'es': 105}}"
    }
   ],
   "peso_paginas": [
@@ -1028,6 +1424,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.4,
+    "a": 0,
+    "h": "d21430c13f",
+    "v": 0,
+    "r": "14 imágenes (0 de más de 400 KB) · JSON más pesado: data/offers.json (617 KB) · HTML más pesado: index.html (65 KB)"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.4,
     "a": 0,
@@ -1065,6 +1470,15 @@
     "h": "34d1e378af",
     "v": 0,
     "r": "1 ofertas con precio o descuento sospechoso"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "dd46ac7210",
+    "v": 0,
+    "r": "0 ofertas con precio o descuento sospechoso"
    }
   ],
   "premium_alertas_plan": [
@@ -1106,6 +1520,15 @@
     "e": "ok",
     "s": 0.1,
     "a": 1,
+    "h": "0a6108feb1",
+    "v": 1,
+    "r": "4 borradores de foro (plantilla)"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
     "h": "0a6108feb1",
     "v": 1,
     "r": "4 borradores de foro (plantilla)"
@@ -1151,6 +1574,15 @@
     "h": "304ee3b2ad",
     "v": 1,
     "r": "robots.txt presente · sitemap declarado: sí · rastreadores de IA bloqueados: ninguno"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "304ee3b2ad",
+    "v": 1,
+    "r": "robots.txt presente · sitemap declarado: sí · rastreadores de IA bloqueados: ninguno"
    }
   ],
   "schema_json": [
@@ -1171,6 +1603,15 @@
     "h": "ce8f064066",
     "v": 0,
     "r": "41 bloques JSON-LD · 0 inválidos · tipos: {'CollectionPage': 38, 'BreadcrumbList': 22, 'FAQPage': 20, 'ItemList': 20, 'WebPage': 2, 'Organiz"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "ce8f064066",
+    "v": 0,
+    "r": "41 bloques JSON-LD · 0 inválidos · tipos: {'CollectionPage': 38, 'BreadcrumbList': 22, 'FAQPage': 20, 'ItemList': 20, 'WebPage': 2, 'Organiz"
    }
   ],
   "secretos_pii": [
@@ -1185,6 +1626,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "aviso",
+    "s": 1.1,
+    "a": 1,
+    "h": "e73b59a168",
+    "v": 0,
+    "r": "1 archivos con posibles secretos o correos personales (valores NO mostrados)"
+   },
+   {
+    "f": "2026-12-12",
     "e": "aviso",
     "s": 1.1,
     "a": 1,
@@ -1222,6 +1672,15 @@
     "h": "b1d949ea64",
     "v": 1,
     "r": "41 URLs en sitemap · 0 páginas del repo sin entrada · 0 entradas sin archivo · robots ok"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.2,
+    "a": 0,
+    "h": "b1d949ea64",
+    "v": 1,
+    "r": "41 URLs en sitemap · 0 páginas del repo sin entrada · 0 entradas sin archivo · robots ok"
    }
   ],
   "sitemap_reparar": [
@@ -1236,6 +1695,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "64bf7d9021",
+    "v": 1,
+    "r": "Sitemap completo"
+   },
+   {
+    "f": "2026-12-12",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -1262,6 +1730,15 @@
     "h": "6f8c45162a",
     "v": 0,
     "r": "0 en cola · 0 vetadas · últimas 10 ejecuciones: 10 sin publicar"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "6f8c45162a",
+    "v": 0,
+    "r": "0 en cola · 0 vetadas · últimas 10 ejecuciones: 10 sin publicar"
    }
   ],
   "suscriptores_estado": [
@@ -1276,6 +1753,15 @@
    },
    {
     "f": "2026-12-11",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "a2757ad202",
+    "v": 1,
+    "r": "Suscriptores: modo seco · pendiente: bot de Telegram sin crear; almacén de altas en seco: falta BREVO_API_KEY"
+   },
+   {
+    "f": "2026-12-12",
     "e": "aviso",
     "s": 0.0,
     "a": 0,
@@ -1313,6 +1799,15 @@
     "h": "9773ca34fc",
     "v": 1,
     "r": "131 tiendas en el directorio · 51 con ofertas hoy · 80 sin ofertas"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "9773ca34fc",
+    "v": 1,
+    "r": "131 tiendas en el directorio · 51 con ofertas hoy · 80 sin ofertas"
    }
   ],
   "tiktok_ganchos": [
@@ -1344,6 +1839,15 @@
     "h": "74dceebf26",
     "v": 0,
     "r": "41 páginas revisadas · 4 avisos de longitud/vacíos · 0 títulos duplicados"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "74dceebf26",
+    "v": 0,
+    "r": "41 páginas revisadas · 4 avisos de longitud/vacíos · 0 títulos duplicados"
    }
   ],
   "uptime_urls": [
@@ -1360,6 +1864,15 @@
     "f": "2026-12-11",
     "e": "ok",
     "s": 1.2,
+    "a": 0,
+    "h": "7debe91b9f",
+    "v": 0,
+    "r": "9/9 direcciones responden 200"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 1.4,
     "a": 0,
     "h": "7debe91b9f",
     "v": 0,
@@ -1384,6 +1897,15 @@
     "h": "3660cd3856",
     "v": 1,
     "r": "Viralidad en modo «seco»: 0 medidas de 0 · recomendación: ninguna todavía (faltan publicaciones medidas)"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "3660cd3856",
+    "v": 1,
+    "r": "Viralidad en modo «seco»: 0 medidas de 0 · recomendación: ninguna todavía (faltan publicaciones medidas)"
    }
   ],
   "x_hilos": [
@@ -1395,6 +1917,15 @@
     "h": "157d9540bf",
     "v": 1,
     "r": "2 hilos preparados: Amazon Echo Show 8 (última generación): pantalla HD de 8,7\" con audio espacial ( (109.99 EUR en Amazon); Cómo entrenar a"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "f3b405da59",
+    "v": 1,
+    "r": "2 hilos preparados: Soporte PS5/Slim/Pro Horizontal para Consola PlayStation 5 (16.28 EUR en Amazon); ADIDAS TERREX AGRAVIC SPEED 2 - Zapati"
    }
   ],
   "youtube_guiones": [
@@ -1406,6 +1937,15 @@
     "h": "6bbe5a792d",
     "v": 1,
     "r": "Guion largo sobre «Bizak - Interferencias Juego de Mesa a Partir de 8 Años, Divertido y Rápido Jueg» + 3 Shorts"
+   },
+   {
+    "f": "2026-12-12",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "6a1b777b10",
+    "v": 1,
+    "r": "Guion largo sobre «Tommy Hilfiger Cinturón Mujer Essential Effortless 1,5 cm estrecho, Negro (Black» + 3 Shorts"
    }
   ]
  }
