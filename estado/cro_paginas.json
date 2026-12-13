@@ -1,11 +1,11 @@
 {
  "estado": "ok",
- "resumen": "8 páginas clave puntuadas; la más floja: en/coupons/index.html (50/100)",
+ "resumen": "8 páginas clave puntuadas; la más floja: en/coupons/index.html (62/100)",
  "acciones": [
-  "Mejorar en/coupons/index.html: falta prueba (datos/cifras), preguntas frecuentes, contacto"
+  "Mejorar en/coupons/index.html: falta preguntas frecuentes, contacto, aviso"
  ],
  "metricas": {
-  "en/coupons/index.html": 50,
+  "en/coupons/index.html": 62,
   "en/free/index.html": 62,
   "en/index.html": 62,
   "us/index.html": 62,
@@ -14,10 +14,10 @@
   "es/index.html": 75,
   "index.html": 75
  },
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": true,
  "rol": "Analista de Conversión",
  "motor": "cro_paginas",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "firma": "— Equipo Radar · Promozia, Analista de Conversión"
 }

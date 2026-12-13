@@ -1,5 +1,5 @@
 {
- "resumen": "131 tiendas en el directorio · 51 con ofertas hoy · 80 sin ofertas",
+ "resumen": "131 tiendas en el directorio · 52 con ofertas hoy · 79 sin ofertas",
  "detalle": [
   [
    "es",
@@ -19,11 +19,11 @@
   ],
   [
    "es",
-   "Mercadona"
+   "Dia"
   ],
   [
    "es",
-   "Eroski"
+   "Mercadona"
   ],
   [
    "es",
@@ -43,19 +43,19 @@
   ],
   [
    "es",
-   "Sprinter"
+   "Primor"
+  ],
+  [
+   "es",
+   "Sephora"
+  ],
+  [
+   "es",
+   "Notino"
   ],
   [
    "es",
    "IKEA"
-  ],
-  [
-   "es",
-   "Leroy Merlin"
-  ],
-  [
-   "es",
-   "AliExpress"
   ],
   [
    "es",
@@ -130,6 +130,6 @@
  "ventas": true,
  "rol": "Jefe de Crecimiento y Afiliados",
  "motor": "tiendas_directorio",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "firma": "— Equipo Radar · Promozia, Jefe de Crecimiento y Afiliados"
 }

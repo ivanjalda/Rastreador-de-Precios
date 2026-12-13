@@ -1,12 +1,19 @@
 {
- "resumen": "Búsquedas candidatas hoy: «smartbox caja regalo oferta», «coronel tapioca carteras oferta», «dick s sporting oferta», «up to 50 oferta», «nike men s oferta»",
+ "resumen": "Búsquedas candidatas hoy: «dick s sporting oferta», «helly hansen hp oferta», «coronel tapioca carteras oferta», «l oréal paris oferta», «nike men s oferta»",
  "detalle": [
   [
    [
-    "es",
-    "smartbox caja regalo"
+    "us",
+    "dick s sporting"
    ],
-   6
+   5
+  ],
+  [
+   [
+    "es",
+    "helly hansen hp"
+   ],
+   4
   ],
   [
    [
@@ -17,15 +24,8 @@
   ],
   [
    [
-    "us",
-    "dick s sporting"
-   ],
-   4
-  ],
-  [
-   [
-    "us",
-    "up to 50"
+    "es",
+    "l oréal paris"
    ],
    3
   ],
@@ -46,54 +46,54 @@
   [
    [
     "es",
-    "auriculares inalámbricos marshall"
-   ],
-   3
-  ],
-  [
-   [
-    "es",
-    "assassin s creed"
-   ],
-   3
-  ],
-  [
-   [
-    "es",
-    "cinta de correr"
+    "gorra salomon logo"
    ],
    2
   ],
   [
    [
     "es",
-    "hendrick s oasium"
+    "monitor benq gw2491p"
    ],
    2
   ],
   [
    [
     "es",
-    "corsair 3500x argb"
+    "cantu gel de"
    ],
    2
   ],
   [
    [
     "es",
-    "wrangler metal loop"
+    "wera kraftform kompakt"
+   ],
+   2
+  ],
+  [
+   [
+    "es",
+    "berliner bags estuche"
+   ],
+   2
+  ],
+  [
+   [
+    "es",
+    "telescopio astronomy professional"
    ],
    2
   ]
  ],
  "acciones": [
-  "Crear/ajustar titular con «smartbox caja regalo oferta»"
+  "Crear/ajustar titular con «dick s sporting oferta»"
  ],
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO y Páginas de Tienda",
  "motor": "palabras_clave_ofertas",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "firma": "— Equipo Radar · Promozia, Jefa de SEO y Páginas de Tienda"
 }

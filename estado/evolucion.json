@@ -11,12 +11,8 @@
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
    "sustitutos": [
     {
-     "id": "reciclaje_contenido",
-     "idea": "Reciclar las 5 mejores publicaciones del mes en otro formato (carrusel a vídeo corto, hilo a Pinterest)"
-    },
-    {
-     "id": "hora_optima",
-     "idea": "Ajustar las horas de publicación a lo que midió viralidad en las últimas 4 semanas"
+     "id": "colaboraciones_micro",
+     "idea": "Lista de 20 cuentas pequeñas del sector para colaboraciones sin coste"
     }
    ],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
@@ -29,7 +25,7 @@
   "Captación por email": 24,
   "Redes sociales": 46,
   "Marketplaces y afiliados": 24,
-  "Comunidad y soporte": 19,
+  "Comunidad y soporte": 20,
   "Datos y producto": 67,
   "Calidad y cumplimiento": 52,
   "Fiabilidad y coste": 138,
@@ -45,6 +41,6 @@
  "ventas": false,
  "rol": "Analista de Precios y Ofertas",
  "motor": "evolucion",
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
 }
