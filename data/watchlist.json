@@ -714,6 +714,48 @@
    "section": "hombre",
    "q": "Ralph Lauren polo men",
    "brand": "Ralph Lauren"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "mujer",
+   "q": "Pandora pulsera",
+   "brand": "Pandora"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "mujer",
+   "q": "Pandora bracelet",
+   "brand": "Pandora"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "perifericos",
+   "q": "GoPro Hero 12",
+   "brand": "GoPro"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "perifericos",
+   "q": "GoPro Hero 12",
+   "brand": "GoPro"
+  },
+  {
+   "region": "es",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "Estée Lauder Advanced Night Repair",
+   "brand": "Estée Lauder"
+  },
+  {
+   "region": "us",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "Estee Lauder Advanced Night Repair",
+   "brand": "Estée Lauder"
   }
  ]
 }
