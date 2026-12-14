@@ -1,7 +1,121 @@
 {
  "estado": "ok",
- "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
+ "resumen": "7 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
+  {
+   "unidad": "accesibilidad",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Calidad y cumplimiento",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "revision_claims_ia",
+     "idea": "Segunda revisión de cada texto generado por IA contra una lista de frases prohibidas antes de publicarlo"
+    },
+    {
+     "id": "auditoria_enlaces_afiliados",
+     "idea": "Comprobar que cada enlace de afiliación lleve su aviso visible"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "claims_cumplimiento",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Calidad y cumplimiento",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "revision_claims_ia",
+     "idea": "Segunda revisión de cada texto generado por IA contra una lista de frases prohibidas antes de publicarlo"
+    },
+    {
+     "id": "auditoria_enlaces_afiliados",
+     "idea": "Comprobar que cada enlace de afiliación lleve su aviso visible"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "cobertura_legal",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Calidad y cumplimiento",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "revision_claims_ia",
+     "idea": "Segunda revisión de cada texto generado por IA contra una lista de frases prohibidas antes de publicarlo"
+    },
+    {
+     "id": "auditoria_enlaces_afiliados",
+     "idea": "Comprobar que cada enlace de afiliación lleve su aviso visible"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "contenido_delgado",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "fuente_alternativa",
+     "idea": "Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias"
+    },
+    {
+     "id": "cuadro_de_mando_datos",
+     "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "contenido_mixto",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "fuente_alternativa",
+     "idea": "Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias"
+    },
+    {
+     "id": "cuadro_de_mando_datos",
+     "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "duplicados_texto",
+   "tipo": "motor",
+   "score": 71,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "fuente_alternativa",
+     "idea": "Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias"
+    },
+    {
+     "id": "cuadro_de_mando_datos",
+     "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
   {
    "unidad": "motores-diarios.yml",
    "tipo": "workflow",
@@ -9,38 +123,33 @@
    "area": "Redes sociales",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
-   "sustitutos": [
-    {
-     "id": "colaboraciones_micro",
-     "idea": "Lista de 20 cuentas pequeñas del sector para colaboraciones sin coste"
-    }
-   ],
+   "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
  ],
  "huecos": [],
  "cobertura_por_area": {
-  "SEO y páginas nuevas": 48,
+  "SEO y páginas nuevas": 46,
   "Ventas y conversión": 67,
   "Captación por email": 24,
-  "Redes sociales": 46,
+  "Redes sociales": 45,
   "Marketplaces y afiliados": 24,
   "Comunidad y soporte": 20,
   "Datos y producto": 67,
   "Calidad y cumplimiento": 52,
-  "Fiabilidad y coste": 138,
+  "Fiabilidad y coste": 136,
   "Analítica y competencia": 8,
   "Retención y recuperación": 7,
   "Mercados e idiomas": 10
  },
  "solo_propone": true,
  "acciones": [
-  "Revisar propuestas/evolucion.md: 1 sustituciones y 0 motores nuevos"
+  "Revisar propuestas/evolucion.md: 7 sustituciones y 0 motores nuevos"
  ],
  "segundos": 0.0,
  "ventas": false,
  "rol": "Analista de Precios y Ofertas",
  "motor": "evolucion",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
 }

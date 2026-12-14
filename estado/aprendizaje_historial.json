@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "ventana": 30,
  "motores": {
   "accesibilidad": [
@@ -34,6 +34,15 @@
     "f": "2026-12-13",
     "e": "ok",
     "s": 0.0,
+    "a": 0,
+    "h": "0c4938e7dd",
+    "v": 0,
+    "r": "0 fallos básicos en 41 páginas: {'enlaces vacíos': 0, 'botones sin texto': 0, 'inputs sin label': 0}"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.1,
     "a": 0,
     "h": "0c4938e7dd",
     "v": 0,
@@ -76,6 +85,15 @@
     "h": "d55c2f3845",
     "v": 0,
     "r": "60 ejecuciones recientes · 0 fallidas en 24 h"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "aviso",
+    "s": 1.4,
+    "a": 1,
+    "h": "a523d0a5e7",
+    "v": 0,
+    "r": "60 ejecuciones recientes · 1 fallidas en 24 h: pages build and deployment"
    }
   ],
   "afiliacion_aviso_visible": [
@@ -110,6 +128,15 @@
     "f": "2026-12-13",
     "e": "aviso",
     "s": 0.0,
+    "a": 1,
+    "h": "72b36254b2",
+    "v": 0,
+    "r": "36 páginas con enlaces a tiendas sin aviso de afiliación visible"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "aviso",
+    "s": 0.1,
     "a": 1,
     "h": "72b36254b2",
     "v": 0,
@@ -152,6 +179,15 @@
     "h": "50fe9b3dfb",
     "v": 1,
     "r": "Etiquetas de Amazon activas: 0 de 2 · ofertas de Amazon vivas que podrían llevar comisión: 396"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "04dcbba3ae",
+    "v": 1,
+    "r": "Etiquetas de Amazon activas: 0 de 2 · ofertas de Amazon vivas que podrían llevar comisión: 368"
    }
   ],
   "afiliados_socios": [
@@ -208,6 +244,15 @@
     "f": "2026-12-13",
     "e": "ok",
     "s": 0.0,
+    "a": 0,
+    "h": "2726eb41b9",
+    "v": 1,
+    "r": "0 imágenes sin alt arregladas en 0 páginas · quedan 0 en el resto del sitio"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.1,
     "a": 0,
     "h": "2726eb41b9",
     "v": 1,
@@ -272,6 +317,15 @@
     "h": "17912832d6",
     "v": 0,
     "r": "600 ofertas revisadas · {'sin precio': 66, 'sin imagen': 93} · 52 títulos duplicados"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "dcfaf6b21b",
+    "v": 0,
+    "r": "600 ofertas revisadas · {'sin imagen': 78, 'sin precio': 25, 'título corto': 1} · 66 títulos duplicados"
    }
   ],
   "campanas_proximas": [
@@ -304,6 +358,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "a4efabb185",
+    "v": 1,
+    "r": "Próximas campañas: Navidad (1d), Reyes Magos (1d), San Valentín (1d), Rebajas de Presidents' Day (1d), Día del Padre (1d)"
+   },
+   {
+    "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
     "a": 1,
@@ -348,6 +411,15 @@
     "h": "a2512f4aa1",
     "v": 1,
     "r": "8 carencias de compartición en 41 páginas: {'og:title': 2, 'og:image': 2, 'twitter:card': 4}"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "a2512f4aa1",
+    "v": 1,
+    "r": "8 carencias de compartición en 41 páginas: {'og:title': 2, 'og:image': 2, 'twitter:card': 4}"
    }
   ],
   "claims_cumplimiento": [
@@ -386,6 +458,15 @@
     "h": "0b46e5e1f0",
     "v": 0,
     "r": "42 archivos revisados · 0 con frases que parecen promesa de ganancias o garantía"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.2,
+    "a": 0,
+    "h": "0b46e5e1f0",
+    "v": 0,
+    "r": "42 archivos revisados · 0 con frases que parecen promesa de ganancias o garantía"
    }
   ],
   "cobertura_legal": [
@@ -418,6 +499,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "6625abf24b",
+    "v": 0,
+    "r": "Páginas legales presentes · 1 páginas sin enlace legal"
+   },
+   {
+    "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -462,6 +552,15 @@
     "h": "bac622190a",
     "v": 1,
     "r": "10 marcas/palabras frecuentes sin consulta propia: Shipped, Only, Just, Deals, Prime, Altavoz"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "a5d77c3a89",
+    "v": 1,
+    "r": "10 marcas/palabras frecuentes sin consulta propia: Shipped, Only, Edition, Negro, Just, Gris"
    }
   ],
   "contenido_delgado": [
@@ -494,6 +593,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "52557fe891",
+    "v": 0,
+    "r": "0 páginas con menos de 80 palabras (la más corta: -)"
+   },
+   {
+    "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -538,6 +646,15 @@
     "h": "8349fdbcce",
     "v": 0,
     "r": "0 páginas con recursos http:// inseguros"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "8349fdbcce",
+    "v": 0,
+    "r": "0 páginas con recursos http:// inseguros"
    }
   ],
   "cro_paginas": [
@@ -576,6 +693,15 @@
     "h": "ceb9205db4",
     "v": 1,
     "r": "8 páginas clave puntuadas; la más floja: en/coupons/index.html (62/100)"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.1,
+    "a": 2,
+    "h": "ceb9205db4",
+    "v": 1,
+    "r": "8 páginas clave puntuadas; la más floja: en/coupons/index.html (62/100)"
    }
   ],
   "cta_variantes": [
@@ -592,7 +718,7 @@
     "f": "2026-12-13",
     "e": "ok",
     "s": 0.0,
-    "a": 1,
+    "a": 0,
     "h": "6b4cf6b271",
     "v": 1,
     "r": "Variantes para 4 páginas clave"
@@ -634,6 +760,15 @@
     "h": "88c587f3f2",
     "v": 1,
     "r": "20 cupones vivos · 20 sin código (son ofertas con enlace) · tiendas con más cupones: Amazon 6, Kohl's 2, Carrefour 2"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "44a952c2eb",
+    "v": 1,
+    "r": "26 cupones vivos · 26 sin código (son ofertas con enlace) · tiendas con más cupones: Amazon 12, AliExpress 2, Zalando 2"
    }
   ],
   "cupones_por_tienda": [
@@ -672,6 +807,15 @@
     "h": "93f8b4a57a",
     "v": 1,
     "r": "Tiendas con más cupones hoy: Amazon 3, Amazon 3, Kohl's 2, Carrefour 2"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "6f4b83bc99",
+    "v": 1,
+    "r": "Tiendas con más cupones hoy: Amazon 10, AliExpress 2, Zalando 2, Carrefour 2"
    }
   ],
   "dimensiones_imagen": [
@@ -704,6 +848,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "f054fda9fd",
+    "v": 0,
+    "r": "149 imágenes · 148 sin ancho/alto · 39 sin carga diferida"
+   },
+   {
+    "f": "2026-12-14",
     "e": "aviso",
     "s": 0.0,
     "a": 0,
@@ -759,6 +912,15 @@
     "h": "166187b052",
     "v": 0,
     "r": "16 páginas de contenido sin el aviso requerido"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "aviso",
+    "s": 0.1,
+    "a": 1,
+    "h": "166187b052",
+    "v": 0,
+    "r": "16 páginas de contenido sin el aviso requerido"
    }
   ],
   "duplicados_texto": [
@@ -791,6 +953,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "a4c3339735",
+    "v": 0,
+    "r": "0 grupos de páginas con texto idéntico"
+   },
+   {
+    "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -846,6 +1017,15 @@
     "h": "7a926e8ab2",
     "v": 0,
     "r": "Correos visibles: {'info@promozia.com': 30} · personales en páginas: 0"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "7a926e8ab2",
+    "v": 0,
+    "r": "Correos visibles: {'info@promozia.com': 30} · personales en páginas: 0"
    }
   ],
   "email_reactivacion": [
@@ -889,6 +1069,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "211139139f",
+    "v": 0,
+    "r": "21 páginas con problemas de encabezados de 41"
+   },
+   {
+    "f": "2026-12-14",
     "e": "aviso",
     "s": 0.0,
     "a": 1,
@@ -953,6 +1142,15 @@
     "h": "8938305d87",
     "v": 0,
     "r": "632 enlaces internos revisados · 12 destinos rotos"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "aviso",
+    "s": 0.3,
+    "a": 3,
+    "h": "8938305d87",
+    "v": 0,
+    "r": "632 enlaces internos revisados · 12 destinos rotos"
    }
   ],
   "faq_pendientes": [
@@ -961,6 +1159,15 @@
     "e": "aviso",
     "s": 0.0,
     "a": 1,
+    "h": "7be2138a5d",
+    "v": 1,
+    "r": "1 preguntas frecuentes sin respuesta en la web"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "aviso",
+    "s": 0.1,
+    "a": 2,
     "h": "7be2138a5d",
     "v": 1,
     "r": "1 preguntas frecuentes sin respuesta en la web"
@@ -996,6 +1203,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "b4312e7fd2",
+    "v": 0,
+    "r": "Faltan: favicon, 404.html"
+   },
+   {
+    "f": "2026-12-14",
     "e": "aviso",
     "s": 0.0,
     "a": 1,
@@ -1040,6 +1256,15 @@
     "h": "aee92d0672",
     "v": 0,
     "r": "Ofertas generadas hace 8 h · 0 motores de datos con más de 12 h sin correr"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "97bc9aa6c0",
+    "v": 0,
+    "r": "Ofertas generadas hace 1 h · 0 motores de datos con más de 12 h sin correr"
    }
   ],
   "fuentes_estado": [
@@ -1072,6 +1297,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "f96bc3386c",
+    "v": 0,
+    "r": "7 fuentes · 7 con estado distinto de activo: eBay, Amazon, El Corte Inglés"
+   },
+   {
+    "f": "2026-12-14",
     "e": "aviso",
     "s": 0.0,
     "a": 0,
@@ -1116,6 +1350,15 @@
     "h": "ca6d423375",
     "v": 0,
     "r": "0 productos con historial de precios · 0 ofertas con ahorro medido contra la media real"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "ca6d423375",
+    "v": 0,
+    "r": "0 productos con historial de precios · 0 ofertas con ahorro medido contra la media real"
    }
   ],
   "hreflang_pares": [
@@ -1150,6 +1393,15 @@
     "f": "2026-12-13",
     "e": "aviso",
     "s": 0.1,
+    "a": 0,
+    "h": "bc11ffcbcd",
+    "v": 0,
+    "r": "35 páginas con hreflang de 41 · 0 destinos inexistentes · 14 sin recíproco"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "aviso",
+    "s": 0.0,
     "a": 0,
     "h": "bc11ffcbcd",
     "v": 0,
@@ -1192,6 +1444,15 @@
     "h": "043ca99d0d",
     "v": 1,
     "r": "4 combinaciones menú×región con menos de 20 ofertas: us/viajes=6, es/viajes=10, us/belleza=18, us/tecnologia=19"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "25375210d2",
+    "v": 1,
+    "r": "5 combinaciones menú×región con menos de 20 ofertas: us/viajes=5, es/viajes=9, us/supermercado=12, us/belleza=16"
    }
   ],
   "i18n_pares": [
@@ -1230,6 +1491,15 @@
     "h": "a6ee7e87c0",
     "v": 0,
     "r": "20 páginas sin hreflang · 0 hreflang a páginas inexistentes"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 1,
+    "h": "a6ee7e87c0",
+    "v": 0,
+    "r": "20 páginas sin hreflang · 0 hreflang a páginas inexistentes"
    }
   ],
   "instagram_carruseles": [
@@ -1241,6 +1511,15 @@
     "h": "c01b5d9582",
     "v": 1,
     "r": "3 carruseles preparados sobre Tommy Hilfiger Vestido Acampanado Mujer (Pack de 1) - TALLA S la de mayor descue (33.2 EUR en Amazon); Set de "
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.1,
+    "a": 2,
+    "h": "5be6c76395",
+    "v": 1,
+    "r": "3 carruseles preparados sobre Cupón: New Balance FRESH FOAM HIERRO V9 - Zapatillas de trail running - Talla (tienda Zalando); Cupón: Dragon'"
    }
   ],
   "json_publicos_salud": [
@@ -1279,6 +1558,15 @@
     "h": "9afbb8d741",
     "v": 0,
     "r": "31 JSON revisados · 0 inválidos · 2 con fecha de hace más de 3 días: data/suscriptores.json, data/viralidad.json"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.7,
+    "a": 1,
+    "h": "9afbb8d741",
+    "v": 0,
+    "r": "31 JSON revisados · 0 inválidos · 2 con fecha de hace más de 3 días: data/suscriptores.json, data/viralidad.json"
    }
   ],
   "lead_magnets": [
@@ -1306,7 +1594,7 @@
     "f": "2026-12-13",
     "e": "ok",
     "s": 0.0,
-    "a": 2,
+    "a": 1,
     "h": "cf44de762e",
     "v": 1,
     "r": "2 publicaciones (plantilla)"
@@ -1342,6 +1630,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "16e8e919d6",
+    "v": 1,
+    "r": "llms.txt al día con 25 páginas clave"
+   },
+   {
+    "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -1386,6 +1683,15 @@
     "h": "a5c95641e7",
     "v": 1,
     "r": "Enlaces entrantes en páginas clave: [(0, 'us/index.html'), (9, 'en/coupons/index.html'), (9, 'en/free/index.html'), (9, 'en/index.html'), (9"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "a5c95641e7",
+    "v": 1,
+    "r": "Enlaces entrantes en páginas clave: [(0, 'us/index.html'), (9, 'en/coupons/index.html'), (9, 'en/free/index.html'), (9, 'en/index.html'), (9"
    }
   ],
   "motores_datos_salud": [
@@ -1418,6 +1724,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "efa580b6b0",
+    "v": 0,
+    "r": "8 motores de datos (0 con error) · entradas 0 → ofertas 0 · descartes {'store_not_verified': 0, 'price_too_old': 0, 'no_valid_offer': 0, 'ba"
+   },
+   {
+    "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -1462,6 +1777,15 @@
     "h": "92287c56b4",
     "v": 1,
     "r": "187 cosas gratis · por región {'es': 100, 'us': 87} · por tipo {'muestras': 187}"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "a6fe7d75b0",
+    "v": 1,
+    "r": "171 cosas gratis · por región {'us': 81, 'es': 90} · por tipo {'muestras': 171}"
    }
   ],
   "newsletter_semanal": [
@@ -1520,6 +1844,15 @@
     "h": "47e19e1cc7",
     "v": 0,
     "r": "0 páginas de contenido con noindex"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "47e19e1cc7",
+    "v": 0,
+    "r": "0 páginas de contenido con noindex"
    }
   ],
   "noticias_cobertura": [
@@ -1552,6 +1885,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "4e421f796b",
+    "v": 0,
+    "r": "120 noticias · idiomas {'es': 60, 'en': 60} · 87 fuentes · 0 duplicadas"
+   },
+   {
+    "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -1596,6 +1938,15 @@
     "h": "1a71cf8888",
     "v": 1,
     "r": "5 ofertas estrella: Victorinox Classic SD Navaja S; Amazon Basics Caja de Segurida; Halo: Campaign Evolved Xbox Se"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 2,
+    "h": "d0d87c14c7",
+    "v": 1,
+    "r": "5 ofertas estrella: Videojuego para Switch Nintend; Bepanthol Crema Reparadora con; El Almendro, Turrón Donettes, "
    }
   ],
   "ofertas_por_tienda": [
@@ -1634,6 +1985,15 @@
     "h": "11c59f312d",
     "v": 1,
     "r": "Tiendas con más ofertas vivas: es/Amazon 290, us/Amazon 106, us/Macy's 16, es/El Corte Inglés 15, us/Walmart 15"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "1b6ccdcdee",
+    "v": 1,
+    "r": "Tiendas con más ofertas vivas: es/Amazon 296, us/Amazon 72, es/MediaMarkt 62, es/Zalando 17, es/Decathlon 15"
    }
   ],
   "organizacion_schema": [
@@ -1666,6 +2026,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "3a8b7d9f9d",
+    "v": 1,
+    "r": "Tipos en portada: ['Organization', 'PostalAddress', 'SearchAction', 'WebSite']"
+   },
+   {
+    "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -1710,6 +2079,15 @@
     "h": "d0c603f607",
     "v": 0,
     "r": "0 páginas sin ningún enlace interno entrante de 41"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "d0c603f607",
+    "v": 0,
+    "r": "0 páginas sin ningún enlace interno entrante de 41"
    }
   ],
   "paginas_tienda_us": [
@@ -1742,6 +2120,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "bf12b68e0a",
+    "v": 1,
+    "r": "14 páginas de tienda de EE. UU. creadas · 54 tiendas del directorio sin página (p. ej. Costco, Sam's Club, Apple, Samsung)"
+   },
+   {
+    "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
     "a": 1,
@@ -1786,6 +2173,15 @@
     "h": "fc5f07662d",
     "v": 1,
     "r": "Búsquedas candidatas hoy: «dick s sporting oferta», «helly hansen hp oferta», «coronel tapioca carteras oferta», «l oréal paris oferta», «ni"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "d19758cf19",
+    "v": 1,
+    "r": "Búsquedas candidatas hoy: «nintendo switch pokémon oferta», «google pixel 11 oferta», «chaqueta de esquí oferta», «helly hansen hp oferta», "
    }
   ],
   "paridad_es_us": [
@@ -1824,6 +2220,15 @@
     "h": "f90d76896b",
     "v": 1,
     "r": "Reparto ES/EE. UU.: {'ofertas': {'es': 384, 'us': 216}, 'cupones': {'es': 10, 'us': 10}, 'gratis': {'es': 100, 'us': 87}}"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "c1d310f2b9",
+    "v": 1,
+    "r": "Reparto ES/EE. UU.: {'ofertas': {'es': 449, 'us': 151}, 'cupones': {'es': 18, 'us': 8}, 'gratis': {'us': 81, 'es': 90}}"
    }
   ],
   "peso_paginas": [
@@ -1862,6 +2267,15 @@
     "h": "6393bf8aa6",
     "v": 0,
     "r": "14 imágenes (0 de más de 400 KB) · JSON más pesado: data/offers.json (615 KB) · HTML más pesado: index.html (65 KB)"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.5,
+    "a": 0,
+    "h": "0347d19e3b",
+    "v": 0,
+    "r": "14 imágenes (0 de más de 400 KB) · JSON más pesado: data/offers.json (623 KB) · HTML más pesado: index.html (65 KB)"
    }
   ],
   "pinterest_pines": [
@@ -1873,6 +2287,15 @@
     "h": "23f4bb2416",
     "v": 1,
     "r": "7 pines preparados (plantilla) con temas: Reloj FOSSIL Caja de Acero 50 mm, pulsera de acero 24 mm (83.59 EUR en Amazon); Komfortec Juego de"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.1,
+    "a": 2,
+    "h": "a6b2f978e6",
+    "v": 1,
+    "r": "7 pines preparados (plantilla) con temas: Gratis: [GRATIS] Chants of Sennaar para PC en Microsoft Store solicitando códi (Focus Entertainmen"
    }
   ],
   "precios_sospechosos": [
@@ -1905,6 +2328,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "dd46ac7210",
+    "v": 0,
+    "r": "0 ofertas con precio o descuento sospechoso"
+   },
+   {
+    "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -1991,7 +2423,7 @@
     "f": "2026-12-13",
     "e": "ok",
     "s": 0.0,
-    "a": 1,
+    "a": 0,
     "h": "72770ecf9a",
     "v": 1,
     "r": "0 opiniones válidas de 0 en data/opiniones.json"
@@ -2027,6 +2459,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "304ee3b2ad",
+    "v": 1,
+    "r": "robots.txt presente · sitemap declarado: sí · rastreadores de IA bloqueados: ninguno"
+   },
+   {
+    "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
     "a": 0,
@@ -2071,6 +2512,15 @@
     "h": "ce8f064066",
     "v": 0,
     "r": "41 bloques JSON-LD · 0 inválidos · tipos: {'CollectionPage': 38, 'BreadcrumbList': 22, 'FAQPage': 20, 'ItemList': 20, 'WebPage': 2, 'Organiz"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "ce8f064066",
+    "v": 0,
+    "r": "41 bloques JSON-LD · 0 inválidos · tipos: {'CollectionPage': 38, 'BreadcrumbList': 22, 'FAQPage': 20, 'ItemList': 20, 'WebPage': 2, 'Organiz"
    }
   ],
   "secretos_pii": [
@@ -2109,6 +2559,15 @@
     "h": "e73b59a168",
     "v": 0,
     "r": "1 archivos con posibles secretos o correos personales (valores NO mostrados)"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "aviso",
+    "s": 1.1,
+    "a": 1,
+    "h": "e73b59a168",
+    "v": 0,
+    "r": "1 archivos con posibles secretos o correos personales (valores NO mostrados)"
    }
   ],
   "seo_brechas": [
@@ -2125,7 +2584,7 @@
     "f": "2026-12-13",
     "e": "ok",
     "s": 0.0,
-    "a": 2,
+    "a": 1,
     "h": "95ed8fec9d",
     "v": 1,
     "r": "18 búsquedas objetivo: 13 cubiertas · 5 sin página"
@@ -2161,6 +2620,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "ok",
+    "s": 0.1,
+    "a": 0,
+    "h": "b1d949ea64",
+    "v": 1,
+    "r": "41 URLs en sitemap · 0 páginas del repo sin entrada · 0 entradas sin archivo · robots ok"
+   },
+   {
+    "f": "2026-12-14",
     "e": "ok",
     "s": 0.1,
     "a": 0,
@@ -2205,6 +2673,15 @@
     "h": "64bf7d9021",
     "v": 1,
     "r": "Sitemap completo"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "64bf7d9021",
+    "v": 1,
+    "r": "Sitemap completo"
    }
   ],
   "social_cola_salud": [
@@ -2243,6 +2720,15 @@
     "h": "6f8c45162a",
     "v": 0,
     "r": "0 en cola · 0 vetadas · últimas 10 ejecuciones: 10 sin publicar"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 1,
+    "h": "6f8c45162a",
+    "v": 0,
+    "r": "0 en cola · 0 vetadas · últimas 10 ejecuciones: 10 sin publicar"
    }
   ],
   "suscriptores_estado": [
@@ -2275,6 +2761,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "aviso",
+    "s": 0.0,
+    "a": 0,
+    "h": "a2757ad202",
+    "v": 1,
+    "r": "Suscriptores: modo seco · pendiente: bot de Telegram sin crear; almacén de altas en seco: falta BREVO_API_KEY"
+   },
+   {
+    "f": "2026-12-14",
     "e": "aviso",
     "s": 0.0,
     "a": 0,
@@ -2330,6 +2825,15 @@
     "h": "943afcf249",
     "v": 1,
     "r": "131 tiendas en el directorio · 52 con ofertas hoy · 79 sin ofertas"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.1,
+    "a": 1,
+    "h": "bfed281572",
+    "v": 1,
+    "r": "131 tiendas en el directorio · 47 con ofertas hoy · 84 sin ofertas"
    }
   ],
   "tiktok_ganchos": [
@@ -2379,6 +2883,15 @@
     "h": "74dceebf26",
     "v": 0,
     "r": "41 páginas revisadas · 4 avisos de longitud/vacíos · 0 títulos duplicados"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "74dceebf26",
+    "v": 0,
+    "r": "41 páginas revisadas · 4 avisos de longitud/vacíos · 0 títulos duplicados"
    }
   ],
   "uptime_urls": [
@@ -2417,6 +2930,15 @@
     "h": "7debe91b9f",
     "v": 0,
     "r": "9/9 direcciones responden 200"
+   },
+   {
+    "f": "2026-12-14",
+    "e": "ok",
+    "s": 1.8,
+    "a": 0,
+    "h": "7debe91b9f",
+    "v": 0,
+    "r": "9/9 direcciones responden 200"
    }
   ],
   "viralidad_lectura": [
@@ -2449,6 +2971,15 @@
    },
    {
     "f": "2026-12-13",
+    "e": "ok",
+    "s": 0.0,
+    "a": 0,
+    "h": "3660cd3856",
+    "v": 1,
+    "r": "Viralidad en modo «seco»: 0 medidas de 0 · recomendación: ninguna todavía (faltan publicaciones medidas)"
+   },
+   {
+    "f": "2026-12-14",
     "e": "ok",
     "s": 0.0,
     "a": 0,

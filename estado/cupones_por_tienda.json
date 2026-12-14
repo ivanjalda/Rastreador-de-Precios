@@ -1,24 +1,24 @@
 {
- "resumen": "Tiendas con más cupones hoy: Amazon 3, Amazon 3, Kohl's 2, Carrefour 2",
+ "resumen": "Tiendas con más cupones hoy: Amazon 10, AliExpress 2, Zalando 2, Carrefour 2",
  "detalle": [
   [
    [
     "es",
     "Amazon"
    ],
-   3
+   10
   ],
   [
    [
-    "us",
-    "Amazon"
+    "es",
+    "AliExpress"
    ],
-   3
+   2
   ],
   [
    [
-    "us",
-    "Kohl's"
+    "es",
+    "Zalando"
    ],
    2
   ],
@@ -31,41 +31,41 @@
   ],
   [
    [
-    "es",
-    "AliExpress"
+    "us",
+    "Kohl's"
+   ],
+   2
+  ],
+  [
+   [
+    "us",
+    "Amazon"
+   ],
+   2
+  ],
+  [
+   [
+    "us",
+    "Ulta Beauty"
    ],
    1
   ],
   [
    [
     "us",
-    "Gap"
-   ],
-   1
-  ],
-  [
-   [
-    "es",
-    "El Corte Inglés"
-   ],
-   1
-  ],
-  [
-   [
-    "us",
-    "REI"
+    "Adidas"
    ],
    1
   ]
  ],
  "acciones": [
-  "Crear página «Amazon coupon codes» con los 3 cupones vivos"
+  "Crear página «Amazon coupon codes» con los 10 cupones vivos"
  ],
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO y Páginas de Tienda",
  "motor": "cupones_por_tienda",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "firma": "— Equipo Radar · Promozia, Jefa de SEO y Páginas de Tienda"
 }

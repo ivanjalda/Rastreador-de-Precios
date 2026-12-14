@@ -1,55 +1,55 @@
 {
- "resumen": "Tiendas con más ofertas vivas: es/Amazon 290, us/Amazon 106, us/Macy's 16, es/El Corte Inglés 15, us/Walmart 15",
+ "resumen": "Tiendas con más ofertas vivas: es/Amazon 296, us/Amazon 72, es/MediaMarkt 62, es/Zalando 17, es/Decathlon 15",
  "detalle": [
   [
    "es/Amazon",
-   290
+   296
   ],
   [
    "us/Amazon",
-   106
+   72
   ],
   [
-   "us/Macy's",
-   16
+   "es/MediaMarkt",
+   62
   ],
   [
-   "es/El Corte Inglés",
+   "es/Zalando",
+   17
+  ],
+  [
+   "es/Decathlon",
    15
   ],
   [
    "us/Walmart",
-   15
+   14
+  ],
+  [
+   "us/Kohl's",
+   13
   ],
   [
    "us/Target",
-   12
-  ],
-  [
-   "es/Fnac",
    11
   ],
   [
-   "es/MediaMarkt",
-   11
+   "es/Carrefour",
+   9
   ],
   [
    "us/Lowe's",
-   11
-  ],
-  [
-   "es/PcComponentes",
    8
   ]
  ],
  "acciones": [
-  "Pedir la etiqueta de afiliación de Amazon (290 ofertas vivas)"
+  "Pedir la etiqueta de afiliación de Amazon (296 ofertas vivas)"
  ],
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefe de Monetización",
  "motor": "ofertas_por_tienda",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "firma": "— Equipo Radar · Promozia, Jefe de Monetización"
 }

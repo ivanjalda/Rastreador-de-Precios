@@ -27,6 +27,22 @@
   "colaboraciones_micro": {
    "fecha": "2026-12-13",
    "idea": "Lista de 20 cuentas pequeñas del sector para colaboraciones sin coste"
+  },
+  "revision_claims_ia": {
+   "fecha": "2026-12-14",
+   "idea": "Segunda revisión de cada texto generado por IA contra una lista de frases prohibidas antes de publicarlo"
+  },
+  "auditoria_enlaces_afiliados": {
+   "fecha": "2026-12-14",
+   "idea": "Comprobar que cada enlace de afiliación lleve su aviso visible"
+  },
+  "fuente_alternativa": {
+   "fecha": "2026-12-14",
+   "idea": "Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias"
+  },
+  "cuadro_de_mando_datos": {
+   "fecha": "2026-12-14",
+   "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
   }
  }
 }

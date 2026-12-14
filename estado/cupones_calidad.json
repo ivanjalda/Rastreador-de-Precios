@@ -1,17 +1,17 @@
 {
- "resumen": "20 cupones vivos · 20 sin código (son ofertas con enlace) · tiendas con más cupones: Amazon 6, Kohl's 2, Carrefour 2",
+ "resumen": "26 cupones vivos · 26 sin código (son ofertas con enlace) · tiendas con más cupones: Amazon 12, AliExpress 2, Zalando 2",
  "acciones": [
-  "Crear página de cupones de Amazon (6 vivos)"
+  "Crear página de cupones de Amazon (12 vivos)"
  ],
  "metricas": {
-  "cupones": 20,
-  "sin_codigo": 20
+  "cupones": 26,
+  "sin_codigo": 26
  },
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Analista de Precios y Ofertas",
  "motor": "cupones_calidad",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
 }

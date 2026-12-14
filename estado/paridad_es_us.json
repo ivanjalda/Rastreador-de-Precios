@@ -1,11 +1,11 @@
 {
  "estado": "ok",
- "resumen": "Reparto ES/EE. UU.: {'ofertas': {'es': 384, 'us': 216}, 'cupones': {'es': 10, 'us': 10}, 'gratis': {'es': 100, 'us': 87}}",
+ "resumen": "Reparto ES/EE. UU.: {'ofertas': {'es': 449, 'us': 151}, 'cupones': {'es': 18, 'us': 8}, 'gratis': {'us': 81, 'es': 90}}",
  "acciones": [],
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": true,
  "rol": "Analista de Precios y Ofertas",
  "motor": "paridad_es_us",
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
 }
