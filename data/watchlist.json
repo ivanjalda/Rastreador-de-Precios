@@ -756,6 +756,20 @@
    "section": "cremas-serums",
    "q": "Estee Lauder Advanced Night Repair",
    "brand": "Estée Lauder"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "Converse Chuck Taylor",
+   "brand": "Converse"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "Converse Chuck Taylor",
+   "brand": "Converse"
   }
  ]
 }

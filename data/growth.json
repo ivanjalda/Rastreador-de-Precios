@@ -1,22 +1,20 @@
 {
  "engine": "motor de mejora diaria",
- "last_day": "2026-12-13",
+ "last_day": "2026-12-14",
  "today": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "added_queries": [
-   "Pandora pulsera",
-   "GoPro Hero 12",
-   "Estée Lauder Advanced Night Repair"
+   "Converse Chuck Taylor"
   ],
   "improvements": [
-   "Nuevos productos vigilados en España y EE. UU.: Pandora pulsera, GoPro Hero 12, Estée Lauder Advanced Night Repair",
+   "Nuevos productos vigilados en España y EE. UU.: Converse Chuck Taylor",
    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
   ],
   "pages": 17,
   "products_tracked": 0,
   "deals_published": 0,
-  "watchlist_size": 108
+  "watchlist_size": 110
  },
  "next_steps": [
   "Conectar tiendas: eBay, Amazon, El Corte Inglés, Guess",
@@ -280,6 +278,21 @@
    "products_tracked": 0,
    "deals_published": 0,
    "watchlist_size": 108
+  },
+  {
+   "date": "2026-12-14",
+   "added_queries": [
+    "Converse Chuck Taylor"
+   ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: Converse Chuck Taylor",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 110
   }
  ]
 }
