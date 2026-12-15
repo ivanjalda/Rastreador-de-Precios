@@ -1,13 +1,10 @@
 {
  "engine": "motor de mejora diaria",
- "last_day": "2026-12-14",
+ "last_day": "2026-12-15",
  "today": {
-  "date": "2026-12-14",
-  "added_queries": [
-   "Converse Chuck Taylor"
-  ],
+  "date": "2026-12-15",
+  "added_queries": [],
   "improvements": [
-   "Nuevos productos vigilados en España y EE. UU.: Converse Chuck Taylor",
    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
   ],
@@ -286,6 +283,18 @@
    ],
    "improvements": [
     "Nuevos productos vigilados en España y EE. UU.: Converse Chuck Taylor",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 110
+  },
+  {
+   "date": "2026-12-15",
+   "added_queries": [],
+   "improvements": [
     "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
     "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
    ],
