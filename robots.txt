@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://promozia.com/sitemap.xml
 Sitemap: https://promozia.com/sitemap-us.xml
+Sitemap: https://promozia.com/sitemap-es.xml

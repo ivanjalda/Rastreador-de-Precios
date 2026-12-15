@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Promozia - PÁGINAS DE BÚSQUEDA PARA EE. UU. (inglés y español).
+Promozia - PÁGINAS DE BÚSQUEDA PARA EE. UU. (inglés y español) Y PARA ESPAÑA (español).
 
 Crea páginas pensadas para lo que la gente busca en Google y Bing en EE. UU.
 ("amazon deals today", "coupon codes", "free samples by mail", "ofertas de Walmart"...),
@@ -8,7 +8,8 @@ con las ofertas, cupones y muestras REALES del día (data/offers.json, coupons.j
 
 - Cada página trae una foto fija de las ofertas (para Google) y además se refresca sola
   en el navegador con los datos del día, así nunca se queda vieja.
-- Escribe sitemap-us.xml (apuntado en robots.txt).
+- Páginas de EE. UU. (region "us") bajo us/ y de España (region "es") bajo es/tiendas/<slug>/.
+- Escribe sitemap-us.xml y sitemap-es.xml (apuntados en robots.txt) y un índice es/tiendas/index.html.
 - Solo librería estándar. No inventa nada: si no hay ofertas de una tienda, lo dice.
 """
 
@@ -66,6 +67,28 @@ PAGES = [
      "Ofertas de Macy's hoy", "Las mejores ofertas reales de Macy's hoy en ropa, calzado y hogar, revisadas cada 3 horas.", "us/macys-deals-today"),
 ]
 
+# Páginas de ESPAÑA (region "es", solo español). Mismo formato de tupla que PAGES + región al final.
+# Las 10 tiendas son las de data/stores_directory.json ("es") con más ofertas region "es" hoy.
+ES_DIR = "es/tiendas/"
+_ES_STORES = [("amazon", "Amazon", "ofertas-amazon-espana-hoy"), ("aliexpress", "AliExpress", "ofertas-aliexpress-hoy"),
+              ("zalando", "Zalando", "ofertas-zalando-hoy"), ("pccomponentes", "PcComponentes", "ofertas-pccomponentes-hoy"),
+              ("miravia", "Miravia", "ofertas-miravia-hoy"), ("decathlon", "Decathlon", "ofertas-decathlon-hoy"),
+              ("lidl", "Lidl", "ofertas-lidl-hoy"), ("druni", "Druni", "ofertas-druni-hoy"),
+              ("elcorteingles", "El Corte Inglés", "ofertas-el-corte-ingles-hoy"), ("game", "GAME", "ofertas-game-hoy")]
+ES_PAGES = [(ES_DIR + slug, "es", "offers", sid, "Ofertas de %s hoy en España: precios reales" % name,
+             "Ofertas de %s hoy en España" % name,
+             "Las mejores ofertas reales de %s en España hoy, con precio en euros y enlace a la tienda. Revisadas cada 3 horas, sin rebajas falsas." % name,
+             None, "es") for sid, name, slug in _ES_STORES]
+ES_PAGES += [
+    (ES_DIR + "cupones-descuento-hoy", "es", "coupons", None, "Cupones de descuento hoy en España: códigos fiables",
+     "Cupones de descuento hoy en España",
+     "Cupones y códigos de descuento de hoy en tiendas fiables de España, compartidos por comunidades de chollos y revisados cada 3 horas.", None, "es"),
+    (ES_DIR + "muestras-gratis-espana", "es", "free", None, "Muestras gratis en España: regalos reales de marcas",
+     "Muestras gratis en España",
+     "Muestras gratis reales que regalan las marcas en España, con el enlace para pedir cada una y la fuente de donde sale. Se actualiza cada día.", None, "es"),
+]
+ALL_PAGES = PAGES + ES_PAGES
+
 T = {
     "en": {"home": "Home", "coupons": "Coupons", "free": "Free samples", "alerts": "🔔 Get free alerts", "see": "See deal",
            "get": "How to get it", "use": "Use coupon", "copy": "Copy code", "none": "There are no live deals from this store right now. Here are today's best deals from other trusted stores:",
@@ -119,8 +142,8 @@ def money(v, cur):
     return ("$%.2f" % v) if cur == "USD" else ("%.2f €" % v).replace(".", ",")
 
 
-def select(kind, store, offers, coupons, free):
-    us = lambda L: [x for x in L if x.get("region") == "us"]  # noqa: E731
+def select(kind, store, offers, coupons, free, region="us"):
+    us = lambda L: [x for x in L if x.get("region") == region]  # noqa: E731
     if kind == "offers":
         own = [o for o in us(offers) if o.get("store_id") == store]
         if own:
@@ -169,24 +192,43 @@ document.addEventListener('click',function(ev){var c=ev.target.closest('.code');
 </script>"""
 
 
+def live_js(region):
+    """El refresco en vivo filtra por la región de la página (EE. UU. queda igual que siempre)."""
+    return LIVE_JS if region == "us" else LIVE_JS.replace("x.region==='us'", "x.region==='%s'" % region)
+
+
 def page(p, offers, coupons, free, today):
-    slug, lang, kind, store, title, h1, desc, pair = p
+    slug, lang, kind, store, title, h1, desc, pair = p[:8]
+    region = p[8] if len(p) > 8 else "us"
+    es = region == "es"
+    locale = "es-ES" if es else lang + "-US"
     t = T[lang]
-    items, fallback = select(kind, store, offers, coupons, free)
+    if es:  # España: solo las 3 preguntas que valen tal cual (sin Premium)
+        t = dict(t, faqs=t["faqs"][:3])
+    items, fallback = select(kind, store, offers, coupons, free, region)
     url = SITE + slug + "/"
     depth = "../" * slug.count("/") + "../"
     cards = "".join(card("offers" if kind in ("offers", "hot") else kind, x, t) for x in items)
     note = '<p class="note">%s</p>' % t["none"] if fallback else ""
-    related = [q for q in PAGES if q[1] == lang and q[0] != slug]
+    related = [q for q in (ES_PAGES if es else PAGES) if q[1] == lang and q[0] != slug]
     rel = "".join('<a href="%s%s/">%s</a>' % (depth, escape(q[0]), escape(q[5])) for q in related)
     alt = ('<link rel="alternate" hreflang="%s" href="%s">\n<link rel="alternate" hreflang="%s" href="%s%s/">\n'
            % (lang + "-US", url, ("es" if lang == "en" else "en") + "-US", SITE, pair)) if pair else ""
+    if es:  # España no tiene par en inglés: solo x-default
+        alt = '<link rel="alternate" hreflang="x-default" href="%s">\n' % url
+    q_es = "?region=es&lang=es"
+    nav_home, nav_cup, nav_free, nav_alert = ((depth + q_es, depth + q_es + "#cupones", depth + q_es + "#gratis", depth + "?alerts=1&region=es&lang=es")
+                                              if es else (depth, depth + "#cupones", depth + "#gratis", depth + "?alerts=1"))
+    crumbs = ('<nav class="meta" aria-label="breadcrumb"><a href="%s">%s</a> › <a href="%s%s/">España</a> › %s</nav>\n'
+              % (depth + q_es, t["home"], depth, ES_DIR.rstrip("/"), escape(h1))) if es else ""
+    crumb_ld = ([{"@type": "ListItem", "position": 2, "name": "España", "item": SITE + ES_DIR},
+                 {"@type": "ListItem", "position": 3, "name": h1, "item": url}] if es else
+                [{"@type": "ListItem", "position": 2, "name": h1, "item": url}])
     ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "CollectionPage", "name": title, "url": url, "inLanguage": lang + "-US", "description": desc,
+        {"@type": "CollectionPage", "name": title, "url": url, "inLanguage": locale, "description": desc,
          "isPartOf": {"@type": "WebSite", "name": "Promozia", "url": SITE}, "dateModified": today},
         {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Promozia", "item": SITE},
-            {"@type": "ListItem", "position": 2, "name": h1, "item": url}]},
+            {"@type": "ListItem", "position": 1, "name": "Promozia", "item": SITE}] + crumb_ld},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faqs"]]},
     ]}
     if items:
@@ -195,7 +237,7 @@ def page(p, offers, coupons, free, today):
     faq = "".join("<details><summary>%s</summary><p>%s</p></details>" % (escape(q), escape(a)) for q, a in t["faqs"])
     other = ('<a href="%s%s/">%s</a>' % (depth, pair, t["lang_other"])) if pair else ""
     return """<!DOCTYPE html>
-<html lang="{lang}-US">
+<html lang="{locale}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -217,9 +259,9 @@ def page(p, offers, coupons, free, today):
 <body>
 <div class="wrap">
 <header><a href="{depth}"><img src="{depth}assets/logo.png" alt="Promozia"></a><a class="brand" href="{depth}">Promo<i>zia</i></a>
-<nav><a href="{depth}">{home}</a><a href="{depth}#cupones">{coupons}</a><a href="{depth}#gratis">{free}</a>{other}<a class="cta" href="{depth}?alerts=1">{alerts}</a></nav></header>
+<nav><a href="{nav_home}">{home}</a><a href="{nav_cup}">{coupons}</a><a href="{nav_free}">{free}</a>{other}<a class="cta" href="{nav_alert}">{alerts}</a></nav></header>
 <main>
-<h1>{h1}</h1>
+{crumbs}<h1>{h1}</h1>
 <p class="lead">{desc}</p>
 <p class="meta">{updated}: {today} · Promozia</p>
 {note}<div class="grid" id="live" data-kind="{kind}" data-store="{store}" data-lang="{lang}">{cards}</div>
@@ -231,33 +273,111 @@ def page(p, offers, coupons, free, today):
 {js}
 </body>
 </html>
-""".format(lang=lang, title=escape(title), desc=escape(desc), url=url, alt=alt, site=SITE, depth=depth,
+""".format(lang=lang, locale=locale, nav_home=nav_home, nav_cup=nav_cup, nav_free=nav_free, nav_alert=nav_alert, crumbs=crumbs, title=escape(title), desc=escape(desc), url=url, alt=alt, site=SITE, depth=depth,
            ld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), css=CSS, home=t["home"], coupons=t["coupons"],
            free=t["free"], other=other, alerts=t["alerts"], h1=escape(h1), updated=t["updated"], today=today, note=note,
            kind="offers" if kind == "offers" else kind, store=store or "", cards=cards, faqt=t["faq"], faq=faq, rel=rel,
-           brand=t["brand"], js=LIVE_JS)
+           brand=t["brand"], js=live_js(region))
+
+
+HUB_TITLE = "Ofertas, cupones y muestras gratis en España hoy"
+HUB_DESC = "Todas las páginas de Promozia para España: ofertas reales de tiendas fiables, cupones de descuento y muestras gratis, revisadas cada 3 horas."
+
+
+def hub(today):
+    """Índice sencillo de las páginas de España (mismo estilo CSS)."""
+    depth = "../../"
+    url = SITE + ES_DIR
+    q = "?region=es&lang=es"
+    links = "".join('<li><a href="%s/">%s</a></li>' % (escape(pg[0][len(ES_DIR):]), escape(pg[5])) for pg in ES_PAGES)
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "name": HUB_TITLE, "url": url, "inLanguage": "es-ES", "description": HUB_DESC, "dateModified": today},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Promozia", "item": SITE},
+            {"@type": "ListItem", "position": 2, "name": "España", "item": url}]}]}
+    t = T["es"]
+    return """<!DOCTYPE html>
+<html lang="es-ES">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title} | Promozia</title>
+<meta name="description" content="{desc}">
+<link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="x-default" href="{url}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{site}assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="{depth}assets/logo.png">
+<link rel="manifest" href="{depth}manifest.webmanifest">
+<script type="application/ld+json">{ld}</script>
+<style>{css}</style>
+</head>
+<body>
+<div class="wrap">
+<header><a href="{depth}"><img src="{depth}assets/logo.png" alt="Promozia"></a><a class="brand" href="{depth}">Promo<i>zia</i></a>
+<nav><a href="{depth}{q}">{home}</a><a href="{depth}{q}#cupones">{coupons}</a><a href="{depth}{q}#gratis">{free}</a><a class="cta" href="{depth}?alerts=1&amp;region=es&amp;lang=es">{alerts}</a></nav></header>
+<main>
+<nav class="meta" aria-label="breadcrumb"><a href="{depth}{q}">{home}</a> › España</nav>
+<h1>{title}</h1>
+<p class="lead">{desc}</p>
+<p class="meta">{updated}: {today} · Promozia</p>
+<ul class="related" style="list-style:none;padding:0;flex-direction:column">{links}</ul>
+</main>
+<footer>{brand} · Community16 LLC · Albuquerque, New Mexico, USA · info@promozia.com</footer>
+</div>
+</body>
+</html>
+""".format(title=escape(HUB_TITLE), desc=escape(HUB_DESC), url=url, site=SITE, depth=depth, q=q.replace("&", "&amp;"),
+           ld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), css=CSS, home=t["home"], coupons=t["coupons"],
+           free=t["free"], alerts=t["alerts"], updated=t["updated"], today=today, links=links, brand=t["brand"])
+
+
+def write_sitemap(name, urls, today):
+    rows = "\n".join("  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>" % (u, today) for u in urls)
+    with open(os.path.join(ROOT, name), "w", encoding="utf-8") as fh:
+        fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + "\n</urlset>\n")
+
+
+def ensure_robots():
+    line = "Sitemap: " + SITE + "sitemap-es.xml"
+    p = os.path.join(ROOT, "robots.txt")
+    try:
+        txt = open(p, encoding="utf-8").read()
+    except OSError:
+        return
+    if line not in txt:
+        with open(p, "w", encoding="utf-8") as fh:
+            fh.write(txt.rstrip("\n") + "\n" + line + "\n")
 
 
 def main():
     today = datetime.now(timezone.utc).date().isoformat()
     offers, coupons, free = load("offers.json", "offers"), load("coupons.json", "items"), load("free.json", "items")
-    urls = []
-    for p in PAGES:
+    urls, es_urls = [], []
+    for p in ALL_PAGES:
         path = os.path.join(ROOT, p[0], "index.html")
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding="utf-8") as fh:
             fh.write(page(p, offers, coupons, free, today))
-        urls.append(SITE + p[0] + "/")
-    rows = "\n".join("  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>" % (u, today) for u in urls)
-    with open(os.path.join(ROOT, "sitemap-us.xml"), "w", encoding="utf-8") as fh:
-        fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + "\n</urlset>\n")
-    print("\n".join(urls))
+        (es_urls if len(p) > 8 else urls).append(SITE + p[0] + "/")
+    with open(os.path.join(ROOT, ES_DIR, "index.html"), "w", encoding="utf-8") as fh:
+        fh.write(hub(today))
+    es_urls.insert(0, SITE + ES_DIR)
+    write_sitemap("sitemap-us.xml", urls, today)
+    write_sitemap("sitemap-es.xml", es_urls, today)
+    ensure_robots()
+    print("\n".join(urls + es_urls))
     if "--ping" in os.sys.argv:
-        ping_indexnow(urls, today)
+        ping_indexnow(urls + es_urls, today)
 
 
 def ping_indexnow(urls, today):
-    """Avisa a Bing (IndexNow) de las páginas de EE. UU. una vez al día."""
+    """Avisa a Bing (IndexNow) de las páginas de EE. UU. y de España una vez al día."""
     import urllib.request
     state_p = os.path.join(DATA, "indexnow_us.json")
     try:
