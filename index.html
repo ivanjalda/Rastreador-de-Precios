@@ -384,20 +384,46 @@ function updateMetaTags() {
   let pageImg = "https://promozia.com/assets/og.png";
 
   if (S.menu !== "inicio") {
-    const menuName = t.menus[S.menu] ? t.menus[S.menu].replace(/^[^\w\s]+/, "").trim() : S.menu;
-    const secName = S.section && t.sections[S.section] ? " - " + t.sections[S.section][0] : "";
-    pageTitle = `${menuName}${secName} · ${t.title}`;
-    pageDesc = S.section && t.sections[S.section] && t.sections[S.section][1] ? t.sections[S.section][1] : `${menuName} - ${t.intro}`;
+    const rawMenu = t.menus[S.menu] || S.menu;
+    const menuName = rawMenu.replace(/^[^\w\s\u00C0-\u017F]+/, "").trim();
+    if (S.section && t.sections[S.section]) {
+      const secTitle = t.sections[S.section][0];
+      const secDesc = t.sections[S.section][1];
+      pageTitle = `${secTitle} · ${menuName} · Promozia`;
+      pageDesc = secDesc ? `${secTitle}: ${secDesc}. ${t.intro}` : `${secTitle} en ${menuName}. ${t.intro}`;
+    } else {
+      pageTitle = `${menuName} · Promozia`;
+      if (S.menu === "cupones") {
+        pageDesc = `${t.cpTitle}: ${t.cpSub}. Promozia.`;
+      } else if (S.menu === "gratis") {
+        pageDesc = `${t.freeTitle}. ${t.intro}`;
+      } else {
+        pageDesc = `${menuName}: ${t.intro}`;
+      }
+    }
+
+    const firstOffer = rankedOffers(S.menu).find(o => o.image && (!S.section || o.section === S.section));
+    if (firstOffer && firstOffer.image) {
+      pageImg = safeUrl(firstOffer.image);
+    }
   }
 
   const currentUrl = `https://promozia.com/#${S.menu}${S.section ? '/' + S.section : ''}`;
 
+  document.title = pageTitle;
   if($("#og-title")) $("#og-title").textContent = pageTitle;
   if($("#og-desc")) $("#og-desc").setAttribute("content", pageDesc);
   if($("#og-title-meta")) $("#og-title-meta").setAttribute("content", pageTitle);
   if($("#og-desc-meta")) $("#og-desc-meta").setAttribute("content", pageDesc);
   if($("#og-url-meta")) $("#og-url-meta").setAttribute("content", currentUrl);
   if($("#og-img-meta")) $("#og-img-meta").setAttribute("content", pageImg);
+
+  const twTitle = $('meta[name="twitter:title"]');
+  if(twTitle) twTitle.setAttribute("content", pageTitle);
+  const twDesc = $('meta[name="twitter:description"]');
+  if(twDesc) twDesc.setAttribute("content", pageDesc);
+  const twImg = $('meta[name="twitter:image"]');
+  if(twImg) twImg.setAttribute("content", pageImg);
 }
 
 function go(menu, section=null){
