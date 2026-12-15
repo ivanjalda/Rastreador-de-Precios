@@ -14,6 +14,7 @@ con las ofertas, cupones y muestras REALES del día (data/offers.json, coupons.j
 
 import json
 import os
+import re
 from datetime import datetime, timezone
 from html import escape
 
@@ -160,7 +161,7 @@ var f=K==='coupons'?'coupons.json':K==='free'?'free.json':'offers.json';
 fetch('/data/'+f+'?v='+Date.now()).then(function(r){return r.json()}).then(function(d){var a=(d.offers||d.items||[]).filter(function(x){return x.region==='us'});
 if(K==='offers'){var o=a.filter(function(x){return x.store_id===S});if(!o.length)return;a=o}
 if(K==='hot')a.sort(function(x,y){return(y.temp||0)-(x.temp||0)});if(K==='free')a=a.filter(function(x){return x.kind==='muestras'});
-a=a.slice(0,30);if(!a.length)return;g.innerHTML=a.map(function(x){
+a=a.slice(0,+g.dataset.max||30);if(!a.length)return;var u=document.getElementById('upd'),dt=String(d.generated||'').slice(0,10);if(u&&dt)u.textContent=(L==='es'?'Actualizado':'Updated')+': '+dt+' · Promozia';g.innerHTML=a.map(function(x){
 if(K==='coupons')return '<article class="card"><span class="tag">'+e(x.store)+'</span><h3>'+e(x.title)+'</h3>'+(x.code?'<span class="code">'+e(x.code)+'</span>':'')+'<span class="meta">'+e(x.source)+'</span><a class="btn" href="'+e(x.url)+'" target="_blank" rel="nofollow sponsored noopener">'+T.use+' →</a></article>';
 if(K==='free')return '<article class="card"><span class="tag">🎁</span><h3>'+e(x.title)+'</h3><span class="meta">'+e(x.source)+'</span><a class="btn" href="'+e(x.url)+'" target="_blank" rel="nofollow noopener">'+T.get+' →</a></article>';
 return '<article class="card">'+(x.image?'<img src="'+e(x.image)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'')+'<span class="tag">'+e(x.store)+'</span><h3>'+e(x.title)+'</h3><div class="price">'+m(x.price,x.currency)+'</div><span class="meta">'+T.at+' '+e(x.store)+' · '+T.via+' '+e(x.source)+'</span><a class="btn" href="'+e(x.url)+'" target="_blank" rel="nofollow sponsored noopener">'+T.see+' →</a></article>'}).join('')}).catch(function(){});
@@ -221,7 +222,7 @@ def page(p, offers, coupons, free, today):
 <main>
 <h1>{h1}</h1>
 <p class="lead">{desc}</p>
-<p class="meta">{updated}: {today} · Promozia</p>
+<p class="meta" id="upd">{updated}: {today} · Promozia</p>
 {note}<div class="grid" id="live" data-kind="{kind}" data-store="{store}" data-lang="{lang}">{cards}</div>
 <h2>{faqt}</h2>{faq}
 <h2>Promozia</h2><div class="related">{rel}</div>
@@ -229,6 +230,7 @@ def page(p, offers, coupons, free, today):
 <footer>{brand} · Community16 LLC · Albuquerque, New Mexico, USA · info@promozia.com · <a href="{depth}{privacy}/">{privlabel}</a></footer>
 </div>
 {js}
+<script src="/asistente/asistente.js" defer></script>
 </body>
 </html>
 """.format(lang=lang, title_tag=escape(title + " | Promozia" if len(title) <= 59 else title), title=escape(title), desc=escape(desc), url=url, alt=alt, site=SITE, depth=depth,
@@ -238,6 +240,15 @@ def page(p, offers, coupons, free, today):
            brand=t["brand"], js=LIVE_JS, privacy="privacidad" if lang == "es" else "privacy", privlabel="Privacidad" if lang == "es" else "Privacy")
 
 
+def _title_actual(path):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            m = re.search(r"<title>(.*?)</title>", fh.read(), re.S)
+        return m.group(1) if m else ""
+    except OSError:
+        return ""
+
+
 def main():
     today = datetime.now(timezone.utc).date().isoformat()
     offers, coupons, free = load("offers.json", "offers"), load("coupons.json", "items"), load("free.json", "items")
@@ -245,8 +256,12 @@ def main():
     for p in PAGES:
         path = os.path.join(ROOT, p[0], "index.html")
         os.makedirs(os.path.dirname(path), exist_ok=True)
+        html_new = page(p, offers, coupons, free, today)
+        prev = _title_actual(path)  # respeta el título que ya tiene la página (lo ajusta el motor de SEO)
+        if prev:
+            html_new = re.sub(r"<title>.*?</title>", lambda _m: "<title>" + prev + "</title>", html_new, count=1)
         with open(path, "w", encoding="utf-8") as fh:
-            fh.write(page(p, offers, coupons, free, today))
+            fh.write(html_new)
         urls.append(SITE + p[0] + "/")
     urls += [SITE + "privacy/", SITE + "privacidad/", SITE + "us/", SITE + "us/es/"]  # páginas legales
     rows = "\n".join("  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>" % (u, today) for u in urls)
