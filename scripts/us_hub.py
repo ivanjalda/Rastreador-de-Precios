@@ -16,12 +16,14 @@ TXT = {
            "lead": "Real prices from 64 trusted US stores, checked every day. Promozia doesn't sell anything: you buy directly from the store.",
            "cta": "Open Promozia (free)", "alerts": "Get free price alerts", "other": "En español", "home": "Home",
            "desc": "Real deals, coupon codes and free samples from trusted US stores, checked every day.",
-           "sec_s": "Deals by store", "sec_t": "Coupons, freebies and seasons", "privacy": "Privacy"},
+           "sec_s": "Deals by store", "sec_t": "Coupons, freebies and seasons", "privacy": "Privacy",
+           "hot": "Today's deals", "all_hot": "See all holiday deals →", "hot_slug": "us/holiday-deals"},
     "es": {"title": "Promozia EE. UU.: ofertas reales, cupones y muestras gratis hoy", "h1": "Las mejores ofertas reales de EE. UU. hoy",
            "lead": "Precios reales de 64 tiendas fiables de EE. UU., revisados cada día. Promozia no vende nada: compras directamente en la tienda.",
            "cta": "Abrir Promozia (gratis)", "alerts": "Alertas de precio gratis", "other": "In English", "home": "Inicio",
            "desc": "Ofertas reales, cupones y muestras gratis de tiendas fiables de EE. UU., revisadas cada día.",
-           "sec_s": "Ofertas por tienda", "sec_t": "Cupones, gratis y temporadas", "privacy": "Privacidad"},
+           "sec_s": "Ofertas por tienda", "sec_t": "Cupones, gratis y temporadas", "privacy": "Privacidad",
+           "hot": "Ofertas de hoy", "all_hot": "Ver todas las ofertas de Navidad →", "hot_slug": "us/es/ofertas-navidad"},
 }
 
 
@@ -37,6 +39,17 @@ def build(lang):
     def li(p):
         href = depth + p[0] + "/"
         return f'<li><a href="{escape(href)}"><b>{escape(p[5])}</b></a><br><span class="meta">{escape(p[6])}</span></li>'
+    st = sp.T[lang]
+    offers = sp.load("offers.json", "offers")
+    hot, _ = sp.select("hot", None, offers, [], [])
+    hot = hot[:6]
+    hot_html = ""
+    if hot:  # solo ofertas reales del día; si no hay, no se enseña el bloque
+        today = sp.datetime.now(sp.timezone.utc).date().isoformat()
+        hot_html = (f'<h2>{escape(t["hot"])}</h2><p class="meta" id="upd">{st["updated"]}: {today} · Promozia</p>'
+                    f'<div class="grid" id="live" data-kind="hot" data-store="" data-lang="{lang}" data-max="6">'
+                    + "".join(sp.card("offers", x, st) for x in hot)
+                    + f'</div><p><a href="{depth}{t["hot_slug"]}/">{escape(t["all_hot"])}</a></p>')
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": t["title"], "url": sp.SITE + slug,
           "inLanguage": lang, "hasPart": [{"@type": "WebPage", "name": p[5], "url": sp.SITE + p[0] + "/"} for p in pages]}
     return f"""<!DOCTYPE html>
@@ -69,6 +82,7 @@ ul.hub li{{background:#fff;border:1px solid #eadfbf;border-radius:14px;padding:1
 <h1>{escape(t["h1"])}</h1>
 <p>{escape(t["lead"])}</p>
 <p><a class="cta" href="{depth}?region=us&amp;lang={lang}">{escape(t["cta"])}</a><a class="cta ghost" href="{depth}?alerts=1&amp;region=us&amp;lang={lang}">🔔 {escape(t["alerts"])}</a></p>
+{hot_html}
 <h2>{escape(t["sec_s"])}</h2>
 <ul class="hub">{"".join(li(p) for p in stores)}</ul>
 <h2>{escape(t["sec_t"])}</h2>
@@ -76,6 +90,8 @@ ul.hub li{{background:#fff;border:1px solid #eadfbf;border-radius:14px;padding:1
 </main>
 <footer>Promozia · Community16 LLC · Albuquerque, New Mexico, USA · info@promozia.com · <a href="{depth}{'privacy' if lang == 'en' else 'privacidad'}/">{t["privacy"]}</a></footer>
 </div>
+{sp.LIVE_JS if hot else ""}
+<script src="/asistente/asistente.js" defer></script>
 </body>
 </html>
 """
