@@ -1,5 +1,5 @@
 {
- "resumen": "131 tiendas en el directorio · 47 con ofertas hoy · 84 sin ofertas",
+ "resumen": "131 tiendas en el directorio · 50 con ofertas hoy · 81 sin ofertas",
  "detalle": [
   [
    "es",
@@ -47,11 +47,23 @@
   ],
   [
    "es",
+   "Sprinter"
+  ],
+  [
+   "es",
+   "Primor"
+  ],
+  [
+   "es",
    "Notino"
   ],
   [
    "es",
    "IKEA"
+  ],
+  [
+   "es",
+   "Leroy Merlin"
   ],
   [
    "es",
@@ -67,7 +79,7 @@
   ],
   [
    "es",
-   "Ryanair"
+   "Epic Games Store"
   ],
   [
    "es",
@@ -107,29 +119,17 @@
   ],
   [
    "es",
-   "PortAventura World"
-  ],
-  [
-   "es",
    "Parque Warner"
-  ],
-  [
-   "es",
-   "Consum"
-  ],
-  [
-   "es",
-   "Conforama"
   ]
  ],
  "acciones": [
   "Añadir consultas para es/Worten en la lista de vigilancia"
  ],
  "estado": "ok",
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": true,
  "rol": "Jefe de Crecimiento y Afiliados",
  "motor": "tiendas_directorio",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Radar · Promozia, Jefe de Crecimiento y Afiliados"
 }

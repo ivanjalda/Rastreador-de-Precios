@@ -1,6 +1,6 @@
 {
  "estado": "aviso",
- "resumen": "5 combinaciones menú×región con menos de 20 ofertas: us/viajes=5, es/viajes=9, us/supermercado=12, us/belleza=16",
+ "resumen": "2 combinaciones menú×región con menos de 20 ofertas: us/viajes=7, es/viajes=14",
  "acciones": [
   "Añadir consultas a data/watchlist.json para us/viajes"
  ],
@@ -8,33 +8,18 @@
   [
    "us",
    "viajes",
-   5
+   7
   ],
   [
    "es",
    "viajes",
-   9
-  ],
-  [
-   "us",
-   "supermercado",
-   12
-  ],
-  [
-   "us",
-   "belleza",
-   16
-  ],
-  [
-   "us",
-   "tecnologia",
-   17
+   14
   ]
  ],
  "segundos": 0.0,
  "ventas": true,
  "rol": "Analista de Precios y Ofertas",
  "motor": "huecos_categoria_region",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
 }

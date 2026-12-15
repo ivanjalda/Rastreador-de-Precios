@@ -1,5 +1,5 @@
 {
- "resumen": "Tiendas con más cupones hoy: Amazon 10, AliExpress 2, Zalando 2, Carrefour 2",
+ "resumen": "Tiendas con más cupones hoy: Amazon 10, Amazon 3, REI 3, Gap 2",
  "detalle": [
   [
    [
@@ -10,15 +10,29 @@
   ],
   [
    [
-    "es",
-    "AliExpress"
+    "us",
+    "Amazon"
+   ],
+   3
+  ],
+  [
+   [
+    "us",
+    "REI"
+   ],
+   3
+  ],
+  [
+   [
+    "us",
+    "Gap"
    ],
    2
   ],
   [
    [
-    "es",
-    "Zalando"
+    "us",
+    "Adidas"
    ],
    2
   ],
@@ -39,21 +53,7 @@
   [
    [
     "us",
-    "Amazon"
-   ],
-   2
-  ],
-  [
-   [
-    "us",
-    "Ulta Beauty"
-   ],
-   1
-  ],
-  [
-   [
-    "us",
-    "Adidas"
+    "Lowe's"
    ],
    1
   ]
@@ -66,6 +66,6 @@
  "ventas": true,
  "rol": "Jefa de SEO y Páginas de Tienda",
  "motor": "cupones_por_tienda",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Radar · Promozia, Jefa de SEO y Páginas de Tienda"
 }

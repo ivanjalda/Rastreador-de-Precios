@@ -1,6 +1,13 @@
 {
- "resumen": "Búsquedas candidatas hoy: «nintendo switch pokémon oferta», «google pixel 11 oferta», «chaqueta de esquí oferta», «helly hansen hp oferta», «gillette mach3 base oferta»",
+ "resumen": "Búsquedas candidatas hoy: «up to 50 oferta», «nintendo switch pokémon oferta», «google pixel 11 oferta», «chaqueta de esquí oferta», «final fantasy resonance oferta»",
  "detalle": [
+  [
+   [
+    "us",
+    "up to 50"
+   ],
+   4
+  ],
   [
    [
     "es",
@@ -25,9 +32,9 @@
   [
    [
     "es",
-    "helly hansen hp"
+    "final fantasy resonance"
    ],
-   4
+   3
   ],
   [
    [
@@ -77,23 +84,16 @@
     "granblue fantasy relink"
    ],
    3
-  ],
-  [
-   [
-    "es",
-    "asus tuf gaming"
-   ],
-   3
   ]
  ],
  "acciones": [
-  "Crear/ajustar titular con «nintendo switch pokémon oferta»"
+  "Crear/ajustar titular con «up to 50 oferta»"
  ],
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO y Páginas de Tienda",
  "motor": "palabras_clave_ofertas",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Radar · Promozia, Jefa de SEO y Páginas de Tienda"
 }

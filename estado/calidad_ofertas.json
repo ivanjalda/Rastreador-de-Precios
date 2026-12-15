@@ -1,15 +1,15 @@
 {
  "estado": "aviso",
- "resumen": "600 ofertas revisadas · {'sin imagen': 78, 'sin precio': 25, 'título corto': 1} · 66 títulos duplicados",
+ "resumen": "600 ofertas revisadas · {'sin imagen': 98, 'sin precio': 45, 'título corto': 1} · 61 títulos duplicados",
  "metricas": {
-  "sin imagen": 78,
-  "sin precio": 25,
+  "sin imagen": 98,
+  "sin precio": 45,
   "título corto": 1
  },
  "segundos": 0.0,
  "ventas": false,
  "rol": "Cumplimiento y Afiliación",
  "motor": "calidad_ofertas",
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "firma": "— Equipo Radar · Promozia, Cumplimiento y Afiliación"
 }
