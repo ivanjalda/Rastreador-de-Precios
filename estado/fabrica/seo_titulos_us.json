@@ -1,0 +1,19 @@
+{
+ "estado": "aviso",
+ "resumen": "4 páginas con el título mejorable en us",
+ "acciones": [
+  "Dejar un <title> único de 15-65 caracteres con la palabra clave"
+ ],
+ "muestra": [
+  "us/after-christmas-deals/index.html (título largo, 73)",
+  "us/coupon-codes-today/index.html (título largo, 70)",
+  "us/es/ofertas-navidad/index.html (título largo, 68)",
+  "us/holiday-deals/index.html (título largo, 68)"
+ ],
+ "n": 4,
+ "segundos": 0.0,
+ "rol": "Jefa de SEO",
+ "motor": "seo_titulos_us",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Promozia, Jefa de SEO"
+}

@@ -1,0 +1,16 @@
+{
+ "estado": "aviso",
+ "resumen": "1 paginas sin <meta charset> en (raíz)",
+ "acciones": [
+  "Declarar <meta charset=utf-8> al principio del <head>"
+ ],
+ "muestra": [
+  "googleca7daaefe3656615.html"
+ ],
+ "n": 1,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "meta_charset_raiz",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Promozia, Ingeniería Web"
+}

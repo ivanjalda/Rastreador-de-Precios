@@ -1,0 +1,17 @@
+{
+ "estado": "aviso",
+ "resumen": "2 páginas con el título mejorable en en",
+ "acciones": [
+  "Dejar un <title> único de 15-65 caracteres con la palabra clave"
+ ],
+ "muestra": [
+  "en/coupons/index.html (título largo, 74)",
+  "en/free/index.html (título largo, 76)"
+ ],
+ "n": 2,
+ "segundos": 0.0,
+ "rol": "Jefa de SEO",
+ "motor": "seo_titulos_en",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Promozia, Jefa de SEO"
+}

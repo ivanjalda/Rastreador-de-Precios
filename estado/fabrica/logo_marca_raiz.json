@@ -1,0 +1,16 @@
+{
+ "estado": "aviso",
+ "resumen": "1 paginas sin el nombre de marca ni logo en (raíz)",
+ "acciones": [
+  "Mostrar el logo o el nombre de la marca en cada pagina (regla del dueno)"
+ ],
+ "muestra": [
+  "googleca7daaefe3656615.html"
+ ],
+ "n": 1,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "logo_marca_raiz",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Promozia, Ingeniería Web"
+}

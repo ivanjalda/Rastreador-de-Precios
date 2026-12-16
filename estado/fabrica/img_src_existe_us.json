@@ -1,0 +1,23 @@
+{
+ "estado": "aviso",
+ "resumen": "24 imagenes internas que no existen en us",
+ "acciones": [
+  "Corregir la ruta o subir la imagen que falta"
+ ],
+ "muestra": [
+  "us/after-christmas-deals/index.html -> '+e(x.image)+'",
+  "us/amazon-deals-today/index.html -> '+e(x.image)+'",
+  "us/best-buy-deals-today/index.html -> '+e(x.image)+'",
+  "us/coupon-codes-today/index.html -> '+e(x.image)+'",
+  "us/es/cupones-de-descuento/index.html -> '+e(x.image)+'",
+  "us/es/index.html -> '+e(x.image)+'",
+  "us/es/muestras-gratis-por-correo/index.html -> '+e(x.image)+'",
+  "us/es/ofertas-amazon-hoy/index.html -> '+e(x.image)+'"
+ ],
+ "n": 24,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "img_src_existe_us",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Promozia, Ingeniería Web"
+}

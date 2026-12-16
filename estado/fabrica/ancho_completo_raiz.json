@@ -1,0 +1,16 @@
+{
+ "estado": "aviso",
+ "resumen": "1 paginas con ancho fijo en px en (raíz) (regla: ocupar todo el ancho)",
+ "acciones": [
+  "Usar ancho fluido (%, vw o max-width:100%) para que ocupe toda la pantalla"
+ ],
+ "muestra": [
+  "index.html"
+ ],
+ "n": 1,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "ancho_completo_raiz",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Promozia, Ingeniería Web"
+}

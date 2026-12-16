@@ -1,20 +1,20 @@
 {
  "estado": "aviso",
- "resumen": "66 enlaces internos rotos en us",
+ "resumen": "72 enlaces internos rotos en us",
  "acciones": [
   "Corregir o quitar los enlaces que apuntan a páginas que no existen"
  ],
  "muestra": [
+  "us/after-christmas-deals/index.html -> '+e(x.url)+'",
+  "us/after-christmas-deals/index.html -> '+e(x.url)+'",
+  "us/after-christmas-deals/index.html -> '+e(x.url)+'",
   "us/amazon-deals-today/index.html -> '+e(x.url)+'",
   "us/amazon-deals-today/index.html -> '+e(x.url)+'",
   "us/amazon-deals-today/index.html -> '+e(x.url)+'",
   "us/best-buy-deals-today/index.html -> '+e(x.url)+'",
-  "us/best-buy-deals-today/index.html -> '+e(x.url)+'",
-  "us/best-buy-deals-today/index.html -> '+e(x.url)+'",
-  "us/coupon-codes-today/index.html -> '+e(x.url)+'",
-  "us/coupon-codes-today/index.html -> '+e(x.url)+'"
+  "us/best-buy-deals-today/index.html -> '+e(x.url)+'"
  ],
- "n": 66,
+ "n": 72,
  "segundos": 0.01,
  "rol": "Ingeniería Web",
  "motor": "enlaces_rotos_us",

@@ -1,20 +1,20 @@
 {
  "estado": "aviso",
- "resumen": "26 páginas públicas no están en el sitemap",
+ "resumen": "28 páginas públicas no están en el sitemap",
  "acciones": [
   "Añadir al sitemap.xml las páginas que faltan"
  ],
  "muestra": [
   "googleca7daaefe3656615.html",
   "mapa-web.html",
+  "us/after-christmas-deals/index.html",
   "us/amazon-deals-today/index.html",
   "us/best-buy-deals-today/index.html",
   "us/christmas-shipping-deadlines/index.html",
   "us/coupon-codes-today/index.html",
-  "us/es/cupones-de-descuento/index.html",
-  "us/es/fechas-limite-envio-navidad/index.html"
+  "us/es/cupones-de-descuento/index.html"
  ],
- "n": 26,
+ "n": 28,
  "segundos": 0.0,
  "rol": "Jefa de SEO",
  "motor": "sitemap_cobertura",

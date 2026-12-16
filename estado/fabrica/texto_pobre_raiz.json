@@ -1,0 +1,17 @@
+{
+ "estado": "aviso",
+ "resumen": "2 páginas con poco texto en (raíz)",
+ "acciones": [
+  "Ampliar el contenido útil (>120 palabras) para posicionar mejor"
+ ],
+ "muestra": [
+  "googleca7daaefe3656615.html",
+  "index.html"
+ ],
+ "n": 2,
+ "segundos": 0.0,
+ "rol": "Analista de Conversión",
+ "motor": "texto_pobre_raiz",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Promozia, Analista de Conversión"
+}

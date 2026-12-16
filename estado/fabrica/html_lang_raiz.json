@@ -1,0 +1,16 @@
+{
+ "estado": "aviso",
+ "resumen": "1 paginas sin atributo lang en <html> en (raíz)",
+ "acciones": [
+  "Poner <html lang=es> o el idioma correcto de la pagina"
+ ],
+ "muestra": [
+  "googleca7daaefe3656615.html"
+ ],
+ "n": 1,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "html_lang_raiz",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Promozia, Ingeniería Web"
+}

@@ -1,0 +1,23 @@
+{
+ "estado": "aviso",
+ "resumen": "26 paginas con ancho fijo en px en us (regla: ocupar todo el ancho)",
+ "acciones": [
+  "Usar ancho fluido (%, vw o max-width:100%) para que ocupe toda la pantalla"
+ ],
+ "muestra": [
+  "us/after-christmas-deals/index.html",
+  "us/amazon-deals-today/index.html",
+  "us/best-buy-deals-today/index.html",
+  "us/christmas-shipping-deadlines/index.html",
+  "us/coupon-codes-today/index.html",
+  "us/es/cupones-de-descuento/index.html",
+  "us/es/fechas-limite-envio-navidad/index.html",
+  "us/es/index.html"
+ ],
+ "n": 26,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "ancho_completo_us",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Promozia, Ingeniería Web"
+}

@@ -1,0 +1,23 @@
+{
+ "estado": "aviso",
+ "resumen": "24 páginas con imágenes sin alt en us",
+ "acciones": [
+  "Añadir un alt descriptivo a cada <img> (accesibilidad y SEO de imágenes)"
+ ],
+ "muestra": [
+  "us/after-christmas-deals/index.html (6 sin alt)",
+  "us/amazon-deals-today/index.html (3 sin alt)",
+  "us/best-buy-deals-today/index.html (1 sin alt)",
+  "us/coupon-codes-today/index.html (1 sin alt)",
+  "us/es/cupones-de-descuento/index.html (1 sin alt)",
+  "us/es/index.html (1 sin alt)",
+  "us/es/muestras-gratis-por-correo/index.html (1 sin alt)",
+  "us/es/ofertas-amazon-hoy/index.html (3 sin alt)"
+ ],
+ "n": 24,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "img_alt_us",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Promozia, Ingeniería Web"
+}

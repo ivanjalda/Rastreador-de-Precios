@@ -1,0 +1,23 @@
+{
+ "estado": "aviso",
+ "resumen": "8 paginas con ancho fijo en px en en (regla: ocupar todo el ancho)",
+ "acciones": [
+  "Usar ancho fluido (%, vw o max-width:100%) para que ocupe toda la pantalla"
+ ],
+ "muestra": [
+  "en/beauty/index.html",
+  "en/coupons/index.html",
+  "en/fashion/index.html",
+  "en/free/index.html",
+  "en/grocery/index.html",
+  "en/index.html",
+  "en/tech/index.html",
+  "en/travel/index.html"
+ ],
+ "n": 8,
+ "segundos": 0.01,
+ "rol": "Ingeniería Web",
+ "motor": "ancho_completo_en",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Promozia, Ingeniería Web"
+}
