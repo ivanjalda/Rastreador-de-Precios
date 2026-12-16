@@ -43,6 +43,14 @@
   "cuadro_de_mando_datos": {
    "fecha": "2026-12-14",
    "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
+  },
+  "presupuesto_minutos": {
+   "fecha": "2026-12-16",
+   "idea": "Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar"
+  },
+  "pruebas_de_humo": {
+   "fecha": "2026-12-16",
+   "idea": "Prueba de humo semanal de las páginas clave en móvil"
   }
  }
 }

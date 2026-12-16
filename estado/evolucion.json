@@ -3,29 +3,9 @@
  "resumen": "7 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
   {
-   "unidad": "accesibilidad",
-   "tipo": "motor",
-   "score": 70,
-   "area": "Calidad y cumplimiento",
-   "punto_flojo": "prod",
-   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
-   "sustitutos": [],
-   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
-  },
-  {
-   "unidad": "claims_cumplimiento",
-   "tipo": "motor",
-   "score": 70,
-   "area": "Calidad y cumplimiento",
-   "punto_flojo": "prod",
-   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
-   "sustitutos": [],
-   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
-  },
-  {
    "unidad": "cobertura_legal",
    "tipo": "motor",
-   "score": 70,
+   "score": 69,
    "area": "Calidad y cumplimiento",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -35,7 +15,7 @@
   {
    "unidad": "contenido_delgado",
    "tipo": "motor",
-   "score": 70,
+   "score": 69,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -45,7 +25,7 @@
   {
    "unidad": "contenido_mixto",
    "tipo": "motor",
-   "score": 70,
+   "score": 69,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -55,7 +35,36 @@
   {
    "unidad": "duplicados_texto",
    "tipo": "motor",
-   "score": 70,
+   "score": 69,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "motores_datos_salud",
+   "tipo": "motor",
+   "score": 69,
+   "area": "Fiabilidad y coste",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [
+    {
+     "id": "presupuesto_minutos",
+     "idea": "Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar"
+    },
+    {
+     "id": "pruebas_de_humo",
+     "idea": "Prueba de humo semanal de las páginas clave en móvil"
+    }
+   ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "noindex_accidental",
+   "tipo": "motor",
+   "score": 69,
    "area": "Datos y producto",
    "punto_flojo": "prod",
    "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
@@ -75,15 +84,15 @@
  ],
  "huecos": [],
  "cobertura_por_area": {
-  "SEO y páginas nuevas": 46,
+  "SEO y páginas nuevas": 50,
   "Ventas y conversión": 67,
-  "Captación por email": 23,
-  "Redes sociales": 44,
+  "Captación por email": 24,
+  "Redes sociales": 46,
   "Marketplaces y afiliados": 24,
   "Comunidad y soporte": 20,
   "Datos y producto": 67,
   "Calidad y cumplimiento": 52,
-  "Fiabilidad y coste": 136,
+  "Fiabilidad y coste": 137,
   "Analítica y competencia": 8,
   "Retención y recuperación": 7,
   "Mercados e idiomas": 10
@@ -96,6 +105,6 @@
  "ventas": false,
  "rol": "Analista de Precios y Ofertas",
  "motor": "evolucion",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
 }

@@ -8,16 +8,16 @@
   "en/coupons/index.html": 62,
   "en/free/index.html": 62,
   "en/index.html": 62,
-  "us/index.html": 62,
   "es/cupones/index.html": 75,
   "es/gratis/index.html": 75,
   "es/index.html": 75,
-  "index.html": 75
+  "index.html": 75,
+  "us/index.html": 75
  },
- "segundos": 0.1,
+ "segundos": 0.0,
  "ventas": true,
  "rol": "Analista de Conversión",
  "motor": "cro_paginas",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Radar · Promozia, Analista de Conversión"
 }

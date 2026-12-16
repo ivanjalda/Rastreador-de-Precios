@@ -1,5 +1,5 @@
 {
- "resumen": "131 tiendas en el directorio · 50 con ofertas hoy · 81 sin ofertas",
+ "resumen": "131 tiendas en el directorio · 52 con ofertas hoy · 79 sin ofertas",
  "detalle": [
   [
    "es",
@@ -15,7 +15,7 @@
   ],
   [
    "es",
-   "Alcampo"
+   "GAME"
   ],
   [
    "es",
@@ -31,10 +31,6 @@
   ],
   [
    "es",
-   "Zara"
-  ],
-  [
-   "es",
    "Mango"
   ],
   [
@@ -47,15 +43,15 @@
   ],
   [
    "es",
+   "Adidas"
+  ],
+  [
+   "es",
    "Sprinter"
   ],
   [
    "es",
-   "Primor"
-  ],
-  [
-   "es",
-   "Notino"
+   "Druni"
   ],
   [
    "es",
@@ -64,10 +60,6 @@
   [
    "es",
    "Leroy Merlin"
-  ],
-  [
-   "es",
-   "eBay"
   ],
   [
    "es",
@@ -107,10 +99,6 @@
   ],
   [
    "es",
-   "Logitravel"
-  ],
-  [
-   "es",
    "Expedia"
   ],
   [
@@ -119,7 +107,19 @@
   ],
   [
    "es",
-   "Parque Warner"
+   "PortAventura World"
+  ],
+  [
+   "es",
+   "Consum"
+  ],
+  [
+   "es",
+   "Conforama"
+  ],
+  [
+   "es",
+   "Brico Depôt"
   ]
  ],
  "acciones": [
@@ -130,6 +130,6 @@
  "ventas": true,
  "rol": "Jefe de Crecimiento y Afiliados",
  "motor": "tiendas_directorio",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Radar · Promozia, Jefe de Crecimiento y Afiliados"
 }
