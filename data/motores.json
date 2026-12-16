@@ -1,7 +1,7 @@
 {
  "marca": "Promozia",
- "generado": "2026-12-16T17:01:15.922528+00:00",
- "total": 12,
+ "generado": "2026-12-16T17:02:14.072002+00:00",
+ "total": 24,
  "tope": 200,
  "motores": [
   {
@@ -41,12 +41,120 @@
    "creado": "2026-12-16"
   },
   {
+   "id": "enlaces_rotos_en",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_es",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_privacidad",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_privacy",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección privacy",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_us",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección us",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_us",
+   "creado": "2026-12-16"
+  },
+  {
    "id": "favicon",
    "rol": "Ingeniería Web",
    "desc": "Favicon declarado en todas las páginas",
    "fuente": "HTML del sitio",
    "freq": "mensual",
    "modulo": "m_favicon",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "feed_valido",
+   "rol": "Analista de Datos",
+   "desc": "Feeds RSS/Atom con XML válido",
+   "fuente": "feeds RSS/XML",
+   "freq": "semanal",
+   "modulo": "m_feed_valido",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_en",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_es",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_privacidad",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "lang_html",
+   "rol": "Cumplimiento y Transparencia",
+   "desc": "Atributo lang en <html> de todas las páginas",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_lang_html",
    "creado": "2026-12-16"
   },
   {

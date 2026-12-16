@@ -1,0 +1,16 @@
+{
+ "estado": "aviso",
+ "resumen": "1 páginas sin atributo lang en <html>",
+ "acciones": [
+  "Añadir lang='es' o 'en' al <html> de cada página"
+ ],
+ "muestra": [
+  "googleca7daaefe3656615.html"
+ ],
+ "n": 1,
+ "segundos": 0.0,
+ "rol": "Cumplimiento y Transparencia",
+ "motor": "lang_html",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Promozia, Cumplimiento y Transparencia"
+}
