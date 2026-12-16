@@ -65,7 +65,28 @@ PAGES = [
      "Ofertas de Target hoy", "Las mejores ofertas reales de Target hoy en Estados Unidos, revisadas cada día.", "us/target-deals-today"),
     ("us/es/ofertas-macys-hoy", "es", "offers", "macys", "Ofertas de Macy's hoy en EE. UU.: descuentos reales",
      "Ofertas de Macy's hoy", "Las mejores ofertas reales de Macy's hoy en ropa, calzado y hogar, revisadas cada día.", "us/macys-deals-today"),
+    ("us/after-christmas-deals", "en", "hot", None, "After-Christmas Deals in the USA: Today's Real Prices From Trusted Stores",
+     "After-Christmas deals in the USA", "The hottest real deals in the US right now from Amazon, Walmart, Target and more, ready for the after-Christmas sales. Updated every day.", "us/es/ofertas-despues-de-navidad"),
+    ("us/es/ofertas-despues-de-navidad", "es", "hot", None, "Ofertas después de Navidad en EE. UU.: precios reales de hoy",
+     "Ofertas después de Navidad en EE. UU.", "Las ofertas reales más votadas hoy en Estados Unidos en Amazon, Walmart, Target y más tiendas fiables, listas para las rebajas de después de Navidad.", "us/after-christmas-deals"),
 ]
+
+# Texto de temporada por página: aviso que cambia solo según la fecha del visitante (sin inventar datos)
+# y una pregunta propia. Navidad = 25/12; el aviso «ya están» se muestra del 26/12 al 10/01.
+SEASON = {
+    "us/after-christmas-deals": {
+        "txt": {"before": "Christmas is in %d days. Stores often cut prices right after Dec. 25: bookmark this page and get a free alert, and the real deals below will already be here.",
+                "on": "After-Christmas season is on. These are today's real deals, taken from trusted stores and deal communities.",
+                "off": "Today's real deals from trusted US stores, ready for any sale season."},
+        "faq": ("When do the after-Christmas sales start?", "Each store sets its own dates and many start right after Christmas Day. Promozia does not promise any sale: the list shows only real deals found today, and the valid price is the store's at checkout."),
+    },
+    "us/es/ofertas-despues-de-navidad": {
+        "txt": {"before": "Faltan %d días para Navidad. Las tiendas suelen bajar precios justo después del 25 de diciembre: guarda esta página y activa una alerta gratis, y las ofertas reales de abajo ya estarán aquí.",
+                "on": "Ya están aquí las ofertas de después de Navidad. Estas son las ofertas reales de hoy, tomadas de tiendas fiables y comunidades de chollos.",
+                "off": "Ofertas reales de hoy de tiendas fiables de EE. UU., listas para cualquier temporada de rebajas."},
+        "faq": ("¿Cuándo empiezan las rebajas de después de Navidad?", "Cada tienda fija sus fechas y muchas empiezan justo después del día de Navidad. Promozia no promete ninguna rebaja: la lista solo muestra ofertas reales de hoy, y el precio válido es el de la tienda al pagar."),
+    },
+}
 
 T = {
     "en": {"home": "Home", "coupons": "Coupons", "free": "Free samples", "alerts": "🔔 Get free alerts", "see": "See deal",
@@ -188,12 +209,20 @@ def page(p, offers, coupons, free, today):
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Promozia", "item": SITE},
             {"@type": "ListItem", "position": 2, "name": h1, "item": url}]},
-        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faqs"]]},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in (list(t["faqs"]) + ([SEASON[slug]["faq"]] if slug in SEASON else []))]},
     ]}
     if items:
         ld["@graph"].append({"@type": "ItemList", "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "name": x.get("title", ""), "url": x.get("url", "")} for i, x in enumerate(items[:20])]})
-    faq = "".join("<details><summary>%s</summary><p>%s</p></details>" % (escape(q), escape(a)) for q, a in t["faqs"])
+    season = SEASON.get(slug)
+    faqs = list(t["faqs"]) + ([season["faq"]] if season else [])
+    faq = "".join("<details><summary>%s</summary><p>%s</p></details>" % (escape(q), escape(a)) for q, a in faqs)
+    if season:
+        s_t = season["txt"]
+        note = ('<p class="note" id="season" style="border-color:#c9a227">%s</p>'
+                '<script>(function(){var T=%s,n=new Date(),m=n.getMonth()+1,d=n.getDate(),e=document.getElementById("season");if(!e)return;'
+                'if(m===12&&d<=24){e.textContent=T.before.replace("%%d",25-d)}else if((m===12&&d>=26)||(m===1&&d<=10)){e.textContent=T.on}else{e.textContent=T.off}'
+                '})();</script>' % (escape(s_t["off"]), json.dumps(s_t, ensure_ascii=False))) + note
     other = ('<a href="%s%s/">%s</a>' % (depth, pair, t["lang_other"])) if pair else ""
     return """<!DOCTYPE html>
 <html lang="{lang}-US">
