@@ -1,59 +1,59 @@
 {
- "generated": "2026-12-16T08:43:20.766428+00:00",
+ "generated": "2026-12-16T19:31:40.344750+00:00",
  "es": {
   "featured": [
-   "012aaa6b3fb3",
-   "379dd219d049",
+   "6dc7d0ecdca5",
+   "4ad9ed507a76",
    "40d519fb974a",
-   "7665d370866e",
    "ed27cc896a3e",
-   "b6a665c3d1cf",
-   "aa7c027a0deb",
-   "60e6defadfe3",
    "7afef42671f2",
-   "5447964de429",
-   "b604ce4bd345",
-   "c68855a16b26"
+   "e7ba96ad80d1",
+   "b2db56607b40",
+   "3e0192988926",
+   "449b70a5828c",
+   "a44a93a95eca",
+   "32654815f3c4",
+   "2b52a9f35f01"
   ],
   "per_menu": {
    "tecnologia": [
-    "7665d370866e",
     "ed27cc896a3e",
-    "60e6defadfe3",
-    "5447964de429"
+    "32654815f3c4",
+    "2b52a9f35f01",
+    "32cc97038dcd"
    ],
    "moda": [
     "e7ba96ad80d1",
-    "c3376966af0f",
     "a44a93a95eca",
-    "5569ed6341fc"
+    "6dc7d0ecdca5",
+    "4ad9ed507a76"
    ],
    "viajes": [
     "b2db56607b40",
-    "c1c54f765999",
-    "7f105812e872",
-    "1f3c7e973852"
+    "b8ba00247230",
+    "89a1c16faf5f",
+    "bc96d9d6c730"
    ],
    "belleza": [
-    "647d5f84b194",
     "449b70a5828c",
-    "79f900edcd0f",
-    "b410ee0da1eb"
+    "1e45033dd402",
+    "073b71a29f36",
+    "4c73ff5958b5"
    ],
    "supermercado": [
-    "a511303a1eca",
+    "feddd24668f6",
     "b59ef3007567",
     "fae7c0a2820d",
     "60d044693a8e"
    ]
   },
   "free": [
+   "463af3b67f50",
+   "b9b85d74745e",
+   "f4bf34f1110e",
    "a94bdd4ba596",
    "5f827608b7ab",
-   "eae4bea1c598",
-   "38622ee83d63",
-   "4385fa8565cd",
-   "d7628e96dde7"
+   "eae4bea1c598"
   ],
   "stores_live": [
    "Adidas",
@@ -69,11 +69,13 @@
    "Fnac",
    "GAME",
    "Lidl",
+   "Logitravel",
+   "Mango",
    "MediaMarkt",
    "Miravia",
-   "Parque Warner",
+   "Notino",
    "PcComponentes",
-   "Primor",
+   "Shein",
    "Skyscanner",
    "Steam",
    "Zalando",
@@ -82,63 +84,66 @@
  },
  "us": {
   "featured": [
-   "aadcb4064ee1",
-   "ae4241275943",
-   "e8e046d9b75d",
-   "23813f5f72ef",
-   "2daf8f485621",
-   "47e508e7a93f",
-   "4568e680eb04",
-   "13284d5ac820",
-   "86ad81910175",
-   "ce0fbcb0b7ab",
-   "0f40d25e3aaf",
-   "c00b43ae45aa"
+   "6355111c33b3",
+   "8d6712acde1c",
+   "b1f6a15757a3",
+   "e624bc52b82f",
+   "228a4b794c42",
+   "2ac962dd22be",
+   "17049f688543",
+   "5b982697192e",
+   "126919e35a72",
+   "1e22e0ccf797",
+   "8275840e28ca",
+   "6e185eba518b"
   ],
   "per_menu": {
+   "tecnologia": [
+    "b1f6a15757a3",
+    "6355111c33b3",
+    "8dd438c74956",
+    "b4264d5b3cba"
+   ],
    "belleza": [
-    "e8e046d9b75d",
-    "2daf8f485621",
-    "86ad81910175",
-    "aadcb4064ee1"
-   ],
-   "viajes": [
-    "47e508e7a93f",
-    "329df5397649",
-    "009ce4b3f5e2"
-   ],
-   "supermercado": [
-    "13284d5ac820",
-    "7f63c07ce9c6",
-    "20980e920143",
-    "206cfcd5eca8"
+    "2ac962dd22be",
+    "1e22e0ccf797",
+    "abf49e826594",
+    "fdd8522ea439"
    ],
    "moda": [
-    "ae4241275943",
-    "35549da0a211",
-    "3c10363afa46",
-    "74d5c3217088"
+    "17049f688543",
+    "6e185eba518b",
+    "3c862be8dbe6",
+    "0628624f4273"
    ],
-   "tecnologia": [
-    "3f47492dc888",
-    "4c85fbd9c0ea",
-    "c5efe7b94d55",
-    "c894b6cc4858"
+   "supermercado": [
+    "5b982697192e",
+    "126919e35a72",
+    "e5e1df272229",
+    "17216ca51e37"
+   ],
+   "viajes": [
+    "7e52a503a8a1",
+    "45e7e62d38bb",
+    "e84437d02258",
+    "4236671e41aa"
    ]
   },
   "free": [
-   "6921b17027aa",
+   "7820d5178530",
+   "45f3040f9fad",
+   "418b35c2861a",
+   "caaf8a20f98f",
    "d282a04c232a",
-   "dc8cc7afe975",
-   "b6cdfda51e15",
-   "7177405b22aa",
-   "755359132b4d"
+   "dc8cc7afe975"
   ],
   "stores_live": [
-   "Aldi",
+   "Adidas",
+   "AliExpress",
    "Amazon",
    "Bath & Body Works",
-   "Best Buy",
+   "CVS",
+   "Costco",
    "Dick's Sporting Goods",
    "Disney Store",
    "Dollar General",
@@ -151,13 +156,13 @@
    "Macy's",
    "Nike",
    "Old Navy",
+   "REI",
    "Sam's Club",
    "Samsung",
    "Sephora",
    "Southwest",
    "Target",
    "The Home Depot",
-   "Ulta Beauty",
    "Walgreens",
    "Walmart",
    "Woot"
