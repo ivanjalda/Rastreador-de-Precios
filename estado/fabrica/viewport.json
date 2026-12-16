@@ -1,0 +1,16 @@
+{
+ "estado": "aviso",
+ "resumen": "1 páginas sin meta viewport",
+ "acciones": [
+  "Añadir <meta name=viewport content='width=device-width, initial-scale=1'>"
+ ],
+ "muestra": [
+  "googleca7daaefe3656615.html"
+ ],
+ "n": 1,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "viewport",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Promozia, Ingeniería Web"
+}
