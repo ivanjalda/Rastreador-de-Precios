@@ -3,7 +3,7 @@
  "repo": "Rastreador-de-Precios",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-16T05:53:15+00:00",
+ "actualizado": "2026-12-16T17:05:03+00:00",
  "dominio": "promozia.com",
  "web": {
   "responde": true,
@@ -45,6 +45,9 @@
   "equipo-radar.yml": [
    "41 10 * * *"
   ],
+  "fabrica-motores.yml": [
+   "17 4 * * *"
+  ],
   "improve_daily.yml": [
    "17 5 * * *"
   ],
@@ -68,6 +71,41 @@
   ]
  },
  "ejecuciones": {
+  "fabrica-motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T17:02:20Z",
+   "fallos_recientes": 0
+  },
+  "asistente.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T16:17:22Z",
+   "fallos_recientes": 0
+  },
+  "improve_daily.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T15:59:26Z",
+   "fallos_recientes": 0
+  },
+  "radar_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T09:12:56Z",
+   "fallos_recientes": 0
+  },
+  "maintenance.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T08:50:20Z",
+   "fallos_recientes": 0
+  },
+  "motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T08:43:41Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-16T05:53:22Z",
+   "fallos_recientes": 0
+  },
   "equipo-radar.yml": {
    "resultado": "success",
    "fecha": "2026-12-16T04:52:12Z",
@@ -83,39 +121,9 @@
    "fecha": "2026-12-16T02:40:30Z",
    "fallos_recientes": 0
   },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T01:30:07Z",
-   "fallos_recientes": 0
-  },
-  "improve_daily.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T01:14:00Z",
-   "fallos_recientes": 0
-  },
-  "motores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T20:24:55Z",
-   "fallos_recientes": 0
-  },
-  "radar_update.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T19:34:53Z",
-   "fallos_recientes": 0
-  },
   "c16-seo-diario.yml": {
    "resultado": "success",
    "fecha": "2026-12-15T15:34:32Z",
-   "fallos_recientes": 0
-  },
-  "maintenance.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T14:26:01Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-15T11:59:15Z",
    "fallos_recientes": 0
   },
   "semanal.yml": {
