@@ -103,6 +103,11 @@ def main():
         with open(os.path.join(ROOT, slug, "index.html"), "w", encoding="utf-8") as f:
             f.write(build(lang))
     print("Portadas de EE. UU. listas: /us/ y /us/es/")
+    try:  # temporada: «Last day to ship for Christmas» (se esconde sola pasado el 25/12)
+        import envios_navidad_us
+        envios_navidad_us.main()
+    except Exception as ex:  # noqa: BLE001
+        print("envios_navidad_us:", ex)
 
 
 if __name__ == "__main__":
