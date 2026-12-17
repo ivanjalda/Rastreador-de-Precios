@@ -1,16 +1,10 @@
 {
- "estado": "aviso",
- "resumen": "1 páginas sin Open Graph completo en privacidad",
- "acciones": [
-  "Añadir og:title y og:image para que se vean bien al compartir"
- ],
- "muestra": [
-  "privacidad/index.html"
- ],
- "n": 1,
+ "estado": "ok",
+ "resumen": "Open Graph completo en privacidad",
+ "n": 0,
  "segundos": 0.0,
  "rol": "Jefa de SEO",
  "motor": "open_graph_privacidad",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "firma": "— Equipo de Motores · Promozia, Jefa de SEO"
 }

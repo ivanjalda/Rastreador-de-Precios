@@ -13,3 +13,4 @@
 - 2026-12-16: +15 motores nuevos → total 143/200  (Promozia)
 - 2026-12-16: +9 motores nuevos → total 152/200  (Promozia)
 - 2026-12-16: +0 motores nuevos → total 152/200  (Promozia)
+- 2026-12-17: +0 motores nuevos → total 152/200  (Promozia)
