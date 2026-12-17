@@ -225,6 +225,7 @@ def build_map(S, entries):
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{E(canon)}">
 <meta property="og:site_name" content="{E(brand)}">
+<meta name="twitter:card" content="summary">
 {f'<meta property="og:image" content="{E(logo)}">' if logo else ''}
 <script type="application/ld+json">{ld}</script>
 <style>

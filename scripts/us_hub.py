@@ -65,6 +65,7 @@ def build(lang):
 <meta property="og:title" content="{escape(t["title"])}">
 <meta property="og:description" content="{escape(t["desc"])}">
 <meta property="og:image" content="{sp.SITE}assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="{depth}assets/logo.png">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
