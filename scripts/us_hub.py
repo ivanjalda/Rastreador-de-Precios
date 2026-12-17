@@ -32,7 +32,7 @@ def build(lang):
     slug = "us/" if lang == "en" else "us/es/"
     pair = "us/es/" if lang == "en" else "us/"
     depth = "../" if lang == "en" else "../../"
-    pages = [p for p in sp.PAGES if p[1] == lang]
+    pages = [p for p in sp.PAGES if p[1] == lang and sp.region_of(p[0]) == "us"]  # solo EE. UU.
     stores = [p for p in pages if p[3]]
     other = [p for p in pages if not p[3]]
 

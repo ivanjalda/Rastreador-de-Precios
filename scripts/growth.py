@@ -285,6 +285,20 @@ def us_block(lang, depth, today):
     return '<section class="us"><h2>%s</h2><div class="rel">%s</div></section>' % (escape(title), a)
 
 
+# Rebajas de enero en España (1/12 al 28/02): enlace a la página propia con ofertas reales del día
+# (la escribe scripts/seo_pages.py en es/rebajas-de-enero/; si no existe, no se enlaza)
+ES_REBAJAS = ("es/rebajas-de-enero/", "🏷️ Rebajas de enero 2027: ofertas reales de hoy en España")
+
+
+def es_rebajas_block(lang, depth, today):
+    if lang != "es" or today[5:7] not in ("12", "01", "02"):
+        return ""
+    if not os.path.exists(os.path.join(ROOT, ES_REBAJAS[0], "index.html")):
+        return ""
+    return ('<section class="us"><h2>🇪🇸 Temporada de rebajas</h2><div class="rel"><a href="%s%s">%s</a></div></section>'
+            % (depth, ES_REBAJAS[0], escape(ES_REBAJAS[1])))
+
+
 def faq_block(lang):
     title, qs = FAQ[lang]
     return "<h2>%s</h2>%s" % (escape(title), "".join(
@@ -432,7 +446,7 @@ def build_page(lang, menu, deals, watch, today):
                         else (t["home_lead_live"] if live else t["home_lead"])),
            region=region, alerts=escape(t["alerts"]),
            body=body, app_hash=app_hash, set_pref=set_pref, open=t["open"],
-           updated=t["updated"], today=today, usb=us_block(lang, depth, today), faq=faq_block(lang))
+           updated=t["updated"], today=today, usb=es_rebajas_block(lang, depth, today) + us_block(lang, depth, today), faq=faq_block(lang))
 
 
 def build_pages(watch, today, improvements):

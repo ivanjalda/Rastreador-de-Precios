@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Promozia - PÁGINAS DE BÚSQUEDA PARA EE. UU. (inglés y español).
+Promozia - PÁGINAS DE BÚSQUEDA PARA EE. UU. (inglés y español) Y PARA ESPAÑA.
 
 Crea páginas pensadas para lo que la gente busca en Google y Bing en EE. UU.
 ("amazon deals today", "coupon codes", "free samples by mail", "ofertas de Walmart"...),
@@ -8,7 +8,8 @@ con las ofertas, cupones y muestras REALES del día (data/offers.json, coupons.j
 
 - Cada página trae una foto fija de las ofertas (para Google) y además se refresca sola
   en el navegador con los datos del día, así nunca se queda vieja.
-- Escribe sitemap-us.xml (apuntado en robots.txt).
+- Las páginas cuyo slug empieza por "es/" son de España (region "es", euros, es-ES); el resto, de EE. UU.
+- Escribe sitemap-us.xml (apuntado en robots.txt; lleva también las páginas de España de esta lista).
 - Solo librería estándar. No inventa nada: si no hay ofertas de una tienda, lo dice.
 """
 
@@ -93,11 +94,27 @@ PAGES = [
      "After-Christmas deals in the USA", "The hottest real deals in the US right now from Amazon, Walmart, Target and more, ready for the after-Christmas sales. Updated every day.", "us/es/ofertas-despues-de-navidad"),
     ("us/es/ofertas-despues-de-navidad", "es", "hot", None, "Ofertas después de Navidad en EE. UU.: precios reales de hoy",
      "Ofertas después de Navidad en EE. UU.", "Las ofertas reales más votadas hoy en Estados Unidos en Amazon, Walmart, Target y más tiendas fiables, listas para las rebajas de después de Navidad.", "us/after-christmas-deals"),
+    # España (region "es"): ofertas reales del día de tiendas españolas, en euros
+    ("es/rebajas-de-enero", "es", "hot", None, "Rebajas de enero 2027: ofertas reales de hoy en España",
+     "Rebajas de enero 2027 en España", "Las ofertas reales más votadas hoy en España en Amazon, El Corte Inglés, MediaMarkt, PcComponentes, Zalando y más tiendas fiables. Precios reales, sin rebajas falsas. Se actualiza cada día.", None),
 ]
+
+
+def region_of(slug):
+    """Región de una página: "es" (España) si el slug empieza por "es/"; si no, "us"."""
+    return "es" if slug.startswith("es/") else "us"
 
 # Texto de temporada por página: aviso que cambia solo según la fecha del visitante (sin inventar datos)
 # y una pregunta propia. Navidad = 25/12; el aviso «ya están» se muestra del 26/12 al 10/01.
 SEASON = {
+    # Rebajas de enero en España: aviso de diciembre, «ya es temporada» en enero y febrero (modo "rebajas")
+    "es/rebajas-de-enero": {
+        "mode": "rebajas",
+        "txt": {"before": "Las rebajas de enero están cerca: guarda esta página y activa una alerta gratis. Aquí verás cada día las ofertas reales de tiendas fiables de España.",
+                "on": "Ya es temporada de rebajas de enero. Estas son las ofertas reales de hoy en España, tomadas de tiendas fiables y comunidades de chollos.",
+                "off": "Ofertas reales de hoy en tiendas fiables de España, listas para cualquier temporada de rebajas."},
+        "faq": ("¿Cuándo empiezan las rebajas de enero?", "Cada tienda fija sus fechas y algunas adelantan ofertas por internet. Promozia no promete ninguna rebaja: la lista solo muestra ofertas reales de hoy, y el precio válido es el de la tienda al pagar."),
+    },
     "us/after-christmas-deals": {
         "txt": {"before": "Christmas is in %d days. Stores often cut prices right after Dec. 25: bookmark this page and get a free alert, and the real deals below will already be here.",
                 "on": "After-Christmas season is on. These are today's real deals, taken from trusted stores and deal communities.",
@@ -165,8 +182,8 @@ def money(v, cur):
     return ("$%.2f" % v) if cur == "USD" else ("%.2f €" % v).replace(".", ",")
 
 
-def select(kind, store, offers, coupons, free):
-    us = lambda L: [x for x in L if x.get("region") == "us"]  # noqa: E731
+def select(kind, store, offers, coupons, free, region="us"):
+    us = lambda L: [x for x in L if x.get("region") == region]  # noqa: E731
     if kind == "offers":
         own = [o for o in us(offers) if o.get("store_id") == store]
         if own:
@@ -203,7 +220,7 @@ var T=L==='es'?{see:'Ver oferta',get:'Cómo conseguirla',use:'Usar cupón',at:'e
 function e(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function m(v,c){return v==null?'':(c==='USD'?'$'+v.toFixed(2):v.toFixed(2).replace('.',',')+' €')}
 var f=K==='coupons'?'coupons.json':K==='free'?'free.json':'offers.json';
-fetch('/data/'+f+'?v='+Date.now()).then(function(r){return r.json()}).then(function(d){var a=(d.offers||d.items||[]).filter(function(x){return x.region==='us'});
+fetch('/data/'+f+'?v='+Date.now()).then(function(r){return r.json()}).then(function(d){var R=g.dataset.region||'us';var a=(d.offers||d.items||[]).filter(function(x){return x.region===R});
 if(K==='offers'){var o=a.filter(function(x){return x.store_id===S});if(!o.length)return;a=o}
 if(K==='hot')a.sort(function(x,y){return(y.temp||0)-(x.temp||0)});if(K==='free')a=a.filter(function(x){return x.kind==='muestras'});
 a=a.slice(0,+g.dataset.max||30);if(!a.length)return;var u=document.getElementById('upd'),dt=String(d.generated||'').slice(0,10);if(u&&dt)u.textContent=(L==='es'?'Actualizado':'Updated')+': '+dt+' · Promozia';g.innerHTML=a.map(function(x){
@@ -218,17 +235,19 @@ document.addEventListener('click',function(ev){var c=ev.target.closest('.code');
 def page(p, offers, coupons, free, today):
     slug, lang, kind, store, title, h1, desc, pair = p
     t = T[lang]
-    items, fallback = select(kind, store, offers, coupons, free)
+    region = region_of(slug)
+    loc = "es-ES" if region == "es" else lang + "-US"
+    items, fallback = select(kind, store, offers, coupons, free, region)
     url = SITE + slug + "/"
     depth = "../" * slug.count("/") + "../"
     cards = "".join(card("offers" if kind in ("offers", "hot") else kind, x, t) for x in items)
     note = '<p class="note">%s</p>' % t["none"] if fallback else ""
-    related = [q for q in PAGES if q[1] == lang and q[0] != slug]
+    related = [q for q in PAGES if q[1] == lang and q[0] != slug and region_of(q[0]) == region]
     rel = "".join('<a href="%s%s/">%s</a>' % (depth, escape(q[0]), escape(q[5])) for q in related)
     alt = ('<link rel="alternate" hreflang="%s" href="%s">\n<link rel="alternate" hreflang="%s" href="%s%s/">\n'
            % (lang + "-US", url, ("es" if lang == "en" else "en") + "-US", SITE, pair)) if pair else ""
     ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "CollectionPage", "name": title, "url": url, "inLanguage": lang + "-US", "description": desc,
+        {"@type": "CollectionPage", "name": title, "url": url, "inLanguage": loc, "description": desc,
          "isPartOf": {"@type": "WebSite", "name": "Promozia", "url": SITE}, "dateModified": today},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Promozia", "item": SITE},
@@ -243,13 +262,17 @@ def page(p, offers, coupons, free, today):
     faq = "".join("<details><summary>%s</summary><p>%s</p></details>" % (escape(q), escape(a)) for q, a in faqs)
     if season:
         s_t = season["txt"]
+        if season.get("mode") == "rebajas":  # diciembre: «están cerca»; enero y febrero: «ya es temporada»
+            regla = 'if(m===12){e.textContent=T.before}else if(m===1||m===2){e.textContent=T.on}else{e.textContent=T.off}'
+        else:  # Navidad = 25/12; «ya están» del 26/12 al 10/01
+            regla = ('if(m===12&&d<=24){e.textContent=T.before.replace("%d",25-d)}else if((m===12&&d>=26)||(m===1&&d<=10)){e.textContent=T.on}'
+                     'else{e.textContent=T.off}')
         note = ('<p class="note" id="season" style="border-color:#c9a227">%s</p>'
                 '<script>(function(){var T=%s,n=new Date(),m=n.getMonth()+1,d=n.getDate(),e=document.getElementById("season");if(!e)return;'
-                'if(m===12&&d<=24){e.textContent=T.before.replace("%%d",25-d)}else if((m===12&&d>=26)||(m===1&&d<=10)){e.textContent=T.on}else{e.textContent=T.off}'
-                '})();</script>' % (escape(s_t["off"]), json.dumps(s_t, ensure_ascii=False))) + note
+                '%s})();</script>' % (escape(s_t["off"]), json.dumps(s_t, ensure_ascii=False), regla)) + note
     other = ('<a href="%s%s/">%s</a>' % (depth, pair, t["lang_other"])) if pair else ""
     return """<!DOCTYPE html>
-<html lang="{lang}-US">
+<html lang="{loc}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -271,12 +294,12 @@ def page(p, offers, coupons, free, today):
 <body>
 <div class="wrap">
 <header><a href="{depth}"><img src="{depth}assets/logo.png" alt="Promozia"></a><a class="brand" href="{depth}">Promo<i>zia</i></a>
-<nav><a href="{depth}?region=us&amp;lang={lang}">{home}</a><a href="{depth}?region=us&amp;lang={lang}#cupones">{coupons}</a><a href="{depth}?region=us&amp;lang={lang}#gratis">{free}</a>{other}<a class="cta" href="{depth}?alerts=1&amp;region=us&amp;lang={lang}">{alerts}</a></nav></header>
+<nav><a href="{depth}?region={region}&amp;lang={lang}">{home}</a><a href="{depth}?region={region}&amp;lang={lang}#cupones">{coupons}</a><a href="{depth}?region={region}&amp;lang={lang}#gratis">{free}</a>{other}<a class="cta" href="{depth}?alerts=1&amp;region={region}&amp;lang={lang}">{alerts}</a></nav></header>
 <main>
 <h1>{h1}</h1>
 <p class="lead">{desc}</p>
 <p class="meta" id="upd">{updated}: {today} · Promozia</p>
-{note}<div class="grid" id="live" data-kind="{kind}" data-store="{store}" data-lang="{lang}">{cards}</div>
+{note}<div class="grid" id="live" data-kind="{kind}" data-store="{store}" data-lang="{lang}" data-region="{region}">{cards}</div>
 <h2>{faqt}</h2>{faq}
 <h2>Promozia</h2><div class="related">{rel}</div>
 </main>
@@ -286,7 +309,7 @@ def page(p, offers, coupons, free, today):
 <script src="/asistente/asistente.js" defer></script>
 </body>
 </html>
-""".format(aviso=aviso_afiliacion(lang), lang=lang, title_tag=escape(title + " | Promozia" if len(title) <= 59 else title), title=escape(title), desc=escape(desc), url=url, alt=alt, site=SITE, depth=depth,
+""".format(aviso=aviso_afiliacion(lang), lang=lang, loc=loc, region=region, title_tag=escape(title + " | Promozia" if len(title) <= 59 else title), title=escape(title), desc=escape(desc), url=url, alt=alt, site=SITE, depth=depth,
            ld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), css=CSS, home=t["home"], coupons=t["coupons"],
            free=t["free"], other=other, alerts=t["alerts"], h1=escape(h1), updated=t["updated"], today=today, note=note,
            kind="offers" if kind == "offers" else kind, store=store or "", cards=cards, faqt=t["faq"], faq=faq, rel=rel,
