@@ -33,7 +33,7 @@ Equipo **Equipo de Motores · Promozia**. Total: **152 motores reales** de la f�
 | 27 | enlace_externo_seguro_us | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion us | semanal | pendiente ·  |
 | 28 | enlaces_externos_https | Ingeniería Web | Enlaces que usan http:// en vez de https:// | semanal | pendiente ·  |
 | 29 | enlaces_rotos_en | Ingeniería Web | Enlaces internos rotos en la sección en | diaria | ok · Sin enlaces internos rotos en en |
-| 30 | enlaces_rotos_es | Ingeniería Web | Enlaces internos rotos en la sección es | diaria | ok · Sin enlaces internos rotos en es |
+| 30 | enlaces_rotos_es | Ingeniería Web | Enlaces internos rotos en la sección es | diaria | aviso · 3 enlaces internos rotos en es |
 | 31 | enlaces_rotos_privacidad | Ingeniería Web | Enlaces internos rotos en la sección privacidad | diaria | ok · Sin enlaces internos rotos en privacidad |
 | 32 | enlaces_rotos_privacy | Ingeniería Web | Enlaces internos rotos en la sección privacy | diaria | ok · Sin enlaces internos rotos en privacy |
 | 33 | enlaces_rotos_raiz | Ingeniería Web | Enlaces internos rotos en la sección (raíz) | diaria | aviso · 16 enlaces internos rotos en (raíz) |
@@ -65,13 +65,13 @@ Equipo **Equipo de Motores · Promozia**. Total: **152 motores reales** de la f�
 | 59 | html_lang_raiz | Ingeniería Web | Atributo lang en <html> en la seccion (raíz) | mensual | pendiente ·  |
 | 60 | html_lang_us | Ingeniería Web | Atributo lang en <html> en la seccion us | mensual | pendiente ·  |
 | 61 | img_alt_en | Ingeniería Web | Imágenes con texto alternativo en la sección en | semanal | pendiente ·  |
-| 62 | img_alt_es | Ingeniería Web | Imágenes con texto alternativo en la sección es | semanal | ok · Todas las imágenes con alt en es |
+| 62 | img_alt_es | Ingeniería Web | Imágenes con texto alternativo en la sección es | semanal | aviso · 1 páginas con imágenes sin alt en es |
 | 63 | img_alt_privacidad | Ingeniería Web | Imágenes con texto alternativo en la sección privacidad | semanal | pendiente ·  |
 | 64 | img_alt_privacy | Ingeniería Web | Imágenes con texto alternativo en la sección privacy | semanal | pendiente ·  |
 | 65 | img_alt_raiz | Ingeniería Web | Imágenes con texto alternativo en la sección (raíz) | semanal | pendiente ·  |
 | 66 | img_alt_us | Ingeniería Web | Imágenes con texto alternativo en la sección us | semanal | pendiente ·  |
 | 67 | img_src_existe_en | Ingeniería Web | Imagenes internas que existen en la seccion en | diaria | ok · Todas las imagenes internas existen en en |
-| 68 | img_src_existe_es | Ingeniería Web | Imagenes internas que existen en la seccion es | diaria | ok · Todas las imagenes internas existen en es |
+| 68 | img_src_existe_es | Ingeniería Web | Imagenes internas que existen en la seccion es | diaria | aviso · 1 imagenes internas que no existen en es |
 | 69 | img_src_existe_privacidad | Ingeniería Web | Imagenes internas que existen en la seccion privacidad | diaria | ok · Todas las imagenes internas existen en privacidad |
 | 70 | img_src_existe_privacy | Ingeniería Web | Imagenes internas que existen en la seccion privacy | diaria | ok · Todas las imagenes internas existen en privacy |
 | 71 | img_src_existe_raiz | Ingeniería Web | Imagenes internas que existen en la seccion (raíz) | diaria | aviso · 3 imagenes internas que no existen en (raíz) |
@@ -134,7 +134,7 @@ Equipo **Equipo de Motores · Promozia**. Total: **152 motores reales** de la f�
 | 128 | sin_placeholder_privacy | Jefa de SEO | Sin texto de relleno en la seccion privacy | semanal | pendiente ·  |
 | 129 | sin_placeholder_raiz | Jefa de SEO | Sin texto de relleno en la seccion (raíz) | semanal | pendiente ·  |
 | 130 | sin_placeholder_us | Jefa de SEO | Sin texto de relleno en la seccion us | semanal | pendiente ·  |
-| 131 | sitemap_cobertura | Jefa de SEO | Páginas públicas que faltan en el sitemap | semanal | aviso · 29 páginas públicas no están en el sitemap |
+| 131 | sitemap_cobertura | Jefa de SEO | Páginas públicas que faltan en el sitemap | semanal | aviso · 30 páginas públicas no están en el sitemap |
 | 132 | sitemap_huerfanos | Jefa de SEO | URLs del sitemap que ya no tienen página | semanal | pendiente ·  |
 | 133 | texto_pobre_en | Analista de Conversión | Páginas con poco contenido en la sección en | semanal | pendiente ·  |
 | 134 | texto_pobre_es | Analista de Conversión | Páginas con poco contenido en la sección es | semanal | pendiente ·  |

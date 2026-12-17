@@ -1,7 +1,13 @@
 {
- "estado": "ok",
- "resumen": "Todas las imagenes internas existen en es",
- "n": 0,
+ "estado": "aviso",
+ "resumen": "1 imagenes internas que no existen en es",
+ "acciones": [
+  "Corregir la ruta o subir la imagen que falta"
+ ],
+ "muestra": [
+  "es/rebajas-de-enero/index.html -> '+e(x.image)+'"
+ ],
+ "n": 1,
  "segundos": 0.0,
  "rol": "Ingeniería Web",
  "motor": "img_src_existe_es",

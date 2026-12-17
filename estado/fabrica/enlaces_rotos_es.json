@@ -1,7 +1,15 @@
 {
- "estado": "ok",
- "resumen": "Sin enlaces internos rotos en es",
- "n": 0,
+ "estado": "aviso",
+ "resumen": "3 enlaces internos rotos en es",
+ "acciones": [
+  "Corregir o quitar los enlaces que apuntan a páginas que no existen"
+ ],
+ "muestra": [
+  "es/rebajas-de-enero/index.html -> '+e(x.url)+'",
+  "es/rebajas-de-enero/index.html -> '+e(x.url)+'",
+  "es/rebajas-de-enero/index.html -> '+e(x.url)+'"
+ ],
+ "n": 3,
  "segundos": 0.0,
  "rol": "Ingeniería Web",
  "motor": "enlaces_rotos_es",
