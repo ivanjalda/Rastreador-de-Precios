@@ -1,26 +1,32 @@
 {
- "generated": "2026-12-16T19:31:40.344750+00:00",
+ "generated": "2026-12-17T01:49:50.007228+00:00",
  "es": {
   "featured": [
-   "6dc7d0ecdca5",
-   "4ad9ed507a76",
+   "71930e693bb7",
+   "8e79dc3f078c",
+   "904f5f2d8963",
    "40d519fb974a",
    "ed27cc896a3e",
+   "292bcd2308fe",
    "7afef42671f2",
-   "e7ba96ad80d1",
-   "b2db56607b40",
-   "3e0192988926",
-   "449b70a5828c",
-   "a44a93a95eca",
-   "32654815f3c4",
-   "2b52a9f35f01"
+   "3d4301d159bc",
+   "d251c2da1ad7",
+   "8793f6fa4ca3",
+   "c4b6994d01d3",
+   "420c17dc76c3"
   ],
   "per_menu": {
    "tecnologia": [
+    "8e79dc3f078c",
+    "904f5f2d8963",
     "ed27cc896a3e",
-    "32654815f3c4",
-    "2b52a9f35f01",
-    "32cc97038dcd"
+    "292bcd2308fe"
+   ],
+   "viajes": [
+    "d251c2da1ad7",
+    "b2db56607b40",
+    "b8ba00247230",
+    "89a1c16faf5f"
    ],
    "moda": [
     "e7ba96ad80d1",
@@ -28,32 +34,26 @@
     "6dc7d0ecdca5",
     "4ad9ed507a76"
    ],
-   "viajes": [
-    "b2db56607b40",
-    "b8ba00247230",
-    "89a1c16faf5f",
-    "bc96d9d6c730"
-   ],
    "belleza": [
+    "d3a787f4429f",
     "449b70a5828c",
-    "1e45033dd402",
-    "073b71a29f36",
-    "4c73ff5958b5"
+    "b5562271f96c",
+    "1e45033dd402"
    ],
    "supermercado": [
     "feddd24668f6",
-    "b59ef3007567",
-    "fae7c0a2820d",
-    "60d044693a8e"
+    "eb21b378bb64",
+    "6b81cfa58e4f",
+    "b59ef3007567"
    ]
   },
   "free": [
+   "ca6d7759588a",
    "463af3b67f50",
    "b9b85d74745e",
    "f4bf34f1110e",
    "a94bdd4ba596",
-   "5f827608b7ab",
-   "eae4bea1c598"
+   "5f827608b7ab"
   ],
   "stores_live": [
    "Adidas",
@@ -63,7 +63,6 @@
    "BuscoUnChollo",
    "Carrefour",
    "Decathlon",
-   "Dia",
    "El Corte Inglés",
    "Epic Games Store",
    "Fnac",
@@ -84,58 +83,58 @@
  },
  "us": {
   "featured": [
-   "6355111c33b3",
-   "8d6712acde1c",
-   "b1f6a15757a3",
-   "e624bc52b82f",
-   "228a4b794c42",
-   "2ac962dd22be",
-   "17049f688543",
-   "5b982697192e",
-   "126919e35a72",
-   "1e22e0ccf797",
-   "8275840e28ca",
-   "6e185eba518b"
+   "221307bbb19f",
+   "f7003ddabbce",
+   "7acbfe46b2fd",
+   "7211fa839be0",
+   "70c7d4c02fcd",
+   "8d29eb8a2a82",
+   "4f8cbec05073",
+   "b198fca0accd",
+   "5aa642b79a51",
+   "5782a867f59b",
+   "71380ff40889",
+   "9bdd233ede55"
   ],
   "per_menu": {
-   "tecnologia": [
-    "b1f6a15757a3",
-    "6355111c33b3",
-    "8dd438c74956",
-    "b4264d5b3cba"
-   ],
    "belleza": [
-    "2ac962dd22be",
-    "1e22e0ccf797",
-    "abf49e826594",
-    "fdd8522ea439"
-   ],
-   "moda": [
-    "17049f688543",
-    "6e185eba518b",
-    "3c862be8dbe6",
-    "0628624f4273"
+    "f7003ddabbce",
+    "b198fca0accd",
+    "9bdd233ede55",
+    "221307bbb19f"
    ],
    "supermercado": [
-    "5b982697192e",
-    "126919e35a72",
-    "e5e1df272229",
-    "17216ca51e37"
+    "8d29eb8a2a82",
+    "5782a867f59b",
+    "ac37d7a62f1c",
+    "66a40b177b15"
    ],
    "viajes": [
-    "7e52a503a8a1",
+    "4f8cbec05073",
+    "c3f6c8b60e61",
     "45e7e62d38bb",
-    "e84437d02258",
-    "4236671e41aa"
+    "e84437d02258"
+   ],
+   "moda": [
+    "0628624f4273",
+    "352886161807",
+    "da7ff3469784",
+    "17049f688543"
+   ],
+   "tecnologia": [
+    "affc68dee5a3",
+    "4d1e501a652a",
+    "b1f6a15757a3",
+    "f091cb38d9a2"
    ]
   },
   "free": [
-   "7820d5178530",
-   "45f3040f9fad",
-   "418b35c2861a",
-   "caaf8a20f98f",
-   "d282a04c232a",
-   "dc8cc7afe975"
+   "d90e45baf8f7",
+   "cb5dd8c0a05b",
+   "5dd816181697",
+   "3dc651835f76",
+   "eb142423ff6d",
+   "9ffbb9878989"
   ],
   "stores_live": [
    "Adidas",
@@ -143,29 +142,23 @@
    "Amazon",
    "Bath & Body Works",
    "CVS",
+   "Chewy",
    "Costco",
    "Dick's Sporting Goods",
    "Disney Store",
-   "Dollar General",
    "Dunkin'",
-   "JCPenney",
-   "Kohl's",
    "Kroger",
-   "LEGO",
    "Lowe's",
    "Macy's",
    "Nike",
-   "Old Navy",
+   "Nordstrom",
    "REI",
    "Sam's Club",
-   "Samsung",
-   "Sephora",
-   "Southwest",
-   "Target",
    "The Home Depot",
-   "Walgreens",
+   "Ulta Beauty",
    "Walmart",
-   "Woot"
+   "Woot",
+   "eBay"
   ]
  }
 }
