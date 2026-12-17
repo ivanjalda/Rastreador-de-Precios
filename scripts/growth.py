@@ -24,6 +24,8 @@ import os
 from datetime import datetime, timezone
 from html import escape
 
+from seo_pages import aviso_afiliacion  # aviso de afiliación compartido
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 SITE = os.environ.get("SITE_URL", "https://promozia.com/").rstrip("/") + "/"
@@ -234,7 +236,7 @@ h2{margin:30px 0 14px;font-size:22px}.grid{display:grid;grid-template-columns:re
 .muted{color:#6f6758;font-size:13px}.badge{font-size:12px;border:1px solid #ebe3cf;border-radius:999px;padding:2px 8px;margin-right:4px}
 .btn{display:inline-block;margin-top:auto;padding:10px 14px;border-radius:10px;background:#c9a227;color:#1d1a14;font-weight:700;text-decoration:none;text-align:center}
 .cta{display:inline-block;margin:26px 0;padding:14px 22px;border-radius:12px;background:#f5c542;color:#1a1300;font-weight:800;text-decoration:none}
-ul.watch{columns:3 220px;padding-left:18px;color:#3a352b}footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid #ebe3cf;color:#6f6758;font-size:13px}
+ul.watch{columns:3 220px;padding-left:18px;color:#3a352b}footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid #ebe3cf;color:#6f6758;font-size:13px}footer .afil{margin:0 0 8px}
 .rel{display:flex;flex-wrap:wrap;gap:8px}.rel a{padding:7px 12px;border:1px solid #ebe3cf;border-radius:999px;background:#fff;text-decoration:none;font-size:14px;color:#1d1a14}
 details{background:#fff;border:1px solid #ebe3cf;border-radius:12px;padding:12px 14px;margin:8px 0}summary{font-weight:700;cursor:pointer}"""
 
@@ -414,11 +416,11 @@ def build_page(lang, menu, deals, watch, today):
 {usb}
 {faq}
 </main>
-<footer>{updated}: {today} · Community16 LLC · Albuquerque, New Mexico, USA · <a href="mailto:info@promozia.com">info@promozia.com</a> · <a href="/privacidad/">Privacidad</a> · <a href="/privacy/">Privacy</a></footer>
+<footer>{aviso}{updated}: {today} · Community16 LLC · Albuquerque, New Mexico, USA · <a href="mailto:info@promozia.com">info@promozia.com</a> · <a href="/privacidad/">Privacidad</a> · <a href="/privacy/">Privacy</a></footer>
 </div>
 </body>
 </html>
-""".format(lang=lang, title=escape(title), desc=escape(desc), url=url, other=other,
+""".format(aviso=aviso_afiliacion(lang), lang=lang, title=escape(title), desc=escape(desc), url=url, other=other,
            other_url=page_url(other, menu), site=SITE, locale=t["locale"], depth=depth,
            ld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), css=CSS, brand=escape(BRAND),
            nav="".join(nav), h1=escape(h1), lead=escape((t["lead_live"] if live else t["lead"]) if not is_home

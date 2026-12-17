@@ -174,7 +174,7 @@ th{{background:#fbf5e3;font-size:13px;text-transform:uppercase;letter-spacing:.0
 <p><a class="cta" href="{depth}{hot}/">{escape(t["deals"])}</a><a class="cta ghost" href="{depth}?alerts=1&amp;region=us&amp;lang={lang}">{t["alerts"]}</a></p>
 <h2>{"Questions" if lang == "en" else "Preguntas"}</h2>{faq}
 </main>
-<footer>Promozia · Community16 LLC · Albuquerque, New Mexico, USA · info@promozia.com · <a href="{depth}{'privacy' if lang == 'en' else 'privacidad'}/">{t["privacy"]}</a></footer>
+<footer>{sp.aviso_afiliacion(lang)}Promozia · Community16 LLC · Albuquerque, New Mexico, USA · info@promozia.com · <a href="{depth}{'privacy' if lang == 'en' else 'privacidad'}/">{t["privacy"]}</a></footer>
 </div>
 {js}
 <script src="/asistente/asistente.js" defer></script>

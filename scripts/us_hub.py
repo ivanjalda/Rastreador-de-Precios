@@ -88,7 +88,7 @@ ul.hub li{{background:#fff;border:1px solid #eadfbf;border-radius:14px;padding:1
 <h2>{escape(t["sec_t"])}</h2>
 <ul class="hub">{"".join(li(p) for p in other)}</ul>
 </main>
-<footer>Promozia · Community16 LLC · Albuquerque, New Mexico, USA · info@promozia.com · <a href="{depth}{'privacy' if lang == 'en' else 'privacidad'}/">{t["privacy"]}</a></footer>
+<footer>{sp.aviso_afiliacion(lang)}Promozia · Community16 LLC · Albuquerque, New Mexico, USA · info@promozia.com · <a href="{depth}{'privacy' if lang == 'en' else 'privacidad'}/">{t["privacy"]}</a></footer>
 </div>
 {sp.LIVE_JS if hot else ""}
 <script src="/asistente/asistente.js" defer></script>
