@@ -23,6 +23,30 @@ DATA = os.path.join(ROOT, "data")
 SITE = os.environ.get("SITE_URL", "https://promozia.com/").rstrip("/") + "/"
 MAX = 30
 
+
+def aviso_afiliacion(lang):
+    """Aviso de afiliación visible (FTC y programas de afiliados). La frase de Amazon
+    solo aparece cuando hay una etiqueta real de Amazon en data/affiliate.json."""
+    try:
+        with open(os.path.join(DATA, "affiliate.json"), encoding="utf-8") as fh:
+            tags = json.load(fh)
+    except Exception:
+        tags = {}
+    amazon = any(str(tags.get(k) or "").strip() for k in ("amazon_es", "amazon_us"))
+    if lang == "es":
+        txt = ("Aviso de afiliación: Promozia no vende productos; compras en cada tienda. Algunos enlaces a tiendas "
+               "pueden ser de afiliación, así que Promozia puede recibir una comisión sin coste extra para ti. "
+               "No cambia el precio que pagas.")
+        if amazon:
+            txt += " Como afiliado de Amazon, Promozia obtiene ingresos por las compras adscritas que cumplen los requisitos aplicables."
+    else:
+        txt = ("Affiliate disclosure: Promozia does not sell products; you buy from each store. Some store links "
+               "may be affiliate links, so Promozia may earn a commission at no extra cost to you. "
+               "It does not change the price you pay.")
+        if amazon:
+            txt += " As an Amazon Associate, Promozia earns from qualifying purchases."
+    return '<p class="afil">%s</p>' % escape(txt)
+
 # slug, idioma, tipo, filtro (tienda), título, h1, descripción, slug del par en el otro idioma
 PAGES = [
     ("us/amazon-deals-today", "en", "offers", "amazon", "Amazon Deals Today: Real Discounts, Updated Daily",
@@ -124,7 +148,7 @@ h1{font-size:clamp(28px,4vw,46px);margin:26px 0 8px;line-height:1.1}.lead{color:
 .note{background:#fff;border:1px solid #ebe3cf;border-radius:14px;padding:14px;margin-top:16px}
 details{background:#fff;border:1px solid #ebe3cf;border-radius:12px;padding:12px 14px;margin:8px 0}summary{font-weight:700;cursor:pointer}
 .related{display:flex;flex-wrap:wrap;gap:8px}.related a{padding:7px 12px;border:1px solid #ebe3cf;border-radius:999px;background:#fff;text-decoration:none;font-size:14px}
-footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid #ebe3cf;color:#6f6758;font-size:13px}"""
+footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid #ebe3cf;color:#6f6758;font-size:13px}footer .afil{margin:0 0 8px}"""
 
 
 def load(name, key):
@@ -256,13 +280,13 @@ def page(p, offers, coupons, free, today):
 <h2>{faqt}</h2>{faq}
 <h2>Promozia</h2><div class="related">{rel}</div>
 </main>
-<footer>{brand} · Community16 LLC · Albuquerque, New Mexico, USA · info@promozia.com · <a href="{depth}{privacy}/">{privlabel}</a></footer>
+<footer>{aviso}{brand} · Community16 LLC · Albuquerque, New Mexico, USA · info@promozia.com · <a href="{depth}{privacy}/">{privlabel}</a></footer>
 </div>
 {js}
 <script src="/asistente/asistente.js" defer></script>
 </body>
 </html>
-""".format(lang=lang, title_tag=escape(title + " | Promozia" if len(title) <= 59 else title), title=escape(title), desc=escape(desc), url=url, alt=alt, site=SITE, depth=depth,
+""".format(aviso=aviso_afiliacion(lang), lang=lang, title_tag=escape(title + " | Promozia" if len(title) <= 59 else title), title=escape(title), desc=escape(desc), url=url, alt=alt, site=SITE, depth=depth,
            ld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), css=CSS, home=t["home"], coupons=t["coupons"],
            free=t["free"], other=other, alerts=t["alerts"], h1=escape(h1), updated=t["updated"], today=today, note=note,
            kind="offers" if kind == "offers" else kind, store=store or "", cards=cards, faqt=t["faq"], faq=faq, rel=rel,
