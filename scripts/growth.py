@@ -258,6 +258,9 @@ US_LINKS = {
         ("us/es/ofertas-navidad/", "Ofertas de Navidad")],
         ("us/es/fechas-limite-envio-navidad/", "🎄 Último día para enviar por Navidad")),
 }
+# Temporada de después de Navidad (1/12 al 10/01): enlace a la página propia con ofertas reales del día
+US_AFTER_XMAS = {"en": ("us/after-christmas-deals/", "🎁 After-Christmas deals"),
+                 "es": ("us/es/ofertas-despues-de-navidad/", "🎁 Ofertas después de Navidad")}
 FAQ = {
     "en": ("Questions", [
         ("Are these deals real?", "Yes. Every deal comes from a trusted store or a public deal community, with its link. Prices can change at any time: the valid price is the store's at checkout."),
@@ -274,6 +277,8 @@ FAQ = {
 
 def us_block(lang, depth, today):
     title, links, xmas = US_LINKS[lang]
+    if today[5:7] == "12" or (today[5:7] == "01" and today[8:10] <= "10"):  # temporada de después de Navidad
+        links = [US_AFTER_XMAS[lang]] + links
     if today[5:7] == "12" and today[8:10] <= "25":  # solo hasta Navidad
         links = [xmas] + links
     a = "".join('<a href="%s%s">%s</a>' % (depth, href, escape(txt)) for href, txt in links)
