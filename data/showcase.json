@@ -1,65 +1,65 @@
 {
- "generated": "2026-12-17T01:49:50.007228+00:00",
+ "generated": "2026-12-17T10:10:17.675154+00:00",
  "es": {
   "featured": [
-   "71930e693bb7",
+   "6fef4ed99683",
    "8e79dc3f078c",
    "904f5f2d8963",
-   "40d519fb974a",
-   "ed27cc896a3e",
-   "292bcd2308fe",
-   "7afef42671f2",
    "3d4301d159bc",
+   "292bcd2308fe",
+   "564fba6b3e5a",
+   "1af500866a0a",
+   "2b6d899dc733",
    "d251c2da1ad7",
    "8793f6fa4ca3",
    "c4b6994d01d3",
-   "420c17dc76c3"
+   "969d63ba8d2c"
   ],
   "per_menu": {
    "tecnologia": [
     "8e79dc3f078c",
     "904f5f2d8963",
-    "ed27cc896a3e",
+    "3d4301d159bc",
     "292bcd2308fe"
    ],
+   "supermercado": [
+    "564fba6b3e5a",
+    "57ce6457243c",
+    "feddd24668f6",
+    "eb21b378bb64"
+   ],
    "viajes": [
+    "1af500866a0a",
     "d251c2da1ad7",
-    "b2db56607b40",
     "b8ba00247230",
     "89a1c16faf5f"
    ],
    "moda": [
-    "e7ba96ad80d1",
-    "a44a93a95eca",
-    "6dc7d0ecdca5",
+    "969d63ba8d2c",
+    "1de7b147572e",
+    "851742cefdfe",
     "4ad9ed507a76"
    ],
    "belleza": [
     "d3a787f4429f",
-    "449b70a5828c",
     "b5562271f96c",
-    "1e45033dd402"
-   ],
-   "supermercado": [
-    "feddd24668f6",
-    "eb21b378bb64",
-    "6b81cfa58e4f",
-    "b59ef3007567"
+    "1e45033dd402",
+    "e18ce8a7ce91"
    ]
   },
   "free": [
+   "170a0f5dd13f",
    "ca6d7759588a",
    "463af3b67f50",
    "b9b85d74745e",
    "f4bf34f1110e",
-   "a94bdd4ba596",
-   "5f827608b7ab"
+   "a94bdd4ba596"
   ],
   "stores_live": [
-   "Adidas",
    "Alcampo",
    "AliExpress",
    "Amazon",
+   "Barceló",
    "BuscoUnChollo",
    "Carrefour",
    "Decathlon",
@@ -76,69 +76,69 @@
    "PcComponentes",
    "Shein",
    "Skyscanner",
+   "Sprinter",
    "Steam",
    "Zalando",
-   "Zara"
+   "Zara",
+   "eBay"
   ]
  },
  "us": {
   "featured": [
-   "221307bbb19f",
-   "f7003ddabbce",
-   "7acbfe46b2fd",
-   "7211fa839be0",
-   "70c7d4c02fcd",
-   "8d29eb8a2a82",
-   "4f8cbec05073",
-   "b198fca0accd",
-   "5aa642b79a51",
-   "5782a867f59b",
-   "71380ff40889",
-   "9bdd233ede55"
+   "77e81d661c71",
+   "65063378e047",
+   "aafa9749e60f",
+   "909c7acf0af4",
+   "3c3150be290a",
+   "a33ef879a2c2",
+   "8dd438c74956",
+   "914374a0efb9",
+   "94708d67bf8d",
+   "09a572a386a0",
+   "2749577f76ac",
+   "d3b223e5c7f8"
   ],
   "per_menu": {
-   "belleza": [
-    "f7003ddabbce",
-    "b198fca0accd",
-    "9bdd233ede55",
-    "221307bbb19f"
-   ],
-   "supermercado": [
-    "8d29eb8a2a82",
-    "5782a867f59b",
-    "ac37d7a62f1c",
-    "66a40b177b15"
-   ],
-   "viajes": [
-    "4f8cbec05073",
-    "c3f6c8b60e61",
-    "45e7e62d38bb",
-    "e84437d02258"
-   ],
    "moda": [
-    "0628624f4273",
-    "352886161807",
-    "da7ff3469784",
-    "17049f688543"
+    "65063378e047",
+    "d3b223e5c7f8",
+    "e8128a7739c9",
+    "f31befd54c0f"
    ],
    "tecnologia": [
-    "affc68dee5a3",
-    "4d1e501a652a",
-    "b1f6a15757a3",
-    "f091cb38d9a2"
+    "909c7acf0af4",
+    "8dd438c74956",
+    "2749577f76ac",
+    "77e81d661c71"
+   ],
+   "supermercado": [
+    "09a572a386a0",
+    "25751a3c6f5e",
+    "10ab0ede2611",
+    "8d29eb8a2a82"
+   ],
+   "viajes": [
+    "329df5397649",
+    "6f0d33a4090c",
+    "4f8cbec05073",
+    "c3f6c8b60e61"
+   ],
+   "belleza": [
+    "a2292fd426e7",
+    "fdd8522ea439",
+    "580a2d52fe4f",
+    "f7003ddabbce"
    ]
   },
   "free": [
+   "44adfbd4c278",
    "d90e45baf8f7",
    "cb5dd8c0a05b",
    "5dd816181697",
    "3dc651835f76",
-   "eb142423ff6d",
-   "9ffbb9878989"
+   "eb142423ff6d"
   ],
   "stores_live": [
-   "Adidas",
-   "AliExpress",
    "Amazon",
    "Bath & Body Works",
    "CVS",
@@ -146,16 +146,16 @@
    "Costco",
    "Dick's Sporting Goods",
    "Disney Store",
-   "Dunkin'",
-   "Kroger",
    "Lowe's",
    "Macy's",
    "Nike",
    "Nordstrom",
    "REI",
    "Sam's Club",
+   "Target",
    "The Home Depot",
    "Ulta Beauty",
+   "Walgreens",
    "Walmart",
    "Woot",
    "eBay"
