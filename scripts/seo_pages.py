@@ -97,6 +97,8 @@ PAGES = [
     # España (region "es"): ofertas reales del día de tiendas españolas, en euros
     ("es/rebajas-de-enero", "es", "hot", None, "Rebajas de enero 2027: ofertas reales de hoy en España",
      "Rebajas de enero 2027 en España", "Las ofertas reales más votadas hoy en España en Amazon, El Corte Inglés, MediaMarkt, PcComponentes, Zalando y más tiendas fiables. Precios reales, sin rebajas falsas. Se actualiza cada día.", None),
+    ("es/regalos-de-reyes", "es", "hot", None, "Ofertas para regalos de Reyes 2027: precios reales de hoy en España",
+     "Ofertas para regalos de Reyes 2027", "Las ofertas reales más votadas hoy en España para tus regalos de Reyes, en Amazon, El Corte Inglés, MediaMarkt, PcComponentes y más tiendas fiables. Precios reales, sin rebajas falsas. Se actualiza cada día.", None),
 ]
 
 
@@ -114,6 +116,14 @@ SEASON = {
                 "on": "Ya es temporada de rebajas de enero. Estas son las ofertas reales de hoy en España, tomadas de tiendas fiables y comunidades de chollos.",
                 "off": "Ofertas reales de hoy en tiendas fiables de España, listas para cualquier temporada de rebajas."},
         "faq": ("¿Cuándo empiezan las rebajas de enero?", "Cada tienda fija sus fechas y algunas adelantan ofertas por internet. Promozia no promete ninguna rebaja: la lista solo muestra ofertas reales de hoy, y el precio válido es el de la tienda al pagar."),
+    },
+    # Reyes en España (6 de enero): cuenta atrás del 1/12 al 5/01; el 6/01 «hoy es el día»; después, texto neutro (modo "reyes")
+    "es/regalos-de-reyes": {
+        "mode": "reyes",
+        "txt": {"before": "Faltan %d días para Reyes (6 de enero). Mira el plazo de entrega de cada tienda antes de comprar: aquí tienes las ofertas reales de hoy en tiendas fiables de España.",
+                "on": "Hoy es el día de Reyes. Si buscas un regalo para más tarde, estas son las ofertas reales de hoy en España.",
+                "off": "Ofertas reales de hoy en tiendas fiables de España, para cualquier regalo."},
+        "faq": ("¿Llegará mi regalo antes de Reyes?", "Depende de cada tienda y de cada producto. Promozia no vende ni envía nada: comprueba siempre la fecha de entrega que muestra la tienda antes de pagar. El precio válido es el de la tienda al pagar."),
     },
     "us/after-christmas-deals": {
         "txt": {"before": "Christmas is in %d days. Stores often cut prices right after Dec. 25: bookmark this page and get a free alert, and the real deals below will already be here.",
@@ -264,6 +274,9 @@ def page(p, offers, coupons, free, today):
         s_t = season["txt"]
         if season.get("mode") == "rebajas":  # diciembre: «están cerca»; enero y febrero: «ya es temporada»
             regla = 'if(m===12){e.textContent=T.before}else if(m===1||m===2){e.textContent=T.on}else{e.textContent=T.off}'
+        elif season.get("mode") == "reyes":  # Reyes = 6/01: cuenta atrás en diciembre y del 1 al 5 de enero
+            regla = ('if(m===12){e.textContent=T.before.replace("%d",37-d)}else if(m===1&&d<=5){e.textContent=T.before.replace("%d",6-d)}'
+                     'else if(m===1&&d===6){e.textContent=T.on}else{e.textContent=T.off}')
         else:  # Navidad = 25/12; «ya están» del 26/12 al 10/01
             regla = ('if(m===12&&d<=24){e.textContent=T.before.replace("%d",25-d)}else if((m===12&&d>=26)||(m===1&&d<=10)){e.textContent=T.on}'
                      'else{e.textContent=T.off}')

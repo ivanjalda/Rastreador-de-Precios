@@ -290,13 +290,22 @@ def us_block(lang, depth, today):
 ES_REBAJAS = ("es/rebajas-de-enero/", "🏷️ Rebajas de enero 2027: ofertas reales de hoy en España")
 
 
+# Regalos de Reyes (1/12 al 6/01): va delante de las rebajas mientras dura la temporada (seo_pages.py, es/regalos-de-reyes/)
+ES_REYES = ("es/regalos-de-reyes/", "👑 Ofertas para regalos de Reyes 2027")
+
+
 def es_rebajas_block(lang, depth, today):
     if lang != "es" or today[5:7] not in ("12", "01", "02"):
         return ""
-    if not os.path.exists(os.path.join(ROOT, ES_REBAJAS[0], "index.html")):
+    links = []
+    if (today[5:7] == "12" or (today[5:7] == "01" and today[8:10] <= "06")) and os.path.exists(os.path.join(ROOT, ES_REYES[0], "index.html")):
+        links.append(ES_REYES)
+    if os.path.exists(os.path.join(ROOT, ES_REBAJAS[0], "index.html")):
+        links.append(ES_REBAJAS)
+    if not links:
         return ""
-    return ('<section class="us"><h2>🇪🇸 Temporada de rebajas</h2><div class="rel"><a href="%s%s">%s</a></div></section>'
-            % (depth, ES_REBAJAS[0], escape(ES_REBAJAS[1])))
+    return ('<section class="us"><h2>🇪🇸 Temporada de rebajas</h2><div class="rel">%s</div></section>'
+            % "".join('<a href="%s%s">%s</a>' % (depth, h, escape(t)) for h, t in links))
 
 
 def faq_block(lang):
