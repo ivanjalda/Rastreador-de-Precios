@@ -1,12 +1,12 @@
 {
  "estado": "ok",
- "resumen": "Correos visibles: {'info@promozia.com': 30} · personales en páginas: 0",
+ "resumen": "Correos visibles: {'info@promozia.com': 32} · personales en páginas: 0",
  "acciones": [],
  "dueno": [],
- "segundos": 0.1,
+ "segundos": 0.2,
  "ventas": false,
  "rol": "Cumplimiento y Afiliación",
  "motor": "email_marca",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Radar · Promozia, Cumplimiento y Afiliación"
 }

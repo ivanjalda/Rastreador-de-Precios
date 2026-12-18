@@ -309,6 +309,28 @@ OFFER_FEEDS = [
 SOURCE_HOME = {"pepper": ("Chollometro", "https://www.chollometro.com"), "dealnews": ("dealnews", "https://www.dealnews.com"),
                "slick": ("Slickdeals", "https://slickdeals.net"), "blog": ("", "")}
 
+# Precio a partir del título de un blog («Just $58.80», «Only $1 Shipped»…). Se descartan las cifras que
+# no son el precio a pagar: «$30 Off», «Over $200 Worth», «Under $10», «Reg. $160», «Save $20». Si no queda
+# ninguna cifra clara, no se enseña precio (mejor nada que un precio falso).
+_P_NUM = r"\$\s?(\d[\d,]*(?:\.\d{2})?)"
+
+
+def price_from_title(title):
+    t = title or ""
+    m = re.search(r"\b(?:just|only|now|for|from|starting at|as low as)\s+" + _P_NUM, t, re.I)
+    if m:
+        return money_num(m.group(1))
+    for m in re.finditer(_P_NUM, t):
+        antes = t[max(0, m.start() - 12):m.start()].lower()
+        despues = t[m.end():m.end() + 10].lower()
+        if re.search(r"(over|under|reg\.?|save|extra|up to|w/|with)\s*$", antes):
+            continue
+        if re.match(r"\s*(off|worth|or more|\+ off|gift card|credit|back)", despues):
+            continue
+        return money_num(m.group(1))
+    return None
+
+
 
 def engine_offers():
     log = []
@@ -344,8 +366,7 @@ def engine_offers():
             continue
         price = money_num(e["price"]) if e["price"] else None
         if price is None and f["kind"] in ("slick", "blog"):
-            mp = re.search(r"\$\s?(\d[\d,]*(?:\.\d{2})?)", title)
-            price = money_num(mp.group(1)) if mp else None
+            price = price_from_title(title)
         if price == 0:
             skipped["gratis"] += 1  # lo gratis va a su propia sección
             FREE_FROM_OFFERS.append({"id": uid(region, e["link"]), "region": region, "kind": "muestras",

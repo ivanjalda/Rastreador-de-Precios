@@ -1,248 +1,545 @@
 {
- "generated": "2026-12-09T21:25:37.424367+00:00",
+ "generated": "2026-12-18T05:39:34.143205+00:00",
  "news": [
   {
-   "id": "2ee14a014a8c",
+   "id": "d5f0292882bc",
    "lang": "es",
    "kind": "consumo",
-   "title": "🍅 Hacer una salsa ‘ya es un lujo’: se dispara el precio del jitomate hasta 80 pesos el kilo https://mile.io/4lFlKlb",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcUdJa3R4YkZhWjJHWXQ4elBSY1VVUVlJdUxFTXFZTExxR2VSRDhVaTdNU2hYMmpGTVBrUl9WYmcwUkc5bS1ldklWOFllSktCSTV2MGd6NXd0aVBpV1RhNXBjRlFHU1lmeUNDQldoc25KTTJxMHdDWTB5eFE0WmhEZmI2Yjh1TGUtMUJXMkJTVWR0TEU3MXRYdHlIYXNuWWZOeEhoclNjNk11OV9QQ2VMRmg5d2NYam9McjJpYjNFUVdVeHFrX0ROekozSnJWRUF4dXROMnNDSk9xTWIt?oc=5",
+   "title": "Precio de la luz hoy, viernes 18 de diciembre, por horas: el megavatio experimenta una gran caída, aunque los máximos continúan por encima de los 200 euros",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOUXc4V2w1QzFhUUIwVi1OTE1UeDhDdkplQkhjMlJZMGx2ZE1zc1hmaWxhUFltV2lCdEVpMUtPWlZTODdiZHlNUGlZUFFJb2R1S0NJTGRJM0llSndnSjRpY29QSkFuUFBaMTNtdWlOQUc4bHEyOW0yTE9TdnVJbHZoUG9xblNkVDZvSUgxcHFia3VnZG4tUHlEVWNmaGF4YUx0NE5QN05nLTNORFBIRnhDcE52N2hGck5tTmV0R3Q1cm5kelVSY2tSX3hFWEZLRDFERWNjd2hjOV9pXzJHSGNiTDh2MkhQSE9jRFRIZ2JMUm1PRnhodVg1TXNWUGQ4UUQ1bUFQVnItdHpFX2VNQnNPQTRfOTg1UGlxUE9Z0gGvAkFVX3lxTFBiMTJfZUhwRVE3WGMxdFBHcUx3RTBYaE1GM2RoYld6cmNsbHc0M2Z1UjZUdWNOazJqV0F6c2hIUDZ6bGZlWHF4ZTJYay1yNHh5VkxidWl1S01VV3l1ZjN0MVkxX2JXNU9tZjFFaF9zQTVLVDlxWmZScEUzbjNDZ2ZjQkJReWhGWk8taUxmb3JqY3hSZWxGbWctdFc4bmVGdmVFaERFb3JrZmNLLUdyQVlCQXlWeUJMTjZHU0czZFpnU21tbmh4R0x5dWlsUXB3V3g3eDRncENCMEtLb1prU0hENXhrc3p5Yjl0cXlSRmtpUXI4UHZlbXhIdGlrbDBYcDU2OFlta1F2VFU0M2Q3c2RwbHlqU0N0SnVuTVAwbk5wcVRZZ0hVN3A4bnBYZVdlVQ?oc=5",
+   "source": "La Razón",
+   "date": "2026-12-18T05:05:16+00:00"
+  },
+  {
+   "id": "d681ba377054",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "11 Things We’re Skipping From Amazon’s Super Saturday Sale—and What to Buy Instead, Up to 90% Off",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTEczbXYwRFFWVnh5d3M5YU8xeUd0SHFHcWx6RFZZWDQ3MGo5RGxIU3BudTNLczB4cllRZXVUb1FmUjRXWTJVd012UnVpX3VYb0IzeXVVRjhKa0phZDVVUnlEVGc0ZjczSXo3dUJ2SUhyRk1XbFVtdjB0el9mTEp4QlNtMFpoRV9HcVFLZXpFZ0w5UHM?oc=5",
+   "source": "Travel + Leisure",
+   "date": "2026-12-18T05:00:00+00:00"
+  },
+  {
+   "id": "520f9fe4f97e",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "Steam Winter Sale 2026 – 50+ Best Game Deals",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTFRyM1RxNHR5VUZ6aVhTQWZsOEpzOEZpWVViWkJxX1p1cEFnNWs5VU05TXdLWWRGRGtjYmtpZ3Y5WXZCSU9PX2pUMklFYktuQXFkc3JMUEdFNjcxUV9iNWtUNkdSdkxsZkYzVE93Y0N1OFhyYjF3VEY5RmFuMlY1U1JnWW01NmVEd2tVdg?oc=5",
+   "source": "KeenGamer",
+   "date": "2026-12-18T04:39:46+00:00"
+  },
+  {
+   "id": "51ac4193ed8f",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "Los mejores juegos para Steam Deck por menos de $10 en las rebajas de invierno de Steam",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaEpGaW5OczRHWlhfTk50VDBnWVRhYW9lZWlmZl9FZ3hwZEZ0aThaU0FTYmFXNUgxSUM0dmI3WjZZQ25TYmpLdE1Sc3FlTjVuV2RZc29pcFZibEQzbkhybHhkTGpNYU5RSktQTU16blN5MWQ5Wk1kRFBIU3NsMU55d1QwYlZQdnUtNTlDNU1DZGpLTGVrUEtEcWJaR2NiZFZLX25EeE1XcGxtWXVqMHNVY3Q0clUyMzNMWGNzcVJYNjcxVmVoWWtBQ1dlTQ?oc=5",
+   "source": "Notebookcheck.org",
+   "date": "2026-12-18T03:03:36+00:00"
+  },
+  {
+   "id": "98c67935b081",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "Amazon Just Announced Two Last-Minute Christmas Sales",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDVPR2I5amNaQ3VuUlZuMGpjbXBYNlR1bjNJTXVEWmF3bVk1YUU4WURlNVo2b0ZJbG1lMnVWbldwX2hvbXVEVlk1QXFTak5Oa3ZhRGJINV9fcU9KeDMwNTBQdDFBdmMtWFR1VDdyXzRIT003VlJtajNoQjVyaWt5VDd3SllLM2Y0XzRxTkR1dWVvSjg?oc=5",
+   "source": "Lifehacker",
+   "date": "2026-12-18T02:59:40+00:00"
+  },
+  {
+   "id": "7f4b2073f870",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "AirPods 5 deal: Apple AirPods 5 are down to $89 at Amazon",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VSERSaC1mZlBoVFdoUE0xZGljRHc4SlhuM2VPcl9NN0U4R1BycGp5TURBTUdnVFFSLVRVQ3NCZlYwcmVwSHl4RXlYdFlUd0NGR1hyUXdDZHA1TDZNWnpyS1d3?oc=5",
+   "source": "Mashable",
+   "date": "2026-12-18T02:34:42+00:00"
+  },
+  {
+   "id": "4624035205da",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "Código Promocional AliExpress: hasta $830 en Diciembre 2026",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcGtLa3ZhYldmX2VvY3RncXpmUEEyRXFXYUczQ2R0YXpzSmtwdnYzcHhCckdRUHBQbC1rbVk5TDdPbmh0RG5xWWhqaDFlN3UxRi15OEJRdHkxT0hRRlU2UU02T2QtMFlXaE1vakxGWDBlRl85S2J3RG5tVXpxeUQxTDZwV1RJMEg5?oc=5",
+   "source": "El Universal",
+   "date": "2026-12-18T02:00:25+00:00"
+  },
+  {
+   "id": "580a249a17ad",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "You Have 3 Days to Shop J.Crew’s Last-Chance Holiday Sale: Save Up to 68% on Cashmere and Luxe Gifts",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83ZXEwT1JobU5BTXdlVGx3SElVaWhZWUVqTm5HbDVLRnZCUUVFZnhUQTBsWGh5ZzZhc3BzV3BWVDNQbnl5bXBYclVPbjZPY25HdHlSUTA4ZkJoSUNqOFlyeGY2aGJOWmZOaEc1SmlBZ29ldw?oc=5",
+   "source": "InStyle",
+   "date": "2026-12-18T02:00:00+00:00"
+  },
+  {
+   "id": "d6268e0f90ed",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "Familias de Tijuana reducen compras navideñas por aumento de precios",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN3gwRXFJTDJOaGhYTkpfaVFIek1sbTkyNXJDdjBoUVJvUS1lWkhZWnh1MmF0ck5XYzA5Y2I2OHdRR3o0RWdHTGVNTTJiSTBTaEZTN210R2hJS0JGODVKZnFWTGJGNUhJdC1sUmpIVmpZZ0FHTG1uRXlXZmJRYTVPOTM5YWVlMVRTbGdMM1AtX281VUtXc2xVRkNreWlYWktpRk80U3E2RldEN3Nha2F5Wm5hc0FVUjV3YjluQWVNTzhvZzlFT3B3dXlMdXNKaXM?oc=5",
+   "source": "TV Azteca Baja California",
+   "date": "2026-12-18T01:52:40+00:00"
+  },
+  {
+   "id": "d7d1d781c1d5",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "Dinamarca registra la mayor reducción de precios debido a que el coste de una cena tradicional a base de asado de cerdo ha disminuido un 31%",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTzZUMmpPVFhqMFhLM250MEJlejh2SU41VkhBVW41NjJjZXB2ODVTd19CeGc5SENTdHJJLTJuVmNwaTVyU0M4Y1MtUlRheHREakJZX2x0c2p0NkF3cnFoMFZaY2xYNUltdWpoOHNKX2NSMEY3N3BJMUdMNU1CTk45TWtnY2NlN3o3eHlEOHZDYVN1Y09PUkJrenloeVd5TGROQU4yZ0NPSlRacjg2T0c1Y2VfTlZxaGtzMmhKTVZZOXBHU1ZNSXh5bnRzLVhvMWpwREt2UDR2eUw5VXZRWlhwazBFWQ?oc=5",
    "source": "Facebook",
-   "date": "2026-12-09T21:12:31+00:00"
+   "date": "2026-12-18T01:19:29+00:00"
   },
   {
-   "id": "002372cb46b8",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "Worried about an Uncrustables shortage? Make your own with these sandwich sealers",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRVJGUko2QjdvNFIzNVNXSEExY21UR2NOLVhMRXlpNzBZU0pIUjZaclBDU1N2REc0c25USGVyb0VSMFJOUXlzWHJoekl2c3pXdkNGdlBIZk9FZUtRaXBDU0d4WDJkNncwTjBQelhCU09qWDF0LXpYRVBaeG9jVXdxalF2WmMtT2ozdVI2RFk1X0JOYkI0V0E?oc=5",
-   "source": "NBC News",
-   "date": "2026-12-09T21:10:16+00:00"
-  },
-  {
-   "id": "44011563ea89",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "6 ways to save on Christmas gifts when every store is charging the same price",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnl0S191ZWNsaUVHVDVDNklDM1J4SXkwMWFWNUVHaDY1WVdDLV9oM2ZmQ3BNNVdUQUQzamdOeFUtejJaUVl1bUZ2YzRzbjBmejB1d3FTS1Q2OWJXbzlvczFkbVBkNTkzOWNGSjZDa2g2UTdYV2xBT2tFemJXNHFqazBXcGphR0ItcmRIZUt5VDM1bVJKY1k1TnI3VGNIdS1jS0RUeDVkanVGOHpvNGdxajJSUlJ3N2lxME9VQ25MOGdpN0o1?oc=5",
-   "source": "ConsumerAffairs",
-   "date": "2026-12-09T20:57:12+00:00"
-  },
-  {
-   "id": "5f9dc4f476d9",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "These Gap deals on hoodies, jeans and sweaters just beat Cyber Monday pricing",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNVYyLW1DMGVaRGRqUlJrRjNrMk50Y3lPY2pReXlhRkJSaXQ1UXlqZzVCZ2ltNWZFVVlSZVpaclhhZEtnREp6dTBRbzhySjlMNGJadHl4NDZkaU1NOVhkVHkxalBRVjRYaWxkbmpvejVrTlh2OEZ1WUtsU21jOU1hekxNZEYycG8?oc=5",
-   "source": "CNN",
-   "date": "2026-12-09T20:49:00+00:00"
-  },
-  {
-   "id": "af872aeeaa8f",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "Estella’s top pet deals of the week: Up to 50% off Furbo, Milk-Bone, Blue Buffalo, more, deals from $5",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNektkUHE0SFZKLUtIYUR3MkY0ck1VQWg2YWlHMEhkeWRxNXJvZWZnUVJFZjNjQ185NWVRNGZWdHhSNjFYNXlUajcxekNUcWtVeEhHb2hNMThsUmNhcHZpTWVzQUJudFVEdzlrLTZ4WGRYYzlIYzFsZHV5VEpLeERtam9LM3RNSThHOW42RHlJbXRUMkdleC1xRjF4YkxqR29zR2NLQzZmNA?oc=5",
-   "source": "9to5Toys",
-   "date": "2026-12-09T20:39:00+00:00"
-  },
-  {
-   "id": "0381d09d1eb8",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "Gasto de los hogares en consumo masivo cae 1,1% y pasa a terreno negativo tras años de crecimiento",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVmtKcUNocFFyamRVaWE1aGxjZ3pSVUhGQVpJSHp1NnlLOHpQZVNqRHM5a0h1dlZMN0dQV1FabGNST2hNTDVMT2NvYTh2SmdTWHRObDlWQ2JkcGdZZzZfT18xZE1xQ2xEWXVBNzF1ajRRZnNvVjBxVmNTS0hxT0RwcHlDeHFieTlEWUVucjBhZ0dMMEpFV2hXdXpPOVRFZEVDbERSZGE1UzRfejA0czdfQUNSVlFQRmdGc05SaUh5aFlvei1QVnE5dGlB?oc=5",
-   "source": "G5noticias",
-   "date": "2026-12-09T20:04:37+00:00"
-  },
-  {
-   "id": "0374e0be23c3",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "¿Por qué está caro el kilo de jitomate? Precio y dónde comprarlo más barato",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ0JHQndYQ1J2bmVxSFZ0Q09NT1doblFmMEF4MWpHczN5c1dmVmJfdGhQMlhIUHNkbVhkTFlONTl1dXZtZ2RyMDNZX0VuRHoxeUZEaDNMb1c0Y0dqMEpnbjB0ZWdKZ3NFWmRDQUUxb2pYX0ZHVzBGSGhCMFluc0FEU29FbGtKX0tITGx1T1NJU0IxODVhZnhmVzZYUWdVYlM3N2lHeFpsQ2ZqOHVnbzRSMm9ZZUI2c3l5SGQ4alQ5MUNOXzRQNWh0ZS14WQ?oc=5",
-   "source": "Reporte Indigo",
-   "date": "2026-12-09T19:49:51+00:00"
-  },
-  {
-   "id": "f1f510344b2c",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "I found 20 beauty gift sets on sale at Amazon for the holidays",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZkhtdjBZQmNCY2dZUkJQS3hpanNLZF9lSEdyZF94VWhfMGhZSERCVkdTME1oWlFTVk43Q0N4NkdybFRlamt6U1J3NXFqTFJULWhxUURGNjZMYXQzemRPZWtVT3RZZk10VVcwS1k4QzFMLXlEQ3hFcVlwaUoybVYybWVoamxjWGc4b0k2NkM1Y0N1ak9BVElFbTNrUUxENzlYbjlpTFFEcjlZZXNCbHRqU3VvYmtETGM3V0pJ?oc=5",
-   "source": "USA Today",
-   "date": "2026-12-09T19:47:00+00:00"
-  },
-  {
-   "id": "4a18a0fd0e98",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "Optimiza tu consumo eléctrico en Canarias el jueves y paga menos por la luz",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVFpiVEl6cjRZbEtkcnJVQVAzMnNNZXFnR21Pd0xEaV9nMnpCZzJIUWQzQVhuNC1kNFVPM3pKd1gyVWMtN0dtektWMWZ0c1dfTURfLUhSY082ajZ5WVYtSXdtVVlEbm9DTWk2azdjSlViU2lkQl9LdXVpYTJsb2hWbnFkOUM5c0xqYVBYUjg0TnRXY2R3ZjFSYU00X0t3TzdPeTZ5VHZxall6b0pncUM5c2JBaTE5NzQyZmfSAb8BQVVfeXFMUHhnZ2NzREx3V2NsOGM0Rm1DenY3Z1ZiX1I0WkNpTTE0b1hhN1N2ZHlSczk1bTJaS3F4alItZnctLXljWWk4LVhyUS1HZTNoSHNYblFBNHFJLVFuWWdjTHBMbzNIdU8xN3Y2VDVPdjdQbjROVHdzbGR6bzBaT3VjMzBQNkJPUThOQVVwTW9Vb3JkbUVMRVFXaEl3dTFYNW00M29SQmxGTTlPUlU1dms2NllVVVowZmNKdmRpLTFzLTA?oc=5",
-   "source": "Canarias7",
-   "date": "2026-12-09T19:25:13+00:00"
-  },
-  {
-   "id": "7a30e18a4860",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "En Santa Fe habrá una canasta navideña por menos de 8 mil pesos",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbjdDZTNwZ1Q1Y2Q0RGx3eUI3Q29rTUlra2pmeldMTlRweWJXVGxSSUZjM25pd2d2TkJrZVVNMHhKMlEtYVJuNWFudU4xU1lUTmtWX1Y4Wm5XRVBwYklXb0pGRWRXVEFCWk9iY29tSjZtVGJJeGNPa194TVZFYUVkX1M0MVpwUlU2VDlydTFiSWtQMVl0azlsdktWSFdsNTA1TjFEQ1ZR?oc=5",
-   "source": "Página|12",
-   "date": "2026-12-09T19:07:42+00:00"
-  },
-  {
-   "id": "8f140629b5a6",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "Upgrading your iPhone? This OtterBox deal could save you money",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbnZzckZKSzlFQVphNE5GVE5NOWcwblpqd3pCaHNTNkZldUJnM04walYtSWlEekxJVkNqU3R3Zm1yZHNHMm5XZVhWbjNhRUI5b3RiN1UyMjRWUkczQzlMTm9udElnWmE3VG41Vkx4eE1xa3lKalMwa3J2RGpHQUJTTHdCd1lSMzBnQjNpdU9DVEFrSFMwWUpHamJGd0w0WkFlZlZQb0hCVzZic01tRHhmN0J1M1N1bjl1?oc=5",
-   "source": "The Tuscaloosa News",
-   "date": "2026-12-09T19:01:00+00:00"
-  },
-  {
-   "id": "f1a168cff98c",
+   "id": "7684c899d2fd",
    "lang": "es",
    "kind": "ofertas",
-   "title": "Cinco móviles por menos de 200 euros para regalar esta Navidad sin renunciar a una buena batería y pantalla",
-   "url": "https://www.compradiccion.com/moviles-y-smartphones/cinco-moviles-200-euros-para-regalar-esta-navidad-renunciar-a-buena-bateria-pantalla",
-   "source": "Compradiccion",
-   "date": "2026-12-09T19:00:54+01:00"
-  },
-  {
-   "id": "61573bb201f6",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "Velotric 70-mile Breeze 1 e-bike hits new $1,599 low, EcoFlow flash sale drops 800W alternator charger to new $209 low, more",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmZpUWhlZWItZ1ZjZW9rQXdrem54dFBRanhzSjZSTXpBV183NFdQUmZVUzN5ZVhpTFphdXBmVzBtaWdnQUxIU0ViYjU5WldWdG5URUszLUUzUUtkYzhwaUtqVUVFUnRObVBzNlY2Y3U0bEoySUpSZUZ4QzJaQ2RVc1RkOVVrSVVMV0hTQVpudllkSmIzdmlIVHdkRUowRzdNWkpucmVtaw?oc=5",
-   "source": "Electrek",
-   "date": "2026-12-09T19:00:00+00:00"
-  },
-  {
-   "id": "64de72c31f07",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "Upgrading your iPhone? This OtterBox deal could save you money - Corpus Christi Caller-Times",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ1hmcU5iOUFSeDI2aGtvczZrbkhJYWtKaVpQMXB6SEQzN1NfTnVlVTNkSHFVNDdjbGotVVZrcFRDdEJZdE5HdnN5NUlNQmhhNTJXeVlJM2tFcl9yeG8wOGtSMHA3SEZQZDNtNnBlWkF4SXpSX1EzdXNkTm5Wd0x5N1VaOVJxSTBYWHk3Z3NsNlNMU0VBQmQ1ZHVwM0lDbHg2Tld2RW4ydV82eWJpckE?oc=5",
-   "source": "Corpus Christi Caller-Times",
-   "date": "2026-12-09T19:00:00+00:00"
-  },
-  {
-   "id": "a4d205dd844a",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "The Big Four gain consumer confidence but risk falling behind in AI",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaWgzcWJ0UlFhNkM3QURnTG1vT0Q0QngtQ1k2eXJiU2JtRUJXV0d6b0IzaWFLcjJMZlp5MWc1eDRoZG9jR01JQURDTFpDWk9yVm1jZTQwOEVReW9rWTNmS0FYSEZOQU9TektqNUlPUkpfOFZLYXNaTGkxcnFURUgwQWU2dk0tYmRKM3FfVVI4Q0pCMEg5aUk2X1BqOVJFeTVkdHFfTnp1c3BLcTFpa1dHUWZQLXZoMmY2?oc=5",
-   "source": "Aftermarket Matters",
-   "date": "2026-12-09T18:59:33+00:00"
-  },
-  {
-   "id": "8b43cf1c968a",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "El precio spot de la NAND TLC cae casi un 27% en dos semanas y podría abaratar los SSDs en 2027",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWmxnLUVXY3ItLXlJeDlDR1JzaUxMU2dTTUk5aFBjSjBjR190WkZDODB4X2lKQ05kMVFnd1E4ZXE3YlZKazNKRm41akdsMFZqRDhmTVpIRzk1OW5BWXMyR3BHdXF4TGdSTHUxZGxiN0d3N2NoS0Zzcm5BbWxaY3lkYkt2OVR5aHZrU2x2NnR3ekF6Ry10YlVJcUFHblZWRWJCQ21MaGNyNEtrZEFnOWhvWnpzX3JBUlNnY3M3eXZ5bjgxRHM0b1N3?oc=5",
-   "source": "Fanáticos del Hardware",
-   "date": "2026-12-09T18:56:46+00:00"
-  },
-  {
-   "id": "189870e4818c",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "Guayaba en México: Profeco reporta precio promedio por kilo; 20 pesos minimo",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTkV4NjZJOVZ2MU5vQW9za3psQktJMnUzOTd2Qi1sejJRbzNtWUpjU19qamNZYWxpQlVmOUUtUXMwRUFoaDFmMDllVG4tOWJzWVF4d2Z1UjlZRE1LLUVJeEpnclNGOW95T1BIaFlDNDBjUU1VcU12M2YyVk9oTHNJR3hRcUlXVzM2Zm9sa18xeEViOEY5cVQ1Ul8tc3c1Y0FWZWpJR0VrUi1EbV8wdWd2R1p0cjRkVFdjOVVsOXBrTQ?oc=5",
-   "source": "La Crónica de Hoy",
-   "date": "2026-12-09T18:55:52+00:00"
-  },
-  {
-   "id": "f31926d4e75d",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "ASICS Gel-Nimbus 28 running shoes are on sale for $40 off",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSlVvVWRRVXRmdnRKRmZhY1pRNXAtRnZ0VVpCSjRsV1FQdnVDcmN6OFZSMF9sa1A5bFVYTEFwM3Nxb0ZOMzhBZW5qa0Z5OE9OSDhkeTNxNHJHLVM2ZHNuRF9sS0FzTjZXTlBqX1BiaUlmT2ZuMnZGQzB1Z0RpWXFpc3dDNW1kVkh1bWQzMWxiRVZTeFBCdnJHRWlTdHpZUDdwaXNDSDVmZ0ctWDFuNzFrLURB0gGyAUFVX3lxTE9KVW9VZFFVdGZ2dEpGZmFjWlE1cC1GdnRVWkJKNGxXUVB2dUNyY3o4VlIwX2xrUDlsVVhMQXAzc3FvRk4zOEFlbmprRnk4T05IOGR5M3E0ckctUzZkc25EX2xLQXNONldOUGpfUGJpSWZPZm4ydkZDMHVnRGlZcWlzd0M1bWRWSHVtZDMxbGJFVlN4UEJ2ckdFaVN0ellQN3Bpc0NINWZnRy1YMW43MWstREE?oc=5",
-   "source": "AL.com",
-   "date": "2026-12-09T18:37:00+00:00"
-  },
-  {
-   "id": "46f27e430e52",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdGNRMUJfcmxKWHRIQVhqR1ZMdUZkRG5UbU9NMFlLMkxlVTNrMll4S0RIejZnRFZqWmt1Z0ZhaU15SmdFODhMcG43TU95OFlKcWhLMVhWdnZyLXNISFhRUGdMLUFkcy1udjdZRVA2SXVBeE9yU3RYTDFVWXVBSmp2ZUxtdUI4ZEtsT21fWkpZZ090emZTQUlocGNqQmM?oc=5",
-   "source": "The Verge",
-   "date": "2026-12-09T18:31:46+00:00"
-  },
-  {
-   "id": "c340b8700ca1",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "These fake Christmas trees look like the real thing and are on sale, starting at $52",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSE51NDd6d2RrcWVXX0dsT3RuQmEyWjZpQ0hHLXVSNDh4NDBzTkpIdFVYOFJkc3lNeHl4ZTczMnZrb1ZZQTE4bEdGOEZuRGpMUHFOYnJ2ZGVjX0JBYTNHa2lnYUtSTVVWOHljMzZ6MDZZR0ZHZVRVQ21iS3FhTFAxd3lTQ2Q?oc=5",
-   "source": "CNN",
-   "date": "2026-12-09T18:30:00+00:00"
-  },
-  {
-   "id": "b66304fc0f0d",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "Precios en Navidad presionan el bolsillo de los estadounidenses",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM1h2VEFRT3RaSmVKam1iR0Fvb2N1QWt4d2FySHB4QWdnaDJ6ekVZUnphZ0FKUTE0QUg3UURnNE90TEE1YzN3cHROSFhNU2JZQmpISDQtLWhaZVNYWG5SMDk0ZE9JRWJKZVl4b0tFRnVQc2tEbDdISTdwVFB0QjBIQ0JZbEQ2ZllLY1otYmt5YjZsZXZIQi1wNDVJMmZrVm1ZRUVreUJLcETSAa4BQVVfeXFMTk5HLS02SzI4cnUzVjAxV1BuanQ5c0ZkVlBpa1plZThIakg3NDFHSGc0b0kxX3p5RmVMaGNCdl9sbllNcmo4c0FWZ2prRXE5UmQtb0F6Z3BURkMzMzhmVFBvZkE4clF4U3lDVzNLbUhnanhWNGpFUUJuQmttaE53Qy1uT290blkxU2huRndCblE1S25SN0YySFBtN0dqeVA5aUdwR214Slk2M3p4a2h3?oc=5",
-   "source": "Diario Las Américas",
-   "date": "2026-12-09T18:27:00+00:00"
-  },
-  {
-   "id": "360a8759a226",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "El 78% de las empresas de gran consumo intensificará sus promociones en 2027: qué cambia en la cesta",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYWZ2Yjd5d1lCOWtxcmxLS0FKNF9pZWh4dzNyQ3FaLU8xZkdsSVJ6SW8yMVVhd08tUl9tNTZQTGtTOXAwM2lFQ2N4MEplYjlTOG5vcWh2dXZraG1xUjV1LW1GRzBhaEVjUkdiYk1ZXzJLUy1kdW1Jamh2T2M4YUZsLXZPRTkyZw?oc=5",
-   "source": "Merca2.es",
-   "date": "2026-12-09T18:23:42+00:00"
-  },
-  {
-   "id": "dda56c59345f",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Código Promocional Bershka: Hasta 70% en Diciembre 2026",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVzZOVnZqblRHTW9ub3ZDZmxWSlBtQy0yUXQwR1J4WktJbUpQMmRlYlF6THpCWF9haDVxTlVxVC0ydUtfT2VZbEFucjM3dVJEajZiVjdhZ0JTT1ZqbUt3VlEtSjFDVGxrdno2OEJZejdxRkRsRFpiRUl2NmRuRXV1SWN3?oc=5",
+   "title": "Cupones Liverpool: hasta 50% en Diciembre 2026",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOEZrRDd0Y0pTSzQydFJjZkRGdzdTejc2M3M1UW9XZTN0alNCc0M3cHQtX2xhTU95YlRteld3MnE1QWtjbzF1aWY4bGtBYk1ULXJ6M1ZuYkJBS0NleFZYaW5PRkZfOXBwZmFmMDR6YjV6RjJQNlp0ZXNfd21raDBxUV9mMFFWdw?oc=5",
    "source": "El Universal",
-   "date": "2026-12-09T18:19:48+00:00"
+   "date": "2026-12-18T01:04:32+00:00"
   },
   {
-   "id": "8f53b9b3a51b",
+   "id": "cc81987f506c",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "CFK Winter Sale 2026: Up to 80% Off on Steam and Switch",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVFk5QWVncEsyRHlIQlkzbFJpY3RzcXF5X1U1LXlLNWVsTEszNjV4Q0ZsTmxWbjhIU1czb3FTQXd3WUZYZzlpT090bENtZEszZDN5eW9EWDlGdVdJZlg5SjdKaVV3OFgxVmhBajNfU2g2WmdMQ1BETUtvUzBwbjRJaDQzZGd2bWhDNlVQcDV2RkJMRXp1eTJ3MHFn?oc=5",
+   "source": "KeenGamer",
+   "date": "2026-12-18T00:56:55+00:00"
+  },
+  {
+   "id": "0a6a327c4eae",
    "lang": "es",
    "kind": "ofertas",
-   "title": "Llegan las Mega Ofertas Amazon 2026, estas son las fechas, descuentos y cómo aprovecharlas",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYzlKMW5Dd3JFclBicng4U2JSQ0x1QVNub0FHaFNnbXV2dXZyVEFYUkkxc0FILUp1cml6OTRpM2FkU1kyaVdsYjMtRVotMDd1UVRTSkFxUk5sMUo3VWZtQm5MUXlwWjFzclhWV2FKb3NPRXBvQmctanJ3bW5mZEtpRkVVZi02Y1JBNE1qWlVHbHFkbjZPSnRZX0Q2Z2p2bjQyMFRUMklvaUR1V0ZHcGhwY0prVTVObFI4bE5ZcFVQYk93QkhOSE5xYXBSeDdDSmtwRHJtRGVB?oc=5",
+   "title": "Gran Barata de Invierno Liverpool 2026: cuándo empieza, fechas y ofertas que encontrarás",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMElONVJfLUVKaDJvdVNLREdZSzUyXzVOZU84WVZnTDJLbXJIY3hNOTZNYWxtMEd2WTBmUHZVcjVMc2NROVo2b2tRNHlXXzNVcXVjRGJRbFZNYXFHM3lQMmtvc05jc1o5bHVWSm9jQ2hLRHNkWkg5TDNCM0s5dFphMC1hRDFlY2lic0pmbHgxQjc4eVEzcmZoc2JDcE9FMG95OHBoTHkwb3ZiaDBmdWlsN3N5SE1VZUUxUTdqT2VlNG1uMXJvWnfSAcsBQVVfeXFMTjFabWRUZlA1cFRlbko2czZGZTV1U2gzWTdCN2t4Wjk5MFhhNXZaem8xcmEycUlzNmlmX3hKNUhxekJtMHBDZ1h4STdSNjVxdzlIQ09hdHFER2FOOHViVzl3czN2NmZWTENQRXZNNTRLOHZkSU5reWs0TURqeGFxRGxfNjBtZlBVTFAxRlRMcEZXS05iYjNEcE0xVDdaWDNLT283OTZ0NE01U1hyTENNSy14MGNhdlFyLWs4RGxpT3piem1fMWtla2ZaWHM?oc=5",
+   "source": "PostaMx",
+   "date": "2026-12-18T00:35:00+00:00"
+  },
+  {
+   "id": "0e56bc035a09",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "6 underappreciated games to buy in the Steam Winter Sale",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM3NaQ3lCdjFJbDFkaTNiUzNlZVYtbWRWVkdTdmpmVkc0ZHhuakFlWHVRYUplQ2IxYnVienkwVk0zcl9yNHlEbFVlczhqMlk2R0FUZi1JQm5COUtQM1hnN0s5U0U2c0Y3ZFF5bzh1MFdCQUU1M1RUT0NqQ2h1aHQ1LW1neTZUMDdTc0dFZXdfSm0?oc=5",
+   "source": "PC Gamer",
+   "date": "2026-12-18T00:32:01+00:00"
+  },
+  {
+   "id": "5d7e6e2566a9",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "Gran Venta de Liquidación Suburbia 2026: mejores OFERTAS, fechas, horarios y cómo obtener un descuento EXTRA en celulares, pantallas y más",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQYnNQWVZjeU1ycmZ3NHJpN3NPY2w4ZHQ2ZF8yak5FODI2Mzk5enJXdVFLX0c5NGYxR2JiRlZXS0IxS3Rja0M4ZjFrWnIwZ0hCc19qcWZwaGlYWUVQNUpUdkZoX280WE1xZkJ4R1RzVWk4UVRWTV9LZXhMN2tHTVpoQURhX2J1ZGluenFqTXpzdmZUSGZoR0EtZm1lQmpQbVZyYTlJcEYtcDdqT0pvMEpWbTk0ZC1UUkxlOVkyRkZWaGFnTFdZZ2k1YVlGQ0ZzMGtrTzB6dkdxVFI1LTB3akpRWHhBc0dxOS1Hd1l0eUV6Y3hJejJSVTBiY1dvNlU1ZXppVTY5S1JFdw?oc=5",
+   "source": "Eje Central",
+   "date": "2026-12-18T00:28:28+00:00"
+  },
+  {
+   "id": "9d6d35ce1dcd",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "Código de Descuento Innovasport: hasta 95% en Diciembre 2026",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZXhmVFY1cGtGa3E2MVRHOWJ1WFl2S1RhNHpTNjZxSzNsODdvUW1zYkROd1dOV20zblhCcURpR3MzWXNBc0JLWG5oOXJBQmhkZ0o5OUM0RHdsUkNnN2ItWGgtYkZTTEtSODljdEx6b3lzZEhHMEkxNDRRLWhFNnNqenNrY2FNUHdm?oc=5",
    "source": "El Universal",
-   "date": "2026-12-09T18:17:55+00:00"
+   "date": "2026-12-18T00:28:23+00:00"
   },
   {
-   "id": "8c372cd98829",
+   "id": "319f62ba3a79",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "‘Impressed’: Up to 70% off early Boxing Day deals",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSHZDcTJxMmtMZzd5ZGJ3djNabTVxMWFKY1ZvUnpiSEUwSVBETG5zTWJhb1h4TzIybEdQNXcwbVRSTE5nN1pjT04yTTJqYmJBR056LXRtVkl4bHBEY0ROa0tJamJ4ZGp6OGlOTENCcFNLaVhLYmQ3MlpxbWRGYlpBelhZS2FSMjN6YUFFZ08xazJzOHhLaUhqekJxZGhQdE9maTlxYkR3RldfOUZXZFE5NENFNkphVWs?oc=5",
+   "source": "The Courier Mail",
+   "date": "2026-12-18T00:10:06+00:00"
+  },
+  {
+   "id": "e20baab3a970",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "The Best $20 Or Less Games In The Steam Winter Sale 2026",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeG5UeUR5MTNWQ1hiYWdrUDNWc2RpWGExSjJSTWJyeGxJWmNfWmppVjFWSkpmTHNuYXRjdzMyU2FTZGt0MktST3BKalNLVWYzbThZcXhobnpPQjAwY2pLb1dqRzdGTDVxaFNUdmM1eld4aFJOZlRaUjZXOTNFSjVZbVB6Z3o5UVVvMkJveHVuZEg1S1hPcTNmemxvQWxMcWsz?oc=5",
+   "source": "Kotaku",
+   "date": "2026-12-18T00:00:16+00:00"
+  },
+  {
+   "id": "4936e4670a5f",
    "lang": "es",
    "kind": "ofertas",
-   "title": "Feria del Libro Ricardo Palma se despide de Miraflores con descuentos de hasta 50 %, promociones y actividades gratuitas",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeEJyeDBwV085YkRKdHRKU1RnZXNBZmVjbzdQS3R1MW5UV0RPUWxYMF9rVk5INnJOOG1OcWxzdEJQZV9pNHhXZTk1N3N3OFVqY2ttVng0V2ZYUFpCVWZWM3kwSnE3U3hBQzAwNXp0bUd3US05RmhQUVhjTV9IQ1NmNWhQYnU5TXMwaDVIZmZDVUctWGE2ejh3enZ6S0hBYUJPVzFyWFZoeXdrZXVxNVk3Yms5b253Unh3bnJvVElualNIRUJuN0xkdktuakdVeE0wNkRxdEYxVzNZajJJVlVOSkkwb1UyVE1vNUVLWGV0ONIBigJBVV95cUxPc3ZfLUNIUDBXMlZGTE5XcTdqekxOR2JlbnpWRllQc2piYWdVVTFlaHpsdm9uLXozcXp2cDFoYlNsQ3RQSTY3LVNYOEhjOXRmYnBKX01ORndhWC1JYlcxdl9TbG4tX0NNWEpsSzNTSEZyQ1BpaWZ1a1RfUW1qb0toVVpHWktkaW5ZS25abUFseDV2RUc4bk9aTkc0R0xGY1pTTU1nRkdwOWRqbU9yRW5DZHpONU95eXkwV3IxcnpkR3RNNkxwMFh4QXY0TUpDX0phcHhFY3R1LVpaSlQtZ2MyNVJpZk44aUMwU0w5VzlBbEw1XzVNZDc3REpKLUdRbUVYa282UUpIU3IxZw?oc=5",
+   "title": "Qué juegos rebajó Epic Games Store en Navidad y hasta cuándo estarán disponibles",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSjNqRUNVODl1a0QwNVJaLVd3Z3ZlRlZQaExzWW9FdEVpQ3BjX2lzNm9SYm5UNFZ5NlZLU3Q5Skl3a0hUalZ0VDR2VzlYanF0dmE2OEJpaWdFY1BtbHBhcC1XT01hcnpMd1lWWktsal9vRW8zQTNkOU0yeE9BR1lCMWxnQnh1ZjF4UkJoTVZoSkkxTEM0aTBaNTJlVVJoQTYzVkNpS3VQcGZKYk1OeVdHS2lUb3VBQnFEMERpM0V2c9IB2gFBVV95cUxPcjViWG5DLWI5ZUMxaktfNXBveEFkRmlpQTY1VXVVX2FLNG9FLTJBaGlmV3pJdllsN1VyZHd5QzI5UHN5R2ZUTXBVUHNDckFjck5CU1dEN0NMOFJCaDlmTmhITWVVdlpneXN2X3ZrdFJibnRENHlpd3Zwc0VHUkFoa0RVQ055bW8zTWxQczNFYmZBbW4zTVJEcXZWT2hkNFJidEtPNnZBc1lXX0k1NVJuQXBIbjlBRlFBSUxtLVRkS01BYVp1LTlxcGRrS2JmMEl4ejcybVZLVmdTQQ?oc=5",
    "source": "Infobae",
-   "date": "2026-12-09T18:16:00+00:00"
+   "date": "2026-12-17T23:59:00+00:00"
   },
   {
-   "id": "4378709afb65",
+   "id": "c863c2a0e4a3",
    "lang": "es",
-   "kind": "ofertas",
-   "title": "Tienda Inglesa: Red Friday ofrece descuentos de hasta 60%",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JM1lRM1h1MEt2cERucTZIUHc5S1hZUHdYRkVOWXhJb01xTHE4cGo2aE01QVBQUVEwWFc3S0pnYWkxWE9KcG5FYkhyRWt6MlFnUkZvc0czbm16dHFYM1pRaS1iZ1FVcnJQbi1BblhoU3B3NUhuM0xF?oc=5",
-   "source": "Uruguay Informe",
-   "date": "2026-12-09T18:11:36+00:00"
+   "kind": "consumo",
+   "title": "Precio del tomate en Sinaloa: ¿dónde es más barato comprarlo?",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZzlmOFRaLVNXTW1UWXVrS1U5eEN4akY5TDdNUHA5cVNJTmptMTJ4V1RnS253M2hLWDZfQWtvQ2dVakNWYVllckw4YlFtbnFweWJxOVg3Z3ZQSkhFOVZOTW1rR2JKYTJtLUFUa0tTR1lwWXRmMS05emFwaHVhSUpRMkFrQ0NaYVA4VzNRTVJuOElyNTFLVm9HcjBDTUJRLU5xSm5pOXEtWDlvcWx2enBuZ2pB0gG3AUFVX3lxTE4wYjktbzZQNHE3NnVLZi1mUndzVVNkTWhjOGFVYkY2Tmw0bnRCN09vSE5ERmhTVENzS3pDXzFHYVp0dEswUm5jUjRUalpFYnhzbjdFdXdBMHRZc0xTVU1rcnhldmUtOTlBbVV5U1F1cDRvcG5Ja0tWR0NlWS1OcElMWnltLWpMUkQ3bjNseXloLWNUYl9pOWRld0RqYWhMQ0tET3ZNU2VWaHA5dHpCUDVmc3V5cFZtMA?oc=5",
+   "source": "Luz Noticias",
+   "date": "2026-12-17T23:55:00+00:00"
   },
   {
-   "id": "28c5ffd05d72",
+   "id": "3168932dd7f5",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "¿Adiós a cotizar tienda por tienda? Lanzan IA que encuentra los mejores precios y detecta falsas ofertas",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb0JWd0FJcEtXSlBad0lpeXhZdmlQY0t1a3oyLWJmZFNHd0JlWHVON2otT2tFR0E3VDV2cTkyc2x2WE1qUVN2UzVsaTViTkJVc1ZUZlhrZ2Q0U3k5YkJYVFRUc0szQ29yMnpOLXM5R2FGM0pOblc5MHJweU1KbjJMc2lXbUNWbzA3YWx1eXYxTWVBa3U5MFJvRFFyVzRacDZjeEt3WngyVUtzVGJTRW5YdEpVRVcxTmhSMGx1eS1GVjdwX0dWREtlalhmdms5MDR50gHWAUFVX3lxTE9BV0JPdUswTmRONllRdkxUZm1zVE5oLU5HXy1ycnBMTmxFb0RkT2FfOGxLTjZQVjFSUHMxX0ItdmlDdEIwN1JqeGVPYnBhT1B2aFNnWmdCMlFDTVBRaG9YZG5ZUlVpcEsyc1haWms0dmsweFRtX0E5dUh1UHJfRWpUVE9MZTduaEdBcmlVREZFRVplOWtHVmxPRllxS0UwQTMwVTFPLWdDa0Y1Mk1JT1dJYVVIQnJNeHZMSGhXRERoeXpnbF9xYzNWblYwNllHNlVwbHFlZkE?oc=5",
+   "source": "24horas",
+   "date": "2026-12-17T23:27:00+00:00"
+  },
+  {
+   "id": "7d02dc39dcf4",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "Los supermercados de La Rioja atenderán hasta las 20 los días 24 y 31 de diciembre",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVUpvOG4yZzJEMkVmT3dsaFc3SkpBLUZmSlpBWjd3b2Nxc1VtTGhyeXUyaHN1SVdXc3E4Y1VNVXdwZXNidFJablFFa1hzMEluLUQ3blhXWWx3alFmeGlWMVg1WTkzUlpac3dsVXZqWmJIdV9EQWdCQ1ljaEVJa2xZQUswcGl0WFBnbXlLVTlYSm1ROXAzcExqMmhncEsxcGZaRlJEQllIWGdVc2pMa3cw?oc=5",
+   "source": "Medios Rioja",
+   "date": "2026-12-17T23:06:13+00:00"
+  },
+  {
+   "id": "ee64daa0edd9",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "El jitomate se dispara en Navidad: familias reducen su consumo por altos precios",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNEVyY1VCeXpMSUJzTnRwZlVfTjZVdVB2RV9PUkRLeGIwUjVaRHl1TVBQNlpoeFAxbWJtTVlWR3FENThIOGdHOXRTZVFQMEVXcWU1c0ZsX3R4ZVRKRGdCRE9ZZjU5WUV4Q1pPbUNNTk81QkI5MjNoX0Uzd28teFBHamExdjVMUjBGTEZDMElKTmNRZFFnLVdwZnVPMDU1N3BYSUNPckhURHhjZldYYU9IWmVRcWJhay1qNE9XMw?oc=5",
+   "source": "TV Azteca Jalisco",
+   "date": "2026-12-17T23:03:26+00:00"
+  },
+  {
+   "id": "244c538860bc",
    "lang": "es",
    "kind": "ofertas",
-   "title": "Ni muy grande ni demasiado deportivo: Garmin presenta su reloj más inclusivo perfecto para llevar a diario",
-   "url": "https://www.compradiccion.com/smartwatches-y-wearables/muy-grande-demasiado-deportivo-garmin-presenta-su-reloj-inclusivo-perfecto-para-llevar-a-diario",
+   "title": "Elektra Descuento: hasta 67% Menos en Diciembre 2026",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQWY2aVBHbDJQRnNNNWVXeDZiMk1aWGFqY084RjVqY0tkTHFZaXZTaGlfdE5MSlNSZVdfMmQwR2VwOFk4Rk1mQ0ZFcHNuVnZKdHpveFpZbGd0ZTZtdUVLTGd0NWx6WEF0SU5wODBFU1c2VDFEMkw5VGg3X3R5X3RNUmcwdFpOYnlzd1Vpd2twQWNaMXFra1lCbnpvdmw2emZWRU01VXFnS1kyUks2RTRLSQ?oc=5",
+   "source": "El Universal",
+   "date": "2026-12-17T22:19:26+00:00"
+  },
+  {
+   "id": "5f0282c9c571",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "Amazon Super Saturday and Super Sunday Sale: Everything to know",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUE51Q3pFS2VQMGoxVWxNVUFZVml5aWNheDJDODViaGVILXlaR1VOMkJERmVZOWpYODM5cWxvUm1tQWxKSlhwNG8xY2dRcGp6WHJleVRnN2VMOXZOUHNzMjhjM1B0Qm1JMl9SNnpXUlE4cGYzNnZ5Vy1FMFVjVzM3LXJWRDJvOHQtZEZWRA?oc=5",
+   "source": "Mashable",
+   "date": "2026-12-17T22:11:46+00:00"
+  },
+  {
+   "id": "99c5fbc9fde4",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "Cinco móviles 4G para mayores desde 52 euros: opciones sencillas para llamar y olvidarse de líos",
+   "url": "https://www.compradiccion.com/moviles-y-smartphones/cinco-moviles-4g-para-mayores-52-euros-opciones-sencillas-para-llamar-olvidarse-lios",
    "source": "Compradiccion",
-   "date": "2026-12-09T18:00:56+01:00"
+   "date": "2026-12-17T22:02:09+01:00"
+  },
+  {
+   "id": "562333d223b0",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "¿Subirá el precio del pan en enero? Panaderos de Aguascalientes evalúan ajustes tras absorber el costo de los insumos",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTUdSU2psdlB6SEFfVW1Kd3A5SFpyMU9nQnJiYUZFT3JBaDRQQWFwbjNTSWlkVElpYzRHT0pGT3hWWFdYRWp1WVl0dkh1ZS1Db2xNLU5oUENkWWN0alZGTUh4TWppSGd2VVA4VGNnT3JpZEV0WmlUVmlFMlhZUE5seUlRems0RmhkME5QZlRKQjlCN05oWHZmdGJVTEhaN1lrcUVHa09HTTlaT252bnJsWVp5YzV3VC1EZThRT3RaRjF1Z0swMVBTajJhalBPakhmcjBPTzdKUThwcHdXWndacjhLdFB3a3VTbGQ0VE54TFZWbFZoNWd3QkkzVTd0M3pB?oc=5",
+   "source": "El Sol de México",
+   "date": "2026-12-17T21:32:56+00:00"
+  },
+  {
+   "id": "2fba0ff40c07",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "Steam’s Winter Sale is absolutely stacked this year, and these are the 10 games I wouldn’t miss",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaVFnc0V0ZzRoQ0xuV25pcmZOeGlDQ0lXNzZCOXQ3STR2Rk9rNjNZTzRkWERaZkE4ejdGdGYwUjZPMUV4UU83YXJsSDRTOVpvVWMyZXZFam5ZNE95M0ZIcXI0Umx0TU5KRHhSeFNHeU1qTGdqSi13RVd1ZktMX0tWcWV3?oc=5",
+   "source": "Digital Trends",
+   "date": "2026-12-17T21:27:36+00:00"
+  },
+  {
+   "id": "4970b1fdd312",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "La inflación mayorista fue del 0% en noviembre: qué significa para el consumo",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQk9KQ3R3b2hnNE1wdXI1amlBaDJoc2FJNHlPeWlEVVQwckdJMnFjcjgxXzh4OU80SUFXVnkzbmxmZ3BWaV9fOVNjS1RtTzRSTFduZjFYMUxZcVR5X3VVMmxsbm1UTDd2NEd6MjJmTG5LU1pWWlpYOU0tNEdMS2Izb2RzZGZLek9OS2tsUHBLRHo2N1A0MHFHUXNycTFVMHRHWlE2OENCTm1zYTJqdVlPYw?oc=5",
+   "source": "https://www.noticiero9.com.ar/",
+   "date": "2026-12-17T21:26:21+00:00"
+  },
+  {
+   "id": "145071c3d3e9",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "Papas lideran las alzas de precios en Chile durante 2026",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX0s0aF9mNmVmS3hZR3UxV3ZwWjB6cU90RXRLTVF1dzUwUGJZb3IyU1o2Zk9feWZFRHRJd0xmQy1PMml4N0ZBRTRXbUQwRHI1SGdfdzZaX3oySkpVNlhFbEdDcmhCZHBTWGx4NnM1bVBGMkFsMzVWMV81LWdhUGJvVjdFUmlrNVpGeWhIdlBMMHdHaFN6VUF0NGJGYlQ?oc=5",
+   "source": "Supermercado Al Día",
+   "date": "2026-12-17T21:14:26+00:00"
+  },
+  {
+   "id": "ea91ff5900a4",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "Cupones Huawei: hasta 50% de Descuento en Diciembre 2026",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdzFpLWY2RUlad2I2aExBTnJjb285MDlxUDlTR3ZSd1dRdnpOQk1FdndtRmFjN2JieVlKZkVxMFNqUEpLeXFXZ0tDcFpPaWpuOTNmZjVDTHF6a3pVV0lCQzdaeDBhY005WU9FNWtLbzd5eWwyQ2Z3X3NrT2xXQUNzeGJnOA?oc=5",
+   "source": "El Universal",
+   "date": "2026-12-17T21:04:24+00:00"
+  },
+  {
+   "id": "ab1caf982028",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "The 20 Best Menswear Deals of the Week",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QSkxtaF90SmdSeUhqTmdtMlpYSFh6azZqSW5xdFhNRUFOOXBjZWVRMDltbk9UNUJOY3BGMHJSeXVrVklCWFNXUXp1VFl3NmkybnA0N3p3eDh2SnIwSTAzag?oc=5",
+   "source": "GQ",
+   "date": "2026-12-17T21:01:02+00:00"
+  },
+  {
+   "id": "80e91965eae0",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "Korean retailers and buffets expand as inflation drives demand for value",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y29qU1o4RDN0UkxycEZSWUZ4a1ZTaldIdnFnTlBQTVZPQnhlb3Bza1dSMVIzS2lGMUcyT2Y3NXZ0TGstSzF0SXJEWTVyNGtTSzB0NnpuZGVBM2dJZ0NLRzJGamtBVTd3Q1RzTEtWVWl2RUFEVHpmeVhHRlJpZknSAZMBQVVfeXFMTmpFZUp3emNHMUdOOVp4M29YdXZzTkdac0Y0dTI5eDNWRGNUb1hMZ2FTNnFiNXJ5QzE3S2xnQm1kaG9hamNGNzZPRUR6MWd1UFYzb19qMTVvUHoxTVhUWTFHdndHOHFqbk5vU2dwUV9wY0pTbjZuN2FsdGI2bHlJSUEtbXJBNVo0bzFNazFveVdXY1Zn?oc=5",
+   "source": "Chosunbiz",
+   "date": "2026-12-17T21:00:00+00:00"
+  },
+  {
+   "id": "72893c15d3ad",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "Korean retailers and restaurants expand budget offerings amid inflation",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84Y29qU1o4RDN0UkxycEZSWUZ4a1ZTaldIdnFnTlBQTVZPQnhlb3Bza1dSMVIzS2lGMUcyT2Y3NXZ0TGstSzF0SXJEWTVyNGtTSzB0NnpuZGVBM2dJZ0NLRzJGamtBVTd3Q1RzTEtWVWl2RUFEVHpmeVhHRlJpZknSAZMBQVVfeXFMTmpFZUp3emNHMUdOOVp4M29YdXZzTkdac0Y0dTI5eDNWRGNUb1hMZ2FTNnFiNXJ5QzE3S2xnQm1kaG9hamNGNzZPRUR6MWd1UFYzb19qMTVvUHoxTVhUWTFHdndHOHFqbk5vU2dwUV9wY0pTbjZuN2FsdGI2bHlJSUEtbXJBNVo0bzFNazFveVdXY1Zn?oc=5",
+   "source": "Chosunbiz",
+   "date": "2026-12-17T21:00:00+00:00"
+  },
+  {
+   "id": "01ec03d4f6a2",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "59 best Christmas deals you can get by December 24",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSkVqeGJsZEpEQ1psUUNqemJyYXRKT05SNHliSmZZT2IyNlVJdUVrQWR5elZSbUFoeWJick02clYwanNFUFFlTTFER2xZT1Z6WUxJd2NJdmhEMHU0YjlvRXNyV0NIOUxONXdtN3hSbmdxMzFCVW96b2NMR2hobTQtdTN4eEczWDBUZFowbER1WklBQUVmSGc?oc=5",
+   "source": "Tom's Guide",
+   "date": "2026-12-17T20:58:30+00:00"
+  },
+  {
+   "id": "fdbf3e07399a",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "La Argentina de Milei come cada vez menos carne: el consumo cayó a su nivel más bajo en 20 años",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWnBSdmY4aEkzd1RSVkQ5OHhYZnRSMDdQdkdZXzZtYjNWdGVLMlFyUE54QWgxLTNJVnFZTXlmVmt1UVY0ajNDVXprV19ZdzU3YU1FWVVMX0pwaUtIcnVmdERCdXFEZ2xqeE1tTVU2NUpzWDRLSEdpUmVyNHdibVRNVXVGVEZmWXk1MFJMdndFRUgzQXN4akNINzQzMnpBUW9meHV3ZWxUejhaQUdBUTJfLWVGUTVSMUNMc2xFYU0xbkdwLWNoSVNWUWpxR3ZuQzdWR1JnNGQwWQ?oc=5",
+   "source": "Infocielo",
+   "date": "2026-12-17T20:55:57+00:00"
+  },
+  {
+   "id": "f5e387eefa78",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "Cashmere Sweaters, Cotton Beanies, and More Great Gifts Are on Sale at Madewell",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kd01VWUtub3o3bktfcXB6TEE4amlZRjROYldIUlhDYkdkRnJjSnIzVzJxckVVU1lXYVBpLVpCUmFHWEN0MEFrYzJlNmpKcVhiLThsb1g3aXJFZVJqMTJJem1MdmlNUld2Z3c3MlAyUnBYenNWRXd4eQ?oc=5",
+   "source": "New York Magazine",
+   "date": "2026-12-17T20:51:11+00:00"
+  },
+  {
+   "id": "89d602f503fb",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "Everything You Need to Know About Amazon’s Super Saturday Sale",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdm42VEFiSTF0T0hFVV90dHItcnNnMDBTSzdzejNKMWNpZUk0MHJSX3l5T24yTGNIM3puT2VsY01GOVBfY2xOd1BRODIyVndFT094SVUwbF8ycTRicXZITVNpNTBtNmwyRjJyZlFEQVVwSU5ScGhNaDEtZVNqZFo3dklYSTFPdjBXaDdKOC1WaXVIdw?oc=5",
+   "source": "CNET",
+   "date": "2026-12-17T20:49:00+00:00"
+  },
+  {
+   "id": "6e48823fc588",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "Amazon’s Super Saturday Sale Is Almost Here — Shop These Deals on Levi’s From $18",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMURwYy01SDFRR2JDTS1Ta3J4MHJNRGV1bTZGQ0J2ZHY2WG81V0t0a0FQVzFURFZ2XzYtd0Y3SFdiejd5bXBBbVE4TVJsMm80cWQ4NUxPVkY5ZWxSZUkxd3FmcTJleEZZa2c1QmFFQlE2Z29IX2UtX3IwZFFZLXlBSnFVYmluUQ?oc=5",
+   "source": "AOL.co.uk",
+   "date": "2026-12-17T20:49:00+00:00"
+  },
+  {
+   "id": "7d04021f2346",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "Hoy comienza una de las temporadas de descuentos más esperadas por los gamers de PC",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN3RFbW5XbnhPTE13enlhdFQ2SFM0R29TSU9mOWZ2dVZmcW13ODdtSnliZ2FZR0RRQXRMOEdUZlQxZGRtQ3p6bDUwOHNGZjZqN0FacTF5VVp2SnVvNTF1Y2I2MFkySnNGWXRhWDJucjhQUUYtUkhXU1F1Y0NWeU0wMmM0Yw?oc=5",
+   "source": "LifeBoxset",
+   "date": "2026-12-17T20:40:08+00:00"
+  },
+  {
+   "id": "e51472a79d07",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "Best Steam Winter Sale 2026 Deals: PC Games to Buy This Holiday Season",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EUFpVd1pldXZWWnBjTHc5eUtnUS00ZG5yWUFBYVFWV3hNM24xTnRJRXRqbktzbFdkaUZJRXdJNFQ2VTUyeFFGN0dBajJnSkFMcG5SVHF2aVZ4OHBsUy1aeUJRTFdlc2FJSEHSAW9BVV95cUxOc1doQ1REMVdoOWtVeHdRS3lJVGlwaVpRbmdRanl4T0J5d2ZQNTlxY2kzai10NWxQbGlxdUxkZkF4QzlyM3YzeTFLLTJhRTl4SE1leFpYeEdfUGFranVTNmI1eDU3MlBSMzZJeW5tSnc?oc=5",
+   "source": "Beebom",
+   "date": "2026-12-17T20:35:24+00:00"
+  },
+  {
+   "id": "5c9f42789dcd",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "Steam Winter Awards 2026: Best Offers and Deals",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUTVpcWRPaTA0ejhIYmp4Q21jcldlU3pkbEdsVGtQR09TUkRZVWFGQVNkNEFrc1JDeTBUUHN3OHNxSkNPc3ZPMzBHZ0xqMHh4NFRuNkg4N2lCWktWR1BMOWtTdS1QMUlVREZ6a1NKLTJQeS1EOTRWMmVVSHBMZHAtWjFvY19jS3lJQ2k0V2VSMXdVNTJPeXFvNzI2OA?oc=5",
+   "source": "EGW.News",
+   "date": "2026-12-17T20:31:27+00:00"
+  },
+  {
+   "id": "1c3767959efc",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "Save up to 50% on Anthropologie’s best home and hostess gifts",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjZUbWpHSHRWLURzQXhTYW9WdFoyMFIwR1h3elp1OFlWYmZldVB2eTl3Wm1iRm1EbUVkblNnb21FNk5uN29vSWZGSnZCUmZWblhEa0VEdVh4N21EZVAwa19OZEQ1c215MXdQT0pjYmg4VHFsRk9LTno5TXQtWmdmdnRDZ2hQQQ?oc=5",
+   "source": "CNN",
+   "date": "2026-12-17T20:30:00+00:00"
+  },
+  {
+   "id": "cd8945b75cde",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "Amazon Boxing Day deals 2026: Best early sales to shop now",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15Y1F5Mi1GWEF6bE5DUnp4aW12SVc5U3FaQ3J3VDdKVnJCYlRuclZnUVp6NElLOEZ6OXZhNW9sZWlQU2IzV05qOGRpZU90dUFLcERlZ19ZT1hlMXJoekZIZ0hIOHpyb0lObVhqNFgtVC1vb3lVX2xPTUZJcWc?oc=5",
+   "source": "Global News",
+   "date": "2026-12-17T20:29:43+00:00"
+  },
+  {
+   "id": "b32a6ff4b432",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "Best MacBook deal: Save $70 on the 13-inch MacBook Neo",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJYTVIRDRnM1RNY1hZUWNBaEh1VVFkWENrZ25ZVHllaHJ1d1AyMDFCWnFvdWp0TEhQeUtkZTNkYnRPM2ZzbWg5NHUtWF9rdjFwY2RKNklZa3prTzJDWnJDOXVyVWtmR0prcE9qOHdvMGhQSHI2T3c?oc=5",
+   "source": "Mashable",
+   "date": "2026-12-17T20:29:23+00:00"
+  },
+  {
+   "id": "fc4d56ba5416",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "6x Whisky Johnnie Walker Black Label 750ml",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAxYUhSb1NZMHk3ejE0QXJUUlZQMGhQVGJwdF8yZjBqcEhQeTUxRUM5c0w0d3lKbGZxRHRJ?oc=5",
+   "source": "Howl.Link",
+   "date": "2026-12-17T20:16:16+00:00"
+  },
+  {
+   "id": "2bc4bb9c5fe4",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "La inflación mayorista en noviembre fue del 0% y acumula un 27,7% en los últimos doce meses",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeEU4ckV2ejRhUHRoNVh1SWFWNVdPUEJqOXVsdVhOWjM0UDhFUHFpV0I4QnpSSFVUd2NXVE5uZ3pQVHFTNGZzYnBoZHhIWDJ3RG1Qd1dIMFB0SXlQTUp5MDZhdS0tbjBKVFpmenMwdGNZbDJhczFQUkp3ajczbDFuX0Voem51NXNjX0hVZG9tODZUcFQ1MzhPMWFfYWthLWt1RnJqdFdsUE9fRHFwbTJqUEdfQWtZd0RIRUdjYXZsMGpJaU55c2FrbExkU203dw?oc=5",
+   "source": "Canal26",
+   "date": "2026-12-17T20:09:53+00:00"
+  },
+  {
+   "id": "b6d9e1cb0913",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "Comparativa de Mercadona y Carrefour: por volumen de comida, la cesta del hipermercado rinde más",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUU9aTHItR0dnRkgtcjAwb0NVTDJoVV9oNWY5Y3VqQXBURVJXZnQtS01UOEFYY2dLdEpHZnNwUFBERkJvN3BZQ05PSEF1bXluNThiVzYzX1pqdVVSLWNSaUtfVEgycGVlN2lfRW5tVUFrb1J3S05rM2pMUlRaOHNaOTdzNXY2dw?oc=5",
+   "source": "Merca2.es",
+   "date": "2026-12-17T20:03:25+00:00"
+  },
+  {
+   "id": "08741260b05b",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "15 juegos para Steam Deck con hasta un 95 % de descuento en las rebajas de invierno",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcHNpQ2RqZlF1UHVlTWNuQ1lnTkFXOHFMUFRTc1BzS21uTWtpazhVdkJGYjR3OGlLMUR5aVhBcUtKTmFWcTA5bDA0eThRM1oyMG8wdEw1TWkzYmE1RnpTS1YwcTZJekFTUkNrU24zVk1vMmwtVVhGMzdhMTg5d3VJNnI5WVpBM3o3X3JNR25LeWxDMWdS?oc=5",
+   "source": "Hardware Premium",
+   "date": "2026-12-17T20:00:00+00:00"
+  },
+  {
+   "id": "5c5a43a46634",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "EXCLUSIVE: Here’s how shoppers respond to rising prices",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTjVXa042Y3k5dG1OODRlRWVCbXcxam5DNnI5ZjlBVWtqR2xfbU9YNGZmZjZBcnc0WFJrUDJEVFZCM2lIZ3NnOFVjTnl0ZGZJX2kzRk5VRlEyQ012MnRpMm1BUnpTTFg0X2VWSlFCdzZsQWdtcm1XbFRDa2lvOG5sZlNB?oc=5",
+   "source": "Chain Store Age",
+   "date": "2026-12-17T19:51:54+00:00"
+  },
+  {
+   "id": "b61ec18b7d25",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "Survey: Consumers take a strong stance against surveillance pricing",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcWoyVnI5NERWRE9feVg5NEJCM3JtRjdCc2I1cmxXaXVWamZQY3VzdzN1QjZ0enBUYTQyNWxvcGFJS0ZCMGpla0t0NlhGY3JYeEtFSDFQY2lWMkZfY3B0djFlWGNuc29fRnByaXhDb0ZlU1dqS0ZfLWVwNnJNVnY1ZzFaVE11YU9aeVlYRnMza0locGlt?oc=5",
+   "source": "Chain Store Age",
+   "date": "2026-12-17T19:48:41+00:00"
+  },
+  {
+   "id": "26ba423b859d",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "Boston 25 News. . 🤖🎄 Could AI help you save big on last-minute Christmas gifts? With a record shopping rush expected this weekend, more Americans are using…",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT3g1bVpiLV91OV9Ka01rREhqU0tuU2V6UEhHQmFvMVk0bW00Y01zRkdlOUwtenZyS0NtcDJMSjJTQlpLR2JXSXFtSmRRdGQ2YjlmNmpSVzNtb1YwcVVBTUdlOXNXVVFZVUh1cXpwVXRqYWhtSHZxNkxnc3N1QVh2azc5dUVEWG4ydkJRRmQ0ejc2TFZXbWlMR0dEOFhnN1lOenVOQ25zMV9ocW8?oc=5",
+   "source": "Facebook",
+   "date": "2026-12-17T19:40:15+00:00"
+  },
+  {
+   "id": "f479bfdce2cb",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "Las Rebajas de Invierno 2026 de Steam ya están aquí y te hemos seleccionado las mejores ofertas en la tienda de Valve",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOem5kRnJ3ZjJJNER2eENFWDhPTnRiUV8xbEVnQTNlb0ZhY2dobmV6VU5xSWx0dGdVQnF4ZVdHbVpnNml0WHphcTJKcHVNSDFoSzhaZGdnZUhNRUJZbUxmRHlkYVpTeWdSSkNCZXRkRXc1dVV0QXZ1TTczUnVHcFA2Mmh5WGVQV3cxTldSZ01Pc1M3dXYzSWp2NDlPa2pkWWJXTlRxSzZVVFNFaElkZUVUbHB5OFBLZzd1ekE?oc=5",
+   "source": "VidaExtra",
+   "date": "2026-12-17T19:38:30+00:00"
+  },
+  {
+   "id": "a4727cd92455",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "Precio de la luz de hoy, viernes 18 de diciembre: cuatro horas consecutivas en las que evitar el consumo",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWVJELU5VMjAwUmZRQlY5Q2pPTGNpd2J5NXk3UnNVS293aG45MnlzWUlrLWpNc0VNbVpfTDY2YzU5NkxJTW0tck9hNElOUUQwY0FqUGFCcEVmcEpGd0NlSGhScnd2X3RIZjlKc1Y4U2RvZ2VHTWktX1NLbU00N1p5VEs2eHVvUjBFaFZpMDJadU45bEJHNnhSVDJjTjZoNW5FNUFoWS0tbjlmUTRqUnc2NE5NVUZLaW9tVGd2R2k2YVFtM3IyTXVkaHB6YXg2WWk3UnNQdTgtRXgtUlRG?oc=5",
+   "source": "lavozdelsur.es",
+   "date": "2026-12-17T19:31:58+00:00"
+  },
+  {
+   "id": "e9030abce904",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "Target tendría descuentos de hasta el 90% después de Navidad",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTGRjSHdFMWo2U0hXemFrd0FucG0tSVFtUENnOFpOMWFBTTJXQVY5ak1HZ3lKbzFWWHJNeXl6YXlaVUh0NkNZelJNT1dwTHJwTTdGSWkzM0ZHZ1NvQ19rOXhab3VzVEs0ZFBfb00wOEZsazk1RVpJX0JqVjlicUdBbU9BSkUyanZ3VWduZHJWYXFJeTUwYjBYSg?oc=5",
+   "source": "La Opinión",
+   "date": "2026-12-17T19:30:03+00:00"
+  },
+  {
+   "id": "0cdc36bb9016",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "Empiezan las rebajas de invierno de Steam",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52S19WV1NJSWtiR29KVFFRVVJ3M1NfYk1nN21STGxtUmpBelV0TDhfZ0d3dGc5bmJHc2hkZDlJSXlRRFJ5V2xBdWJLWnJYOW13c2ZpYnlGVHhGVXdZYWxvdVVMS05sd3hrQlhSS1RtTTNrZVNGSU1ZQnNn0gGCAUFVX3lxTE1jb0I4b1E5ZjlPTDltbEVyWEQxZzFhNXFIRDQyWTRmVlFrNEdWdmtMNkR2RXBZajlhZG9YaEg3T0lpVlVodm41UWdLSDEzd0VKb2o1NFZCWXJuVmR6SW5FREFpUlJrTUpQOER1RXFoNTVneXFRRDRRSzZoYnVCdnNmemc?oc=5",
+   "source": "ElOtroLado.net",
+   "date": "2026-12-17T19:27:18+00:00"
+  },
+  {
+   "id": "e167802f835d",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "Optimiza tu consumo eléctrico en Canarias el viernes y paga menos por la luz",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTk9wN2dNbFMxTFhpSkNoa1hPd2pRMWxyRTdWMUVaamduWGUydE1ZY0U2OWR5aHlHRG9qT1BpMi16VnZwZkp0cWdIV05SdTl3ak8zRVlvSGl3TjJMdDJiYzdxMjZiTlduMGhxaDFtWjNlMmlzX2NGV2VEc2dZZkM4a2F2RUJEaVBiMlBPZlRnNXluLVRjdWV0ZU15STlVVG5IZC1FemdZU3ExM2VxSkR3cTREci1QMTJGZEU40gHAAUFVX3lxTE9IaEhUZWF6dWFGcmxuS1Y5SEg5ZUhtaUE5VmhzX2x2YW5KTTNrOU9aV0N6di16Z1JoVVZLM0cyajJMR0oyT2E4TDlWdnpVdFFfbDlpbDZXZG5zaDZNamxYYVpYSHNKUEtVWEpYQTU4bDVTVktjUnpWZGxvTnctZE81S2VPZHVPVnlLd3pyNzA5WEpDWi1ZbWhxekNYenEydnAtTXQwUFdmZm9oYzh5ZXhVb1h1aVN6QVBUNllxckIzbw?oc=5",
+   "source": "Canarias7",
+   "date": "2026-12-17T19:25:11+00:00"
+  },
+  {
+   "id": "db07d37e9b19",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "Comenzaron las rebajas de invierno de Steam con descuentos de hasta 90% hasta el 4 de enero, y dejan Hogwarts Legacy a $5,99 y Resident Evil 4 a $9,99",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ193RGFmYmZaRTVRRmpFT2VHbmVvQ01UU0FBTmpMSjNfRjBMR3MybXpkMS1wQ2lJanBGUUVWWE12Mno1cnlsNDZBTG41c0EwV1lJLTAxcDVzU1g2WGc4bnBVTHptRVpGRWdCeVlHZl9tcXdKbS1qcS15Y21TLWc0blJDMmJRUmwz?oc=5",
+   "source": "Tarreo Gamer",
+   "date": "2026-12-17T19:15:44+00:00"
+  },
+  {
+   "id": "94ec823672ee",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "The Galaxy Z Fold 8 Ultra is one of our favorite Android phones – and it’s on sale",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zTm9RZm93a2FqTzVEak5vQktYZTZ0ME0yRjBJaWliRndLdnJYb2Fxb3ZGSHd0WmtnaWZ5ZXAzazNYaUk5MXl2T3ZYLXpxUGxIbVpqSVhVajJzM3F2SU9MbTFlemdIY0Z4dndBOVhjaFZxRVh2OUw1Wg?oc=5",
+   "source": "ZDNET",
+   "date": "2026-12-17T19:05:51+00:00"
+  },
+  {
+   "id": "401934344f13",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "Este es el pequeño capricho tecnológico que me ha quitado el miedo a dejarme las llaves dentro de casa ahorrándome el cerrajero",
+   "url": "https://www.compradiccion.com/electrodomesticos-y-hogar/este-pequeno-capricho-tecnologico-que-me-ha-quitado-miedo-a-dejarme-llaves-dentro-casa-ahorrandome-cerrajero",
+   "source": "Compradiccion",
+   "date": "2026-12-17T19:01:54+01:00"
   },
   {
    "id": "0e6d19d1c811",
@@ -251,7 +548,34 @@
    "title": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vbjNvVnJ2T1Q1dVJ6VlRaMnZETWlGTmswZFlYczZIcHM1OUJvdEVESWRyZjhCZlVrclkyMElKVXNpaFUxZWVyeDJqUXZPQ20tY2hPTlRqRzVLVkFnZEJBUVU4cHI?oc=5",
    "source": "IGN",
-   "date": "2026-12-09T17:53:53+00:00"
+   "date": "2026-12-17T18:58:21+00:00"
+  },
+  {
+   "id": "7bdd39b651d9",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "The Best Steam Winter Sale Games To Buy Right Now",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLXZVNFVqd1RnZVhHeFVNYVlVN0tzUGk4UEVxRXpvX1QwaFNkVVYxMEFDQmFTTllHNDg0aHlNdVA4TG9PQXJRMXJGclNnb21JclhaaXRvV0ZIN1RUQjh4bDRYRXlIY2RORHBiaWhFQVEzbGVacTZsX1hTcGVLMXdKQURmcG90cncxVzJLTg?oc=5",
+   "source": "GameSpot",
+   "date": "2026-12-17T18:47:10+00:00"
+  },
+  {
+   "id": "d12913efee98",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "Amazon launches giant ‘Last-Minute Gifts’ sale at up to 45% off",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQXVwSlBVa3ZXYUFaNmZQQTNveUdwODcxeFBfSVhhazBNTUFITF91QzlONFNjdDNqRXlxUHQtOHFENzJUN3p5OGpYeHBKX1h3UlFFaF8wcDhuVTVtbjlyRXBVWXBkc192cUVBY1VnSG5wVVNlTW1famxhNlA2X1dfZ0JwOA?oc=5",
+   "source": "9to5Toys",
+   "date": "2026-12-17T18:44:00+00:00"
+  },
+  {
+   "id": "9b419dc3cd48",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "Steam se vuelve loca por Navidad: 20 juegos imprescindibles desde 1,99 euros y con descuentos de hasta el 90 %",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPT3Nicm1hRGR6TTBkbVpuSEhHQmxxVURqRXd4Z3p5eU82WG81LXhpNTFtVC1ISE9QbTRXai1fUzJZVFplS3lBbHo0aGJFTGd3ODc3VGJaSXB4c19fbEM2YmVEd2RLVF9VVmFjWVl4cHJvcExhUFBNdWE1by1aZzdhRGtpWnA5YklmZEV4MWNseUo2SHlyaW04UTlkUVNGTFRRTUVCWUZMQW1UbmZlTGRad3MyVGhQRXBqaWR0NVNpY3lIaTRWYUNoNEEtWjZxYlNPVzJiaFBxZl9kVzVwbFc4cDBR0gHnAUFVX3lxTE8zanZ0MWNPRzk3ZXc3SDN6N2VoZURMM3d0S3hHQ3l1RnZ5UUxlV2loTGVaSThwcllSLXNBZER6NGRJLTJxREd5bUtOaU1Idy1XeWhHcVd2aHc5RUVJNHVXN0tXN1JNdWFBYV83aTN0NnI0VFFFQU5LUGE5U3FHN0lwRXlkVGtxam1MUVU3TGJ4SnlpRVJxYXQ4amZLWmNNSUVMeFdYZjAyQjhrbjlEbklZc1dVS3pUb3o3Mkpzc3BnZEx1VFFYTkkxQ1J1MEtCM29nNXBtZE5KamJyLWVzdTJwSUR4OXRYSQ?oc=5",
+   "source": "Areajugones",
+   "date": "2026-12-17T18:42:59+00:00"
   },
   {
    "id": "260c4483f0be",
@@ -260,583 +584,169 @@
    "title": "Código descuento JD Sports | 10% diciembre 2026",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iaG5Za21sc2x4M0hvM2ktV1BEQklZX05IQ3lfSWt0SWhnVlRvalptRjlQZjljdWc2ME82SnJMcjlLWDY4RnR2Q3VvT0FQcGR2ekFxMFVsX2VwUmRzVzZYcGRaQTFsd1NvNWtMT01WLXh4UkNqWTVlb3Rn?oc=5",
    "source": "ABC",
-   "date": "2026-12-09T17:26:59+00:00"
+   "date": "2026-12-17T18:36:47+00:00"
   },
   {
-   "id": "981f1bf76214",
+   "id": "fcf483196810",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "Today’s Top Deals: MGS Master Collection Vol. 2, LEGO Fortnite, and Shokz Open-Ear Clip-On Earbuds",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYTNGMTFacXdHWDBvYmlMR3Vsa0s3bVNQT0ZyTDVaSnBjajhBMzhSN25BSmhLMWpUMEVlUV9famU0SERaMktuaVdoM0k3Nzh0cmxWZmtxSTl1ZU5hSEZYZHpmcGxrNWNRdUdvV3JTaG5xc3BzMU5RUjFwUlM2dGJUaVdoNXpOem9UZjZpZ3Fja2I5THZyS3B3cVdRR0ZxNW1fd0d3WTdWQnkxN1Zhd3ZqVFJWMWs3X3BJc0UxbW5JTEh6dXc?oc=5",
+   "source": "IGN Southeast Asia",
+   "date": "2026-12-17T18:34:36+00:00"
+  },
+  {
+   "id": "6746656c7f4e",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "Deal | Best Steam Deck games under $10 in Steam's Winter Sale",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdFpLVWFkMHpCNWNrZHdSZ05WQjZacWRfWTVrZUxHSzg1UkJkblBoZjFyZ3ZVSXpHblZicWdfVkpuZHh5ZzdOQktjcDVlMUxCck5Zbm9ZZTQ5VGpndzFFSE92V2Z4M3VtSlJkcXRrdm81Uk1raXpidEZVSGRVOTVLSzBPNmFJdlN0MERWUWwzeHdIREl6WV84NXBzdEcwLVk?oc=5",
+   "source": "Notebookcheck",
+   "date": "2026-12-17T18:25:00+00:00"
+  },
+  {
+   "id": "62b8303b4b2d",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "Ya están disponibles las Rebajas de Invierno en Steam",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYzZjVDVMMENnc1ZkNFZQVzVJS1FfVHpuQ2RnOGp1bmlQTEhraFc4LVNTZE5TR2xaQ2Z0Q2FaZmk0QmJyb0lnVjA0Qkgtbll1UTdIR1hFLURDME1WY3ptUDR0aWNEaUFQbmlGY1lnZWZ3VEtXcVJpN3lrMk1ZNDlYd0ZwV0Q?oc=5",
+   "source": "Eurogamer.es",
+   "date": "2026-12-17T18:18:50+00:00"
+  },
+  {
+   "id": "4e5156f6b242",
+   "lang": "en",
+   "kind": "ofertas",
+   "title": "Amazon Super Saturday sale: Last-minute gifts that still arrive by Christmas, picked by a gifting expert",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPelU5Tmd0b2RmSnZZWjJHcnZNOGxwUXhHUWNmdW01TkQwRWI4dEViV0llSExxdzVCMkNDdzNRQ1RtTVpvd3N0NXZjSVJKcTB3QTYwdFBmVEh3a3JWY3ZmaWJNaHhBbXVpT0tFdTRCaDNGREtNQVJyMTR3bmJSXzRFbVJvZzdZRHR6ODBZNVNkTXp0SmluMlhHV0xselB0bTNDTDlqdmZUOS1ZRkhDM1BhTUlPSzRBNldQTHVscVlmaDZINzlBeU1HYWJBOTF0djF5ZVNvS1JlSmRieXpONW9NNXZHbHk3aXZxWDFhVDc0WQ?oc=5",
+   "source": "Yahoo",
+   "date": "2026-12-17T18:18:07+00:00"
+  },
+  {
+   "id": "fe392593ba02",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "Steam tira la casa por la ventana por Navidad: ya están disponibles sus rebajas de invierno con miles de juegos en oferta",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR1lPOUtRNFVtaGxYWFFmS09wQThGb05ZMTBUeVdIbTZmRVZyTjhUSEdFeVVrNXVZZmVma25TbVNNM1FDYmk0akZzdl9ObFZMdnlGSnRLTE1Qd0VkUXlNOUNWdDdsa3lOazZPdWdUeWFKa0tkWHdZQ1NVMlFPNVp5V1FtZndlSTlnQkVwdjBrX3l0RHNHMXdWWnRNZ3pMN0RkMHhVTnBBTjZxUW5HQW93WE55UTY3MFROWGpJODNzR3Y5U2RrTVJFWk56V3Z1TUVwRk8yWVJCS0tQeF9OeWJEekJTNlZtd9IB6wFBVV95cUxOS045R3RKcFVTUzg2YlpSN2ZqYzg0TjdiZUMwdG5BNkptZ3VVY0V1bTE3aGVuM1ZQdEZBOXQ2SVVsTUtUN1dFYjJYbnZBbjV3LWhSTnVjd045c3J2UU0zazQ2YlEweVpuQXJUN0xXUFcxS3NKSHFmVWM4Sm9ySGpwcGI3SG52Y090Zk1EMHJkQTRUaDRiN1V0d1E5cUNXLXZaMkpFX3J6T1h3WEhlNU5UYm14SDNTd2E1VDdVRUR0VXNNWXJVZXhIaExKaV9UQW5UVjBSd0p2OHZPMXlWQW41azcwRk9WRWJINU44?oc=5",
+   "source": "Vandal",
+   "date": "2026-12-17T18:04:00+00:00"
+  },
+  {
+   "id": "dcdaf2768c0c",
+   "lang": "es",
+   "kind": "ofertas",
+   "title": "El gran dilema del Garmin Fenix 8 Pro Zafiro: quién debería comprarlo y a quién le sobra reloj",
+   "url": "https://www.compradiccion.com/smartwatches-y-wearables/gran-dilema-garmin-fenix-8-pro-zafiro-quien-deberia-comprarlo-a-quien-le-sobra-reloj",
+   "source": "Compradiccion",
+   "date": "2026-12-17T18:02:03+01:00"
+  },
+  {
+   "id": "e28920b6e6d0",
    "lang": "es",
    "kind": "consumo",
-   "title": "Impuesto a bebidas azucaradas: consumo subió en Colombia",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlpDbmtnWWV1OHdNZUZXYzA4MV9fcU1SRlF5SkhNdVdTMUNidDFLeDVQZG9NRUt2RXgtSk5SWHVkTjJsT00yRndITkRsTnVMSzN2WXRPZWNSaEJpdGU1ZVRlZkFNUmVSd0hIaDRzLV9jdDZDdGlsRjlWcTBHZm9sbVI0RUxMdEVXMDFnNWhoQ09hQQ?oc=5",
-   "source": "HSB Noticias",
-   "date": "2026-12-09T17:22:59+00:00"
+   "title": "“Ofertas Porã” ofrecerá descuentos en más de 200 productos desde el 18 al 31 de diciembre",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObjdlVnJYaHZfS0xyLXd2ODFnbm1rdjRPck9qUmoxUVh5QVZTR0s2c2dMaG9iUmxEZkhvTUhCVzdFWjFLWUc4RjAwZm1RQjA3MEdWd1NnQ1Jnb3UtRS1SME96VnRBOVhCSVV4ZUZSWUMwN1Ita1JXN3FUM3QwRFk5M1U5YlVxem94YjNuN1o5bE9kT2ZjYUdSQ3cwYmkzbFhnQWZqWDdNZEdRQk1iUjFMd0VFRnRyekRYMnRwc1YyZnA5QWtZVUE?oc=5",
+   "source": "Más Encarnación",
+   "date": "2026-12-17T18:01:39+00:00"
   },
   {
-   "id": "577b693baca8",
+   "id": "0c398e293e85",
    "lang": "en",
    "kind": "ofertas",
-   "title": "Best Beats deal: Save $170 on the Beats Studio Pro",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hRmtXbXFzTTVablJxUHQ1VExBMUJ4UUxBYWR5dWw0ZmZwQkNIcGtLVHhFdkE5eVVQNEluV1ZncUJwQk84OFdUbFJyYlhnZHJRZG1udTJ5WmJKQ081RmtqaHJ4Yw?oc=5",
-   "source": "Mashable",
-   "date": "2026-12-09T17:06:57+00:00"
+   "title": "The Steam Winter Sale returns for 2026",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Kd3NhTkdsT1ZaaEllZklQbll2VjNWTGQ0VFRfV2dXS0czTk9TZmEyUUZXQk0zNTNyYk9fLW9GSWxodE44bk0tbTVsc0VEWXBIZDc1c2tNUk13TVVxTWozZWpVODdDeFZsVVE?oc=5",
+   "source": "PC Gamer",
+   "date": "2026-12-17T18:01:07+00:00"
   },
   {
-   "id": "f8aaa952c9cb",
+   "id": "0381d09d1eb8",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "Gasto de los hogares en consumo masivo cae 1,1% y pasa a terreno negativo tras años de crecimiento",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ1RiTGtpaVBoSDE4YmNfY0NNUFAzMXhQRUNRRnliTThSTTdXOHVFSlRXQ1dyeHdrSkNMY19nSmNpVzRXa1BzcjJmVEFfNndZSzZieUt4eHpVWnpVbTZaYmZWa0hwRXZPd3BvVHN2RmJHOFVQZ2lYdVNFUEExd2czVmZTYjFaaEozNjd5OWRuNGZEMGphSkh0ekZvcFU0V3lJeXU4MlpIb0R5aHlSVzFReXZYckZIOHlkMXFrV253?oc=5",
+   "source": "Portal Innova",
+   "date": "2026-12-17T17:46:54+00:00"
+  },
+  {
+   "id": "e289beb29ef3",
    "lang": "es",
    "kind": "ofertas",
-   "title": "Ligera, cálida y resistente al agua: así es la chaqueta Columbia perfecta para llevar este invierno",
-   "url": "https://www.compradiccion.com/moda-hombre/ligera-calida-resistente-al-agua-asi-chaqueta-columbia-perfecta-para-llevar-este-invierno",
-   "source": "Compradiccion",
-   "date": "2026-12-09T17:01:01+01:00"
-  },
-  {
-   "id": "0d978c94e8ce",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Código Promocional Ray-Ban: hasta 50% en Diciembre 2026",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOXY2SHZITkp0WlBOcGp2MW9WVEtFRHU0Ml9hWUQ3Q3B2N3ZWLTFtNDgzVHhVUHlkekVBWG9YZ0ZNVmJTb3lLWnRpUzlDajZKa0doNUphT2x1RExudHpvZk5mS3BNLUYxU3RQX2ZXcEpHQmRHUi05QU9vcm5YZUFpcUln?oc=5",
-   "source": "El Universal",
-   "date": "2026-12-09T17:00:15+00:00"
-  },
-  {
-   "id": "c03c709c71e3",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "Bose just launched its holiday sale on Amazon — shop headphones, earbuds and speakers starting at just $59",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdmw0NTlMUlpsSmtuT0VXQjZkb3AxcHc1T2gxX2lMS0M4ZC1aNzQ4TDh1X05WOTZTVm54SXNHR3RPWERqMkhoNF9aRktTQjdZSFBDa1RldUFyYThvX2RLRmEwbXg0VUFYa1NwbE9vanVYd1VWNDBETHVPTy02anllRmVqYzVuX3FZNm9Iel93WTRKQWROeUVESVptZ0U5US1nVW1WT0NtQ3RyM1NvaTVUYzZNYk1OUEVLTm9QSllmaWRxSnpwV2hoTnBFckoxY3c0azlr?oc=5",
-   "source": "Tom's Guide",
-   "date": "2026-12-09T16:50:23+00:00"
-  },
-  {
-   "id": "2ad0ad632d18",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Código descuento Dreame",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LX21GRWVTZDhjb2VTaXlRR1FudmJEeUNyYm9mRUVpby0zbmJNUFNaUFJva2tPNmVPLVVWT09VTG9vQklLQUROUllZdnVJaXBZZlg3SmVMT05GUmh3QnNMdFBkc0MxNW1hMXBRX1ZtTl9FMTIybXByOExnU19CMk0?oc=5",
+   "title": "Código promocional Iberostar 15% Exclusivo | 30% dic. 2026",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYUZaRS1DakNXTzBuMG4yLURGSkU3LUp6OGN6ak42d3BLZWozSnc3aGV2Y2ppVUU0N1VpNFFwdGhSVV9Tal9leTZZbDVzbXhwc3NaQ181eHRwWmt1SVV2eVd0UnpVN2swQk1PNmtoM3ludGlrSjlyb0p6ZlFia2YwQm9KVQ?oc=5",
    "source": "ABC",
-   "date": "2026-12-09T16:46:26+00:00"
+   "date": "2026-12-17T17:40:35+00:00"
   },
   {
-   "id": "227c26ff21be",
+   "id": "7f96e0cb1dd2",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "El precio de los huevos desde hoy en los supermercados: de Mercadona a Consum, Carrefour, Dia o Hipercor",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmFSME1FS0puVEZ1QVpjSWxkMXBpQnVLenU0OWRzcXhjeEg0NC1qOUFoUEhVbFdOSExSTk9OdjB1UG9XQXRIUlg5REF4d0E3R18tTTRiOGtjVmxOcTVBaVBlenVHM0pPa1laTk91VGRqcFdxbktDTTVIZVNyTWdQZDBHMVdEanhJOGQ1Wk1iWjQxNEhpTTR1Y1VFVkdVLW9wZDNLenROUk9BRGp3SEoxY3VKamE4ald6aWNN0gHAAUFVX3lxTE5YRlNad1pUMTBXaFpHbVN4ZEZsUWlDS0NlSWJ3UmRZbG9VRHYzQ3d6U0cwb0puOENLWXdPeVdmRGNJOGR2VGVaSXRNMWpYZ2kyamFRZnNncEFSdjJHZF9XNWNjOGt4eC1qYU5BZHEtMk9nRnRwZko5TzBiUjFEdjdQdjkyTGZjVVFobmxBMTJseDh6dUFyQTJad000VmlxLTNoQ2xoMU5OSFZCVE1WRmxkUzJSR0g0a0RjN1R4MGlDZA?oc=5",
+   "source": "Las Provincias",
+   "date": "2026-12-17T17:35:26+00:00"
+  },
+  {
+   "id": "ac303aa76855",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "Precio del huevo en Chile: mercado registra bajas en noviembre",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9PZkJna0lFZWhaSG9oaXdHTzRoTW9yd1FRR2ZmNHd0ZWpwcUUwc3dtNWVhbnBabExqUHBDMUttZXBjS0NsZGZxMU11YWR3Vnl0V3U3RldQZVd4T1JOY2FGdEVWcGQ2ZENZdElNc25yQ0F4OXJUSkhxTw?oc=5",
+   "source": "aviNews",
+   "date": "2026-12-17T17:34:45+00:00"
+  },
+  {
+   "id": "265bfcfd0137",
    "lang": "en",
-   "kind": "ofertas",
-   "title": "Deals: Google Pixel 11 Pro XL, Echo Dot Max, OmniBook PC, more",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNUR1MmxzRWoyT25uR3VOLXRQTndfVUh6NVFralVpaTRueDlXQkkzVGVmN0dxalpzbThVZXVENTNPYV9IU3AxdEtOR3ZIaG5WUk9BdnBibDlkbHhfT0wxQTZuUmQwN1hrcHRTa25rT2c1SmxlZjBxeXVKSHhQT0JkSXQzdGU1Y3FCOG5rNFhB?oc=5",
-   "source": "9to5Google",
-   "date": "2026-12-09T16:46:00+00:00"
+   "kind": "consumo",
+   "title": "DTI monitors prices as Christmas shopping peaks",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWW15RWJ5X0Z6c0tpdDVLWkdfM0VWZWpWdkZtQlpjSEV3ang5VjB0MWpseDEzT0ROMXpXQVR5VjN5bV9QN0E2V3F5b0NfTFBOVklCeUJhSDV4MkVEQjAtSE5JNmpBN0Z5TTVRTXVGaHJsOW1qaWJQNnUwdlo5U2VHMHYxRDlNT3fSAZQBQVVfeXFMTy1wSEJGeE9TUGdRbUYxQzd6UXRUTDdQdERfSXdLNF9ReFZpeTVMRkpOS3FndlZGYmdUQXlWZ3g1YWx0UUthSEhaTW5veVdGa1J0SGlYRWVGX2xZX0tYZ0VWazJBUHVFd2c5ZFczYzlJTTBWbzFfZE1KWGd0cEZEMkRtM1N3aTNxQ2ZxNURiMzZJRWdLNQ?oc=5",
+   "source": "SunStar Publishing Inc.",
+   "date": "2026-12-17T17:18:02+00:00"
   },
   {
-   "id": "7eb9973e97f2",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "adidas has up to 60% off select sneakers and apparel for the holidays",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRF8xdTlSS0dRYTZKWV9LNklfSEs4MTVaZGo0cXk4ZElmVUd4YmxQVFpEQy1UQ2xEQWJYT1JGazhHb2VqZUdsQzlDU3BWMHlONUZvSXNlMFdPOUp1S1hlNXF1Ym92WkY0NzR4cHRPdE9JRUh5amw1NGFrS0RqUXJVc3hrbjBZaTFOS3dneXpIRFdkWFpBZ0JrbWgtV2MxeDEybnM1SFFxLW95UUFXSkctNw?oc=5",
-   "source": "Statesman Journal",
-   "date": "2026-12-09T16:40:16+00:00"
+   "id": "32fbb933fbc7",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "Aumenta el consumo mundial de carbón por losaltos precios del gas",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPemxLWHBzT2YyY3hTWFRHR280dlBWUGlqVzdMWDhaNWIzMUxUTXkyTEZQSmVFaWVkYzY1dUhpQUR3OXVQMDNqVzQxaXlUY05LZzJJV2RWc2lBcy10bEJxSFkwMEQ2WDN0cVQ3R1FJQXFxbE9kM1hWTGFLRjMzeThfN044OEJlU3ZubmY1ZkJMY3R3LU1sdTYwS2hsODFRb2xsRVBaLVZFODUxSnpqT2pLVC00c2JlSlpWeWxaSjNn0gHSAUFVX3lxTE1WMWpUQ2Z5V1JJQmNnc0VSZngyc0RvNWZ5NENLaTNOazFIazRlcTJISmNvTHlNb09FSVhfT2dqZmx1SHc0NGFSZnNMMWlqYTNJUjU3X0hqOGt3NjlraXNUQTkyVzlTYXI5YUlQODRYbDlnWUdkLWlRbEkwN1VkdUswMW1kakZRNjQxcDluNkNjbVdPQ3RENG51OGo5UmdUVzZydS1GTEl5Rk80S1RLQVF2bHE3UE5kOXh5U0hfcnVvWHJBOFdqZHB0Q1RtbUtQeFM5Zw?oc=5",
+   "source": "La Razón",
+   "date": "2026-12-17T17:17:52+00:00"
   },
   {
-   "id": "4d152ccba39c",
+   "id": "5d22ea80606c",
    "lang": "es",
    "kind": "ofertas",
-   "title": "Cupón eBay 2026",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PX1hJXzB1M1dwOWZNT1BoVFFudDRXU3Vzck5rR25IaEFnYTVQejdySlZGekRfVl9XcnlSWE8tMzNPZkpkdzVlQkNhNjdNZ2dwYzdxY2xTcmlxUmNXRURycTdiLUVET2dmaUR3Ym9R?oc=5",
-   "source": "ABC",
-   "date": "2026-12-09T16:38:02+00:00"
-  },
-  {
-   "id": "47ea6eb97372",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "Deals: AirPods Pro 3 back at $100 off, MacBook Air $999, Pearl White Series 12 all-time low, more",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTEpDbEFIWUJnRnhpYUV4Z3dOWXZuNVpvelhLdWR6UzlGS09NTXAta0Qtcnh2MWRWNlpmTy1WTzZqRElaZXdHdW43R09zZ3RPU1JqN1lrZXFrSHh2VFpuZFM2NDdyOGVQY1lhZnB5WGRaRHNVREpMVlpkUlU4dU41ZjJkb2E1QUYtNkwzVzJ3?oc=5",
-   "source": "9to5Mac",
-   "date": "2026-12-09T16:27:00+00:00"
-  },
-  {
-   "id": "e6e95d9ee926",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Nintendo Switch 2 a precio de liquidación a tiempo para Navidad: así puedes conseguir la consola doblemente rebajada",
-   "url": "https://www.compradiccion.com/consolas-y-videojuegos/nintendo-switch-2-a-precio-liquidacion-a-tiempo-para-navidad-asi-puedes-conseguir-consola-doblemente-rebajada",
+   "title": "Estrecha, con molinillo integrado y fácil de limpiar: esta es la ganga de El Corte Inglés al 56%",
+   "url": "https://www.compradiccion.com/electrodomesticos-y-hogar/cafetera-molinillo-integrado-que-nos-hara-dejar-ir-al-bar-rebajada-mitad-corte-ingles",
    "source": "Compradiccion",
-   "date": "2026-12-09T16:01:00+01:00"
+   "date": "2026-12-17T17:01:59+01:00"
   },
   {
-   "id": "48d0e5252ef6",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "The new Apple Watch Series 12 is still on sale for a record-low price ahead of Christmas",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52N0NLa0p6T0l4XzNrdkRGQnZzalZ1LVpmbUo3ZHJvUmYtMHItVnZ2VzM0RmVjZkNBZGNNV2lsT3B2bDhtdHg3VkNtYkRmS0pPOFRCdzJ5YzFoTUJHLTY1dFZGcXlSR0xBa1piblU0QzJBaWFkTlBwRXgtdDU?oc=5",
-   "source": "Business Insider",
-   "date": "2026-12-09T15:49:00+00:00"
-  },
-  {
-   "id": "e08eda3b79ed",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Cupones Costco: hasta $1,200 de Descuento en Diciembre 2026",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYncyZGtBaXd0ZE9Jb19GbHJmcXNSZFZpRDlVVGlMYTlCUmNTQS1OeWRIc1ljQ2ttSFhWYjdrdllBNkVFcTNQQ0hQY2ttZGVZUFV6dFNzR195VGFQWmJ5V3FLeHJTbFZPMjB0TXdYZzZLczRuRTRjb0xjQVZoVE95Uw?oc=5",
-   "source": "El Universal",
-   "date": "2026-12-09T15:44:45+00:00"
-  },
-  {
-   "id": "f17ad4ea8880",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "Presupuesto: cuánto cuesta comer en Brasil y los precios de los supermercados en pesos argentinos",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRGFWR2pISGFWaTBsZmVtbTRLRVNUb3B4YU5ZSkxoMzVMcWk3U1YtRTlCczlpaEZYS3JzR0RaYkpxUHV0Z1dCNTBXcllHWjFTbS1YUGxGZkNGWUFkY0NQWGEzOVBUdUs5UlYyV0lLakMwOWoyU3BWUEZGTXNrbWxkVFhHUng3cTlJX2I2d1p5QlRrd1cyeGlXTHNXZ1pPQTR0dG9wYl92YTdtcEgwby1vaUN6eTh6dEotNEtqWXJVaVlqRXVCQTlTdkdTdTZCZ9IB0wFBVV95cUxNYXZvN2VnVXdNbU9uWHJlM283RklLTGV5OVVyekVSMkh5d2hZcExhMWV2bWdybjdpUDNsU2xwdFhmbGxfdG5WcjFBVk5WbzlwMWRqNDFCeldXbXdkOWRXWlY4bGNYMkdpU0oyZmdYU1JMaXZLSUwxQzVaNllLNi1GNWwtV2NOV2w2UlI4UkY5MlVlSFhLTlhYSUZsWnRsSkxhMC1jTU9sTmY0NEI5MkJ0MnYwdjUzZlVyT0RTbm5LOGlKQUtGX0VCcTBfSk1tMU4xQVd3?oc=5",
-   "source": "Crónica",
-   "date": "2026-12-09T15:39:00+00:00"
-  },
-  {
-   "id": "84d184ecb6c0",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "Best Buy Flash Sale Undercuts Rivals On Beats Studio Pro At Just $129.99",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLWJPREItcmUyM2lKZThVMlZTUVBZYTNXRFQwV2lYQWdiczZ5SWllYldvRVdPRHRESDlpeU1XdmVHQmd0RGtTempRdjRpeVdqZnNlQUo0b2hBQlpJWUwxRXhMY185WlN1c1FxVHY5Y2tkdnJxRFBCeXF6RHFjV3c1Q21ZQjNZVk56a0hRLXktZWpXSWpqRnc?oc=5",
-   "source": "HotHardware",
-   "date": "2026-12-09T15:34:00+00:00"
-  },
-  {
-   "id": "bff0c7a8de66",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Venta Nocturna Navidad 2026 de Liverpool: en qué horarios abren las tiendas y listado de ofertas",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObncwTkZhTDI1b0EtaV8zSHIzTkgtUVYzQkJXT1puVjV5MzRpeWpqYWJSX05aZ2YzMlFIUHJEUThCYUExdWpNLWNodnpmTHNDU0NtQ09Ob2pkWjNJU0djQ0N5bkhXbmtGVnl4UndaOFh6dDlIblhPM1RGM0FpOU84djVIMEFZRm9MeWowYkQ2MnJZWWYtRm5JV3lMTnY3WkhoZWQwTVdlT19nZU8zbGVyU1RxbVBudGRob3RxZVZsWDM2MXIyRnkzT2xlQnU4elXSAdQBQVVfeXFMUGxaekFoSmRvUzgtZ1RzQVFOeU5IYko3STNfY0RQc3VUZ0liUlhxdEhxQjVkUnEtTGczalBpSlk3dGpfOUloU2VXRWR4b0dKV01qSmQ3N1l0aWZZYVI1eC13aG1tS0trQUNTX256RTdYZldLUmNDOGtSZUpXQkM4QXJUMUxTY1RLOWd5TnZNS05CcTdSMXJHX3o1bzNqRFdpaWtsS1EyM3laZkU0cjIxcVo1WWZNWHBfWWM3QnJfbjVLckQ2SjR5XzM1ZmVsOHhCeG9OU3c?oc=5",
-   "source": "Ambito",
-   "date": "2026-12-09T15:32:36+00:00"
-  },
-  {
-   "id": "fb27b4f068c5",
+   "id": "90dc695b0939",
    "lang": "en",
    "kind": "consumo",
-   "title": "Can Dollar Tree's Consumables Strength Offset Discretionary Weakness?",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQem5tRC0xN1RnWE9GaURaaXJuX3pmaHRGbzZGajlyRml4RWJXMFl6a1dIVU8tQjJsak1hWDEtTUQ5RnYzQzJFRUdrRXdldW9pb0pUcUY4RHk2VzBmS3FlejZCdXFuekpxZlpTV2xvZEpycTJscXBfclNPS05pd0FvUV9iR1hnV3JaSVVlRHc3alRxUVdycktWcC1CMFU2ZE02ZUJDZG93RWVHalhJb2hGQ20wQUJJSG9EUVVOcUYxZHRYZw?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-09T15:11:00+00:00"
-  },
-  {
-   "id": "24d8e127e30a",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "Llega competencia para Tiendas D1, Ara y Dollarcity en Colombia: nuevo negocio sacude a los supermercados de bajo costo",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcnB3UXh1aklQZEs2aHNlWE0xbGJxLUVYaWN3WUx0MXJmRmJ5cVdhMEFOZDYxbE9fQkFxSk5fa01QNE5NbG5NZTdHbDZzM0ZLbkw5Z3ljSkNPVThjRnFWODl3UjNQZ2V1dS1ldndUQjJuMHdQMjd0akxGdDBxRlVvUnFlSFFBX0pVZ256ZGNIYnN3NWlQeWlWZzliVFY0MnJLMnBua2pnQWdnUnBmY1NlbDF1STliRmtFanZQVWx4NlpKZTBRazZsazBKVnZILVlrMTgtVmgwdW5mcVNRaC1reGl5Nk5nU01lNFVocTNPOGxRTVhQSWVndm94V1FXZw?oc=5",
-   "source": "RED+ Noticias",
-   "date": "2026-12-09T15:10:14+00:00"
-  },
-  {
-   "id": "cb742911a630",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "¿Dónde está más barato el jitomate? Estos son los precios tras un recorrido en Morelia",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTWw2MHBoa3dWRjl2Z2lnM1hnWkJMMmpqcURYVEFURnJPSjVzeHRmVWJIQk5scm51TnppTDdlNjZnS3JVLUJDMlQ5cVMyUUpBTDBQSE1pVUlYYTViNUkyQXhWUWlzdFF2Y1FxTXdDUTdxeF8yUGcySGZXUmJBM1FYcld5N2F2QUNReFhPdEY3NjBSQlNQZm9wSExhNkx6bjdzUXBUaW1HdmhLcTR0YUtGcEFjNnViVHFNLWJwMmJ4TjQ?oc=5",
-   "source": "Grupo Marmor",
-   "date": "2026-12-09T15:01:09+00:00"
-  },
-  {
-   "id": "909135d0ade8",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "El Corte Inglés tiene la chaqueta Barbour en color camel perfecta para esta ola de frío (y a casi mitad de precio)",
-   "url": "https://www.compradiccion.com/moda-hombre/corte-ingles-tiene-chaqueta-barbour-color-camel-perfecta-para-esta-ola-frio-a-casi-mitad-precio",
-   "source": "Compradiccion",
-   "date": "2026-12-09T15:00:53+01:00"
-  },
-  {
-   "id": "df93bb42d094",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "El precio del aceite de oliva da un respiro: el AOVE baja de 3 euros el litro y la garrafa de 5 litros vuelve a mínimos",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZZUpuaTVZSHZ2OHhVSTJWZ0s3U1dCU25vVVpHRFJZdjh1RmYxNUEwU2x3WmJyWm9zTjhOTF9UR3VGUGlKR2Q3NDRrcFVwSjVNeldCeFNXblRLZUxNYXJTMnpTdVNGRXBXTUdLQTBMa1o?oc=5",
-   "source": "Qué.es",
-   "date": "2026-12-09T15:00:00+00:00"
-  },
-  {
-   "id": "367e64c8cc0f",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "Numerator: Consumer goods costs continued climbing in November",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPXzdxTlBMeGtudWc0cVVlYk83cEdnWXpCeEVOSVJ6ZEItTWF5TUhmai1uamkzM0w2TWJhRDhIUW9peFZRcDV3bnBaRWRpaFJqa3pYalJNS0dvMU1Rb2JLMXBGX2ZNTGFVMkFHRHhtSllmVEhvTE5pOUUxa0d1empoSnlIX1hQc25qTW9oUQ?oc=5",
-   "source": "Chain Store Age",
-   "date": "2026-12-09T14:52:35+00:00"
-  },
-  {
-   "id": "d665e49653c8",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "La pitahaya ecuatoriana apuesta por Europa ante el menor consumo de China",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTkVOaWphbHVkcldxRTNxckFja3JMd1AzeTQyRldmdWFYX291S3dQNHZQc1ZZV3I4d28tcjZjLUNMa1ZCeGpnQU5rdllKVkl5RVZST25IRXllQmtyMC02N2c0NzlvRVRzTmJUajZtdUVwNlZRLVdFcVpRQnJoNG5nbXdHSUl2WmxSdDEzc1RVTWF4Um1ibFhGcDVZWGhlQXRtNnhqb3ZRS09KQ2lDTXJ6YlhKWHpld3cySTB4aDZTUQ?oc=5",
-   "source": "FreshPlaza",
-   "date": "2026-12-09T14:47:00+00:00"
-  },
-  {
-   "id": "493ad9a48b56",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "Retail Same-Store Sales Fall 0.4% in November as Prices Rise 2.3%",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUEYwSG0yTlAyajMycmNWX3ExYjkwQWFxQzVKS3ZSVWtuVEpKckFRSGt6aWlnOG1idUh3OXdKUnhSaUdEQlQ2RU4tWU5pNDhuNzhLY01hMUZrQW5MRjZtWVJJRFpvZGxfM0NzbmFLLUhReXpKR1FXam5CSjZ2MDJPbUFLdHg3anJ3UFJkZg?oc=5",
-   "source": "Wisevoter",
-   "date": "2026-12-09T14:45:00+00:00"
-  },
-  {
-   "id": "f65fab8af610",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "6 NeeDoh squishies you can still get before Christmas",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUHEyOVRmUlFpSDFKRmR1RkQ0R3pveVNBeHluUEM4QXpPTTU5RlZ2bTF2dzREZk1CR0hHNEg5cWE0RzlkblhUTERJRkVZOVVpbWtnNEk0a1NNcEhVdUVuRVpSYzl1bW1RSlYwZmNlTldTZ2dOcUJGSGYweXlKUlRaNVc2QWk0MGh5M1NoRGdGVk95azZDM1d0WENGdzYzUVljMFlTTjRlMFlZQjVJc3lrT3dhMUlCNEpuQ1FBaDhsTEpadw?oc=5",
-   "source": "USA Today",
-   "date": "2026-12-09T14:39:00+00:00"
-  },
-  {
-   "id": "1777c3c6dfbd",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Desde Nintendo Switch 2 a jamón de bellota 100 % ibérico: las mejores ofertas con envío desde España de AliExpress hoy, 9 de diciembre",
-   "url": "https://www.compradiccion.com/consolas-y-videojuegos/nintendo-switch-2-a-jamon-bellota-100-iberico-mejores-ofertas-envio-espana-aliexpress-hoy-9-diciembre",
-   "source": "Compradiccion",
-   "date": "2026-12-09T14:30:57+01:00"
-  },
-  {
-   "id": "7d5023c377d3",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Código de Descuento Adidas: hasta 45% en Diciembre 2026",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNzl4R0lmd3hGYWRLbmtpZW11WXVEdU03djZ6Y1oyYzdhY1F4WGJqM0Q5NG56MUJYeWZaOTU0NDFaZXpDZ2c3cVpxbXlIWVFhZ3BrODZ5ZzNWRXdpTFdFVi1nYU9jZWNsbmNBWEdaZXdzRHJoRGw3T2l2RnNuQ1lfUmpBTmVGZVM1TXhCSk83T2tybDRuSlY2Z2hsQlFRT0FYbnhZQ3ZDZlU0ZUU5QzAwcWpmSHJnNVE0RTVVUkkxYmc?oc=5",
-   "source": "El Universal",
-   "date": "2026-12-09T14:12:16+00:00"
-  },
-  {
-   "id": "9661166a64e5",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "NUMERATOR CONSUMER GOODS PRICE INDEX: INFLATION FOR EVERYDAY GOODS HITS SECOND-HIGHEST MONTHLY READING SINCE 2023",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOZ3J0U0JxRjZmMXlSNUtadGk3ekZFNFlVR3VfbEZTUzZhT3FFQXVlcnRlM0dDOW5pak42bko1aDk0cTlvbVhONDR4ZWJLTTdCbmJQcHUzSmx1SmFXVjNZS0d5aEt3c3R5RDZtc3VQVEZ6MTh3M1dqc2Y5MzhvWGR0REQzcmZkLTVBNHo4d21JeU42djc4bkZlR29OajA1bGRCLUFDWUp5VDVUTVF5OUJrU3gzaHlsLTZHS0J6dTc4Wkt6b1BCaWJVX04zaTFwRVFpN3JyZ1BzdnY1dHRzV18zMlNfbFFYcGVCcUZKU003bkdPcm9XQXRnUzJ5OHM2b0haQVU0UGVMMElETWZtNkZoaXRvV2LSAZoCQVVfeXFMTWlnbm1HN2dKWDVkVjJBWVJhWUpEdUYxZ3ZKN3h5dUNPMWZGTVZDUUZZcFBWNzFWdjR2RjdDYnBkUmNfRDhvUDFod2d6VGItMTVTdFVzUkhhSVo4VGFQVUhWWWRWVm56eTdEaThkamQwRXFaVjRDaWs1aU5XWkY5aEV3cmNQTXpHVHlyNGRYcG9RdFhMM0Z6eFUzNjh4LUljU2FmcXhSdVYxRUNLT0ZrS0ZzTVItczdsMVFRWnVRNjcyanQ0MnRPd3NxSERnMDJwb3ctRFRxM1d5NkNHOVBzeHczYUs3R2lxeTktbC1OMXRkcFVGVG85aXpSeDZLR3ctUjNsR0M5ZUNTS2JoLV85YkRnZUZzakV4Mkt3?oc=5",
-   "source": "The Manila Times",
-   "date": "2026-12-09T14:07:10+00:00"
-  },
-  {
-   "id": "0cbd8e50ebf9",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "Navigating the ESL controversy",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SSWlTSEh3OG5RTzdheHRlTEhZdWtqWTVrVnVhVEN6OFJwdl9PMTJvMWljWk1ZMndIb2R0ZGJHR1F4by0yeEZ2dzJZeVZSeFBma3NubmdXcmtPTHpZZDgxSGc1LVJ6LXR4Xy1JTUk1WDE?oc=5",
-   "source": "Mass Market Retailers",
-   "date": "2026-12-09T14:06:35+00:00"
-  },
-  {
-   "id": "ee7f649a508c",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Qué es un nivel láser autonivelante y por qué resulta tan útil para colgar cuadros y colocar estanterías",
-   "url": "https://www.compradiccion.com/herramientas/que-nivel-laser-autonivelante-que-resulta-util-para-colgar-cuadros-colocar-estanterias",
-   "source": "Compradiccion",
-   "date": "2026-12-09T14:01:00+01:00"
-  },
-  {
-   "id": "bf5ea8f46737",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "Pesca.- La Xunta achaca la caída del consumo de pescados al precio ante críticas del BNG a resultados de campañas de Mar",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZF9zR2ltUVBwb2NlR21OM0k3cVpfMWJLcjF3eTZaVG9nTEZsZUtfZ0NQbU5teF8wdzJtalRRWkRacjByVFVfQmR0VG9Ta2ZLMjBjRXRUcWlvRU11ZjlXZWc0TmtKYlZVakd1QlIxUGZ5dTRUcmI0c3ZtQVIwdk9CSC1STGhRcFIyTTJfY0dGdkxmU0VfNzdPano4NEdHTUg3WlAxNWNQQ3VCUHFRYmlWa25CRnVkVjNJMVh3a19UZ1VXOGNmWUFSWjVZMmlHWkNWVzVsQ3pNTVlOeVl3R1RHNkpB?oc=5",
-   "source": "Tapas Magazine",
-   "date": "2026-12-09T13:50:16+00:00"
-  },
-  {
-   "id": "426e6ee1215d",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Código Promocional AliExpress: hasta $1,500 en Diciembre 2026",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcGtLa3ZhYldmX2VvY3RncXpmUEEyRXFXYUczQ2R0YXpzSmtwdnYzcHhCckdRUHBQbC1rbVk5TDdPbmh0RG5xWWhqaDFlN3UxRi15OEJRdHkxT0hRRlU2UU02T2QtMFlXaE1vakxGWDBlRl85S2J3RG5tVXpxeUQxTDZwV1RJMEg5?oc=5",
-   "source": "El Universal",
-   "date": "2026-12-09T13:32:49+00:00"
-  },
-  {
-   "id": "50134544e245",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "La ganga de hoy en El Corte Inglés: el calendario de Adviento 'Foreo Icons Bear 2 Edition' valorado en más de 1.000 euros, por solo 300",
-   "url": "https://www.compradiccion.com/belleza/corte-ingles-liquida-calendario-adviento-foreo-icons-bear-2-edition-valorado-1-047-euros-300-30-euros",
-   "source": "Compradiccion",
-   "date": "2026-12-09T13:00:00+01:00"
-  },
-  {
-   "id": "4e7c3b83afd5",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "Audio House 12.12 Electronics Sale (11-20 Dec 2026): 12% Off Storewide With No Min Spend, Extra 12% Off Furniture, 60% eCashback per $1,500",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcjFYU0pBcEZGMkZmX2xkY0Y1R0I0VWp6OS1TSUNCVWV4OXJiYWx1bmp1cU54dnVSMnFQOVROMno3TWUtOU44dFFROXZxYmR0X0xtRmphZ2FmTkVGXzBSWFFjYzhMeV95RE9aUjFFMjhwcjVWMUNRRjBCLXU5amlDeEc5WmVOcGJsMDNuWVU0Z09uLTVUamQ2WVRRQWZUZFE?oc=5",
-   "source": "https://www.misslobang.com/",
-   "date": "2026-12-09T12:46:19+00:00"
-  },
-  {
-   "id": "3cab12e3b394",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "¿Qué sucederá con los precios de los combustibles en 2027?",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN01ZdFVoN2tLeWdLVlkzLUV0ckxTbThkbDIzSXd0akZhUl9USVFiM1IyVFBaY19wY2JzR0NQNjZfNnpfSWpVMlAtNHAweEF0aWVYUkF3c3pVWlM2UHJtU2xCVUtaWERYVlI4N2dnQmpzYTNrRDA1Yk5kTHZNUVNkSUgxcjRET0VfNzg0?oc=5",
-   "source": "Surtidores.com.ar",
-   "date": "2026-12-09T12:41:46+00:00"
-  },
-  {
-   "id": "4f51f279decb",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "El precio de la luz este jueves 10 de diciembre baja pero 14 horas cuestan más de 200 euros",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONXRSZVFRQWplWjJLUEQwU2lpYWVLd3RZTHBKdmtTN2NUT3R1WGZhVllIcjR3dS1zYnlqQTRpc1p5V015Q1JtbERySDgxN18tRHhoblJ2QjhBTkVfRXd3YXE5X3NnYm5mbFNGM2FGUHdOX09ISXV5VXRFaGExTmtFLTJVV3VYZ0NDb0d0VkdXRHfSAZYBQVVfeXFMT1g2YkdZWDMtRmRLdW53WFp2SWs3UWItYWVhOGp2cC05MWdMLVdhS2JrWkM3UXRlc1RRMlEwTlMyUFVCUXh0enRQaFVLSEtSbWMzTjZyeEpLS3BwamtreFVtZnVvWVJ6NVdNV1pMaHFPTnVBWTlTYVBxQm1PVW5VNENLd3RfODk0WDRLNlRYeWFtUVRxTHZ3?oc=5",
-   "source": "Noticias Trabajo",
-   "date": "2026-12-09T12:33:05+00:00"
-  },
-  {
-   "id": "4ce8ec6eaab6",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "J. Jill scales back store plans",
-   "url": "https://www.retaildive.com/news/jjill-scales-back-store-opening-plans-q3-earnings/876801/",
+   "title": "New York City passes bill tightening oversight on Amazon delivery model",
+   "url": "https://www.retaildive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886254/",
    "source": "Retail Dive",
-   "date": "2026-12-09T12:29:00-05:00"
+   "date": "2026-12-17T17:01:00-05:00"
   },
   {
-   "id": "d2d249c3c13b",
+   "id": "2d2f8d9efc5b",
    "lang": "es",
-   "kind": "ofertas",
-   "title": "Hasta un 46% de descuento en AEG + un 10% extra por Navidad: 8 electrodomésticos que no te puedes perder",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWW5hWEVrY2U1Vng5S09BbUVzaW1LZmtkU2FyclJXVGJYZVIzS0swbVdZQ0NoNUhZclEzZXA5ZHp4TnUtczV5ckNiWV9uS1lzZVZlZk9aX3pTTlMxZ1RnZ0l5S2QzVjFJbkotcDNkcHl3dnU4bThnMF9LbFNyQmZ6T1dQNUQxQdIBhgFBVV95cUxObkxUenVXazA4aUhsekxDWWdZaC1fRnJURXFhV1YtVS04UGRsTjJKOWxFVm5GU25weVE5MHNKdVUyd0x6VUlNZmVfMHYwVnRGd1NYVWtzczEtV2tkODRHQk9ic2xLbUFmZlRWVzJqX3ZWMXYwdExBNnRuLTZVeWRyaGYxcGNlZw?oc=5",
-   "source": "El Mundo",
-   "date": "2026-12-09T12:26:17+00:00"
-  },
-  {
-   "id": "c123df48d58d",
-   "lang": "en",
    "kind": "consumo",
-   "title": "Lululemon CEO outlines ‘reset year’",
-   "url": "https://www.retaildive.com/news/lululemon-ceo-outlines-strategy-reset-year/876823/",
-   "source": "Retail Dive",
-   "date": "2026-12-09T12:25:00-05:00"
+   "title": "Canasta Navideña 2026 en Rafaela: cinco productos por $8.900 y sin subsidios del Estado",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNW54VVhfRGxHREpReERDSlFUOHA1Njl1bE9YRS1zV0JsMGxSOEJDWVo3ell4Wjk5VGlnZm90WnNSd0w5elJhdko5b3pwX2JtZUF1T3FnYlNqZUdDeU9CUWJVYnQ1YmVCZXc5cXQ1b0ttN2VmSmNXTVNaZUVDdkk1dW9IRmFKVUxuV0JNNFQxTkNRYzA2UGU5U2w3TC11ZHZUREpKbzBCMVBKMzBtS09PaWhhUVRxVm1lUnB1bUJaVzJ5Y2VLTzRNdkRSZW9Sa2Rp?oc=5",
+   "source": "Radio Rafaela",
+   "date": "2026-12-17T16:54:03+00:00"
   },
   {
-   "id": "8891445edb91",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "GameStop retreats on bitcoin portfolio, video games sales drop",
-   "url": "https://www.retaildive.com/news/gamestop-retreats-bitcoin-video-games-sales-drop/876829/",
-   "source": "Retail Dive",
-   "date": "2026-12-09T12:15:00-05:00"
-  },
-  {
-   "id": "e03d75de4773",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Los chollos del día hoy (9 de diciembre) con descuentazos en Amazon, El Corte Inglés, MediaMarkt y más",
-   "url": "https://www.compradiccion.com/television/chollos-dia-hoy-9-diciembre-descuentos-63-amazon-corte-ingles",
-   "source": "Compradiccion",
-   "date": "2026-12-09T12:00:00+01:00"
-  },
-  {
-   "id": "83c1eb623a64",
+   "id": "995415b6014b",
    "lang": "en",
    "kind": "ofertas",
-   "title": "I Track Amazon Deals for a Living — These Are the Only 10 Discounts for Up to 89% Off Worth Shopping This Week",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yZ1pOcnM4ZWxEZXRYOFZFLVlBdW0wQWt0ZXpxa1VIUndlUktnYXhGU0JaUEdwdGhhUlE3YzJtMXZxZ2o5TzRpeXE2a1hyalh3bnBxdkJFUkVQazRKa1pXRG1OS2d2bW8?oc=5",
-   "source": "People.com",
-   "date": "2026-12-09T12:00:00+00:00"
-  },
-  {
-   "id": "c16d6382ef98",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "El petróleo y la debilidad del consumo frenan los precios y complican a China",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWENZZEdteEZQSzU5SEk4NFhvbFNRVXgwTUJOSExLbTk5NnJuYWc1bEYxVnVlSnRwdy1BOHVVanZ0R2JtbEVSVlFoOGQzaXk2VnRMM24wZ0tiX0haTlVmcW5USU13ZldCUG5PemhmWGROVlpYN0gxTnpZcnZLMUtpMjZNWWF2T0RuOVFkOEZVcWtxYmxaNzR4dHZza0d6cVdZaDBjSFNnbHZiN2FpeVZmbDRuOFFYWXVfMjdJ?oc=5",
-   "source": "AgroLatam",
-   "date": "2026-12-09T11:28:36+00:00"
-  },
-  {
-   "id": "8b7d97bcd61a",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "Medio Rural impulsa el consumo de merluza en Navidad y destaca su calidad, precio asequible y valor gastronómico",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQUENTZk13TmJ3ZWpIdllWUWUzQlk1VHhranFJdXNlbVpEODdBRTlySTgzejNnS1B5T1lIeVQxV3M3eFk3cl9Bd0xRX3JiaWhrUjVOVm56MHRpVVlJN2VtQVVZQWtrODMzVjJWdGRONERpYjBIYkxoUWFQc0NGeXZjeGRsUzNCV3lEQUtpQkMwSTk4eE1GSVpCekM3emtGSFd2OXBpblpUSlN2WHFHWTZRUUgtWnZkaDFSN3B5WjROaDJJOGplakQ4aXhpZjNNSXpOeE9pZ3FzOWV4MGJZQ1l4MFQxc1pMRS1SaXNGbFk2eVFSTnlfRzVRd2ZiMWI5REx6SFV0N2lkOUVoYVdf?oc=5",
-   "source": "Europa Press",
-   "date": "2026-12-09T11:24:44+00:00"
-  },
-  {
-   "id": "b5772a4dd951",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "Chennai man buys liquor from four Tasmac shops, overcharged everywhere; consumer forum rejects Tasmac’s a",
-   "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNVXNTdkExMlliU2RYQmlwY24xOURCanIxTkdiZ1JoX2VPLWRrRmtQRW01VjRkdVdrREJ4cXhWWHJ4VDZNY01YUXhOcXA1TGRqaEItal9RSDluNEE4RjBuN2hNNXRVcTh5NlJWQV9SYWgxQzBDcy1NS2prVWx2Nk1oLUJHdGlXN3BrMXdzU2p3dklKdW5rcFZNMHVlVS1jMkh0YnJKcDlsak0xQWNxOE5XOG81RzlaRFdPYkVpaUh6S0l1ZVN5d3NzcjlEZWdUdFBfdkVsZ2pWTmVYRHY0VDR1RUpxX1dUVE1uZ050NWRFeGpQdVIwdVhXRktRNmI4Q1Jad2ExOTkyTnNlUzR2NEpFcmJZOXJYU3N1aXFYaDFTRktfbm1IRHdKTDExNDhjN3NWZlY5RlNSenFjb1B4Z2pkSGRWcHVCX2Q0OGlZcWRNeW5SSHBxUElMREl1c193VmZSUlFKdnVXZDludE1ORDdJR1pzQ1Q5TG14WEo2U3pHMNIBhANBVV95cUxObHJCQ2FOWTVfMllQR0ttNWlOYUpJT2pTeUZORF9aREtZYWtDbFpoNHVfeVFlSkNZRnhDeHRFOHdvTWxLTjJ5UHlMQWRyZl92T1JGQ0hpLWkxYVJ5Y0QxRjJRRF9HS19DWkRWTjZYdUpoZFJKX21QM2RFaU1MeUdvak5MV1ZQSWtnUzhfSk5aamFsY3dva2d4S1RXM3hhbEVBWmNLMjFxMUNZZDUtbW5iV0t4NXhKYU03cTRHTDV5QU85SkQ4bEhERGlOLWlGTG5iT0ZTR2QwdUNTaUF0VVBKS056MFpGLTJ1RjlwbFAwMkdINU5IUENzeXJpZnpjTWN3Y3U0OGxoQXY1bGg1dnJ5Q0JEbWxRVWdEdHRuNXo1cUJ3TVRRLU5aRk9YNUtRaXQ3THUwUUp3Q1Jvc3B4WG50UE5DQnhVc0phbTlRUmJQSThUZ045NE5ra3ZJcGt6Q1hTYkpsNmM4RE1WOExqM2Ixc2N0aHVvM2tRN0VGclJ1MzRBUUNH?oc=5",
-   "source": "The Times of India",
-   "date": "2026-12-09T11:15:00+00:00"
-  },
-  {
-   "id": "91e2e667c9fc",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Grimoldi lanzó ofertas en Vans, Merrell y New Balance para las compras de Navidad",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMHE4MlI2VXhodmVNbEJ0UDI1b0dmX3ZvRUN1amNrSmh1SVNrVjEyNnhLeDdTMXd0YnlFT29LZEpudm9jNUlWOV9pT1NNMjdBV1ZJZEw4WEZ3d1cwazdFUThWd2hUME9BNXhIdTMwajdNM0UxeVh1V20wbnhxQ216dTVneUVUdFNZRXVJNnpKSkFCb21KUFZyM2dROHhsSVgyT2stVGpHQklYdzd0aGdyQzRYMmtibnVDRW9sdi1BN1RFMEpONWfSAcsBQVVfeXFMUGxWSk9rOVJWcm1xeEdYRDV2TTFsb2Rrc2hJWGt2MzZPeU5qUHROR0FVSnpvRkFPVjk1cUJJMEg2N3pobktEWHZfMkRoLVo1NU12YzRRemcyUks0YjRhYU1JR3FyTG1sRmRRcFdNMkhwVUJXQ2RUX001dXp1TzM0UEJiZkN5ZXJlMXJRdmhfd1VodEdZdkNyR2hoWE1LSnRwNDVaNEppQzJQcnVVbHVpemptSDhtaFdaaUFwaU0tSm0xU2dDNFJDYVVQMjQ?oc=5",
-   "source": "iProfesional",
-   "date": "2026-12-09T11:12:00+00:00"
-  },
-  {
-   "id": "6b1b1fa9c8cb",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "La Navidad encarece la cesta de la compra en Alicante: casi 12 euros de diferencia entre supermercados",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcnlXQXhZbnZEOFRvcUNrdHYxZDE2SVFlY0M3Zkt6VjBaUkNoX1EwVWVKMHA4VkRJMUMwMUxKSHhWb3h6dTB1S0NJNnVkZzdneVI3QXZJdVJYRmxpYXQ0ZWxDbDBlM2xBODN0S3c5c2FES2ZQMm5QZTdWVEctX2k0UjFZOWV2YjJad3BjQzVSZG9ScUFrOFozWVBYaDJ2QWFoaU9mdG1HYmMxS0FtdTNJdDNtSVZ6RVBlZmtfbU9tbUVfOGt0VlVDcWxFVGVVM05BWlZLYU9B?oc=5",
-   "source": "Alacant Extra",
-   "date": "2026-12-09T11:11:05+00:00"
-  },
-  {
-   "id": "6c4abcedd515",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "Apple Watch Series 12 all-time lows at $100 off starting to sell out, deals from $299",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uaEFjV1B6OFB6NWxFcDBuQzk0bDVsdEE5NG1hSkVaYVJmeHFpQ0xPc045UldDMVRxM2owVGk0X1FwbGdBN2JIRmk5WEswNHVWU04wUkhPNTM3bjJxVy1nRXJwUU1QMFQ1VnNoSEZnc2lMN1BHQUE?oc=5",
-   "source": "9to5Toys",
-   "date": "2026-12-09T11:05:00+00:00"
-  },
-  {
-   "id": "e229715efc83",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Apple Descuento: hasta 23% en Diciembre 2026",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbzcxMDBjWk9NSzZLNDhiTDZHY21KTWpTTVJPbmtOaEkzYlRteWpVRl95TDZVNlk1U0xMSm5sRXY0RkVvOFpadDVYSnRUMFpnNXdTQmpoTnFVeW9IeEl3TnFxRk1abWF2QWZYSWVCVlJNWGxKNG1rMVRFT0FOSDN1ZG5VdEtjQQ?oc=5",
-   "source": "El Universal",
-   "date": "2026-12-09T11:03:00+00:00"
-  },
-  {
-   "id": "7111ea2c417c",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Liquidación de zapatillas Asics este miércoles 9 de diciembre: decenas de zapatillas bajan al 50% de descuento",
-   "url": "https://www.compradiccion.com/deportes-zapatillas-running-ropa/liquidacion-zapatillas-asics-este-miercoles-9-diciembre-decenas-zapatillas-bajan-al-50-descuento",
-   "source": "Compradiccion",
-   "date": "2026-12-09T11:01:02+01:00"
-  },
-  {
-   "id": "0a2fb89369f6",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "Cencosud y SMU intensifican competencia en el mercado de supermercados de bajo costo en Chile",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVlZQLUJ5REhBWEQ0NXlXOTMyWGFURHNKZ1FLamhvbUtCTHgwb3Y2aXZxUUxnY2tQdXVmZE9tdVZlWFMxRS1fQm83ZzluVnVuSjlncTBRS0MzUkUwVFBGMGVFb2V4OEFuYkl5OTlPd2xwODhjclE2T1Z5X3d1enNyN1E0RTBPZGJqcXk5ek4xNFBzYUdtejB6OE1aTEVZSUFSb1h4a2tIRkxNbXdFc3lGUnR2UlhYb2M?oc=5",
-   "source": "Publimicro",
-   "date": "2026-12-09T11:00:02+00:00"
-  },
-  {
-   "id": "124dd7db0975",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "Amazon’s same-day delivery with fresh groceries now available in 3,000-plus cities and towns",
-   "url": "https://www.retaildive.com/news/amazons-same-day-delivery-with-fresh-groceries-now-available-in-3000-plus/876813/",
-   "source": "Retail Dive",
-   "date": "2026-12-09T10:48:00-05:00"
-  },
-  {
-   "id": "ba3f5bf22c3c",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "Amazon Christmas deals: I'm tracking the best sales with up to 72% off Amazon devices, Nintendo Switch/PS5 games, Skechers and more",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOcUdQYUVXeWdpNjEyWFIycE9KMzdCYi1BekcwdjIwOXpJU09RRVFlTm9vcDNyNnNac3VFOWpqWTVJTThXakwweWtTMzJXSnhISWdvQjExZ0xKc2EzYXJWTmFqSUJqME82SC02UDhwb2VQT3AxT0ZxQjBDMVluWlhoN3U2bGEtQzNMR3pfY1B5LWxGRlJyUmxDanBQVlI1Qll0aFNIWE1aMVM0MDFKYWJaYTNfREtKZnZaOWFPbTFxYnZEa1hwWFZYS2dqQkZlVVdobllQQnNSSjNncEp4Rmt1WWhTaWhlWW9DU1ZkaDFWclB3ci02OVJ4Y2dHdXh0Qktmd1Nz?oc=5",
-   "source": "Tom's Guide",
-   "date": "2026-12-09T10:40:51+00:00"
-  },
-  {
-   "id": "f63136f4fcb2",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "Hydro Flask's Micro bottle is on sale in time for Christmas: Save $5.72",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ULXltQmJLQUpuZ0x5aU1zaFYycXZmalhZUEl2aVdqOWRJTFlYdzRuTFAwN29DcnhrQlJKUGgzelBYS1duN3BsVnRVdXZ2RXY5S0kxX2Nlek1JOEpudDdRbTg5aUU?oc=5",
-   "source": "Mashable",
-   "date": "2026-12-09T10:35:26+00:00"
-  },
-  {
-   "id": "4af7ecb42404",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "El consumo cae (casi) al mismo ritmo que suben los precios",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWGg4RTluNU85UVdjUy1HZFVDdXNKNmlodG9jUWZzamVrNjVyN0tpUEpobWxPQUVfM19wdDJOUzJiV0xJendLaVBoSmRmeEhNQ2RCb2hScDB6VFRpcVM3bDdvU1RtWE9ZSGVKeXR5Mm1sdUwyTnRFRjFWRnVJcVZJTk5fZ0F5NXNxa0prMHVtME5lVWc1WS1MMV9UREwwZw?oc=5",
-   "source": "El Nuevo Digital Murcia",
-   "date": "2026-12-09T10:12:05+00:00"
-  },
-  {
-   "id": "0749a08c70b5",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "Exportaciones noruegas de pescado blanco: tendencias mixtas de precios y volúmenes en la semana 49 de 2026",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQTF0bktKX3pwMmhFejk3VVhVamkxUjFIQTB5N2dfOGZQUGxzdXhSNmRvSTdlS2hHU1QzdmRlT3hDblp1a3JaeUVDLU9RaEN6UjFqZnlIX1pLUGFldWRMNnRQQlFrYmxnMUMtSHQ4SWJyRS1KeHdJRzRCWnJMS095b2JwLWd6Sko4WWNGZkhOc2E2VTBrX2Z6ejRWZGc4V1dQaG5ROUMzY1VIZ1ZSMHc?oc=5",
-   "source": "IndexBox",
-   "date": "2026-12-09T10:11:38+00:00"
-  },
-  {
-   "id": "56471e5fa953",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "El consumo de los hogares suecos sube un 0,6 % en las semanas 45 a 48 de 2026 | SCB - Noticias y Estadísticas",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPazJoX01BTFNsdGh1YXdXc1BfZE5fSjZjNnlTTThaM1Q2UF92aEZCZDVvd0EzYlZTVE5ZU015YzRuU3hEVVRDaFhlWWNDUXB2U2dtbk5VSHJjVktGTEVhNDVhRDZGZWdXZVN6bEhTRTVsY0xrYzFKazBEcVBnTlJuOThYbWVCZ3JRZlZPcjVmYUJpcTNqOUpreXUxX3FTUlJXQlp3?oc=5",
-   "source": "IndexBox",
-   "date": "2026-12-09T10:11:23+00:00"
-  },
-  {
-   "id": "b6e74ffde0c2",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "AI influenced nearly $1 in $4 spent during Cyber Week",
-   "url": "https://www.retaildive.com/news/ai-influenced-spending-cyber-week-holiday-retail/876674/",
-   "source": "Retail Dive",
-   "date": "2026-12-09T10:07:00-05:00"
-  },
-  {
-   "id": "bd8d66e96e0e",
-   "lang": "en",
-   "kind": "ofertas",
-   "title": "Florida top home sale was $6 million waterfront mansion near Jupiter",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVGZKNXlaLVR4WnFaU0ZEc3NHR2diR0Z0azRlcnR3Wkd4R19OcUs4aFR0bmNKN3RVVEpzRmpzb2x2bUtNQWsxT2Vwckx3MnMtVG9wYTk3Q2FKQWpqNmduUHhDSWVVdUpLVG9VRG9GSW83djl5dXhCRGNmOTRyeTFIVzlsbW1YQWw4TjZ3S2c1VVY1c2xlb1VzYWtESnVMOW1vMl9EdUx0c3hqWXRGdldVcTIwQnE0S2tkOW10Qy1aNmQ2LW44OGRsX2o1YTQ4eWVBOG5GVm4wX3hqYWRrMTZFS0ZZYzlHekFrTHNPdHJRYw?oc=5",
-   "source": "Treasure Coast News",
-   "date": "2026-12-09T10:02:00+00:00"
-  },
-  {
-   "id": "f56b71b12521",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Iván Linares, experto en tecnología: “Dormir o hacer deporte con un reloj enorme en la muñeca acaba siendo un incordio. Esta pulsera me ha demostrado que no…",
-   "url": "https://www.compradiccion.com/smartwatches-y-wearables/ivan-linares-experto-tecnologia-dormir-hacer-deporte-reloj-enorme-muneca-acaba-siendo-incordio-esta-pulsera-me-ha-demostrado-que-no-hace-falta-llevar-armatoste-para-medirlo-todo",
-   "source": "Compradiccion",
-   "date": "2026-12-09T10:00:57+01:00"
-  },
-  {
-   "id": "0497a3b147f0",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "Under inflation, Christmas cakes take small and simple approach",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VV3lLanhTQU9KY3ZTRmNFWW80YkNWN1pFdzhEMzYzc2RzUGhSYW9uMWpSZGRoMGdneENMRmpEUXVrN21DbnBJVm1Sdk9wRDFhMXJQSjNn?oc=5",
-   "source": "朝日新聞",
-   "date": "2026-12-09T09:41:00+00:00"
-  },
-  {
-   "id": "c1a942a31eb9",
-   "lang": "es",
-   "kind": "consumo",
-   "title": "Precio de la luz por horas hoy, miércoles 9 de diciembre: cuándo es más barata y más cara",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeFZjY29WY2x4d2x0cnB4SmY3YjlacENwcWFNMmJFZ216STJpVzNqSkpHMFBIaEdRQ0F6ZFZ4RVZXczJndEw0THZoSmtmNktsN0czSVF5bm1OQnh2V3JYRl9hS09mcDgzTjdSc3JvdDhoUmNROEl0a1NsNENMTkNhMkxSTEpuUjFUa0paaU11cS1XUl9mNlhEbXQ3b1F6Wl9kS19uMC1ZejIwWldDNENOZ1dzWkxBYXhvVVNBTUNzcTdKM0E2RVHSAcYBQVVfeXFMT2dKbzNKazBfZGhpRS14Q0RrVm9iTGxZa0g5ZFhMRjBucTRkeEd1cWxITHVEQmJzanhtNENnNGdFSU9VaW1ob0xsblRESlhoTW9mbEl4QnQzQTZWM2x6NndvTXZMbEstV1pRQTE5UUw2NGpFNl9pVkdkd3B0TDdGRFozeWpKem83ekxYWWJYTHM5YzJBdTl6OU9ONjBlWm9vQ2FUM0VVaXpYRmdmeElFVXNfd1YwYW5CbC0zMG9RNjZiOTRpMVFn?oc=5",
-   "source": "MARCA",
-   "date": "2026-12-09T09:16:50+00:00"
-  },
-  {
-   "id": "b2ed0d1b405f",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Cupón SHEIN: hasta 85% de Descuento en Diciembre 2026",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjdBVXBfb21VcndzbVI4X1ZRZV9OU3d2T0JzVWZ4eElGdnp1bzg3VzhzM1hsSzF1Z3g1c0trV0x5RGM4c1I3S1JnZUxPeFhJdTZMdGFSQWd1M3licnNPTDRWZ0JsQlh6Q3plb1FoR2MwM2NpeEJaOXBPNEYtMWZmcg?oc=5",
-   "source": "El Universal",
-   "date": "2026-12-09T09:13:56+00:00"
-  },
-  {
-   "id": "63a3615a4292",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Diez regalos originales por menos de 50 euros para quienes ya tienen de todo",
-   "url": "https://www.compradiccion.com/guia-de-compras/diez-regalos-originales-50-euros-para-quienes-tienen-todo",
-   "source": "Compradiccion",
-   "date": "2026-12-09T09:00:25+01:00"
+   "title": "Metal Gear Solid: Master Collection Vol. 2 Gets 50% Discount in Best Buy's 12 Days of Gaming Sale",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYUk1ZzRGUzZnZXVXUGVFeVpyWmg0RlZ1c3Y1X1VjSzJJTGlJMkwyVDdKeUU5cjZINmhuMUpVRTNFZnFjSVpaUmVMdlo5WFlveXpQR2xzM2NnZ1RJd2lkYzR3VDJVUndqMnpiQzBvaWVZVEtEQUlnWmNNOXI4SlBFaDNsZUM5c0RJUUZwUlVRRjVZd0NJQjdvOWxpa1B4TTdnX1hrTy1WQ2FFS2dBOFlJVlFCMHdpUzdERlFyei1pTQ?oc=5",
+   "source": "IGN",
+   "date": "2026-12-17T16:47:53+00:00"
   },
   {
    "id": "a59f22dd5e64",
@@ -845,241 +755,331 @@
    "title": "Código descuento Dyson",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LSWY5MnNobzBaZGJ4eWp4UERIa3FsU0c5ZVNqTUVyYUFmN3ZpSUY1UEc4MktfaEZSR052Q1J0aG0td1lSeUpuZmFFV0c5bkVpNHcyMkYwb0xndkhvbHBUVC1vdmx2SlBWLXNIZWs4ckxKeE9DYzBvYWE3Yl8tQQ?oc=5",
    "source": "ABC",
-   "date": "2026-12-09T08:52:39+00:00"
+   "date": "2026-12-17T16:44:15+00:00"
   },
   {
-   "id": "85be6e13c26a",
-   "lang": "es",
-   "kind": "ofertas",
-   "title": "Ofertas navideñas de Nintendo 2026: Descuentos en el bundle de Nintendo Switch 2 y juegos destacados",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BVGc1UUphS3lQeWtnMGZWSm80d3hIRGhuUmtDSUQ0VjFZSEVoTlRLM1daVUROY1VtM2lHeGs0RnJzZ2hJQlV1TlNDdUFZMFVQdlREX3B0ZEZEVFd2QXVQTnUxN1QwZkNU?oc=5",
-   "source": "portalgeek.co",
-   "date": "2026-12-09T08:29:44+00:00"
-  },
-  {
-   "id": "ba2cbd414f77",
+   "id": "1f0225e66c9d",
    "lang": "es",
    "kind": "consumo",
-   "title": "Precio de la luz hoy, miércoles 9 de diciembre: las horas más baratas y las más caras",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREtlN3lwU3M5UTAyU1NvR2s4Vk95OWRiU05CMndkYVZ4ZG42VGFpd0JibXhqUnp4X1EwMUp3ZjV2M1hwU3RnbENsYnM2TGl1c3dJeWZvVW9zVzlWRFc1X2RkclhEaXlNRGNsSEdsYmM4YWVrTFJNajhmNnpCWURqaWVycHEyQ1NrNV8yckgtamt5cEc4Wm1FMnZCNVZnMFFGUkcxTTJvbnNWVHVTQ3RyYw?oc=5",
-   "source": "El Confidencial",
-   "date": "2026-12-09T08:27:00+00:00"
+   "title": "Panaderos de Aguascalientes podrían ajustar precios en enero, advierte César Salado, presidente de industriales panaderos - El Sol del Centro",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQMUctYTd0ejlrODBISWkyckdtTnluUU9xYlFaYnA5N0o1S2ZLOHZtanVVUk1NbWVkSnF2Q0RfNmNwODQwWTYxejVLX291N05YTG54cDBOVkhRNnJBV0EyODliUWdTby1pSUdSZTRlcUJ5d0hMNm41QnlvU1VtV1dNQTA1MC1OcV9PdVZNZXQtVWUzcjkzS1I2aGhxZ1RBaG5OLUZHcHhWZXpfek5UTWRlUV9iS0RCQUFUVTlBbFFPeXB2R0dPWEtxSUdPMFFQYldwZFZ6NTFoLVZlUHh2bzhsMGJCUTFSWjRSNmh0TUNzV0VCazZVVnRBem5UeDBmNzg2RnVlaS04Z09zSVVleE02OGhPZw?oc=5",
+   "source": "El Sol de México",
+   "date": "2026-12-17T16:08:52+00:00"
   },
   {
-   "id": "75dc1a73e60e",
+   "id": "b4840478025c",
    "lang": "es",
    "kind": "consumo",
-   "title": "Precio de la luz hoy, 9 de diciembre: la luz da una tregua a los consumidores, cuándo será prohibitivo encender la luz",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMjg2dUR6YUF0aFRPMW95aHlBZjZxRjdudmxaekdwNVB2WWYwTEtGV2RqcWFrb0RzenFjOFRFbWMwbFQ2cGRFZ0xrUnFxeU04VFo1QzdqaXBMck05ampjRmRqV2hFTVlSUEY2cmpTSzFtTXNKcmdSZWhXa05VY3BMeXFBQmhnYzB4eGJfc3ZkZlgzeTctTVU5RmZZYUJIaW9iMFlqZkk5dUpWcGdDUGc5YjJ5Y0NwTlJaWkg5djBJeWNueUxNQXdfd2ktTWV3ZTVoTGpmRVVZNWJUZnBPUU1ET01VSdIB4wFBVV95cUxNdzZBMzBzVEpDaF9TMHU4bmtRZ2s4N2RzZWlSV2p4Rl9RcWllT2hNSHBOamZPTmpsNjlDcDIwZktldWJVTHdxQjZub3RkVzg2TmYzeG8xS1g4aUZJLUVDYXB0OHJiYjFYN0NBMmRrYU9xc21WVE1PYXRYZTJjdFhfUEV1TmZ3YmFXeWRzZ0c2THgzTzExUmpUY3VrQkt2WXhUb3VFN0ItWDhIamNLcUNHeDM2ZzByeV84R1JFejYxMlFfWmJwYXd5WEV6X1Q4bkpZc0d1UzcyNTdMSlFPQWtJa3plMA?oc=5",
-   "source": "Expansión",
-   "date": "2026-12-09T08:25:08+00:00"
+   "title": "Un neuquino creó una web gratuita para comparar precios de supermercados y saber dónde conviene hacer las compras",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYWRFaDEtOW1nVGJ0b1I4RUczcC1EcjhhSWJLMkFlbFByNVc1bWhFRlpHSkxHUGhPeC0xbjVKTUpFMnNFVXRaSzlnLW5Xd3pzNWtESy1kd2I1aGtZY2lmWmRvU1RXLUZlaUtCMHA3VGlNVHNHampDUkdTZFNvZTZ3QmxyS25wd0lhS0NFS3J4cVZnZVVoQW1la2JReHRxTWlxR3VqTTVoRktEdmFHRUNuOWVyc3ZNYWRZM0J2bW5saWx6bEpLR0ZMZUJjUXpuV3ZpZHdCcw?oc=5",
+   "source": "Neuquen Post",
+   "date": "2026-12-17T16:08:10+00:00"
   },
   {
-   "id": "8d6002ab4e3b",
+   "id": "f1b8e401a07d",
    "lang": "es",
    "kind": "consumo",
-   "title": "Precio Gasolina hoy: Consulte los precios en las principales ciudades",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdEpkWUkwOEJ3ZFp4Nm5yRHdTbk9kLUVFb2l3RkYzOTktZGVmQjNfU0ZiOU9MTU5MQUtHc21vZmJqZDI3aWJQdkF5UkdKSU5ESG1BbGNIaXJzQjgwb1MwX1JQblhGN3pqY1kyZ1pYVFg5NFZRbjUyVXNtMkVvc0tjUHpxV2xCN09ULWRlLUpiYnh3RU1KdXd0RjNMNjk4QXB5MF9nM2txdUExUDRCSDJMcDlxdVJOczI4c0p2ck9Ed1k4WWxXSW1GZ1dnUjDSAcwBQVVfeXFMTnJqOW9qRGNDcVAzWlVRRGxxa2lzSTdoS2VWT2tjb25IZkZyWUdNOGFCM1hhbzJMVDFEUjlObFJOc3kxbU1sSkVPbVNaWDMtcThMazJnTmd0VGExZVJ1RUFfNFBwZ2FKMVlJQTRwU0w5X0s3d3pxUWhaSkJVSnZuR2ExZlN4dmU0ZDktNjhpWkR3S2FRaXdESmxyd0RqaXZZVjFudjYyelhMNjdEaDIzSDdaeXVhNGdGeUdaTkdEd185ZnRlMHA3YXAybnlN?oc=5",
-   "source": "Expansión",
-   "date": "2026-12-09T08:22:21+00:00"
+   "title": "Hizo la misma compra en Mercadona y en Carrefour para comparar el precio final: \"Por la cantidad de comida que llevo me ha rentado más comprar en Carrefour\"",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaEpVWGhsLWJUS0pScnBhTUxsRDVudUg3cTNCT0Nmek1hRzRUZG5mQXRDcWtKXzgxRjktMlVrVHZnTHVYUVFwLUdFWFhhQXlKdThfdVJ0SUpVTlZUTG5mVzlreVZEYk1ndExWSUNyRmZLT1gtMG9tNjFUbnJwd09xM1V0azJ5U3pxVm5xM2hFNDRGRjZwdXRVaFZuaFZnRGZIVVYtNEpmcThuWjJfU1lWOUhOQVBQc003azZueW5BVVpXSG5qTW53MjFUR0cxTE5wYzZOYkcxWlZFVUJxSEdZLWZVWmNlM2fSAewBQVVfeXFMTWNUNXhWME5oQWxuU0RQVW5ubU1TbmtSV0p5WTZNYngteWJRY3JheWtBT1ZKdFRvcHVQcnVnNjdKR1dZVDQzc3V3eXRzdGQtemdVUUt6SkFlNHpJMklKM1Bndm1acTdFM2pYVXFTYVpma3o2YXRtWFJvbUVFNjBIcjR3NGc0UzBWeVYtbHpXckRTTVVYZi0wUy1vdlBZU3c3c1duMHdsR0xuR2FpR2dGUzVBRE9jQ0xKNlZqODdhMmFXTkJCMWJ3T1FEbFpwcTROdl9YQUFqUzQxNnBYbWlGRm41dV8yNTlaMXQ3dFc?oc=5",
+   "source": "Trendencias",
+   "date": "2026-12-17T16:04:02+00:00"
   },
   {
-   "id": "114b80a31a88",
+   "id": "3320ee3fa403",
    "lang": "es",
    "kind": "consumo",
-   "title": "Vincular la producción y el consumo para aumentar el valor de los productos agrícolas.",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWEpDN0E3d0VRNC11Z2JVcmJ3WEtQOEFNZExUa1c3WmFXT3JxMlhaRjNtaWF0NGtBZTNaN1VJVE1FTkI1WDVLNmhQTDN0cXVOTDRaYXhJOWVyM0pwV3o0NDJHR05PTzZINHpLZ2labkFuNWk3WUhPMWlEVWd2dmtTZWw4QmhsdHM?oc=5",
-   "source": "Vietnam.vn",
-   "date": "2026-12-09T08:12:59+00:00"
+   "title": "Marcas propias y productos prémium ganan terreno en el consumo de los hogares colombianos",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd3VnbGpRVU9MZ2pfbUFPbUNVci1PMnVSR3lxbXh3NFNXZDZEWGh5bzNOeUxjRjlyX0tuTGZScldqUWdpNGk5X3BlSGkzMmhBRWpiLTlBWjhfS3lNSE92Z0NTVGkxSzRKV0pFU1ExNzgwTno2OXZHd2pIbGplNVNZTlZXZ3FReWFoS3ZOR003ZHBvWExDak9vWWEwQzdLb09KMTQyTzUzYTlsV1FDQmNBYVhwOHdDVURDRm96S3hBM1FDNTlIOUJUcDVhbEs5X0lMU2ZSUFEtd9IB3AFBVV95cUxNelNjcWY4ekFFcHR0ZjhYSUFSdkRTT3Fxek9OYXJ2cHphWnhhNndBdHVENWl1Tk8zU2g2dDExMjZjbGFaOEN6MHBlMkh4TGVrVi01TGt6YkpFQU9Pd0Z3LVBEV1l3MmFUbXhBZV9TTlJaaTVXNzI5Ri03aTZBRkFiMXdOOWJaaDlCb0VGQlByLTZDdDQzb1lmelNwbVk3amFkeUZhNnFOdnB1MlQ0TzZLSTVYdlZBanVsU1BRSlVFMy1SRWRWS29fOUo0OWgyWW16UWVkLWxlamRLNjFX?oc=5",
+   "source": "Portafolio.co",
+   "date": "2026-12-17T16:03:03+00:00"
   },
   {
-   "id": "79bb82a334da",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "When AI Shops For Us",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ieDlBeDhiX3dWZkM1R3ZIV0Q5dnVhUWVTNC1reGZyRU1ZOW9IM2Fqb2k2WjRuNXpyT2d0Wm5VZml2N25KV0dVTms1VEZVenI1VHBfY1E2TDhaRGltSkVNdkgzVjlfV1lxZjM5Q2FZNmLSAXBBVV95cUxNYng5QXg4Yl93VmZDNUd2SFdEOXZ1YVFlUzQta3hmckVNWTlvSDNham9pNlo0bjV6ck9ndFpuVWZpdjduSldHVU5rNVRGVXpyNVRwX2NRNkw4WkRpbUpFTXZIM1Y5X1dZcWYzOUNhWTZi?oc=5",
-   "source": "Live Law",
-   "date": "2026-12-09T06:00:23+00:00"
-  },
-  {
-   "id": "2c3d5650ef84",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "Asia Pacific Consumers Shop Smarter, Welcome New Technologies in the Shopping Season: Visa's Holiday Spending Shift Survey",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUS1hMjNud05hVFVTMXNBbkp5QlR5cGFpUF9fTWhyN2I0d19lSHpySHNXUFppUWpMdG14UFlraDB5RnBqY0lHV3h3bmZBQVFsaWRTdmtYZXZUTWxaQWJMSHRMUFk5dVZVNmstaGt1TFp3S29hSC1nNU9odV83Q1h5dG5OQjBUQU1Sbzh6QjhyUTBtXzA1Rm45RVFsdFpWaFJ6SWh2QjMwZWpoMkZwallEazlmX2VSVkw5Z2czMmNZYS1qZHdQS2lvemJBMV9iLV9paG9vV2t5ZlQ3QzB2d1hBdEJsT2hJSXlWaDRsbFpsZG0wNG5CeDFpbmp5RHU1YkpueE9tZS03X202SU03T2c?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-09T05:07:00+00:00"
-  },
-  {
-   "id": "f3dd280dff7b",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "Charged Rs 80 above MRP on liquor four times, told 'prices have increased' at billing counter; law studen",
-   "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPcENWcGZoMmtLdDBQYmFhbkpRN0NoRldmNVBTV1o5TnpEU3dxU1dKVzZlSmM3UWxFTjlsaWtCYXcwRHNPMUNUMXhjSWQ1bW1SSDFuT0VCUEk5UmNNYWtYQzhNZjdEMEV5eVVzZkR5RGRYT0REa2kxejhDVVB0OHMyaW1ZQTl3dzVQYVV2YlEtcFBqa0JTX2lMNFNLU0t2WU9KcTZ2QkEyU3VTWE1CcWhvSFE3X1dRM082cGk5aFZpVEFFdENXZFFRWDR4cS1kVUlPWXJIVXJ5Z2lDZHI4WHBaeFFXVlR2RWZrSFp1MUQ3eGREUkcwTHY0OE9NVjhWOVZNUXctQm5zYWwzWTNGS0NwUGtEX2RmUURBSV8xWDBfUENvc25QS1FubXFLdjBqc0xnbTVnSWp6MlZpX2h2Q1NjTF9mcHRnak91dUxmQi1KY0FsWUtqQTV1VVBicGp1TEhyNG52b01DQ0VzZlNBQ0hXdEFQSFRvRkNzMWhFMjRuelhEQ3Mzd3FkNjI1eWxmSGJ1dW5BWHJkVENFUdIBnwNBVV95cUxORThzdmktdkhGd05kLVRfdDNsSEQxTHNrS1pIUThkR2d5TmtYZzJ6SlNUTmcyRUZWellwSjB5QnFVUy0tOTBmUTFGTlNrUjBucGRJbWZIa3NDMmJrQ2NKVU1BMEdxZ1JqX1RyQ3U0dDdkVm8tWGkzZHJMTjVFei1CU240Y29Hakp5ZzlGWllhNUxoZTJ6cUp1R0FyamNHLU5pUzJKN0k4dGNSdTNSU0VqVE5FS3E2bkVmZFhqY0xsYU42NXV1UG1XMlEwR0VSWktXS2R2Y1U4bUhtbnozZlFoLUhDbzVoNW9oSHpJWjVYd05hN1ZWQVJDZ3FFSWRPeVEwcEZhZU8tRE5RMmVRclZHSUMwMW1PZ2NnNE5YNkE3dnphZEF5NTNVbi1rNTRMSHQyYkhlVU8yOC1VX25wWk9uaGlWUmhyQWgzVkNTNWlQVzhiMTVoSXFLbzlSLTNJbkYzTzZmNkhKSFlJQnllcjhOUkp1V0U1VFA1Mkc3OVFFYS1ucDBXSEE2OTNwSHNhS28wQ1R4SFJLT3hPak95QXdz?oc=5",
-   "source": "The Times of India",
-   "date": "2026-12-09T04:13:00+00:00"
-  },
-  {
-   "id": "dc48b163c943",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "AI Shopping Agents Could Reshape How Consumers Choose FMCG Brands, Says Sanjiv Mehta",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWHpmMW9HNXljb3E4aEI2MWlPT0Fwa1FOSUQycVkyVmdJQ2tjMTdRMjlXRkpBVWNxWkNTdkh6Y2lnYmMtVHI5b1h4cEZxd2l2am9MTTBDWEtsOHZBUmloaFV6X1Y0aldnUWNFWGtSWUFGNnpUcENSV3VxeHJuc1dLeFlzUUltbjBZTkxYTFRBMWNkVFJoa0JfVlFGMy00NWtCZ2dVOWYzRi1MMktrMkVEX2xMeDFkV3FuZG41OW9nLS1EWHFSdDNMb3FMSWJKWHhyelRXSg?oc=5",
-   "source": "BW Marketing World",
-   "date": "2026-12-09T04:11:18+00:00"
-  },
-  {
-   "id": "753875944737",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "Second-hand winter clothes become pricier",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmZnemtQanhoY2EtRHJxR1RUS1lRN1BHRF9NSTRQSVhtSFdxVU56dzZCMTNYZUxxSlJyN3VHNjJ0UjByNGhkdl9yNmpaVmdzRHY0b3I2aDFkWVBIV3BlZ1VfQXp5R1Z2SXdFWkQ2ckhRZkt4alVGQ3ltdVRsZmdWLUNvcVfSAYwBQVVfeXFMTlpDMzhxVVZlcUtDeEs3TnZuMVlZZ050VjJtLThsektTdVpmY1kwd2E3dUZVMWtpY1NyZi1SNUc5Sk5GQjZ3OEZobmlVdWtIaGVzeExyWjFuSXdlRFEzdm5mb0dEcjFpVWE2MWJUNEllQUVJRG94NC05TGVVUGs2dXVVTjhHajFVTlgwNF8?oc=5",
-   "source": "The Express Tribune",
-   "date": "2026-12-09T03:25:13+00:00"
-  },
-  {
-   "id": "d230cc501f7c",
-   "lang": "en",
+   "id": "6e8498215804",
+   "lang": "es",
    "kind": "ofertas",
-   "title": "Shark® Rocket® Corded Stick Vacuum on sale for $99.99",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdm5hbGs2QXdxUWdtbGpaWFdvakMzSU1zc1JzVEhjdDEtQVBXanNnNFhXQm5KTDhrdGhGa3REczlSbHdSVWdveFBSSlVjR2JtWVZfM0JQMjl0THQyYUhfUlg2V0VhUUVkNkRVRkFfUldack45NWFENGZsd0hELWdEZVNrcDlxZGxXOUE?oc=5",
-   "source": "Technobezz",
-   "date": "2026-12-09T03:04:42+00:00"
+   "title": "Las devoluciones del Black Friday han provocado que El Corte Inglés adelante los Súper Tecnoprecios con la Dyson V15 a casi el 50%",
+   "url": "https://www.compradiccion.com/electrodomesticos-y-hogar/devoluciones-black-friday-han-provocado-que-corte-ingles-adelante-super-tecnoprecios-dyson-v15-a-casi-50",
+   "source": "Compradiccion",
+   "date": "2026-12-17T16:01:58+01:00"
   },
   {
-   "id": "7baba49f56e8",
-   "lang": "en",
+   "id": "f7a5685d6007",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "Tucumán y San Luis registraron la inflación más baja del país en noviembre, con un 0,7%",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb2dGYlhCYmFMLUdncm0wYjExSi05cXI4S0lSYkhpa2U0VXJPbjhWTE9ZR2FRZ0VnOFJZOW1MQnd3N2pWcGZzM2pyMm5RZVYzUDJFNG1xZ2lpbnRhbXdRMGR3TEhQVlNTa0xtOEdRRnE4NnJBR05OY3hyTjFmMGxHcEFHcWxCZDVmYS13ZzEydkpwTmdSaHR0N0JpMVZqcDN6Y256NjFzcmNmNjV1dDlvaWhXbTV1azZRYW1MYlVfTkRjRzVXUlhvZTNwMi1yaWJNdzBNaQ?oc=5",
+   "source": "Tendencia de Noticias",
+   "date": "2026-12-17T15:58:00+00:00"
+  },
+  {
+   "id": "94591dc1072e",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "Precios de los alimentos: qué subió y qué bajó en noviembre",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTWZZQ1ljUkNrOUVLS1NBQUVrTmtHV2FNMG9Pc253ZEtMWThyTFZ0UGh3S0xGSzdpTE1GajJDMzlnVmN2WFlFRnJpd3VDSVRvdWRFc0dybFFZWUwxdzFOYTJXZTJnc2FwSGRrbjI0blhDSFlPbXdXM1lUOFFtSmtHbWNSS3A5b1RzVXh5ZnNQRTc0YkxV?oc=5",
+   "source": "Opinando San Nicolás",
+   "date": "2026-12-17T15:42:00+00:00"
+  },
+  {
+   "id": "fff642a2a55d",
+   "lang": "es",
    "kind": "ofertas",
-   "title": "50K+ Shoppers Purchased Amazon’s No. 1 Best-Selling Slippers — They’re More Than 60% Off Today",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NWDl4aDlpNzFkeW9RRVZvdUJvWjQ1eHVHOERPUE45X0NKVWMzUmhvR2FvODNoamZVeFZNb2Jjalp6Q0FVTUw4TTVSMGdmZW1jQTh4SUE5R1RwMVJGMm9UQVg2U1c1emxTS2VGNDU3S0w?oc=5",
-   "source": "People.com",
-   "date": "2026-12-09T03:00:00+00:00"
+   "title": "Desde el viernes arranca \"Ofertas Porã\" con descuentos de hasta el 45% en más de 200 productos",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeXVJZDc3cW9INFRqZXp5enlEb1VDeFBpZWtWQktqRmwzLXo3N19xNGlCZ0FvaFRmUk03bDJvM2VXNlM1cnp1bkFvY21CZEF3c3NqUGU5bHdsZnpRek9pYVBpUWlkdnd0elpZYXpmZWlSbFhHQTVvVXNmN3RUbTdId2liVkI0RzhUOWVCSmN4dVhMcUIxVjhJOFNneGkya0JubzNwODFpY1k0X2ROWE5pNVBnZnlWSEtSY3c?oc=5",
+   "source": "5Días Paraguay",
+   "date": "2026-12-17T15:37:01+00:00"
   },
   {
-   "id": "d00d58ee5c32",
-   "lang": "en",
+   "id": "de72802fe135",
+   "lang": "es",
+   "kind": "consumo",
+   "title": "Ahorra 110 euros en la compra de Navidad: las diferencias en el precio entre cinco grandes supermercados de Valencia - Levante-EMV",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM0V2Tkc0NS1tQi01eEFHc05jREJPZG0yWndMVVhmTEs3V2ZGNWYxa1k1OWp0dklMUm9CYnJYdVJBU1BUdHBkdjhSSUhwd2VnVmNzLThKcklTV3czSXZodnhScEFoNFU5U0xEWk1vRTdjVGxWcTRiYXZUd04tZ0NTRHZUcldJcFpHV3diT3ZwWGhWSUlLV3hwTS1pZ0ZLd1A3QVRVTDh1YnRYVlVYakNpLWl2MTFYdEZpWTJsYlBPQkFYNFhZd0FBRGxOVWpGQWRQ0gHWAUFVX3lxTFBNcXY2R0pTWWRqaDVNSWRVcWJyWGhEa3ZaV1RieHhhMUhYa1pSemdDOVlSZUhOREtka2ZINXNjVmpBcHI1eUNLaG1xUzJCUDR5SThxcXd3d3hyekxZdEdQRmJ2Q1BlajJnU0g1ckV4X0FFWWZuZU9tTERYRjlXbDBBSjRvc2NFdGhEblhocjFmSGpHb1F2MWRualJ6TTBZVDJzanBGalltb2hYVmxsNnlicTBBbHJqSkNGMlk2SVU2NlhmbWVMNTNyM3BubUNWcEVic28zVEE?oc=5",
+   "source": "Levante-EMV",
+   "date": "2026-12-17T15:28:57+00:00"
+  },
+  {
+   "id": "7de705dd0adc",
+   "lang": "es",
    "kind": "ofertas",
-   "title": "Good American Coupons: Up To 70% Off Denim, Dresses And More",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU1JjLTNkYjFIOVJTaHcySU90SVUtRTMzSG94Yk91d2dRM19DVU1VcnZSWUlqVV95cENqb3cxTzlya2xPcnpUTUQ3QnlMY21BSmZjMVpzU1VUSkN6RldfdW1vc0g1V3hVVnQtVm5sSTU4ZHZiYm9obGdkTXJYeFdrME1QbXkzRDFhUmhN?oc=5",
-   "source": "Forbes",
-   "date": "2026-12-09T01:29:47+00:00"
+   "title": "Código descuento PromoFarma",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNczlKdEpRYmJNMFNfekVaR2Z0Y1NqTnNYNWFRcnh5OEM4ajdLX3N6dl9PNFR3ZWFOampIUFZKWWNPZzdVcm1UdEpPV3k4TUNwZVZFSnZsUGI3Y3BfUjRrd3RiLXhvNy1SRmxSWUpBQXMxckFqQ3p4eGlGd1BIVDA4SGdYYlY?oc=5",
+   "source": "ABC",
+   "date": "2026-12-17T15:28:47+00:00"
   },
   {
-   "id": "43ee202430d3",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "Malatang and Smartwatches Added to Consumer Price Index... Peanuts and Kindergarten Fees Excluded",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIN2VnWk80RjRNSnYwQjBIUXU2WkVGZXRaWUNBZDhqNUtnQ21fU0Y0aE0zY3hRd3lBa2VBaXk0SmN2TFI5S1BTTTU4bGdEVWEzZjY2d1gxR3VCa0luZlJHSDA5R2ROUWNTZ3V3QmlR0gFmQVVfeXFMUDBNYkF6cjdCUzJaeloyUWZ1dGJCTFpOZE9LUnc5dm9FN29RZjEwa1pIR1B1Q1h5cHdnM2FXaWktb0JyMU5hd3Q4NzNYd2Z1WHR6aWNnNFBrbm9rX3gxaFlvWHFMdVlR?oc=5",
-   "source": "SBS 뉴스",
-   "date": "2026-12-09T01:26:12+00:00"
-  },
-  {
-   "id": "1749740f7b46",
-   "lang": "en",
+   "id": "d2bbc657aeaf",
+   "lang": "es",
    "kind": "ofertas",
-   "title": "Walmart slashed this 7.1 channel soundbar system under $100 — now at the lowest price ever",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUUtVb0gyVXI0bVJSLWZzNlpCUjdyN1hZZ2x1czBIYjF6Mm43VjVfcGJzdWpEZFlEdTl6UU1TcmMzSW1wTFR4RS1fMjdYWXJDUi1IOGlib0ViTkFGSFFVNEN4Q2lYeG4zQlh2d2VwcEhubUthSFprcmxXYmdZSEVZcHRoUHhRX1BPSzAyMVBVcm03ZWI1V2JEY2labTJ4U0Y4SGc4N25FZEozak82cE1MN1hrWF81cGZzbTJvQm1uNkVGajJPNkd5UlRyX0RUQdIB4gFBVV95cUxOVTBRNzE0U1o4VzdYcnY3NTZ5LUV5a2FTcEhPOHBlSHlDQzlETC1aZjk0NmQ1RDRCUktWOUhjcGcwUUt1Um1lTXFBYXRsUDMzZzRjWlJ1OTh1Vk1VbFZqNWZTNUdyMTlFTi1hTGxuU1NhWHJ6a2d5SUxPOGowOWJXQmlHTDdaREFuVmVZT0lzY1c5OFBKWnNDWkJ6MUVlaVBPQUZHU0sxTUNwb3VnbXEyNTNzbHBpLS1mM1FHeXAyby05ZklDeC1McWRfb25XV0I1dzR6VEYxMEhiUUFvaGZ0eFZB?oc=5",
-   "source": "NJ.com",
-   "date": "2026-12-08T22:23:00+00:00"
+   "title": "Nintendo eShop arranca sus ofertas navideñas de 2026 con miles de descuentos: estos son los 20 juegos que",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNa1Q1WXRjNXpQQ2I3b1J0aUptMml3c0FsN2ZTcFVoZ2tKM3FBUzRxeWFpRGJacU5BVHJ5TGZLOGFoQ201N2w1ZExtd3FPdmhKSUYxNlkxNmNmTktXbjZ0bUlCRmpxNGppdG9OZkJTZ1M2R1p3STNnX2dvSm5CbWc1LXV6NlRXazVVLXBfN25jb2FPZzJRVGlUa2V0dUxuS0RnVWpjaWk4bnZRNTFOb2lVYm5zajQxN2xnalB6OElHZnhQbmtQdEJLVWJUOGN3SENWZVk5Z2g2T1luRjQxOXkyZWgwdTZLdXJFUU1oY0tmaG_SAfYBQVVfeXFMT3Exa0RYblZZaGtnSkFJSkZLWFRpR01SckhkMzdkT3ZQR1NpVnpLZnhIZF81Y0RISHZ0OUFwWkpuY2VSVV9qZmVoc054YURrVG1Ibmw0ZEVxLXZBTGR3dnhWeDhOeTl4VFpHMHFqdmJia0Z0a3UwaTFjdXJ6N2dxNVJhTDJMNEJzX1NkT3piRV9Fc2ViY1dvTXpaRm01QXVJSFdKclZTNGZPSWlkeFZJMFFNaFh2TWRYOUlNaU1mS3I3TlBPQ3lHYmxaWjlsLWRlU1hlWm4ySFNoaXl4aE10bFpMU05JZUVhdnFONzd2bl9nZE1jdHJR?oc=5",
+   "source": "Areajugones",
+   "date": "2026-12-17T15:26:55+00:00"
   },
   {
-   "id": "f859a1cab7a3",
-   "lang": "en",
+   "id": "0e616a149452",
+   "lang": "es",
    "kind": "ofertas",
-   "title": "Ulta Big Holiday Beauty Sale: Up to 40% off makeup, hair tools, and wellness tech",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sdTlkaDN1TVR5NHI4RHpJUkxQSDJ0b05JeGdvVUt3QVNYd09xMk1pT252cGhaUXRmRmZ2d0h6a1M0YjNRX0xRMzNhQm9IY3pMaDNqVjhkVWI3aGt5TV9jRXpUTGM?oc=5",
-   "source": "Mashable",
-   "date": "2026-12-08T22:01:47+00:00"
+   "title": "Cuándo inicia la Gran Venta de Liquidación de Suburbia: Rebajas de invierno 2026-2027 en México",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUVNza3VOQ285R3NMb21ZTHhhWndSRU9Ra0VXb1hnVEZRQWxkRV9Oay13eTFXbjNOVEwtWFl5X2VKZld0SW9IY2RITm5saENpdm9uZUVNQmxDbzJtUjl5ZHF1VnZvTUdnaXJ0d1dOOWM5aGZNWk5jd1VJeGF0RThxUUJkVWY5RHpFdUpwWWNlS3pMbjJuU2pBYmdR0gGaAUFVX3lxTE5CVzY1WXVwYWhvWFVSTXFpYkkwVzlLTFdNOE9ycmpXd3pfb3VyLU5GTWhJaGR2UDFhWXFxMGJ6RzFnc3VvdEJacXRjQWoyWFoyYTZJZGY0MDdqcGVSR1hkQmNrZ2lkWVVKRkdMQ1NIRzZ5SUV1OWFlT1ozZEdnWmowWXpUQ0JCNklJTENxTlY2MEF2NnRmUWtoamc?oc=5",
+   "source": "Telediario",
+   "date": "2026-12-17T15:05:00+00:00"
   },
   {
-   "id": "f140348e4ef9",
-   "lang": "en",
+   "id": "e97635f97eb6",
+   "lang": "es",
    "kind": "consumo",
-   "title": "Spiralling Woolworths hack fallout moves from website to stores and warehouses",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNX2s1RDl0SzBnZFRDQU1IeUdIMGNocEczNFc3MjFGVkxHWC1DOTIxbnlaX1cyNDF0aTc0cVFFaW15MzN4VXBJTF9GY29zUXNQdzVFT3NUUzJ3ODBITGcyaG91NUVlR1VfSVJKNE15YWw0dkdMSGRPcTctdWxWdkJBUkotR0pieEhYTEZGRktoOEJuOTdxSlA0djZzcm5Zamx6ZllqSXlGMXd3bU9lVmJJMG1ZVHBKTkxNbDlrSjJnM2VSLXVjMmlmaUx1Mm9ZdDQ2cWRacFI5STliWGZz?oc=5",
-   "source": "SMH.com.au",
-   "date": "2026-12-08T21:37:21+00:00"
+   "title": "El arándano lidera el consumo prémium en Italia pese a precios de hasta 13 €/kg",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZTVyTTRCUWd3ODc4cGJqMTl3Tk9qWWM1amQyZWcwVFRLcko2X09YMFpmYnNYYkRqbFBYT1Vjc3RFUWFEbGtBMEJzNEJwWDl1RHlLaXp1Z2JjUE1XNzNrdXVlc0xZTW9tLVhXbmVIXzJMelgwYklUbWdpZkdLc0lNVjZSUm5pbTRyLUFWWWtWRDluaGt3MHlXY21VSWxvazhqNnBVTURsS3Y0eHdDazNaQnNYWXBVZXBCWEtPTmx6T1laZw?oc=5",
+   "source": "https://www.hortidaily.es/",
+   "date": "2026-12-17T15:03:00+00:00"
   },
   {
-   "id": "d993e3d571c0",
+   "id": "33edd7130915",
    "lang": "en",
    "kind": "consumo",
-   "title": "Wisconsin's cheapest grocery store – and the most expensive",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vcUhmLVRyNVA0a0tmZm01RE1RVkhoV1hzb0UyWElsOVIyUEhHREo4dFlpZXVSc2hSR3E0eG92aDF3Vk4wWUlCN1pfbE1sS285THFfYzF4dTduVnhfOVR1VVBTVXo4U2RFMHFGYWxDa9IBdEFVX3lxTE53akZjdzY1bVZIUlRFYTk0TU5QQ3U5dTZNVGZua2U1RUdER2xoMXdVZm5hdENSUDZYMi1ZVkl3NDJ4RmYxeUF5REtFZm1pekxTMkNWVEVfMjFQd2lDQk16MW5nZUJ3MGxGM1Uwd1RhZXkydTlZ?oc=5",
-   "source": "FOX6 News Milwaukee",
-   "date": "2026-12-08T21:18:20+00:00"
-  },
-  {
-   "id": "8a470ecc8a14",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "Dollar Tree vs. Ross Stores: Which Retail Stock Has the Edge?",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUlppWUhIQXZ0OVpLQjlDdlN1VHhBX0twZFptWWFFeVhLV0tXU0g2eDlwVEhSU1FJU2s1X1BuaE9acFNWVlJ6S2plMmNjMmdwcEEzdUdkejh1VVpwQmVXV3o3RDBxcEUwcE1SSnlmSHgxMmQzUFNaajdra1VIbzRNWGtNZTRObS1VcHFjdnY5MzBqMWJER2pTcy1QU0pocWZKRVRjV2NBLWtOUFYzTGdNekVSNkk?oc=5",
-   "source": "TradingView",
-   "date": "2026-12-08T17:56:00+00:00"
-  },
-  {
-   "id": "7a9e261f7714",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "Factors Influencing Consumer Behavior: 6 Factors With Examples (2026)",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55Nm04MFFLVFo4QUJzcy1SQnV1U1Nwb0ttV1V3cTNGamVaaEN3MDRZbmdyUnlBRDFUbElOYV92R21kZEUybVhBVUlLNUJmS2syT3Q5QjMwRlZ5M24xVmo0cnhnRlNnZFVySzRFZXh1aFJ2TVlD?oc=5",
-   "source": "Shopify",
-   "date": "2026-12-08T17:18:04+00:00"
-  },
-  {
-   "id": "00e8ac72be95",
-   "lang": "en",
-   "kind": "consumo",
-   "title": "Lululemon plots footwear exit as revenue plummets 9%",
-   "url": "https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/",
+   "title": "Adidas appoints CIO to executive board",
+   "url": "https://www.retaildive.com/news/adidas-appoints-cio-executive-board/885908/",
    "source": "Retail Dive",
-   "date": "2026-12-08T16:38:00-05:00"
+   "date": "2026-12-17T12:30:00-05:00"
   },
   {
-   "id": "e00425021f82",
+   "id": "a3a5142efe54",
    "lang": "en",
    "kind": "consumo",
-   "title": "7 Big Box Stores That Just Aren't Worth It Anymore",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aNHVDQTRnTU9xV1l2WHRqRzdUYWlHdTdTRTJ3LU1MRUl0X3E5UThLaGtJRHJyY2RNTVRBSUVDSi1abmVMWU0tVEdiSjM3VWMybFdSeERCeEdRVHg2TWJEa2xHN3VUZUFLeXRVSDh6Nk1xbFk?oc=5",
-   "source": "AOL.com",
-   "date": "2026-12-08T16:30:00+00:00"
+   "title": "NRF: Super Saturday will set record-breaking numbers",
+   "url": "https://www.retaildive.com/news/nrf-super-saturday-record-number-shoppers/886166/",
+   "source": "Retail Dive",
+   "date": "2026-12-17T12:16:00-05:00"
   },
   {
-   "id": "4d5aa66be3c5",
+   "id": "e4258be45aa6",
    "lang": "en",
    "kind": "consumo",
-   "title": "CATL cuts online store prices by 5% for China's \"Black Friday\", 314 Ah LFP cells now 59 USD/kWh",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX0djNEZmTEJpeGowVzRpQTJJVXJxT29tTWt3cXFKRk44RG1SQWJuV2pBeFd6eFpfckNwbXc2M3NrQk1FNG5ucy1Ucld2SG9vRGVXTjQyaEREUVAwNUpYc256ZEowNm9XSF9UWFZWNnN5c25tSWd0VnZJS3VtRDdzOTgyaTFtdG1yTHA0MXZsaEtlRHRnSFB0bnJxVTlSSG9Wemx3YUlQZ1ktZU15NXBRYmkxazZ5SVJfWkpfQktJQ2dzc2M?oc=5",
-   "source": "CarNewsChina.com",
-   "date": "2026-12-08T15:02:00+00:00"
+   "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+   "url": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
+   "source": "Retail Dive",
+   "date": "2026-12-17T12:13:00-05:00"
   },
   {
-   "id": "bb93149eed1c",
+   "id": "367ef27335a1",
    "lang": "en",
    "kind": "consumo",
-   "title": "CATL slashes online store prices for China's \"Black Friday\", 314 Ah LFP cells now 59 USD/kWh",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX0djNEZmTEJpeGowVzRpQTJJVXJxT29tTWt3cXFKRk44RG1SQWJuV2pBeFd6eFpfckNwbXc2M3NrQk1FNG5ucy1Ucld2SG9vRGVXTjQyaEREUVAwNUpYc256ZEowNm9XSF9UWFZWNnN5c25tSWd0VnZJS3VtRDdzOTgyaTFtdG1yTHA0MXZsaEtlRHRnSFB0bnJxVTlSSG9Wemx3YUlQZ1ktZU15NXBRYmkxazZ5SVJfWkpfQktJQ2dzc2M?oc=5",
-   "source": "CarNewsChina.com",
-   "date": "2026-12-08T15:02:00+00:00"
+   "title": "Gap Inc. lays off 124 corporate employees",
+   "url": "https://www.retaildive.com/news/gap-layoffs-corporate-emplyoees/886168/",
+   "source": "Retail Dive",
+   "date": "2026-12-17T11:54:00-05:00"
   },
   {
-   "id": "45c9af839fe2",
+   "id": "894a00be2ce6",
    "lang": "en",
    "kind": "consumo",
-   "title": "Sezzle Inc. Says More Shoppers Are Using Rewards and Pay-Over-Time Features to Stretch Holiday Budgets",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR2IzeHE1M1NtRzZsb1laSWpUMkRXaTZLekx5ekVVRmVBaFEwZjU4ZjBfdTAweFp0VmliQmFGbUFYN25fQm03a090dml2TTdtaFJFcU5qSVdKTmVpSlBHb2t0V2lWeFpXMlY3RGZLUGh2akdPYWNRTnVfdDlNalU3XzlSWU1XZW5TcFVHWE1peDJ5WnMyei1OX2JBMlF1d2Fwem45akJJTGtNYVI0S3dYbExabFhBVjRuU1JtX2NYTjFHb2l0bHI4TnB4Q3NDYkRU?oc=5",
-   "source": "Quiver Quantitative",
-   "date": "2026-12-08T14:50:00+00:00"
+   "title": "Kohl’s makes bid for last-minute holiday shoppers",
+   "url": "https://www.retaildive.com/news/kohls-last-minute-holiday-shoppers-deals-extended-hours/886054/",
+   "source": "Retail Dive",
+   "date": "2026-12-17T11:36:00-05:00"
   },
   {
-   "id": "2e49f1b664c1",
+   "id": "a275f1812f13",
    "lang": "en",
    "kind": "consumo",
-   "title": "Global retail outlook, 2027",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTHcxcTlqZ0JCcFN6LVk4VzJlZmUtLV9qQ19pWWxraFRhSF9xOU16RTdWWjZoV0RzUjU5UUoxSnAwa0IxOGJIa1RXZWhDZ2JSNnNXTWkwOU5ROUtidVEzanNWSC0wODBDZEhpR2lEdmtZeGtnbWdCQXhaNG9DcnZreHA5VXBNVEk?oc=5",
-   "source": "JLL",
-   "date": "2026-12-08T14:22:19+00:00"
+   "title": "Visa survey: 71% of Romanian consumers polled have used AI for shopping",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZVk0OHdnU1FoTHlIV0JSdXJQTEVCenEyMWh1cDRPNWhkVm90NWM5OF9xaE1DVkp0ZG95LTl0UTZoZ0YzcWJHbjlSY0lHODdzdWIyYUhYc1lzZGg4UHBaTWNEOWRORHNpUHhxTG9EcG10SXVUcFdYcDdqTXN2dFMzS0E1VThJc09wZjRhN2V1MjBEUGc?oc=5",
+   "source": "Romania Insider",
+   "date": "2026-12-17T10:44:49+00:00"
+  },
+  {
+   "id": "82305edf5db9",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "Retail sales up 0.5% in November - Northwest Arkansas Democrat-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6MlVsNzZERHJxTGFEeW9ER0hUX3BYTFJOZ3ItSDJ0R3ROVW9ZTlFEQnZtR2pvaFA0TU9GMlpONnZtSUtMdGVxcHZpdWtoeGNqei1OR194bGItYVA5VlBTc21Vd1pQZFliZlJsYWwwczF3SEhUMXNGbl9pVG5DaW8?oc=5",
+   "source": "Northwest Arkansas Democrat-Gazette",
+   "date": "2026-12-17T07:52:00+00:00"
+  },
+  {
+   "id": "dda8f54b1af4",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "Retail sales flatten in November as gas prices ease",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWTl6SkxCcWl5b19NdjdXRWJOVmxBNjV2NkdrVnFwcUx0NHpYMjFvNm9sa29MRnVmeXFyU3NObVB6R3pYZjQ2QzJqSWQ2Z0Q5dk5LQ3JSVVFzNTQ5V1NlSjllOHdmcVhQdWR2WjMxaDRIY3NsSDY1N2RpSllyYTFzQS1TazRJNVcweGI4SXdJVjVJM3UxSWh2dA?oc=5",
+   "source": "TelegraphHerald.com",
+   "date": "2026-12-17T06:30:00+00:00"
+  },
+  {
+   "id": "15b90e2e1314",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "Value retailers to expand store networks as consumers seek cheaper goods",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOWNibjlydEdDV3FDNlMxMS1qX1VCaC1ZMEc2MXl1UVBBMkhJc0ltWl9XdGRKb2phZWM5NUN6cEFidGxtNGUzUFhmN044UVVWcGRNWTBtYW45SjVNWEE5eE5iME1wOVlfVHBiWVNUeFkwcHNpajlhTHdRWWpYMlNTSW5ZekotUUgyYzNGZzlVczRKOVh4dk9BRlJR?oc=5",
+   "source": "Retail Asia",
+   "date": "2026-12-17T06:00:00+00:00"
+  },
+  {
+   "id": "90128ae05d1d",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "The New Rules of Holiday Shopping: AI, Rising Prices, and the Race for Your Dollars | Newswise",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEdoUVZTaWZrSVNzd2xyWHFlUDhaaHdJdEtPVFlrZFFqWGFDSWZLbDB3aEpOZjZwamFSZGU3amJzdFNmU3B5eUJDSndTRU9zVXRtUkxDOXZXc2dZVGFZejF5NDU4M0hBWkN1dlRvVWotaUJaNHV3b1RQSFIzRVUzRkZKTXVLdkNzUGFtaGpCRktSTjc5bGhCbnlCNFVRTjZrbHBacFB3Um9JLVB4MTlYQURsWXHSAbQBQVVfeXFMUDRHaFFWU2lma0lTc3dsclhxZVA4Wmh3SXRLT1RZa2RRalhhQ0lmS2wwd2hKTmY2cGphUmRlN2pic3RTZlNweXlCQ0p3U0VPc1V0bVJMQzl2V3NnWVRhWXoxeTQ1ODNIQVpDdXZUb1VqLWlCWjR1d29UUEhSM0VVM0ZGSk11S3ZDc1BhbWhqQkZLUk43OWxoQm55QjRVUU42a2xwWnBQd1JvSS1QeDE5WEFEbFlx?oc=5",
+   "source": "Newswise",
+   "date": "2026-12-17T03:20:00+00:00"
+  },
+  {
+   "id": "6dfe1d5d5192",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "Negotiate Furniture & Appliance Prices – Stores Can Sell for Less Than They Advertise",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03S2hHTDhISEpOcVl2QUEtYXJHYzBNTUhiSEd3U0F1RGlBal9xRFFOMFRDVzFXVlNjeTdGMG5Pa0ttb1RkU3g2NGY5SFhSSV9Db3VURC0xRlhPamtCTGd3b0M1eVBsRDlySEFEOGZQdDRCY25lVEE?oc=5",
+   "source": "Money Crashers",
+   "date": "2026-12-17T01:20:00+00:00"
+  },
+  {
+   "id": "703f6347ef28",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "Retail spending holds steady at start of peak holiday shopping season",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOWtHSkFiTklfb21weHRpWmJvaUNYcHJOSEo0S0JBNEJ6Unp3TG5uaGQ2V3dvcUlNU29ySzRhUmJ5TEdROUVRMnY5RDZRZ1ZnMEM2TGhDOEE0Y2dZcnp5MGNpVk0za1pIRnI5OGNuTlA0U24xc3FwZk5UZ19QWW1kNlBqUEJZYUVwY3lwZTd2TnliZ0otbmg3cEhER3lUSFhIUHc?oc=5",
+   "source": "CFO Dive",
+   "date": "2026-12-16T21:25:55+00:00"
+  },
+  {
+   "id": "4e1bda292bf1",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "Lower gasoline prices curb US retail sales in November, but other spending strong",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3hlQWxfV0hQdTE3bjZFX1VNVXpTZHUzRmIxYlRpQU1RQ2ptSEEtZzlMc2Z4ZnlhaHJ0dTRlSllYN3B2NXRYRDVQVHZoek93VFFrWm5TTlBGdmFqelU1TkgtcFpVV0N4REZKOHAza29zeG9ta2l4UkF2OC16OE9hRlRXMDRPX2ZsN0luYjFPMEJRVXAwNkY1Q1FETEEzVE1fZC1hVlpDNEZMUjRTcWRkYlF3?oc=5",
+   "source": "Long Island Business News",
+   "date": "2026-12-16T21:18:48+00:00"
+  },
+  {
+   "id": "7ba6f79abf63",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "Lower Gas Prices Hide Underlying Strength in US Retail Sales",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNlIzU01MV3B1Tl9NNGhPOTg3WHUtMWkyRm5Td25hS1N6X2NucEhZZjJIa2xVWFJlUzVIYXN0THlBUW5wZXJEUDdtd3ZqdGd4LU5ZdDNXaGdGNGZCamU3Z25zT19ma05wU3VKa3dZRElLZlo1Y0liQmpndHFHRDZ4cUVKV0dhcEhnWklIYmtvdzlpQm13bk1NUg?oc=5",
+   "source": "NTD News",
+   "date": "2026-12-16T21:02:28+00:00"
+  },
+  {
+   "id": "5c9bb1b262a6",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "The New Rules of Holiday Shopping: AI, Rising Prices, and the Race for Your Dollars - Cloned",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVW5tWFk3WHhEN3pkYVhMbnV2aWpRZWc0ZlA5MGFtQmE5Tk90N1JfMkpqZGg0dmEtN0h6cWp6TzlueVZlSlFqUDZTMGhyWFJWeTZTeTVEMkVDeWlnWVZXYlQwYlhuV0hJYXBXYkE2OWVyNEVRRk1PcGlBY0VfWWRCSDVGN1lZUHpLRU5IWGxXMGdkU0IxMnhpTTVGelYwUzVXUTFUYlJvVUxCRDc5cmpvUmVoTHhoTHc?oc=5",
+   "source": "Georgia Institute of Technology",
+   "date": "2026-12-16T21:01:11+00:00"
+  },
+  {
+   "id": "a5a609b0426b",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-16T20:22:45+00:00"
+  },
+  {
+   "id": "87cf4116dbb8",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "Value-fashion retailers outpace consumer market as shoppers trade down",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeUZrX2F3MVBhTUNWQmF1eFdIS3NlbmY5XzAxZTFhM0pKMEYzMU1MeDhvR1pDMzZDVkhodmhCZFZyN0FtYXk0QmxMcC1iX1NWVFlDV3k0OVc5eVdqY0oxcGFYTDZfbEgtemc3TXZBMzFsTmJESlEwb3h1S2o4WkxBRS1Ydnh0OVFxMWlBYldYN01kMzJJSTYwWmRIT2JGUGdhcnQ2cmZHQjhBaGd5cXdtMUN1THEtdkhBYUM2TUlQVnZzMktReHBrU2dvNXdOLTAzdFRPMEhxenlJS2V5WENhbGgzMNIB6AFBVV95cUxNRTd2aXVrdjlsb0JyTEdDOVMzemJ0YnFqVnM1ZzR2WGFsSkpnMWoxTURvUVFUSEczN1M4Y2FFeU91RlBtY1dyWHBEYldOVVJ5d3djVEhZMWdfV3FwemxSSTFMckI0SkpsbS1FbE1iMHNtSklMaGNZX2hSSXN5MmV2Vko5N3MzVXJjenduUGFHRnJ0dzBtTWc5VU9jRWQzd0ZETTBfMGxLUUJHRXpLVjZ3UjVTWkF3S01CVTc0SW9iWHRFVnRHVzlBN0tTVWFWdXo5ZHh4OUl2Vm5Gdk1xRVNUWTFlcUwyUXlG?oc=5",
+   "source": "The Economic Times",
+   "date": "2026-12-16T19:22:21+00:00"
+  },
+  {
+   "id": "351e2b6d7e96",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "Michigan AG warns shoppers to check receipts for sale-price scanner errors",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVVgxcmFDTjhYVmNsMVJIZ2QyTVNuZ1BLTVZNa2pMQXlPeFJGWEc2ZU9wNDNBMmFQWHpKdGNWUlMyYmNYVVVlNlhLc000dGluSkd1TDdFQ3ZJcFRaczNsbExJSVBNbzVqRjR4M2o4ZFVaaTRBM2pObXdySUxLMk5rR0R6QklsRDBY?oc=5",
+   "source": "Midland Daily News",
+   "date": "2026-12-16T18:44:25+00:00"
+  },
+  {
+   "id": "28c56d396b2b",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "Falling gas prices provide a lift to consumers in time for holiday shopping season",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNRGZGd2JBUk5YRS1aZHB2a0FkaGJqd2UtWEpVcE1jcWpGM0VYRl9qbnFjZ1dDMGItUzJtVVJRYlRrUFNQWVFTUlNxVW1xRmlWNUlHMXEtSUJlckpQSklSaV9TemplaGF3RE52MmVZTURaWEJnSEwtbDZVTUlDY0lhV2VmWjl6V1FBanRHRjhaekc2OEswb0U5R1kxc3FVb0xvS08wMXlBT2d3YWFHVFpwYkFDTjNST3ZBQ1UtZEdoa0pnYWNOajhjS29RMnNMS2pfQ3JJakFHa1VqU2VhbVhTaVZicjkwVDdLMExpMDJRY0ZCd2QxN3NuTVVUVThqdnp1NURQbElYU2lFU0VET2U1X0EzVS1iSmdyYzI0cXhn?oc=5",
+   "source": "WBFF",
+   "date": "2026-12-16T16:59:28+00:00"
+  },
+  {
+   "id": "997fb192f982",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "Holiday spending is off to a strong start",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jRG5hTTRCSTlZLTFYejk5eGgtRmZTcWtGZEJtbGx0SEVZMVJtYlJWVzZ2blBxTW0wYlE5bVV0RlZBSnRmSnFWOVdBOEZVVk1sWWZwdDFya3R4cVVlcG1ISWotaVNLUDdFTV95a085a3ZJNjlwR2JFN0VMczY4Zw?oc=5",
+   "source": "Axios",
+   "date": "2026-12-16T16:58:22+00:00"
+  },
+  {
+   "id": "b6f96b2c3106",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "M&S targets a bigger slice of Britain's weekly food shop",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWkw5LU9UQzhuTm1RSjJIX1gyTFhtR19Ua2tVRFI5QWpCZUltX1JscTBMZ3lyOXVjci1yOEZQSmRTd1pGODZ5Ni1sNElvTVVvUTRGWW5sUEoyVnVwUVl3eVUzYWlXeUtydFo4SEdCOVJQVFRSdU9kZDZaaUZrck4wRFBKbUllc09HVWFmNFVKQVJuOHozRVZHdllYT2dBM09kdEpBU3d1THViX1llV2g4?oc=5",
+   "source": "Reuters",
+   "date": "2026-12-16T16:33:19+00:00"
+  },
+  {
+   "id": "ce358fe189f4",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "US Retail Sales Flat as Cheaper Gasoline Offsets Broad Gains",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR1gxOElfb1VTNXJKb19VYnY3NXlVUUwwNXprTkxNanEzY2RMVjllQWZqTmNqQXJwWDNvSnZFVmFkVDBzWkxGb3Y1N3puMWpBbXJnSkxJS0pOaGh3emQ3N1pYN0lJNVk1bURtMHpiZ2lUN19ncUQzaFJUODdHT1VLQzdqQmNhRFJBazU0eV9ueUgzYzM3V2RDdHBmc3NLbXl4SGkzQ0lhNGs1Z250ZUNwNlRR?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-16T15:32:00+00:00"
+  },
+  {
+   "id": "80e502b89218",
+   "lang": "en",
+   "kind": "consumo",
+   "title": "US Retail Sales Flat as Gas-Price Drop Masks Broad Resilience",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR1gxOElfb1VTNXJKb19VYnY3NXlVUUwwNXprTkxNanEzY2RMVjllQWZqTmNqQXJwWDNvSnZFVmFkVDBzWkxGb3Y1N3puMWpBbXJnSkxJS0pOaGh3emQ3N1pYN0lJNVk1bURtMHpiZ2lUN19ncUQzaFJUODdHT1VLQzdqQmNhRFJBazU0eV9ueUgzYzM3V2RDdHBmc3NLbXl4SGkzQ0lhNGs1Z250ZUNwNlRR?oc=5",
+   "source": "Bloomberg.com",
+   "date": "2026-12-16T15:32:00+00:00"
   }
  ]
 }

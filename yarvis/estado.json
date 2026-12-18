@@ -3,7 +3,7 @@
  "repo": "Rastreador-de-Precios",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-09T20:44:57+00:00",
+ "actualizado": "2026-12-18T09:27:40+00:00",
  "dominio": "promozia.com",
  "web": {
   "responde": true,
@@ -36,11 +36,17 @@
   "asistente.yml": [
    "37 5 * * *"
   ],
+  "c16-seo-diario.yml": [
+   "52 9 * * *"
+  ],
   "director-yarvis.yml": [
    "11 */3 * * *"
   ],
   "equipo-radar.yml": [
    "41 10 * * *"
+  ],
+  "fabrica-motores.yml": [
+   "17 4 * * *"
   ],
   "improve_daily.yml": [
    "17 5 * * *"
@@ -65,54 +71,59 @@
   ]
  },
  "ejecuciones": {
-  "equipo-radar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T19:57:34Z",
-   "fallos_recientes": 0
-  },
-  "improve_daily.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T18:59:41Z",
-   "fallos_recientes": 0
-  },
-  "radar_update.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T17:57:56Z",
-   "fallos_recientes": 0
-  },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T17:07:37Z",
-   "fallos_recientes": 0
-  },
   "maintenance.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T11:59:09Z",
+   "fecha": "2026-12-18T05:54:29Z",
    "fallos_recientes": 0
   },
   "motores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T05:56:50Z",
+   "fecha": "2026-12-18T05:39:52Z",
+   "fallos_recientes": 0
+  },
+  "radar_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T05:27:55Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-09T03:44:39Z",
+   "fecha": "2026-12-18T00:28:59Z",
+   "fallos_recientes": 0
+  },
+  "equipo-radar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T16:55:06Z",
+   "fallos_recientes": 0
+  },
+  "c16-seo-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T16:07:56Z",
    "fallos_recientes": 0
   },
   "social_daily.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T21:18:39Z",
+   "fecha": "2026-12-17T15:45:33Z",
    "fallos_recientes": 0
   },
   "motores-diarios.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T19:07:38Z",
+   "fecha": "2026-12-17T13:49:50Z",
    "fallos_recientes": 0
   },
-  "semanal.yml": {
+  "asistente.yml": {
    "resultado": "success",
-   "fecha": "2026-12-08T15:51:22Z",
+   "fecha": "2026-12-17T11:53:55Z",
+   "fallos_recientes": 0
+  },
+  "improve_daily.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T11:42:11Z",
+   "fallos_recientes": 0
+  },
+  "fabrica-motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T11:00:24Z",
    "fallos_recientes": 0
   }
  },

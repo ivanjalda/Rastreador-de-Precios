@@ -1,10 +1,11 @@
 {
  "estado": "aviso",
- "resumen": "16 páginas de contenido sin el aviso requerido",
+ "resumen": "19 páginas de contenido sin el aviso requerido",
  "acciones": [
-  "Añadir el aviso a es/index.html, es/gratis/index.html, es/viajes/index.html"
+  "Añadir el aviso a mapa-web.html, es/index.html, es/gratis/index.html"
  ],
  "detalle": [
+  "mapa-web.html",
   "es/index.html",
   "es/gratis/index.html",
   "es/viajes/index.html",
@@ -13,6 +14,8 @@
   "es/belleza/index.html",
   "es/moda/index.html",
   "es/supermercado/index.html",
+  "us/es/fechas-limite-envio-navidad/index.html",
+  "us/christmas-shipping-deadlines/index.html",
   "en/index.html",
   "en/free/index.html",
   "en/tech/index.html",
@@ -22,10 +25,10 @@
   "en/grocery/index.html",
   "en/fashion/index.html"
  ],
- "segundos": 0.0,
+ "segundos": 0.1,
  "ventas": false,
  "rol": "Cumplimiento y Afiliación",
  "motor": "disclaimers",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Radar · Promozia, Cumplimiento y Afiliación"
 }

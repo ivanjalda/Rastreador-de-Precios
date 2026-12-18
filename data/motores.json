@@ -1,0 +1,1377 @@
+{
+ "marca": "Promozia",
+ "generado": "2026-12-18T10:37:31.232102+00:00",
+ "total": 152,
+ "tope": 200,
+ "motores": [
+  {
+   "id": "ancho_completo_en",
+   "rol": "Ingeniería Web",
+   "desc": "Ancho completo (regla del dueno) en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_ancho_completo_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "ancho_completo_es",
+   "rol": "Ingeniería Web",
+   "desc": "Ancho completo (regla del dueno) en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_ancho_completo_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "ancho_completo_privacidad",
+   "rol": "Ingeniería Web",
+   "desc": "Ancho completo (regla del dueno) en la seccion privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_ancho_completo_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "ancho_completo_privacy",
+   "rol": "Ingeniería Web",
+   "desc": "Ancho completo (regla del dueno) en la seccion privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_ancho_completo_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "ancho_completo_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Ancho completo (regla del dueno) en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_ancho_completo_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "ancho_completo_us",
+   "rol": "Ingeniería Web",
+   "desc": "Ancho completo (regla del dueno) en la seccion us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_ancho_completo_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_absoluto_en",
+   "rol": "Jefa de SEO",
+   "desc": "Canonical absoluto (https) en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_absoluto_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_absoluto_es",
+   "rol": "Jefa de SEO",
+   "desc": "Canonical absoluto (https) en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_absoluto_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_absoluto_privacidad",
+   "rol": "Jefa de SEO",
+   "desc": "Canonical absoluto (https) en la seccion privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_absoluto_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_absoluto_privacy",
+   "rol": "Jefa de SEO",
+   "desc": "Canonical absoluto (https) en la seccion privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_absoluto_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_absoluto_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Canonical absoluto (https) en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_absoluto_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_absoluto_us",
+   "rol": "Jefa de SEO",
+   "desc": "Canonical absoluto (https) en la seccion us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_absoluto_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_en",
+   "rol": "Jefa de SEO",
+   "desc": "Enlace canónico en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_es",
+   "rol": "Jefa de SEO",
+   "desc": "Enlace canónico en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_privacidad",
+   "rol": "Jefa de SEO",
+   "desc": "Enlace canónico en la sección privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_privacy",
+   "rol": "Jefa de SEO",
+   "desc": "Enlace canónico en la sección privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Enlace canónico en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "canonical_us",
+   "rol": "Jefa de SEO",
+   "desc": "Enlace canónico en la sección us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_canonical_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "cupones_validos",
+   "rol": "Cumplimiento y Transparencia",
+   "desc": "Cupones con tienda y enlace",
+   "fuente": "data/coupons.json",
+   "freq": "diaria",
+   "modulo": "m_cupones_validos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "datos_frescos",
+   "rol": "Analista de Datos",
+   "desc": "Datos que llevan demasiado tiempo sin actualizarse",
+   "fuente": "data/*.json",
+   "freq": "diaria",
+   "modulo": "m_datos_frescos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "datos_validos",
+   "rol": "Analista de Datos",
+   "desc": "Archivos de datos con JSON válido",
+   "fuente": "data/*.json",
+   "freq": "diaria",
+   "modulo": "m_datos_validos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlace_externo_seguro_en",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces externos en nueva pestana seguros en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlace_externo_seguro_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlace_externo_seguro_es",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces externos en nueva pestana seguros en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlace_externo_seguro_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlace_externo_seguro_privacidad",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces externos en nueva pestana seguros en la seccion privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlace_externo_seguro_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlace_externo_seguro_privacy",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces externos en nueva pestana seguros en la seccion privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlace_externo_seguro_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlace_externo_seguro_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces externos en nueva pestana seguros en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlace_externo_seguro_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlace_externo_seguro_us",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces externos en nueva pestana seguros en la seccion us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlace_externo_seguro_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_externos_https",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces que usan http:// en vez de https://",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_enlaces_externos_https",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_en",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_es",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_privacidad",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_privacy",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección privacy",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "enlaces_rotos_us",
+   "rol": "Ingeniería Web",
+   "desc": "Enlaces internos rotos en la sección us",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_enlaces_rotos_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "favicon",
+   "rol": "Ingeniería Web",
+   "desc": "Favicon declarado en todas las páginas",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_favicon",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "feed_valido",
+   "rol": "Analista de Datos",
+   "desc": "Feeds RSS/Atom con XML válido",
+   "fuente": "feeds RSS/XML",
+   "freq": "semanal",
+   "modulo": "m_feed_valido",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h1_unico_en",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h1_unico_es",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h1_unico_privacidad",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h1_unico_privacy",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h1_unico_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h1_unico_us",
+   "rol": "Jefa de SEO",
+   "desc": "Un H1 único por página en la sección us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h1_unico_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h2_presente_en",
+   "rol": "Jefa de SEO",
+   "desc": "Subtitulos H2 presentes en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h2_presente_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h2_presente_es",
+   "rol": "Jefa de SEO",
+   "desc": "Subtitulos H2 presentes en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h2_presente_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h2_presente_privacidad",
+   "rol": "Jefa de SEO",
+   "desc": "Subtitulos H2 presentes en la seccion privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h2_presente_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h2_presente_privacy",
+   "rol": "Jefa de SEO",
+   "desc": "Subtitulos H2 presentes en la seccion privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h2_presente_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h2_presente_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Subtitulos H2 presentes en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h2_presente_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "h2_presente_us",
+   "rol": "Jefa de SEO",
+   "desc": "Subtitulos H2 presentes en la seccion us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_h2_presente_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "heading_orden_en",
+   "rol": "Jefa de SEO",
+   "desc": "Orden de encabezados sin saltos en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_heading_orden_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "heading_orden_es",
+   "rol": "Jefa de SEO",
+   "desc": "Orden de encabezados sin saltos en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_heading_orden_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "heading_orden_privacidad",
+   "rol": "Jefa de SEO",
+   "desc": "Orden de encabezados sin saltos en la seccion privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_heading_orden_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "heading_orden_privacy",
+   "rol": "Jefa de SEO",
+   "desc": "Orden de encabezados sin saltos en la seccion privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_heading_orden_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "heading_orden_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Orden de encabezados sin saltos en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_heading_orden_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "heading_orden_us",
+   "rol": "Jefa de SEO",
+   "desc": "Orden de encabezados sin saltos en la seccion us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_heading_orden_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "html_lang_en",
+   "rol": "Ingeniería Web",
+   "desc": "Atributo lang en <html> en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_html_lang_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "html_lang_es",
+   "rol": "Ingeniería Web",
+   "desc": "Atributo lang en <html> en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_html_lang_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "html_lang_privacidad",
+   "rol": "Ingeniería Web",
+   "desc": "Atributo lang en <html> en la seccion privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_html_lang_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "html_lang_privacy",
+   "rol": "Ingeniería Web",
+   "desc": "Atributo lang en <html> en la seccion privacy",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_html_lang_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "html_lang_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Atributo lang en <html> en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_html_lang_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "html_lang_us",
+   "rol": "Ingeniería Web",
+   "desc": "Atributo lang en <html> en la seccion us",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_html_lang_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_en",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_es",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_privacidad",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_privacy",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_alt_us",
+   "rol": "Ingeniería Web",
+   "desc": "Imágenes con texto alternativo en la sección us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_img_alt_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_src_existe_en",
+   "rol": "Ingeniería Web",
+   "desc": "Imagenes internas que existen en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_img_src_existe_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_src_existe_es",
+   "rol": "Ingeniería Web",
+   "desc": "Imagenes internas que existen en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_img_src_existe_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_src_existe_privacidad",
+   "rol": "Ingeniería Web",
+   "desc": "Imagenes internas que existen en la seccion privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_img_src_existe_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_src_existe_privacy",
+   "rol": "Ingeniería Web",
+   "desc": "Imagenes internas que existen en la seccion privacy",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_img_src_existe_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_src_existe_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Imagenes internas que existen en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_img_src_existe_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "img_src_existe_us",
+   "rol": "Ingeniería Web",
+   "desc": "Imagenes internas que existen en la seccion us",
+   "fuente": "HTML del sitio",
+   "freq": "diaria",
+   "modulo": "m_img_src_existe_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "jsonld_en",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "jsonld_es",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "jsonld_privacidad",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "jsonld_privacy",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "jsonld_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "jsonld_us",
+   "rol": "Jefa de SEO",
+   "desc": "Datos estructurados (schema.org) en la sección us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_jsonld_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "lang_html",
+   "rol": "Cumplimiento y Transparencia",
+   "desc": "Atributo lang en <html> de todas las páginas",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_lang_html",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "logo_marca_en",
+   "rol": "Ingeniería Web",
+   "desc": "Logo o nombre de marca visible en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_logo_marca_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "logo_marca_es",
+   "rol": "Ingeniería Web",
+   "desc": "Logo o nombre de marca visible en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_logo_marca_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "logo_marca_privacidad",
+   "rol": "Ingeniería Web",
+   "desc": "Logo o nombre de marca visible en la seccion privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_logo_marca_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "logo_marca_privacy",
+   "rol": "Ingeniería Web",
+   "desc": "Logo o nombre de marca visible en la seccion privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_logo_marca_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "logo_marca_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Logo o nombre de marca visible en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_logo_marca_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "logo_marca_us",
+   "rol": "Ingeniería Web",
+   "desc": "Logo o nombre de marca visible en la seccion us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_logo_marca_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "meta_charset_en",
+   "rol": "Ingeniería Web",
+   "desc": "Codificacion <meta charset> en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_meta_charset_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "meta_charset_es",
+   "rol": "Ingeniería Web",
+   "desc": "Codificacion <meta charset> en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_meta_charset_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "meta_charset_privacidad",
+   "rol": "Ingeniería Web",
+   "desc": "Codificacion <meta charset> en la seccion privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_meta_charset_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "meta_charset_privacy",
+   "rol": "Ingeniería Web",
+   "desc": "Codificacion <meta charset> en la seccion privacy",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_meta_charset_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "meta_charset_raiz",
+   "rol": "Ingeniería Web",
+   "desc": "Codificacion <meta charset> en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_meta_charset_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "meta_charset_us",
+   "rol": "Ingeniería Web",
+   "desc": "Codificacion <meta charset> en la seccion us",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_meta_charset_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_duplicadas",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones repetidas en varias páginas",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_duplicadas",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_unicas_en",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones unicas dentro de la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_unicas_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_unicas_es",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones unicas dentro de la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_unicas_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_unicas_privacidad",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones unicas dentro de la seccion privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_unicas_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_unicas_privacy",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones unicas dentro de la seccion privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_unicas_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_unicas_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones unicas dentro de la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_unicas_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "metas_unicas_us",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripciones unicas dentro de la seccion us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_metas_unicas_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "ofertas_frescas",
+   "rol": "Analista de Datos",
+   "desc": "Las ofertas se refrescan a tiempo",
+   "fuente": "data/offers.json",
+   "freq": "diaria",
+   "modulo": "m_ofertas_frescas",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "og_imagen_en",
+   "rol": "Jefa de SEO",
+   "desc": "Imagen social (og:image) declarada y real en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_og_imagen_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "og_imagen_es",
+   "rol": "Jefa de SEO",
+   "desc": "Imagen social (og:image) declarada y real en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_og_imagen_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "og_imagen_privacidad",
+   "rol": "Jefa de SEO",
+   "desc": "Imagen social (og:image) declarada y real en la seccion privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_og_imagen_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "og_imagen_privacy",
+   "rol": "Jefa de SEO",
+   "desc": "Imagen social (og:image) declarada y real en la seccion privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_og_imagen_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "og_imagen_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Imagen social (og:image) declarada y real en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_og_imagen_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "og_imagen_us",
+   "rol": "Jefa de SEO",
+   "desc": "Imagen social (og:image) declarada y real en la seccion us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_og_imagen_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "open_graph_en",
+   "rol": "Jefa de SEO",
+   "desc": "Open Graph para compartir en redes en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_open_graph_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "open_graph_es",
+   "rol": "Jefa de SEO",
+   "desc": "Open Graph para compartir en redes en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_open_graph_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "open_graph_privacidad",
+   "rol": "Jefa de SEO",
+   "desc": "Open Graph para compartir en redes en la sección privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_open_graph_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "open_graph_privacy",
+   "rol": "Jefa de SEO",
+   "desc": "Open Graph para compartir en redes en la sección privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_open_graph_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "open_graph_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Open Graph para compartir en redes en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_open_graph_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "open_graph_us",
+   "rol": "Jefa de SEO",
+   "desc": "Open Graph para compartir en redes en la sección us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_open_graph_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "robots_sitemap",
+   "rol": "Cumplimiento y Transparencia",
+   "desc": "robots.txt presente y con el sitemap indicado",
+   "fuente": "robots.txt",
+   "freq": "semanal",
+   "modulo": "m_robots_sitemap",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_meta_en",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_meta_es",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_meta_privacidad",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_meta_privacy",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_meta_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_meta_us",
+   "rol": "Jefa de SEO",
+   "desc": "Meta descripción en la sección us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_meta_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_en",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_es",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_privacidad",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_privacy",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "seo_titulos_us",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos <title> mejorables en la sección us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_seo_titulos_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sin_placeholder_en",
+   "rol": "Jefa de SEO",
+   "desc": "Sin texto de relleno en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_sin_placeholder_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sin_placeholder_es",
+   "rol": "Jefa de SEO",
+   "desc": "Sin texto de relleno en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_sin_placeholder_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sin_placeholder_privacidad",
+   "rol": "Jefa de SEO",
+   "desc": "Sin texto de relleno en la seccion privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_sin_placeholder_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sin_placeholder_privacy",
+   "rol": "Jefa de SEO",
+   "desc": "Sin texto de relleno en la seccion privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_sin_placeholder_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sin_placeholder_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Sin texto de relleno en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_sin_placeholder_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sin_placeholder_us",
+   "rol": "Jefa de SEO",
+   "desc": "Sin texto de relleno en la seccion us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_sin_placeholder_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sitemap_cobertura",
+   "rol": "Jefa de SEO",
+   "desc": "Páginas públicas que faltan en el sitemap",
+   "fuente": "sitemap.xml",
+   "freq": "semanal",
+   "modulo": "m_sitemap_cobertura",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "sitemap_huerfanos",
+   "rol": "Jefa de SEO",
+   "desc": "URLs del sitemap que ya no tienen página",
+   "fuente": "sitemap.xml",
+   "freq": "semanal",
+   "modulo": "m_sitemap_huerfanos",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "texto_pobre_en",
+   "rol": "Analista de Conversión",
+   "desc": "Páginas con poco contenido en la sección en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_texto_pobre_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "texto_pobre_es",
+   "rol": "Analista de Conversión",
+   "desc": "Páginas con poco contenido en la sección es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_texto_pobre_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "texto_pobre_privacidad",
+   "rol": "Analista de Conversión",
+   "desc": "Páginas con poco contenido en la sección privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_texto_pobre_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "texto_pobre_privacy",
+   "rol": "Analista de Conversión",
+   "desc": "Páginas con poco contenido en la sección privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_texto_pobre_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "texto_pobre_raiz",
+   "rol": "Analista de Conversión",
+   "desc": "Páginas con poco contenido en la sección (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_texto_pobre_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "texto_pobre_us",
+   "rol": "Analista de Conversión",
+   "desc": "Páginas con poco contenido en la sección us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_texto_pobre_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_duplicados",
+   "rol": "Jefa de SEO",
+   "desc": "Títulos repetidos en varias páginas",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_duplicados",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_unicos_en",
+   "rol": "Jefa de SEO",
+   "desc": "Titulos unicos dentro de la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_unicos_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_unicos_es",
+   "rol": "Jefa de SEO",
+   "desc": "Titulos unicos dentro de la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_unicos_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_unicos_privacidad",
+   "rol": "Jefa de SEO",
+   "desc": "Titulos unicos dentro de la seccion privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_unicos_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_unicos_privacy",
+   "rol": "Jefa de SEO",
+   "desc": "Titulos unicos dentro de la seccion privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_unicos_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_unicos_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Titulos unicos dentro de la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_unicos_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "titulos_unicos_us",
+   "rol": "Jefa de SEO",
+   "desc": "Titulos unicos dentro de la seccion us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_titulos_unicos_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "twitter_card_en",
+   "rol": "Jefa de SEO",
+   "desc": "Tarjeta de Twitter/X declarada en la seccion en",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_twitter_card_en",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "twitter_card_es",
+   "rol": "Jefa de SEO",
+   "desc": "Tarjeta de Twitter/X declarada en la seccion es",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_twitter_card_es",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "twitter_card_privacidad",
+   "rol": "Jefa de SEO",
+   "desc": "Tarjeta de Twitter/X declarada en la seccion privacidad",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_twitter_card_privacidad",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "twitter_card_privacy",
+   "rol": "Jefa de SEO",
+   "desc": "Tarjeta de Twitter/X declarada en la seccion privacy",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_twitter_card_privacy",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "twitter_card_raiz",
+   "rol": "Jefa de SEO",
+   "desc": "Tarjeta de Twitter/X declarada en la seccion (raíz)",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_twitter_card_raiz",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "twitter_card_us",
+   "rol": "Jefa de SEO",
+   "desc": "Tarjeta de Twitter/X declarada en la seccion us",
+   "fuente": "HTML del sitio",
+   "freq": "semanal",
+   "modulo": "m_twitter_card_us",
+   "creado": "2026-12-16"
+  },
+  {
+   "id": "viewport",
+   "rol": "Ingeniería Web",
+   "desc": "Meta viewport para móvil en todas las páginas",
+   "fuente": "HTML del sitio",
+   "freq": "mensual",
+   "modulo": "m_viewport",
+   "creado": "2026-12-16"
+  }
+ ],
+ "ultima_pasada": "2026-12-18"
+}

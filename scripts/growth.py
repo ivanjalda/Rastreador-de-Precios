@@ -24,6 +24,8 @@ import os
 from datetime import datetime, timezone
 from html import escape
 
+from seo_pages import aviso_afiliacion  # aviso de afiliación compartido
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 SITE = os.environ.get("SITE_URL", "https://promozia.com/").rstrip("/") + "/"
@@ -234,7 +236,82 @@ h2{margin:30px 0 14px;font-size:22px}.grid{display:grid;grid-template-columns:re
 .muted{color:#6f6758;font-size:13px}.badge{font-size:12px;border:1px solid #ebe3cf;border-radius:999px;padding:2px 8px;margin-right:4px}
 .btn{display:inline-block;margin-top:auto;padding:10px 14px;border-radius:10px;background:#c9a227;color:#1d1a14;font-weight:700;text-decoration:none;text-align:center}
 .cta{display:inline-block;margin:26px 0;padding:14px 22px;border-radius:12px;background:#f5c542;color:#1a1300;font-weight:800;text-decoration:none}
-ul.watch{columns:3 220px;padding-left:18px;color:#3a352b}footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid #ebe3cf;color:#6f6758;font-size:13px}"""
+ul.watch{columns:3 220px;padding-left:18px;color:#3a352b}footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid #ebe3cf;color:#6f6758;font-size:13px}footer .afil{margin:0 0 8px}
+.rel{display:flex;flex-wrap:wrap;gap:8px}.rel a{padding:7px 12px;border:1px solid #ebe3cf;border-radius:999px;background:#fff;text-decoration:none;font-size:14px;color:#1d1a14}
+details{background:#fff;border:1px solid #ebe3cf;border-radius:12px;padding:12px 14px;margin:8px 0}summary{font-weight:700;cursor:pointer}"""
+
+
+# ---------- enlaces a las páginas de EE. UU. y preguntas (16/12) ----------
+# Las páginas /en/ y /es/ no enlazaban con /us/ (Amazon, Walmart, Target, cupones, muestras,
+# fechas de envío de Navidad), que solo se alcanzaban desde el mapa del sitio.
+US_LINKS = {
+    "en": ("🇺🇸 Today's deals in the USA", [
+        ("us/", "All US deals"), ("us/amazon-deals-today/", "Amazon deals today"),
+        ("us/walmart-deals-today/", "Walmart deals today"), ("us/target-deals-today/", "Target deals today"),
+        ("us/best-buy-deals-today/", "Best Buy deals today"), ("us/coupon-codes-today/", "Coupon codes today"),
+        ("us/free-samples-by-mail/", "Free samples by mail"), ("us/holiday-deals/", "Holiday deals")],
+        ("us/christmas-shipping-deadlines/", "🎄 Last day to ship for Christmas")),
+    "es": ("🇺🇸 ¿Compras en EE. UU.? Ofertas de hoy en español", [
+        ("us/es/", "Todas las ofertas de EE. UU."), ("us/es/ofertas-amazon-hoy/", "Ofertas de Amazon hoy"),
+        ("us/es/ofertas-walmart-hoy/", "Ofertas de Walmart hoy"), ("us/es/ofertas-target-hoy/", "Ofertas de Target hoy"),
+        ("us/es/cupones-de-descuento/", "Cupones de descuento"), ("us/es/muestras-gratis-por-correo/", "Muestras gratis por correo"),
+        ("us/es/ofertas-navidad/", "Ofertas de Navidad")],
+        ("us/es/fechas-limite-envio-navidad/", "🎄 Último día para enviar por Navidad")),
+}
+# Temporada de después de Navidad (1/12 al 10/01): enlace a la página propia con ofertas reales del día
+US_AFTER_XMAS = {"en": ("us/after-christmas-deals/", "🎁 After-Christmas deals"),
+                 "es": ("us/es/ofertas-despues-de-navidad/", "🎁 Ofertas después de Navidad")}
+FAQ = {
+    "en": ("Questions", [
+        ("Are these deals real?", "Yes. Every deal comes from a trusted store or a public deal community, with its link. Prices can change at any time: the valid price is the store's at checkout."),
+        ("Does Promozia sell products?", "No. Promozia finds the best real price and takes you to the store. You buy directly from the store, with its own payment, shipping and returns."),
+        ("Is Promozia free?", "Yes. Deals, coupons and free samples are free."),
+        ("How can I contact Promozia?", "Write to info@promozia.com. Promozia is a brand of Community16 LLC (Albuquerque, New Mexico, USA).")]),
+    "es": ("Preguntas", [
+        ("¿Son ofertas reales?", "Sí. Cada oferta sale de una tienda fiable o de una comunidad pública de chollos, con su enlace. Los precios pueden cambiar: el válido es el de la tienda al pagar."),
+        ("¿Promozia vende productos?", "No. Promozia encuentra el mejor precio real y te lleva a la tienda. Compras directamente en la tienda, con su pago, envío y devolución."),
+        ("¿Promozia es gratis?", "Sí. Las ofertas, los cupones y las muestras gratis son gratis."),
+        ("¿Cómo contacto con Promozia?", "Escribe a info@promozia.com. Promozia es una marca de Community16 LLC (Albuquerque, Nuevo México, EE. UU.).")]),
+}
+
+
+def us_block(lang, depth, today):
+    title, links, xmas = US_LINKS[lang]
+    if today[5:7] == "12" or (today[5:7] == "01" and today[8:10] <= "10"):  # temporada de después de Navidad
+        links = [US_AFTER_XMAS[lang]] + links
+    if today[5:7] == "12" and today[8:10] <= "25":  # solo hasta Navidad
+        links = [xmas] + links
+    a = "".join('<a href="%s%s">%s</a>' % (depth, href, escape(txt)) for href, txt in links)
+    return '<section class="us"><h2>%s</h2><div class="rel">%s</div></section>' % (escape(title), a)
+
+
+# Rebajas de enero en España (1/12 al 28/02): enlace a la página propia con ofertas reales del día
+# (la escribe scripts/seo_pages.py en es/rebajas-de-enero/; si no existe, no se enlaza)
+ES_REBAJAS = ("es/rebajas-de-enero/", "🏷️ Rebajas de enero 2027: ofertas reales de hoy en España")
+
+
+# Regalos de Reyes (1/12 al 6/01): va delante de las rebajas mientras dura la temporada (seo_pages.py, es/regalos-de-reyes/)
+ES_REYES = ("es/regalos-de-reyes/", "👑 Ofertas para regalos de Reyes 2027")
+
+
+def es_rebajas_block(lang, depth, today):
+    if lang != "es" or today[5:7] not in ("12", "01", "02"):
+        return ""
+    links = []
+    if (today[5:7] == "12" or (today[5:7] == "01" and today[8:10] <= "06")) and os.path.exists(os.path.join(ROOT, ES_REYES[0], "index.html")):
+        links.append(ES_REYES)
+    if os.path.exists(os.path.join(ROOT, ES_REBAJAS[0], "index.html")):
+        links.append(ES_REBAJAS)
+    if not links:
+        return ""
+    return ('<section class="us"><h2>🇪🇸 Temporada de rebajas</h2><div class="rel">%s</div></section>'
+            % "".join('<a href="%s%s">%s</a>' % (depth, h, escape(t)) for h, t in links))
+
+
+def faq_block(lang):
+    title, qs = FAQ[lang]
+    return "<h2>%s</h2>%s" % (escape(title), "".join(
+        "<details><summary>%s</summary><p>%s</p></details>" % (escape(q), escape(r)) for q, r in qs))
 
 
 def page_url(lang, menu=None):
@@ -327,8 +404,11 @@ def build_page(lang, menu, deals, watch, today):
     set_pref = "try{localStorage.setItem('lang','%s');localStorage.setItem('region','%s')}catch(e){}" % (lang, region)
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": url,
           "inLanguage": lang, "isPartOf": {"@type": "WebSite", "name": BRAND, "url": SITE}}
+    ld = {"@context": "https://schema.org", "@graph": [dict((k, v) for k, v in ld.items() if k != "@context"),
+          {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}}
+                                              for q, r in FAQ[lang][1]]}]}
     if mine:
-        ld["mainEntity"] = {"@type": "ItemList", "itemListElement": [
+        ld["@graph"][0]["mainEntity"] = {"@type": "ItemList", "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "name": d.get("name", ""),
              "url": (d.get("best") or {}).get("url", "")} for i, d in enumerate(mine)]}
 
@@ -365,19 +445,21 @@ def build_page(lang, menu, deals, watch, today):
 <p><a class="cta" href="{depth}?alerts=1&amp;region={region}&amp;lang={lang}" onclick="{set_pref}">{alerts}</a></p>
 {body}
 <a class="cta" href="{depth}{app_hash}" onclick="{set_pref}">{open} →</a>
+{usb}
+{faq}
 </main>
-<footer>{updated}: {today} · Community16 LLC · Albuquerque, New Mexico, USA · <a href="/privacidad/">Privacidad</a> · <a href="/privacy/">Privacy</a></footer>
+<footer>{aviso}{updated}: {today} · Community16 LLC · Albuquerque, New Mexico, USA · <a href="mailto:info@promozia.com">info@promozia.com</a> · <a href="/privacidad/">Privacidad</a> · <a href="/privacy/">Privacy</a></footer>
 </div>
 </body>
 </html>
-""".format(lang=lang, title=escape(title), desc=escape(desc), url=url, other=other,
+""".format(aviso=aviso_afiliacion(lang), lang=lang, title=escape(title), desc=escape(desc), url=url, other=other,
            other_url=page_url(other, menu), site=SITE, locale=t["locale"], depth=depth,
            ld=json.dumps(ld, ensure_ascii=False).replace("</", "<\\/"), css=CSS, brand=escape(BRAND),
            nav="".join(nav), h1=escape(h1), lead=escape((t["lead_live"] if live else t["lead"]) if not is_home
                         else (t["home_lead_live"] if live else t["home_lead"])),
            region=region, alerts=escape(t["alerts"]),
            body=body, app_hash=app_hash, set_pref=set_pref, open=t["open"],
-           updated=t["updated"], today=today)
+           updated=t["updated"], today=today, usb=es_rebajas_block(lang, depth, today) + us_block(lang, depth, today), faq=faq_block(lang))
 
 
 def build_pages(watch, today, improvements):

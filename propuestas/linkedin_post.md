@@ -1,21 +1,21 @@
 # LinkedIn: 2 publicaciones
 
-> borrador de ventas · Equipo Radar · Promozia · generado el 2026-12-09
+> borrador de ventas · Equipo Radar · Promozia · generado el 2026-12-13
 > Estado: PROPUESTA (no se publica ni se envía sola; precios, pagos, correos a clientes y redes públicas pasan siempre por aprobación).
 
 ### Post 1
-Pack de 3 camisetas Jack & Jones
+VASAGLE Aparador de Estilo Boho con Puertas Efecto Ratán, Mueble de Cocina Esqui
 
-6.6 EUR en Amazon
+71.99 EUR en Amazon
 
 Lo que hemos aprendido: medir en público obliga a ser honestos.
-Más en https://promozia.com/es/moda/
+Más en https://promozia.com/
 Aviso: Promozia no vende; enlaza a la tienda y puede recibir comisión por enlaces de afiliación (siempre declarado). Precios del momento de la comprobación.
 
 ### Post 2
-Amazon Basics Bolsa de herramientas, 30.5 cm, Negro
+LEGO Botanicals Girasoles 40524
 
-9.21 EUR en Amazon
+9.99 EUR en Amazon
 
 Lo que hemos aprendido: medir en público obliga a ser honestos.
 Más en https://promozia.com/

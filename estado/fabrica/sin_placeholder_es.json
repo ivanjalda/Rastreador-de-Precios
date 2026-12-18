@@ -1,0 +1,16 @@
+{
+ "estado": "aviso",
+ "resumen": "1 paginas con texto de relleno o pendiente en es",
+ "acciones": [
+  "Sustituir el texto de relleno por contenido real"
+ ],
+ "muestra": [
+  "es/belleza/index.html"
+ ],
+ "n": 1,
+ "segundos": 0.0,
+ "rol": "Jefa de SEO",
+ "motor": "sin_placeholder_es",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Promozia, Jefa de SEO"
+}

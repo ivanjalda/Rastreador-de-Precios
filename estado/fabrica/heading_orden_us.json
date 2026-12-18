@@ -1,0 +1,23 @@
+{
+ "estado": "aviso",
+ "resumen": "22 paginas que saltan niveles de encabezado en us",
+ "acciones": [
+  "No saltar de H1 a H3 sin H2 (orden de encabezados)"
+ ],
+ "muestra": [
+  "us/after-christmas-deals/index.html",
+  "us/amazon-deals-today/index.html",
+  "us/best-buy-deals-today/index.html",
+  "us/coupon-codes-today/index.html",
+  "us/es/cupones-de-descuento/index.html",
+  "us/es/muestras-gratis-por-correo/index.html",
+  "us/es/ofertas-amazon-hoy/index.html",
+  "us/es/ofertas-despues-de-navidad/index.html"
+ ],
+ "n": 22,
+ "segundos": 0.0,
+ "rol": "Jefa de SEO",
+ "motor": "heading_orden_us",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Promozia, Jefa de SEO"
+}
