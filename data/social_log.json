@@ -88,6 +88,94 @@
         "rechazadas_al_publicar": [],
         "indexnow_bing": "ok"
       }
+    },
+    {
+      "date": "2026-12-11T02:32:40.816606+00:00",
+      "queue": true,
+      "post": null,
+      "published": false,
+      "results": {
+        "publicadas": [],
+        "rechazadas_al_publicar": [],
+        "indexnow_bing": "ok"
+      }
+    },
+    {
+      "date": "2026-12-12T02:23:43.074369+00:00",
+      "queue": true,
+      "post": null,
+      "published": false,
+      "results": {
+        "publicadas": [],
+        "rechazadas_al_publicar": [],
+        "indexnow_bing": "ok"
+      }
+    },
+    {
+      "date": "2026-12-13T01:06:45.539545+00:00",
+      "queue": true,
+      "post": null,
+      "published": false,
+      "results": {
+        "publicadas": [],
+        "rechazadas_al_publicar": [],
+        "indexnow_bing": "ok"
+      }
+    },
+    {
+      "date": "2026-12-14T00:47:05.442696+00:00",
+      "queue": true,
+      "post": null,
+      "published": false,
+      "results": {
+        "publicadas": [],
+        "rechazadas_al_publicar": [],
+        "indexnow_bing": "ok"
+      }
+    },
+    {
+      "date": "2026-12-15T06:31:14.645990+00:00",
+      "queue": true,
+      "post": null,
+      "published": false,
+      "results": {
+        "publicadas": [],
+        "rechazadas_al_publicar": [],
+        "indexnow_bing": "ok"
+      }
+    },
+    {
+      "date": "2026-12-16T04:16:41.897912+00:00",
+      "queue": true,
+      "post": null,
+      "published": false,
+      "results": {
+        "publicadas": [],
+        "rechazadas_al_publicar": [],
+        "indexnow_bing": "ok"
+      }
+    },
+    {
+      "date": "2026-12-16T19:24:37.199015+00:00",
+      "queue": true,
+      "post": null,
+      "published": false,
+      "results": {
+        "publicadas": [],
+        "rechazadas_al_publicar": [],
+        "indexnow_bing": "ok"
+      }
+    },
+    {
+      "date": "2026-12-17T15:45:27.299079+00:00",
+      "queue": true,
+      "post": null,
+      "published": false,
+      "results": {
+        "publicadas": [],
+        "rechazadas_al_publicar": [],
+        "indexnow_bing": "ok"
+      }
     }
   ]
 }

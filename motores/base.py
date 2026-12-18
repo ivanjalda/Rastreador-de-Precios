@@ -39,10 +39,10 @@ def limpiar(txt):
     return txt
 
 
-def motor(id, rol, desc, fuente, freq="diaria", ventas=False, aplica=False, ia=False, al_final=False):
+def motor(id, rol, desc, fuente, freq="diaria", ventas=False, aplica=False, ia=False):
     """Registra un motor. freq: diaria | semanal | mensual (el día se reparte solo según el nombre)."""
     def deco(fn):
-        MOTORES.append(dict(id=id, rol=rol, desc=desc, fuente=fuente, freq=freq, ventas=ventas, aplica=aplica, ia=ia, al_final=al_final, fn=fn))
+        MOTORES.append(dict(id=id, rol=rol, desc=desc, fuente=fuente, freq=freq, ventas=ventas, aplica=aplica, ia=ia, fn=fn))
         return fn
     return deco
 
@@ -72,7 +72,6 @@ class Ctx:
         self._ia_llamadas = 0
         self.ia_max = int(env("MOTORES_IA_MAX") or 24)
         self.ia_proveedor = {}
-        self.res = {}  # resultados de la pasada (lo rellena ejecutar.py antes de los motores al_final)
 
     # ---- archivos ----
     def ruta(self, *a):
@@ -151,7 +150,6 @@ class Ctx:
         self.aplicados.append(rel)
         with self._lock:
             self._cache.pop("paginas", None)
-            self._cache.pop("pag_contenido", None)
         return True
 
     # ---- IA gratuita (Gemini → Groq → OpenRouter → Cloudflare); degrada sin romper ----

@@ -1,22 +1,17 @@
 {
  "engine": "motor de mejora diaria",
- "last_day": "2026-12-09",
+ "last_day": "2026-12-18",
  "today": {
-  "date": "2026-12-09",
-  "added_queries": [
-   "New Balance 530",
-   "Hugo Boss camisa hombre",
-   "Guess bolso mujer"
-  ],
+  "date": "2026-12-18",
+  "added_queries": [],
   "improvements": [
-   "Nuevos productos vigilados en España y EE. UU.: New Balance 530, Hugo Boss camisa hombre, Guess bolso mujer",
    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
   ],
   "pages": 17,
   "products_tracked": 0,
   "deals_published": 0,
-  "watchlist_size": 84
+  "watchlist_size": 110
  },
  "next_steps": [
   "Conectar tiendas: eBay, Amazon, El Corte Inglés, Guess",
@@ -211,6 +206,137 @@
    "products_tracked": 0,
    "deals_published": 0,
    "watchlist_size": 84
+  },
+  {
+   "date": "2026-12-10",
+   "added_queries": [
+    "Apple Watch Series 10",
+    "mando DualSense PS5",
+    "Kindle Paperwhite"
+   ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: Apple Watch Series 10, mando DualSense PS5, Kindle Paperwhite",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 90
+  },
+  {
+   "date": "2026-12-11",
+   "added_queries": [
+    "monitor LG UltraGear 27",
+    "ISDIN Fusion Water SPF 50",
+    "Clinique Moisture Surge"
+   ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: monitor LG UltraGear 27, ISDIN Fusion Water SPF 50, Clinique Moisture Surge",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 96
+  },
+  {
+   "date": "2026-12-12",
+   "added_queries": [
+    "Ray-Ban Wayfarer",
+    "Nike Air Force 1",
+    "Ralph Lauren polo hombre"
+   ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: Ray-Ban Wayfarer, Nike Air Force 1, Ralph Lauren polo hombre",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 102
+  },
+  {
+   "date": "2026-12-13",
+   "added_queries": [
+    "Pandora pulsera",
+    "GoPro Hero 12",
+    "Estée Lauder Advanced Night Repair"
+   ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: Pandora pulsera, GoPro Hero 12, Estée Lauder Advanced Night Repair",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 108
+  },
+  {
+   "date": "2026-12-14",
+   "added_queries": [
+    "Converse Chuck Taylor"
+   ],
+   "improvements": [
+    "Nuevos productos vigilados en España y EE. UU.: Converse Chuck Taylor",
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 110
+  },
+  {
+   "date": "2026-12-15",
+   "added_queries": [],
+   "improvements": [
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 110
+  },
+  {
+   "date": "2026-12-16",
+   "added_queries": [],
+   "improvements": [
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 110
+  },
+  {
+   "date": "2026-12-17",
+   "added_queries": [],
+   "improvements": [
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 110
+  },
+  {
+   "date": "2026-12-18",
+   "added_queries": [],
+   "improvements": [
+    "Páginas para Google y Bing actualizadas: 16 (español e inglés)",
+    "Revisión de calidad superada: textos para Google, imagen para redes y logo correctos"
+   ],
+   "pages": 17,
+   "products_tracked": 0,
+   "deals_published": 0,
+   "watchlist_size": 110
   }
  ]
 }

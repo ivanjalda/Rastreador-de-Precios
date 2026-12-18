@@ -1,11 +1,18 @@
 {
  "estado": "ok",
- "resumen": "8 carencias de compartición en 41 páginas: {'og:title': 2, 'og:image': 2, 'twitter:card': 4}",
+ "resumen": "9 carencias de compartición en 44 páginas: {'twitter:card': 5, 'og:title': 2, 'og:image': 2}",
  "acciones": [
-  "Añadir og:title a privacidad/index.html",
-  "Añadir og:image a privacidad/index.html"
+  "Añadir twitter:card a mapa-web.html",
+  "Añadir og:title a privacidad/index.html"
  ],
  "detalle": {
+  "twitter:card": [
+   "mapa-web.html",
+   "privacidad/index.html",
+   "us/index.html",
+   "us/es/index.html",
+   "privacy/index.html"
+  ],
   "og:title": [
    "privacidad/index.html",
    "privacy/index.html"
@@ -13,18 +20,12 @@
   "og:image": [
    "privacidad/index.html",
    "privacy/index.html"
-  ],
-  "twitter:card": [
-   "privacidad/index.html",
-   "us/index.html",
-   "us/es/index.html",
-   "privacy/index.html"
   ]
  },
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefa de SEO y Páginas de Tienda",
  "motor": "canonical_og",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Radar · Promozia, Jefa de SEO y Páginas de Tienda"
 }

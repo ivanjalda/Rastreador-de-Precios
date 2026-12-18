@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title id="og-title">Promozia · El mejor precio real, cupones y muestras gratis</title>
-<meta name="description" id="og-desc" content="Promozia: el mejor precio real, cupones y muestras gratis en 130+ tiendas fiables de EE. UU. y España, cada día. Best real prices, coupons and free samples.">
+<meta name="description" id="og-desc" content="Promozia: el mejor precio real, cupones y muestras gratis en 130+ tiendas fiables de EE. UU. and España, cada día. Best real prices, coupons and free samples.">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:title" id="og-title-meta" content="Promozia · El mejor precio real, cupones y muestras gratis">
 <meta property="og:description" id="og-desc-meta" content="Ofertas reales de tiendas fiables, cupones, muestras gratis y cuenta atrás de rebajas. EE. UU. y España.">
@@ -200,8 +200,10 @@ footer a{display:block;padding:4px 0}
 footer a:hover{color:var(--gold)}
 
 @media (max-width:1200px){.layout{grid-template-columns:minmax(0,1fr) minmax(260px,320px)}.layout aside.l{grid-column:2;grid-row:1}.layout aside.r{grid-column:2}.layout .main{grid-row:1 / span 2;grid-column:1}.hk{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:900px){.layout,.grid3,footer .cols{grid-template-columns:1fr}.layout aside.l,.layout aside.r,.layout .main{grid-column:1;grid-row:auto}aside .box{position:static}.search{display:none}.hk{grid-template-columns:1fr 1fr}.layout .main{order:-1}}
+@media (max-width:900px){.layout,.grid3,footer .cols{grid-template-columns:1fr}.layout aside.l,.layout aside.r,.layout .main{grid-column:1;grid-row:auto}aside .box{position:static}.search{display:block;width:100%;flex:1 1 100%;order:3;margin:4px 0 2px;max-width:100%}.top{height:auto;flex-wrap:wrap;padding:10px 0;gap:8px 12px}.hk{grid-template-columns:1fr 1fr}.layout .main{order:-1}}
 @media (max-width:700px){.top{flex-wrap:wrap;height:auto;padding:10px 0;gap:10px}.tg{margin-left:0;overflow-x:auto;max-width:100%;scrollbar-width:none}.tg button{white-space:nowrap}.clocks{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.clock{min-width:250px;scroll-snap-align:start}.logo{font-size:18px}.card .img{aspect-ratio:1/1}}
+/* Móvil: portada compacta para que las ofertas se vean antes (10/12) */
+@media (max-width:640px){.hero{padding:20px 18px}.hero p{font-size:15px;line-height:1.45}.ctas{gap:8px;margin-top:12px}.ctas .cta1{width:100%}.ctas .cta2{padding:8px 12px;font-size:13.5px;flex:1 1 auto}.hk{grid-template-columns:repeat(3,1fr)!important;gap:8px;margin-top:14px}.hkp{padding:8px 10px}.hkp b{font-size:18px}.hkp span{font-size:11px}.hkp:nth-child(n+4){display:none}}
 </style>
 </head>
 <body>
@@ -211,7 +213,7 @@ footer a:hover{color:var(--gold)}
 <div class="wrap">
 <div class="top">
 <a class="logo" href="#" onclick="go('inicio');return false"><img src="assets/logo.png" alt="Promozia" width="34" height="34" style="border-radius:10px"> <span><b>Promo</b><i>zia</i></span></a>
-<div class="search"><input id="q" type="search" oninput="render()"></div>
+<div class="search"><input id="q" type="search" aria-label="Buscar productos, tiendas o cupones" oninput="render()"></div>
 <div class="tg" id="toggles"></div>
 </div>
 <nav id="nav"></nav>
@@ -382,20 +384,46 @@ function updateMetaTags() {
   let pageImg = "https://promozia.com/assets/og.png";
 
   if (S.menu !== "inicio") {
-    const menuName = t.menus[S.menu] ? t.menus[S.menu].replace(/^[^\w\s]+/, "").trim() : S.menu;
-    const secName = S.section && t.sections[S.section] ? " - " + t.sections[S.section][0] : "";
-    pageTitle = `${menuName}${secName} · ${t.title}`;
-    pageDesc = S.section && t.sections[S.section] && t.sections[S.section][1] ? t.sections[S.section][1] : `${menuName} - ${t.intro}`;
+    const rawMenu = t.menus[S.menu] || S.menu;
+    const menuName = rawMenu.replace(/^[^\w\s\u00C0-\u017F]+/, "").trim();
+    if (S.section && t.sections[S.section]) {
+      const secTitle = t.sections[S.section][0];
+      const secDesc = t.sections[S.section][1];
+      pageTitle = `${secTitle} · ${menuName} · Promozia`;
+      pageDesc = secDesc ? `${secTitle}: ${secDesc}. ${t.intro}` : `${secTitle} en ${menuName}. ${t.intro}`;
+    } else {
+      pageTitle = `${menuName} · Promozia`;
+      if (S.menu === "cupones") {
+        pageDesc = `${t.cpTitle}: ${t.cpSub}. Promozia.`;
+      } else if (S.menu === "gratis") {
+        pageDesc = `${t.freeTitle}. ${t.intro}`;
+      } else {
+        pageDesc = `${menuName}: ${t.intro}`;
+      }
+    }
+
+    const firstOffer = rankedOffers(S.menu).find(o => o.image && (!S.section || o.section === S.section));
+    if (firstOffer && firstOffer.image) {
+      pageImg = safeUrl(firstOffer.image);
+    }
   }
 
   const currentUrl = `https://promozia.com/#${S.menu}${S.section ? '/' + S.section : ''}`;
 
+  document.title = pageTitle;
   if($("#og-title")) $("#og-title").textContent = pageTitle;
   if($("#og-desc")) $("#og-desc").setAttribute("content", pageDesc);
   if($("#og-title-meta")) $("#og-title-meta").setAttribute("content", pageTitle);
   if($("#og-desc-meta")) $("#og-desc-meta").setAttribute("content", pageDesc);
   if($("#og-url-meta")) $("#og-url-meta").setAttribute("content", currentUrl);
   if($("#og-img-meta")) $("#og-img-meta").setAttribute("content", pageImg);
+
+  const twTitle = $('meta[name="twitter:title"]');
+  if(twTitle) twTitle.setAttribute("content", pageTitle);
+  const twDesc = $('meta[name="twitter:description"]');
+  if(twDesc) twDesc.setAttribute("content", pageDesc);
+  const twImg = $('meta[name="twitter:image"]');
+  if(twImg) twImg.setAttribute("content", pageImg);
 }
 
 function go(menu, section=null){
@@ -559,6 +587,7 @@ const upd = ENG&&ENG.generated ? new Date(ENG.generated).toLocaleTimeString(S.la
 return `<section class="hero" style="margin-top:18px"><h1>${t.h1}</h1><p>${t.intro} ${TG&&TG.username&&TG.personal_alerts?(S.lang==="es"?"Con alertas personales en Telegram.":"With personal Telegram alerts."):(S.lang==="es"?"Las alertas personales en Telegram llegan muy pronto.":"Personal Telegram alerts are coming very soon.")}</p>
 <div class="ctas">
 ${TG&&TG.username&&TG.personal_alerts?`<button class="cta1" onclick="openTelegram()">🔔 ${S.lang==="es"?"Alertas gratis en Telegram":"Free Telegram alerts"}</button>`:`<button class="cta1" onclick="window.doLogin?doLogin():go('me')">👤 ${S.lang==="es"?"Entra gratis y guarda tus ofertas":"Join free and save your deals"}</button>`}
+${(()=>{const n=new Date(),m=n.getMonth()+1,d=n.getDate();const x=S.region==="es"?((m===12||(m===1&&d<=6))?["/es/regalos-de-reyes/",S.lang==="es"?"👑 Regalos de Reyes":"👑 Three Kings gift deals"]:(m<=2)?["/es/rebajas-de-enero/",S.lang==="es"?"🛍️ Rebajas de enero":"🛍️ January sales in Spain"]:null):((m===12||(m===1&&d<=10))?(S.lang==="es"?["/us/es/ofertas-despues-de-navidad/","🎁 Ofertas después de Navidad"]:["/us/after-christmas-deals/","🎁 After-Christmas deals"]):null);return x?`<button class="cta2" onclick="location.href='${x[0]}'">${x[1]}</button>`:"";})()}
 <button class="cta2" onclick="go('cupones')">🏷️ ${S.lang==="es"?"Cupones de hoy":"Today's coupons"}</button>
 <button class="cta2" onclick="go('gratis')">🎁 ${S.lang==="es"?"Muestras gratis":"Free samples"}</button>
 <button class="cta2" onclick="document.getElementById('planes')&&document.getElementById('planes').scrollIntoView({behavior:'smooth'})">⭐ ${S.lang==="es"?"Gratis y Premium":"Free & Premium"}</button>
@@ -797,5 +826,7 @@ init();
 </script>
 <script src="extra.js"></script>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){})})}</script>
+<!-- c16-seo-map --><nav aria-label="Mapa del sitio" style="width:100%;text-align:center;padding:14px 8px;font-size:13px"><a href="/mapa-web.html">Mapa del sitio · Site map</a></nav><!-- /c16-seo-map -->
+<!-- us-links --><nav aria-label="Deals in the USA · Ofertas en EE. UU." style="width:100%;display:flex;flex-wrap:wrap;justify-content:center;gap:2px 14px;padding:4px 16px 22px;font-size:13px;line-height:1.9"><span>🇺🇸</span><a href="/us/">Deals in the USA</a><a href="/us/amazon-deals-today/">Amazon deals today</a><a href="/us/walmart-deals-today/">Walmart deals today</a><a href="/us/target-deals-today/">Target deals today</a><a href="/us/coupon-codes-today/">Coupon codes today</a><a href="/us/free-samples-by-mail/">Free samples by mail</a><a href="/us/christmas-shipping-deadlines/">Last day to ship for Christmas</a><a href="/us/es/" hreflang="es">Ofertas en EE. UU. en español</a></nav><!-- /us-links -->
 </body>
 </html>

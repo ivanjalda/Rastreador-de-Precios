@@ -1,0 +1,23 @@
+{
+ "estado": "aviso",
+ "resumen": "72 enlaces internos rotos en us",
+ "acciones": [
+  "Corregir o quitar los enlaces que apuntan a páginas que no existen"
+ ],
+ "muestra": [
+  "us/after-christmas-deals/index.html -> '+e(x.url)+'",
+  "us/after-christmas-deals/index.html -> '+e(x.url)+'",
+  "us/after-christmas-deals/index.html -> '+e(x.url)+'",
+  "us/amazon-deals-today/index.html -> '+e(x.url)+'",
+  "us/amazon-deals-today/index.html -> '+e(x.url)+'",
+  "us/amazon-deals-today/index.html -> '+e(x.url)+'",
+  "us/best-buy-deals-today/index.html -> '+e(x.url)+'",
+  "us/best-buy-deals-today/index.html -> '+e(x.url)+'"
+ ],
+ "n": 72,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "enlaces_rotos_us",
+ "fecha": "2026-12-18",
+ "firma": "— Equipo de Motores · Promozia, Ingeniería Web"
+}

@@ -1,19 +1,21 @@
 {
- "fecha": "2026-12-09",
+ "fecha": "2026-12-16",
  "motores_hoy": 61,
  "ok": 45,
  "avisos": 16,
  "errores": 0,
- "segundos": 15.4,
+ "segundos": 13.5,
  "aplicados": [
   "INFORME_AL_DIRECTOR.md",
-  "MOTORES.md"
+  "MOTORES.md",
+  "llms.txt",
+  "sitemap.xml"
  ],
  "propuestas": [
-  "propuestas/afiliados_socios.md",
   "propuestas/calendario_estacional.md",
   "propuestas/cro_paginas.md",
   "propuestas/ofertas_estrella_redes.md",
+  "propuestas/premium_alertas_plan.md",
   "propuestas/telegram_canal_plan.md"
  ],
  "ia": {}

@@ -1,46 +1,110 @@
 {
  "estado": "ok",
- "resumen": "1 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
+ "resumen": "7 reformas/sustituciones propuestas · 0 motores nuevos propuestos para huecos (nada se aplica solo)",
  "sustituciones": [
   {
-   "unidad": "radar_update.yml",
-   "tipo": "workflow",
-   "score": 86,
-   "area": "Ventas y conversión",
-   "punto_flojo": "fiab",
-   "reforma": "Arreglar primero la fiabilidad: revisar el último error, añadir reintentos y degradar con elegancia si falla la fuente.",
+   "unidad": "cobertura_legal",
+   "tipo": "motor",
+   "score": 69,
+   "area": "Calidad y cumplimiento",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "contenido_delgado",
+   "tipo": "motor",
+   "score": 69,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "contenido_mixto",
+   "tipo": "motor",
+   "score": 69,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "duplicados_texto",
+   "tipo": "motor",
+   "score": 69,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "motores_datos_salud",
+   "tipo": "motor",
+   "score": 69,
+   "area": "Fiabilidad y coste",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
    "sustitutos": [
     {
-     "id": "ofertas_de_entrada",
-     "idea": "Diseñar una oferta de entrada gratuita que lleve al plan de pago (solo propuesta, sin tocar precios)"
+     "id": "presupuesto_minutos",
+     "idea": "Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar"
+    },
+    {
+     "id": "pruebas_de_humo",
+     "idea": "Prueba de humo semanal de las páginas clave en móvil"
     }
    ],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "noindex_accidental",
+   "tipo": "motor",
+   "score": 69,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
+   "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
+  },
+  {
+   "unidad": "equipo-radar.yml",
+   "tipo": "workflow",
+   "score": 65,
+   "area": "Datos y producto",
+   "punto_flojo": "prod",
+   "reforma": "Aportar más: hoy repite casi lo mismo cada día. Pasarlo a semanal, o cambiar su salida para que genere acciones o piezas listas.",
+   "sustitutos": [],
    "accion": "PROPUESTA: conservar el actual hasta aprobar; no se apaga ni se borra solo."
   }
  ],
  "huecos": [],
  "cobertura_por_area": {
-  "SEO y páginas nuevas": 48,
+  "SEO y páginas nuevas": 50,
   "Ventas y conversión": 67,
-  "Captación por email": 23,
-  "Redes sociales": 45,
+  "Captación por email": 24,
+  "Redes sociales": 46,
   "Marketplaces y afiliados": 24,
-  "Comunidad y soporte": 19,
+  "Comunidad y soporte": 20,
   "Datos y producto": 67,
   "Calidad y cumplimiento": 52,
-  "Fiabilidad y coste": 138,
+  "Fiabilidad y coste": 137,
   "Analítica y competencia": 8,
   "Retención y recuperación": 7,
   "Mercados e idiomas": 10
  },
  "solo_propone": true,
  "acciones": [
-  "Revisar propuestas/evolucion.md: 1 sustituciones y 0 motores nuevos"
+  "Revisar propuestas/evolucion.md: 7 sustituciones y 0 motores nuevos"
  ],
  "segundos": 0.0,
  "ventas": false,
  "rol": "Analista de Precios y Ofertas",
  "motor": "evolucion",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
 }

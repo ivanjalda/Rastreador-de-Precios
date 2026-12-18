@@ -1,12 +1,20 @@
 {
- "estado": "ok",
- "resumen": "0 ofertas con precio o descuento sospechoso",
- "detalle": [],
- "acciones": [],
+ "estado": "aviso",
+ "resumen": "1 ofertas con precio o descuento sospechoso",
+ "detalle": [
+  [
+   "G-TECH Bombilla LED E14 B45, Luz Blanca Cálida 300",
+   0.42,
+   null
+  ]
+ ],
+ "acciones": [
+  "Revisar a mano: G-TECH Bombilla LED E14 B45, Luz Blanca Cálida 300 (0.42)"
+ ],
  "segundos": 0.0,
  "ventas": false,
  "rol": "Cumplimiento y Afiliación",
  "motor": "precios_sospechosos",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Radar · Promozia, Cumplimiento y Afiliación"
 }

@@ -1,0 +1,16 @@
+{
+ "estado": "aviso",
+ "resumen": "1 paginas sin twitter:card en privacidad",
+ "acciones": [
+  "Anadir <meta name=twitter:card content=summary_large_image>"
+ ],
+ "muestra": [
+  "privacidad/index.html"
+ ],
+ "n": 1,
+ "segundos": 0.0,
+ "rol": "Jefa de SEO",
+ "motor": "twitter_card_privacidad",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo de Motores · Promozia, Jefa de SEO"
+}

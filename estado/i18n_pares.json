@@ -1,11 +1,12 @@
 {
  "estado": "aviso",
- "resumen": "20 páginas sin hreflang · 0 hreflang a páginas inexistentes",
+ "resumen": "23 páginas sin hreflang · 0 hreflang a páginas inexistentes",
  "acciones": [
-  "Añadir hreflang a us/es/ofertas-target-hoy/index.html"
+  "Añadir hreflang a mapa-web.html"
  ],
  "detalle": {
   "sin": [
+   "mapa-web.html",
    "us/es/ofertas-target-hoy/index.html",
    "us/es/cupones-de-descuento/index.html",
    "us/es/muestras-gratis-por-correo/index.html",
@@ -13,6 +14,7 @@
    "us/es/ofertas-navidad/index.html",
    "us/es/ofertas-amazon-hoy/index.html",
    "us/es/ofertas-walmart-hoy/index.html",
+   "us/es/fechas-limite-envio-navidad/index.html",
    "us/best-buy-deals-today/index.html",
    "us/walmart-deals-today/index.html",
    "us/lowes-deals-today/index.html",
@@ -20,12 +22,10 @@
    "us/amazon-deals-today/index.html",
    "us/nike-deals-today/index.html",
    "us/target-deals-today/index.html",
+   "us/christmas-shipping-deadlines/index.html",
    "us/holiday-deals/index.html",
    "us/macys-deals-today/index.html",
-   "us/walgreens-deals-today/index.html",
-   "us/coupon-codes-today/index.html",
-   "us/ulta-deals-today/index.html",
-   "us/free-samples-by-mail/index.html"
+   "us/walgreens-deals-today/index.html"
   ],
   "rotos": []
  },
@@ -33,6 +33,6 @@
  "ventas": false,
  "rol": "Jefa de SEO y Páginas de Tienda",
  "motor": "i18n_pares",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Radar · Promozia, Jefa de SEO y Páginas de Tienda"
 }

@@ -1,55 +1,55 @@
 {
- "resumen": "10 marcas/palabras frecuentes sin consulta propia: Amazon, Shipped, Just, Only, Walmart, Prime",
+ "resumen": "10 marcas/palabras frecuentes sin consulta propia: Shipped, Prime, Just, Only, Negro, Walmart",
  "detalle": [
   [
-   "Amazon",
-   109
-  ],
-  [
    "Shipped",
-   53
-  ],
-  [
-   "Just",
-   39
-  ],
-  [
-   "Only",
-   33
-  ],
-  [
-   "Walmart",
-   18
+   38
   ],
   [
    "Prime",
-   17
+   31
   ],
   [
-   "Gaming",
-   17
+   "Just",
+   27
+  ],
+  [
+   "Only",
+   26
   ],
   [
    "Negro",
    17
   ],
   [
-   "Bluetooth",
-   17
+   "Walmart",
+   14
   ],
   [
-   "Juego",
+   "Sale",
    13
+  ],
+  [
+   "Macy",
+   12
+  ],
+  [
+   "Mini",
+   11
+  ],
+  [
+   "Holiday",
+   11
   ]
  ],
  "acciones": [
-  "Añadir a la lista de vigilancia: Amazon, Shipped, Just"
+  "Añadir a la lista de vigilancia: Shipped, Prime, Just"
  ],
  "estado": "ok",
  "segundos": 0.0,
  "ventas": true,
  "rol": "Jefe de Crecimiento y Afiliados",
  "motor": "consultas_nuevas",
- "fecha": "2026-12-09",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Radar · Promozia, Jefe de Crecimiento y Afiliados"
 }

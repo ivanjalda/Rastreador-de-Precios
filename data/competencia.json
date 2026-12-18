@@ -1,0 +1,95 @@
+{
+ "fuentes": {
+  "https://camelcamelcamel.com": {
+   "estado": "leida",
+   "portada": {},
+   "secciones_top": [
+    [
+     "products",
+     1
+    ],
+    [
+     "top_drops",
+     1
+    ],
+    [
+     "popular",
+     1
+    ],
+    [
+     "login",
+     1
+    ],
+    [
+     "signup",
+     1
+    ],
+    [
+     "locales",
+     1
+    ],
+    [
+     "tools",
+     1
+    ],
+    [
+     "camelizer",
+     1
+    ],
+    [
+     "privacy",
+     1
+    ],
+    [
+     "tos",
+     1
+    ],
+    [
+     "support",
+     1
+    ],
+    [
+     "blog",
+     1
+    ]
+   ],
+   "urls_en_sitemap": 15
+  },
+  "https://slickdeals.net": {
+   "estado": "leida",
+   "portada": {
+    "descripcion": "Your search for great deals and coupon savings ends here. Find the best bargains and money-saving offers, discounts, promo codes, freebies and price comparisons",
+    "h1": [],
+    "titulo": "Slickdeals: The Best Deals, Coupons, Promo Codes &amp; Discounts"
+   },
+   "secciones_top": [],
+   "urls_en_sitemap": 0
+  },
+  "https://www.chollometro.com": {
+   "estado": "leida",
+   "portada": {
+    "descripcion": "Chollometro ▶️ La comunidad de chollos y ofertas Nº1 en España ☑️ ¡Diferente a todas lo demás! ☑️ 3.000.000 miembros ⇒ Vota, comparte, opina y participa ⭐️",
+    "h1": [
+     "Los chollos los decide la comunidad"
+    ],
+    "titulo": "Chollos, ofertas y cupones ⇒ Chollometro.com » Nº1 en España"
+   },
+   "secciones_top": [],
+   "urls_en_sitemap": 0
+  },
+  "https://www.dealnews.com": {
+   "estado": "leida",
+   "portada": {
+    "descripcion": "Today",
+    "h1": [],
+    "titulo": "DealNews: Best Daily Deals, Discounts &amp; Sales"
+   },
+   "secciones_top": [],
+   "urls_en_sitemap": 0
+  }
+ },
+ "generado": "2026-12-15T05:21:50+00:00",
+ "ideas_secciones_que_nos_faltan": [],
+ "negocio": "Promozia",
+ "nota": "Solo estructura pública (sitemap y portada). No se copia contenido."
+}
