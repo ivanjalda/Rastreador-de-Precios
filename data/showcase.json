@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T05:39:34.143205+00:00",
+ "generated": "2026-12-18T13:03:26.194585+00:00",
  "es": {
   "featured": [
    "9e7baf6931ec",
@@ -7,20 +7,20 @@
    "6f01a8520585",
    "925a143ed9ef",
    "3040cd348511",
-   "630b302ebfaa",
    "7c3cc2487df8",
    "7490f6467751",
    "f596036b4a5e",
    "500c16c41f09",
    "88cfaa1259ee",
-   "9770f9cd9d5c"
+   "9770f9cd9d5c",
+   "70a0ca09c7aa"
   ],
   "per_menu": {
    "supermercado": [
     "9e7baf6931ec",
     "fc360296ea07",
     "eb074cbc760e",
-    "760fdd249b39"
+    "182ce551f62f"
    ],
    "tecnologia": [
     "6f01a8520585",
@@ -28,135 +28,131 @@
     "3040cd348511",
     "7c3cc2487df8"
    ],
-   "moda": [
-    "630b302ebfaa",
-    "bb1d0427bc5a",
-    "c33e1ae1e654",
-    "c49aa269beed"
-   ],
    "viajes": [
     "f596036b4a5e",
     "8a917a52d1c7",
-    "e4ab82c60fec",
-    "294658e494f2"
+    "294658e494f2",
+    "77f10cff3240"
+   ],
+   "moda": [
+    "4b53e6522aad",
+    "b0c787354cdb",
+    "c33e1ae1e654",
+    "c49aa269beed"
    ],
    "belleza": [
-    "8174dd83b7e0",
+    "8564f4b8e66e",
     "ac03d2fb6cd1",
     "d66830637072",
-    "3f4eda17e5c8"
+    "cd22b2ad7386"
    ]
   },
   "free": [
-   "7f446247e5af",
-   "fc8b45f51734",
-   "6edfa9305229",
-   "4ef93e4881ff",
-   "483d93e16977",
-   "3755fc7f7b98"
+   "6859a69a9db5",
+   "887e05376abc",
+   "b5b3a924fc79",
+   "e0dad8dd089d",
+   "b8b4366f7f12",
+   "7f446247e5af"
   ],
   "stores_live": [
-   "Adidas",
    "Alcampo",
    "AliExpress",
    "Amazon",
    "BuscoUnChollo",
    "Carrefour",
-   "Decathlon",
+   "Destinia",
    "El Corte Inglés",
-   "Epic Games Store",
    "Fnac",
    "GAME",
-   "Leroy Merlin",
    "Lidl",
    "Mango",
    "MediaMarkt",
    "Miravia",
    "Notino",
    "PcComponentes",
-   "Samsung",
    "Sephora",
    "Skyscanner",
    "Steam",
+   "Vueling",
    "Zalando"
   ]
  },
  "us": {
   "featured": [
-   "bc4f77527582",
-   "99c40417fce8",
-   "b5a13d58b907",
-   "3ee3d0b94aa5",
-   "6f6c2a2a343b",
-   "d44f850fee08",
-   "5c1c0da74ccd",
-   "63a72009b5e7",
-   "cb2672e19418",
-   "6921b17027aa",
-   "0cbe810b81f8",
-   "c9de2d121414"
+   "cfede85fadbe",
+   "67ff820f819b",
+   "ade2633970ee",
+   "ab8a126a4a77",
+   "14118a1d2ca4",
+   "089cc7076ecf",
+   "0f1a6dd5e488",
+   "b35e51196953",
+   "8d4ea4d7fa0f",
+   "42c3a23cc357",
+   "f9a02b75eb6d",
+   "b51e857b3e77"
   ],
   "per_menu": {
+   "moda": [
+    "67ff820f819b",
+    "f3c0e508c772",
+    "906d0e6e34de",
+    "35549da0a211"
+   ],
+   "tecnologia": [
+    "ab8a126a4a77",
+    "089cc7076ecf",
+    "0f1a6dd5e488",
+    "b35e51196953"
+   ],
+   "supermercado": [
+    "dd55f2547bb8",
+    "29326cd9414b",
+    "6f6c2a2a343b",
+    "5c1c0da74ccd"
+   ],
+   "viajes": [
+    "d0a1ea68d782",
+    "c40f5c648d78",
+    "0ab9614d8f56",
+    "5171770bfa90"
+   ],
    "belleza": [
     "b5a13d58b907",
     "c9de2d121414",
     "891e3b9e17dc",
     "e8e046d9b75d"
-   ],
-   "supermercado": [
-    "6f6c2a2a343b",
-    "5c1c0da74ccd",
-    "63a72009b5e7",
-    "67e7f3affd74"
-   ],
-   "moda": [
-    "35549da0a211",
-    "16d8102b45c9",
-    "bc34d903a983",
-    "b6e689fdfc91"
-   ],
-   "tecnologia": [
-    "9ca8b5c83d7d",
-    "54bb6fe6cd3f",
-    "56a8e2c029f7",
-    "61befef43e67"
-   ],
-   "viajes": [
-    "0ab9614d8f56",
-    "5171770bfa90",
-    "771594cee462",
-    "425e617b78e1"
    ]
   },
   "free": [
-   "6921b17027aa",
-   "b6cdfda51e15",
    "ade2633970ee",
-   "76a0f31487aa",
-   "7f9b91b12c94",
-   "44adfbd4c278"
+   "838617497e4e",
+   "a6ed5437d45c",
+   "5d8a30d4950d",
+   "6921b17027aa",
+   "b6cdfda51e15"
   ],
   "stores_live": [
-   "Adidas",
-   "Aldi",
    "Amazon",
    "B&H Photo",
    "Bath & Body Works",
+   "Best Buy",
    "CVS",
-   "Dick's Sporting Goods",
+   "Costco",
    "Dollar General",
-   "Gap",
+   "Dunkin'",
    "JCPenney",
-   "Kroger",
    "Lowe's",
    "Macy's",
    "Nike",
    "Nordstrom",
    "Old Navy",
    "Sam's Club",
-   "Southwest",
+   "Samsung",
    "Staples",
    "Starbucks",
+   "Steam",
    "Target",
    "The Home Depot",
    "Ulta Beauty",

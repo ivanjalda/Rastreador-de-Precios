@@ -1,6 +1,32 @@
 {
- "generated": "2026-12-18T05:39:34.143205+00:00",
+ "generated": "2026-12-18T13:03:26.194585+00:00",
  "items": [
+  {
+   "id": "f5f10836326b",
+   "region": "es",
+   "title": "20% de descuento en TODAS LAS CERVEZAS. (Cupón)",
+   "store": "Carrefour",
+   "store_id": "carrefour",
+   "code": "",
+   "url": "https://www.chollometro.com/ofertas/20-de-descuento-en-todas-las-cervezas-cupon-2121982?utm_source=rss&utm_medium=rss&utm_campaign=group-alimentacion-y-supermercados&utm_content=20-de-descuento-en-todas-las-cervezas-cupon-2121982",
+   "image": "https://static.chollometro.com/threads/raw/hppU0/2121982_1/re/300x300/qt/55/2121982_1.jpg",
+   "source": "Chollometro",
+   "date": "2026-12-18T12:59:44+01:00",
+   "last_seen": "2026-12-18T13:03:26.194585+00:00"
+  },
+  {
+   "id": "effb8a5e40e6",
+   "region": "us",
+   "title": "Milwaukee Tool Deals at Woot: Up to 81% off + extra 10% off + free shipping w/ Prime",
+   "store": "Amazon",
+   "store_id": "amazon",
+   "code": "",
+   "url": "https://www.dealnews.com/Milwaukee-Tool-Deals-at-Woot-Up-to-81-off-extra-10-off-free-shipping-w-Prime/22497234.html?iref=rss",
+   "image": "https://d.dlnws.com/64599/1797157732-cb551d2b-6cb4-4787-8b02-0820106f8391.jpeg?h=188&w=250",
+   "source": "dealnews",
+   "date": "2026-12-18T06:03:33-05:00",
+   "last_seen": "2026-12-18T13:03:26.194585+00:00"
+  },
   {
    "id": "fe596b90ddf3",
    "region": "es",
@@ -288,32 +314,6 @@
    "last_seen": "2026-12-17T10:10:17.675154+00:00"
   },
   {
-   "id": "157e08908ea9",
-   "region": "es",
-   "title": "Assassins Creed Ezio Collection (Código de descarga) - Nintendo Switch",
-   "store": "Amazon",
-   "store_id": "amazon",
-   "code": "",
-   "url": "https://www.chollometro.com/ofertas/assassins-creed-ezio-collection-codigo-de-descarga-nintendo-switch-2118730?utm_source=rss&utm_medium=rss&utm_campaign=group-consolas-y-videojuegos&utm_content=assassins-creed-ezio-collection-codigo-de-descarga-nintendo-switch-2118730",
-   "image": "https://static.chollometro.com/threads/raw/W2XNy/2118730_1/re/300x300/qt/55/2118730_1.jpg",
-   "source": "Chollometro",
-   "date": "2026-12-16T00:30:17+01:00",
-   "last_seen": "2026-12-16T08:43:20.766428+00:00"
-  },
-  {
-   "id": "2f80804508c4",
-   "region": "us",
-   "title": "Lowe’s Rewards Members! Do You Have This RARE Coupon?",
-   "store": "Lowe's",
-   "store_id": "lowes",
-   "code": "",
-   "url": "https://hip2save.com/deals/lowes-rewards-program/",
-   "image": "",
-   "source": "Hip2Save",
-   "date": "2026-12-15T22:50:00+00:00",
-   "last_seen": "2026-12-16T08:43:20.766428+00:00"
-  },
-  {
    "id": "e051e8afef22",
    "region": "es",
    "title": "Anker 10 % con código",
@@ -324,7 +324,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/173_2/re/352x352/qt/60/173_2.jpg",
    "source": "Chollometro",
    "date": "2026-12-15T09:15:11+01:00",
-   "last_seen": "2026-12-18T05:39:34.143205+00:00"
+   "last_seen": "2026-12-18T13:03:26.194585+00:00"
   },
   {
    "id": "3d0b704ca761",
@@ -337,7 +337,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/2753_1/re/352x352/qt/60/2753_1.jpg",
    "source": "Chollometro",
    "date": "2026-12-14T15:25:25+01:00",
-   "last_seen": "2026-12-18T05:39:34.143205+00:00"
+   "last_seen": "2026-12-18T13:03:26.194585+00:00"
   },
   {
    "id": "18715fbf8716",
@@ -350,7 +350,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/211_4/re/352x352/qt/60/211_4.jpg",
    "source": "Chollometro",
    "date": "2026-12-12T22:22:50+01:00",
-   "last_seen": "2026-12-18T05:39:34.143205+00:00"
+   "last_seen": "2026-12-18T13:03:26.194585+00:00"
   },
   {
    "id": "77b749d42e0c",
@@ -363,7 +363,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/173_2/re/352x352/qt/60/173_2.jpg",
    "source": "Chollometro",
    "date": "2026-12-11T11:29:17+01:00",
-   "last_seen": "2026-12-18T05:39:34.143205+00:00"
+   "last_seen": "2026-12-18T13:03:26.194585+00:00"
   },
   {
    "id": "d06ff46eec3b",
@@ -376,7 +376,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/348_4/re/352x352/qt/60/348_4.jpg",
    "source": "Chollometro",
    "date": "2026-12-09T00:11:02+01:00",
-   "last_seen": "2026-12-18T05:39:34.143205+00:00"
+   "last_seen": "2026-12-18T13:03:26.194585+00:00"
   }
  ]
 }
