@@ -1,16 +1,10 @@
 {
- "estado": "aviso",
- "resumen": "1 paginas con og:image ausente o rota en privacy",
- "acciones": [
-  "Declarar og:image con una imagen real del repositorio"
- ],
- "muestra": [
-  "privacy/index.html (sin og:image)"
- ],
- "n": 1,
+ "estado": "ok",
+ "resumen": "og:image correcto en privacy",
+ "n": 0,
  "segundos": 0.0,
  "rol": "Jefa de SEO",
  "motor": "og_imagen_privacy",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-18",
  "firma": "— Equipo de Motores · Promozia, Jefa de SEO"
 }
