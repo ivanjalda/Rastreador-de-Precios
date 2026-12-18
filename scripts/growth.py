@@ -32,6 +32,7 @@ SITE = os.environ.get("SITE_URL", "https://promozia.com/").rstrip("/") + "/"
 BRAND = os.environ.get("BRAND_NAME", "Promozia")
 NEW_PER_DAY = 3
 MAX_DEALS_PER_PAGE = 24
+TITLE_MAX = 65  # largo máximo del <title> antes de pasar a la versión corta
 
 MENUS = ["moda", "tecnologia", "supermercado", "belleza", "viajes", "cupones", "gratis"]
 SLUG_EN = {"moda": "fashion", "tecnologia": "tech", "supermercado": "grocery",
@@ -42,6 +43,7 @@ TXT = {
         "names": {"moda": "Moda", "tecnologia": "Tecnología", "supermercado": "Supermercado",
                   "belleza": "Belleza", "viajes": "Viajes", "cupones": "Cupones y códigos descuento", "gratis": "Muestras y cosas gratis"},
         "title": "Ofertas reales de {m} en España: mejor precio hoy | {b}",
+        "title_short": "{m}: ofertas reales en España | {b}",
         "desc": "Ofertas reales de {m} comparadas con la media de los últimos 90 días. "
                 "Solo tiendas fiables con envío verificado. Actualizado cada día.",
         "h1": "Ofertas reales de {m}",
@@ -72,6 +74,7 @@ TXT = {
         "names": {"moda": "Fashion", "tecnologia": "Tech", "supermercado": "Grocery",
                   "belleza": "Beauty", "viajes": "Travel", "cupones": "Coupons and promo codes", "gratis": "Freebies and free samples"},
         "title": "Real {m} deals in the USA: best price today | {b}",
+        "title_short": "{m}: real deals in the USA | {b}",
         "desc": "Real {m} deals compared with the 90-day average price. "
                 "Only trusted stores with verified shipping. Updated every day.",
         "h1": "Real {m} deals",
@@ -336,11 +339,11 @@ def build_page(lang, menu, deals, watch, today):
     other = "en" if lang == "es" else "es"
     is_home = menu is None
     mname = "" if is_home else t["names"][menu]
-    title = (t["home_title"] if is_home else t["title"]).format(m=mname.lower() if lang == "es" else mname, b=BRAND)
-    if len(title) > 70:  # títulos de 70 caracteres como mucho (Google corta los largos)
-        title = title.replace(" | " + BRAND, "")
-    if len(title) > 70 and ":" in title:
-        title = title.split(":")[0]
+    _m = mname.lower() if lang == "es" else mname
+    title = (t["home_title"] if is_home else t["title"]).format(m=_m, b=BRAND)
+    if not is_home and len(title) > TITLE_MAX:
+        # Google corta los títulos largos: usamos la versión corta (el nombre de la sección ya es largo).
+        title = t["title_short"].format(m=mname, b=BRAND)
     desc = t["desc"].format(m=mname.lower() if lang == "es" else mname) if not is_home else t["home_lead"]
     h1 = t["home_h1"] if is_home else t["h1"].format(m=mname.lower() if lang == "es" else mname)
     url = page_url(lang, menu)
