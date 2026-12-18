@@ -1,0 +1,17 @@
+{
+ "resumen": "30 cupones vivos · 30 sin código (son ofertas con enlace) · tiendas con más cupones: Amazon 9, MediaMarkt 2, Kohl's 2",
+ "acciones": [
+  "Crear página de cupones de Amazon (9 vivos)"
+ ],
+ "metricas": {
+  "cupones": 30,
+  "sin_codigo": 30
+ },
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Analista de Precios y Ofertas",
+ "motor": "cupones_calidad",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo Radar · Promozia, Analista de Precios y Ofertas"
+}

@@ -1,0 +1,13 @@
+{
+ "resumen": "Boletín semanal (plantilla) con Amazon Basics Juego de 36 Llaves Allen Hexagonales, Acero Cromo-Vanadio, Tamaños (10.63 EUR en Amazon); Yumove Condroprotector Perros 2-7 Años, 60 Comprimidos ActivEase Movilidad (8.79 EUR en Amazon); Recopilación BOSS mujer en Privé by Zalando: camisetas, sudaderas, chaquetas, ab (14.5 EUR en Zalando)",
+ "acciones": [
+  "Aprobar y programar el boletín en Brevo"
+ ],
+ "estado": "ok",
+ "segundos": 0.0,
+ "ventas": true,
+ "rol": "Responsable de Alertas y Email",
+ "motor": "newsletter_semanal",
+ "fecha": "2026-12-12",
+ "firma": "— Equipo Radar · Promozia, Responsable de Alertas y Email"
+}

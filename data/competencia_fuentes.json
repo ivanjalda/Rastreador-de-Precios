@@ -1,0 +1,9 @@
+{
+ "fuentes": [
+  "https://camelcamelcamel.com",
+  "https://slickdeals.net",
+  "https://www.dealnews.com",
+  "https://www.chollometro.com"
+ ],
+ "nota": "Webs públicas de la competencia (editable). Solo se mira su sitemap y portada, respetando robots.txt."
+}

@@ -1,0 +1,56 @@
+{
+ "propuestos": {
+  "prueba_titulares": {
+   "fecha": "2026-12-09",
+   "idea": "Probar dos titulares por página clave y quedarse con el que más clics lleva al botón principal"
+  },
+  "objeciones_faq": {
+   "fecha": "2026-12-09",
+   "idea": "Convertir las dudas más repetidas del asistente en preguntas frecuentes visibles junto al botón de compra"
+  },
+  "etiquetas_afiliado_auto": {
+   "fecha": "2026-12-09",
+   "idea": "Comprobar cada día que todo enlace a Amazon/tienda con programa lleve su etiqueta de afiliación y su aviso"
+  },
+  "ofertas_de_entrada": {
+   "fecha": "2026-12-09",
+   "idea": "Diseñar una oferta de entrada gratuita que lleve al plan de pago (solo propuesta, sin tocar precios)"
+  },
+  "reciclaje_contenido": {
+   "fecha": "2026-12-12",
+   "idea": "Reciclar las 5 mejores publicaciones del mes en otro formato (carrusel a vídeo corto, hilo a Pinterest)"
+  },
+  "hora_optima": {
+   "fecha": "2026-12-12",
+   "idea": "Ajustar las horas de publicación a lo que midió viralidad en las últimas 4 semanas"
+  },
+  "colaboraciones_micro": {
+   "fecha": "2026-12-13",
+   "idea": "Lista de 20 cuentas pequeñas del sector para colaboraciones sin coste"
+  },
+  "revision_claims_ia": {
+   "fecha": "2026-12-14",
+   "idea": "Segunda revisión de cada texto generado por IA contra una lista de frases prohibidas antes de publicarlo"
+  },
+  "auditoria_enlaces_afiliados": {
+   "fecha": "2026-12-14",
+   "idea": "Comprobar que cada enlace de afiliación lleve su aviso visible"
+  },
+  "fuente_alternativa": {
+   "fecha": "2026-12-14",
+   "idea": "Añadir una segunda fuente de datos gratuita para contrastar la principal y avisar de discrepancias"
+  },
+  "cuadro_de_mando_datos": {
+   "fecha": "2026-12-14",
+   "idea": "Panel único con frescura, cobertura y errores de cada conjunto de datos"
+  },
+  "presupuesto_minutos": {
+   "fecha": "2026-12-16",
+   "idea": "Medir los minutos de Actions por workflow y proponer qué agrupar o espaciar"
+  },
+  "pruebas_de_humo": {
+   "fecha": "2026-12-16",
+   "idea": "Prueba de humo semanal de las páginas clave en móvil"
+  }
+ }
+}

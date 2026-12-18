@@ -15,7 +15,8 @@ class SeoPagesTest(unittest.TestCase):
         for p in sp.PAGES:
             html = sp.page(p, self.offers, self.coupons, self.free, "2026-12-07")
             self.assertIn('<link rel="canonical" href="%s%s/">' % (sp.SITE, p[0]), html)
-            self.assertNotIn("Solo España", html)
+            if sp.region_of(p[0]) == "us":
+                self.assertNotIn("Solo España", html)
             self.assertNotIn("Stripe", html)
             self.assertIn("FAQPage", html)
 

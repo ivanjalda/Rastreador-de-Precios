@@ -1,0 +1,147 @@
+{
+ "idioma_defecto": "es",
+ "max_paginas_por_idioma": 100,
+ "excluir": [],
+ "no_kb": [
+  "us/*/*"
+ ],
+ "faq": [],
+ "ya_tiene": [
+  "extra.js"
+ ],
+ "cfg": {
+  "name": "Zia",
+  "brand": "Promozia",
+  "logo": "/assets/logo.png",
+  "default_lang": "es",
+  "colors": {
+   "accent": "#c9a227",
+   "accent2": "#e6c55a",
+   "bg": "#fbfaf6",
+   "text": "#1d1a14",
+   "muted": "#6f6758",
+   "onaccent": "#1d1a14",
+   "line": "#e6e0d0",
+   "bubble": "#f4f0e6"
+  },
+  "role": {
+   "es": "Asistente de Promozia",
+   "en": "Promozia assistant"
+  },
+  "fab_label": {
+   "es": "Pregunta a Zia",
+   "en": "Ask Zia"
+  },
+  "greet": {
+   "es": "Hola, soy Zia, la asistente virtual de Promozia. Te ayudo a pagar menos: mejores precios reales, cupones de tiendas y muestras gratis.",
+   "en": "Hi, I'm Zia, the virtual assistant of Promozia. I help you pay less: real best prices, store coupons and free samples."
+  },
+  "disclaimer": {
+   "es": "Los precios y cupones cambian: confirma siempre en la tienda.",
+   "en": "Prices and coupons change: always confirm in the store."
+  },
+  "cta": {
+   "plans": {
+    "t": {
+     "es": "Ver planes",
+     "en": "See plans"
+    },
+    "u": {
+     "es": "/es/",
+     "en": "/en/"
+    }
+   }
+  },
+  "human": {
+   "mail": "info@promozia.com"
+  },
+  "chips": {
+   "es": [
+    {
+     "t": {
+      "es": "Ofertas y planes",
+      "en": "Deals and plans"
+     },
+     "intent": "plans"
+    },
+    {
+     "t": {
+      "es": "Cupones de descuento",
+      "en": "Discount coupons"
+     }
+    },
+    {
+     "t": {
+      "es": "Muestras gratis",
+      "en": "Free samples"
+     }
+    },
+    {
+     "t": {
+      "es": "Ofertas de hoy",
+      "en": "Today's deals"
+     }
+    }
+   ],
+   "en": [
+    {
+     "t": {
+      "es": "Ofertas y planes",
+      "en": "Deals and plans"
+     },
+     "intent": "plans"
+    },
+    {
+     "t": {
+      "es": "Cupones de descuento",
+      "en": "Discount coupons"
+     }
+    },
+    {
+     "t": {
+      "es": "Muestras gratis",
+      "en": "Free samples"
+     }
+    },
+    {
+     "t": {
+      "es": "Ofertas de hoy",
+      "en": "Today's deals"
+     }
+    }
+   ]
+  },
+  "intents": [
+   {
+    "id": "plans",
+    "re": "precio|plan|planes|premium|\\bpro\\b|suscri|subscri|cuesta|coste|price|pricing|\\bpay\\b|pagar|pago|payment|gratis|free|cancel|darme de baja",
+    "a": {
+     "es": "Promozia es gratis: ofertas de más de 130 tiendas, cupones, muestras gratis y alertas personales en Telegram. En tu espacio guardas favoritos y ves los planes.",
+     "en": "Promozia is free: deals from 130+ stores, coupons, free samples and personal Telegram alerts. In your space you save favorites and see the plans."
+    },
+    "links": [
+     {
+      "t": {
+       "es": "Ver planes",
+       "en": "See plans"
+      },
+      "u": {
+       "es": "/es/",
+       "en": "/en/"
+      },
+      "main": true
+     }
+    ],
+    "cta": false
+   },
+   {
+    "id": "fallback",
+    "a": {
+     "es": "No tengo esa respuesta con seguridad y no quiero inventarla. Prueba con otras palabras, elige un tema de abajo o pregunta a una persona del equipo.",
+     "en": "I do not have that answer for sure and I do not want to make it up. Try other words, pick a topic below or ask a person from the team."
+    }
+   }
+  ],
+  "nudge": false
+ }
+}

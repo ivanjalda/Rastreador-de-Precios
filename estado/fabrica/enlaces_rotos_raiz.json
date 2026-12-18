@@ -1,0 +1,23 @@
+{
+ "estado": "aviso",
+ "resumen": "16 enlaces internos rotos en (raíz)",
+ "acciones": [
+  "Corregir o quitar los enlaces que apuntan a páginas que no existen"
+ ],
+ "muestra": [
+  "index.html -> ${esc(safeUrl(b.url))}",
+  "index.html -> ${esc(safeUrl(o.url))}",
+  "index.html -> ${esc(safeUrl(x.url))}",
+  "index.html -> ${esc(safeUrl(c.url))}",
+  "index.html -> ${esc(x.u)}",
+  "index.html -> ${esc(safeUrl(n.url))}",
+  "index.html -> ${esc(safeUrl(s.url))}",
+  "index.html -> ${esc(x.u)}"
+ ],
+ "n": 16,
+ "segundos": 0.0,
+ "rol": "Ingeniería Web",
+ "motor": "enlaces_rotos_raiz",
+ "fecha": "2026-12-18",
+ "firma": "— Equipo de Motores · Promozia, Ingeniería Web"
+}

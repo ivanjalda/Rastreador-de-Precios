@@ -1,0 +1,47 @@
+{
+ "estado": "ok",
+ "resumen": "Enlaces entrantes en páginas clave: [(1, 'us/index.html'), (10, 'en/coupons/index.html'), (10, 'en/free/index.html'), (10, 'en/index.html'), (10, 'es/cupones/index.html')]",
+ "detalle": [
+  [
+   1,
+   "us/index.html"
+  ],
+  [
+   10,
+   "en/coupons/index.html"
+  ],
+  [
+   10,
+   "en/free/index.html"
+  ],
+  [
+   10,
+   "en/index.html"
+  ],
+  [
+   10,
+   "es/cupones/index.html"
+  ],
+  [
+   10,
+   "es/gratis/index.html"
+  ],
+  [
+   10,
+   "es/index.html"
+  ],
+  [
+   43,
+   "index.html"
+  ]
+ ],
+ "acciones": [
+  "Enlazar más hacia us/index.html (solo 1 entrantes)"
+ ],
+ "segundos": 0.6,
+ "ventas": true,
+ "rol": "Jefa de SEO y Páginas de Tienda",
+ "motor": "mapa_enlaces_internos",
+ "fecha": "2026-12-16",
+ "firma": "— Equipo Radar · Promozia, Jefa de SEO y Páginas de Tienda"
+}

@@ -1,0 +1,3 @@
+{"firma": "— Equipo Radar · Promozia", "min_motores_por_area": 3,
+ "ideas_extra": [{"area": "Ventas y conversión", "id": "etiquetas_afiliado_auto", "idea": "Comprobar cada día que todo enlace a Amazon/tienda con programa lleve su etiqueta de afiliación y su aviso"}],
+ "obligatorias": [{"palabra": "afiliaci", "area": "Marketplaces y afiliados", "id": "afiliacion_declarada", "idea": "Vigilar que todo enlace de afiliación esté declarado"}]}

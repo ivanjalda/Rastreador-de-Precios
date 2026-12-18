@@ -506,11 +506,270 @@
    "brand": "Sony"
   },
   {
+   "region": "es",
+   "menu": "supermercado",
+   "section": "bebidas",
+   "q": "té matcha en polvo",
+   "brand": ""
+  },
+  {
+   "region": "us",
+   "menu": "supermercado",
+   "section": "bebidas",
+   "q": "matcha green tea powder",
+   "brand": ""
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "tv-audio",
+   "q": "JBL Charge 5",
+   "brand": "JBL"
+  },
+  {
    "region": "us",
    "menu": "tecnologia",
    "section": "tv-audio",
-   "q": "Sony WH-1000XM5 headphones",
+   "q": "JBL Charge 5 speaker",
+   "brand": "JBL"
+  },
+  {
+   "region": "es",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "CeraVe crema hidratante",
+   "brand": "CeraVe"
+  },
+  {
+   "region": "us",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "CeraVe moisturizing cream",
+   "brand": "CeraVe"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "New Balance 530",
+   "brand": "New Balance"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "New Balance 530 sneakers",
+   "brand": "New Balance"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "hombre",
+   "q": "Hugo Boss camisa hombre",
+   "brand": "Hugo Boss"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "hombre",
+   "q": "Hugo Boss shirt men",
+   "brand": "Hugo Boss"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "mujer",
+   "q": "Guess bolso mujer",
+   "brand": "Guess"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "mujer",
+   "q": "Guess women handbag",
+   "brand": "Guess"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "moviles-tablets",
+   "q": "Apple Watch Series 10",
+   "brand": "Apple"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "moviles-tablets",
+   "q": "Apple Watch Series 10",
+   "brand": "Apple"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "gaming-consolas",
+   "q": "mando DualSense PS5",
    "brand": "Sony"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "gaming-consolas",
+   "q": "PS5 DualSense controller",
+   "brand": "Sony"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "perifericos",
+   "q": "Kindle Paperwhite",
+   "brand": "Amazon"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "perifericos",
+   "q": "Kindle Paperwhite",
+   "brand": "Amazon"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "ordenadores-componentes",
+   "q": "monitor LG UltraGear 27",
+   "brand": "LG"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "ordenadores-componentes",
+   "q": "LG UltraGear 27 monitor",
+   "brand": "LG"
+  },
+  {
+   "region": "es",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "ISDIN Fusion Water SPF 50",
+   "brand": "ISDIN"
+  },
+  {
+   "region": "us",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "ISDIN Eryfotona SPF 50",
+   "brand": "ISDIN"
+  },
+  {
+   "region": "es",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "Clinique Moisture Surge",
+   "brand": "Clinique"
+  },
+  {
+   "region": "us",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "Clinique Moisture Surge",
+   "brand": "Clinique"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "Ray-Ban Wayfarer",
+   "brand": "Ray-Ban"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "Ray-Ban Wayfarer sunglasses",
+   "brand": "Ray-Ban"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "Nike Air Force 1",
+   "brand": "Nike"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "Nike Air Force 1 sneakers",
+   "brand": "Nike"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "hombre",
+   "q": "Ralph Lauren polo hombre",
+   "brand": "Ralph Lauren"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "hombre",
+   "q": "Ralph Lauren polo men",
+   "brand": "Ralph Lauren"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "mujer",
+   "q": "Pandora pulsera",
+   "brand": "Pandora"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "mujer",
+   "q": "Pandora bracelet",
+   "brand": "Pandora"
+  },
+  {
+   "region": "es",
+   "menu": "tecnologia",
+   "section": "perifericos",
+   "q": "GoPro Hero 12",
+   "brand": "GoPro"
+  },
+  {
+   "region": "us",
+   "menu": "tecnologia",
+   "section": "perifericos",
+   "q": "GoPro Hero 12",
+   "brand": "GoPro"
+  },
+  {
+   "region": "es",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "Estée Lauder Advanced Night Repair",
+   "brand": "Estée Lauder"
+  },
+  {
+   "region": "us",
+   "menu": "belleza",
+   "section": "cremas-serums",
+   "q": "Estee Lauder Advanced Night Repair",
+   "brand": "Estée Lauder"
+  },
+  {
+   "region": "es",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "Converse Chuck Taylor",
+   "brand": "Converse"
+  },
+  {
+   "region": "us",
+   "menu": "moda",
+   "section": "calzado-complementos",
+   "q": "Converse Chuck Taylor",
+   "brand": "Converse"
   }
  ]
 }

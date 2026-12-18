@@ -39,9 +39,9 @@ jobs:
         env:
           FORCE: "1"
         run: python scripts/growth.py
-      - name: Páginas de búsqueda para EE. UU. (inglés y español) y aviso a Bing
+      - name: Páginas de búsqueda de EE. UU. y España con los datos de hoy (Bing ya lo avisa c16-seo-diario)
         continue-on-error: true
-        run: python scripts/seo_pages.py --ping
+        run: python scripts/seo_pages.py
       - name: Guardar
         run: |
           git config user.name "rastreador-bot"
