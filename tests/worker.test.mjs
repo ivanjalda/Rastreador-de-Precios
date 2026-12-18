@@ -64,3 +64,85 @@ test("contact form goes to owner chat with rate limit", async () => {
   assert.equal(sent[0].chat_id, "99");
   assert.equal((await worker.fetch(req(), e)).status, 429);
 });
+
+// ---------- Motor 8 · cobros (Stripe, en seco) ----------
+import { verifyStripe, stripeAction } from "../cloudflare/worker.js";
+async function firma(body, secret, t) {
+  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  const sig = [...new Uint8Array(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(`${t}.${body}`)))].map((b) => b.toString(16).padStart(2, "0")).join("");
+  return `t=${t},v1=${sig}`;
+}
+const stripeReq = (body, sig) => new Request("https://w/stripe", { method: "POST", headers: { "Stripe-Signature": sig }, body });
+
+test("stripe: firma correcta, incorrecta y caducada", async () => {
+  const t = Math.floor(Date.now() / 1000);
+  const b = '{"id":"evt_1"}';
+  assert.equal(await verifyStripe(b, await firma(b, "whsec", t), "whsec"), true);
+  assert.equal(await verifyStripe(b, await firma(b, "otra", t), "whsec"), false);
+  assert.equal(await verifyStripe(b, await firma(b, "whsec", t - 1000), "whsec"), false);
+});
+
+test("stripe: apagado sin clave y pago → Premium → cancelación → Gratis", async () => {
+  const e = env();
+  assert.equal((await worker.fetch(stripeReq("{}", "t=1,v1=x"), e)).status, 503);
+  e.STRIPE_WEBHOOK_SECRET = "whsec";
+  await e.PZ_USERS.put("user:7", JSON.stringify(newUser(7, parseStart("abc_us_en"), "now")));
+  const t = Math.floor(Date.now() / 1000);
+  const pago = JSON.stringify({ id: "evt_a", type: "checkout.session.completed", data: { object: { payment_status: "paid", client_reference_id: "abc", subscription: "sub_9", amount_total: 499, currency: "usd" } } });
+  assert.equal((await worker.fetch(stripeReq(pago, "t=1,v1=bad"), e)).status, 400);
+  assert.equal((await worker.fetch(stripeReq(pago, await firma(pago, "whsec", t)), e)).status, 200);
+  assert.equal((await e.PZ_USERS.get("user:7", "json")).plan, "premium");
+  const baja = JSON.stringify({ id: "evt_b", type: "customer.subscription.deleted", data: { object: { id: "sub_9" } } });
+  await worker.fetch(stripeReq(baja, await firma(baja, "whsec", t)), e);
+  assert.equal((await e.PZ_USERS.get("user:7", "json")).plan, "free");
+  assert.equal(stripeAction({ type: "invoice.paid", data: { object: {} } }).action, null);
+});
+
+test("stripe: paga antes de abrir el bot → Premium al hacer /start", async () => {
+  const e = env(); e.STRIPE_WEBHOOK_SECRET = "whsec";
+  const t = Math.floor(Date.now() / 1000);
+  const pago = JSON.stringify({ id: "evt_c", type: "checkout.session.completed", data: { object: { payment_status: "paid", client_reference_id: "zzz" } } });
+  await worker.fetch(stripeReq(pago, await firma(pago, "whsec", t)), e);
+  await worker.fetch(tgReq("/start zzz_es_es", "S", 8), e);
+  assert.equal((await e.PZ_USERS.get("user:8", "json")).plan, "premium");
+});
+
+// ---------- Asistente Zia · respaldo con IA (en seco) ----------
+import { cleanQuestion, ZIA_FACTS } from "../cloudflare/worker.js";
+const iaReq = (q, ip = "1.1.1.1") => new Request("https://w/ia", { method: "POST", headers: { "CF-Connecting-IP": ip }, body: JSON.stringify({ q, lang: "es" }) });
+
+test("ia: apagada sin enlace AI, responde con AI y limita abusos", async () => {
+  const e = env();
+  assert.equal((await worker.fetch(iaReq("hola"), e)).status, 503);
+  const vistos = [];
+  e.AI = { async run(model, inp) { vistos.push(inp.messages[0].content); return { response: "Promozia no vende productos." }; } };
+  const r = await (await worker.fetch(iaReq("¿Vendéis vosotros?"), e)).json();
+  assert.equal(r.ok, true);
+  assert.ok(vistos[0].includes("NO vende") && vistos[0].includes("español"));
+  for (let i = 0; i < 9; i++) await worker.fetch(iaReq("x"), e);
+  assert.equal((await worker.fetch(iaReq("x"), e)).status, 429);
+  assert.equal(cleanQuestion("mira https://malo.com ya"), "mira [enlace] ya");
+  assert.ok(ZIA_FACTS.includes("no des ninguno"));
+});
+
+// ---------- Alertas con precio máximo (Premium) ----------
+import { parsePriceAlert } from "../cloudflare/worker.js";
+test("precio máximo: se entiende, solo Premium y filtra", () => {
+  assert.deepEqual(parsePriceAlert("PS5 <400"), { word: "PS5", max: 400 });
+  assert.deepEqual(parsePriceAlert("ps5 hasta 399,99€"), { word: "ps5", max: 399.99 });
+  assert.deepEqual(parsePriceAlert("tv under $300"), { word: "tv", max: 300 });
+  assert.deepEqual(parsePriceAlert("iPhone 15"), { word: "iPhone 15", max: null });
+  const free = newUser(1, parseStart("a_us_es"), "now");
+  let r = handleCommand(free, "/alerta PS5 <400");
+  assert.ok(r.reply.includes("Premium") && !(r.user.max || {}).ps5);
+  const prem = newUser(2, parseStart("b_us_es"), "now"); prem.plan = "premium";
+  r = handleCommand(prem, "/alerta PS5 <400");
+  assert.equal(r.user.max.ps5, 400);
+  const feeds = { offers: [
+    { id: "x1", region: "us", title: "PS5 Slim", store: "Walmart", price: 449, currency: "USD", url: "u" },
+    { id: "x2", region: "us", title: "PS5 Digital", store: "Target", price: 379, currency: "USD", url: "u" }] };
+  const picked = pickForUser(r.user, feeds, "2026-12-08").items.map((x) => x.id);
+  assert.deepEqual(picked, ["x2"]);
+  r = handleCommand(r.user, "/quitar PS5");
+  assert.equal(r.user.max.ps5, undefined);
+});
