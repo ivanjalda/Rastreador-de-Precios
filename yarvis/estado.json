@@ -3,7 +3,7 @@
  "repo": "Rastreador-de-Precios",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-18T09:27:40+00:00",
+ "actualizado": "2026-12-18T17:40:18+00:00",
  "dominio": "promozia.com",
  "web": {
   "responde": true,
@@ -71,59 +71,59 @@
   ]
  },
  "ejecuciones": {
-  "maintenance.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T05:54:29Z",
-   "fallos_recientes": 0
-  },
-  "motores.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T05:39:52Z",
-   "fallos_recientes": 0
-  },
-  "radar_update.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T05:27:55Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T00:28:59Z",
-   "fallos_recientes": 0
-  },
   "equipo-radar.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T16:55:06Z",
+   "fecha": "2026-12-18T16:29:21Z",
    "fallos_recientes": 0
   },
   "c16-seo-diario.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T16:07:56Z",
+   "fecha": "2026-12-18T15:58:11Z",
    "fallos_recientes": 0
   },
   "social_daily.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T15:45:33Z",
+   "fecha": "2026-12-18T15:43:03Z",
+   "fallos_recientes": 0
+  },
+  "radar_update.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T15:03:03Z",
    "fallos_recientes": 0
   },
   "motores-diarios.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T13:49:50Z",
+   "fecha": "2026-12-18T13:25:40Z",
+   "fallos_recientes": 0
+  },
+  "maintenance.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T13:22:39Z",
+   "fallos_recientes": 0
+  },
+  "motores.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T13:03:43Z",
    "fallos_recientes": 0
   },
   "asistente.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T11:53:55Z",
+   "fecha": "2026-12-18T11:35:35Z",
    "fallos_recientes": 0
   },
   "improve_daily.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T11:42:11Z",
+   "fecha": "2026-12-18T11:21:36Z",
    "fallos_recientes": 0
   },
   "fabrica-motores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T11:00:24Z",
+   "fecha": "2026-12-18T10:37:36Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T09:27:47Z",
    "fallos_recientes": 0
   }
  },
