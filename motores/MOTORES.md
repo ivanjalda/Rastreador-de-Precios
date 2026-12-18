@@ -122,7 +122,7 @@ Equipo **Equipo de Motores · Promozia**. Total: **152 motores reales** de la f�
 | 116 | seo_meta_privacy | Jefa de SEO | Meta descripción en la sección privacy | semanal | pendiente ·  |
 | 117 | seo_meta_raiz | Jefa de SEO | Meta descripción en la sección (raíz) | semanal | pendiente ·  |
 | 118 | seo_meta_us | Jefa de SEO | Meta descripción en la sección us | semanal | pendiente ·  |
-| 119 | seo_titulos_en | Jefa de SEO | Títulos <title> mejorables en la sección en | semanal | aviso · 2 páginas con el título mejorable en en |
+| 119 | seo_titulos_en | Jefa de SEO | Títulos <title> mejorables en la sección en | semanal | ok · Títulos correctos en 8 páginas de en |
 | 120 | seo_titulos_es | Jefa de SEO | Títulos <title> mejorables en la sección es | semanal | pendiente ·  |
 | 121 | seo_titulos_privacidad | Jefa de SEO | Títulos <title> mejorables en la sección privacidad | semanal | pendiente ·  |
 | 122 | seo_titulos_privacy | Jefa de SEO | Títulos <title> mejorables en la sección privacy | semanal | pendiente ·  |

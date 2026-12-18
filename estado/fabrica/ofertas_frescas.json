@@ -2,7 +2,7 @@
  "estado": "ok",
  "resumen": "600 ofertas vivas y recientes",
  "n": 600,
- "segundos": 0.0,
+ "segundos": 0.01,
  "rol": "Analista de Datos",
  "motor": "ofertas_frescas",
  "fecha": "2026-12-18",
