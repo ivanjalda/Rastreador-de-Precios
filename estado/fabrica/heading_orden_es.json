@@ -1,10 +1,17 @@
 {
- "estado": "ok",
- "resumen": "Orden de encabezados correcto en es",
- "n": 0,
+ "estado": "aviso",
+ "resumen": "2 paginas que saltan niveles de encabezado en es",
+ "acciones": [
+  "No saltar de H1 a H3 sin H2 (orden de encabezados)"
+ ],
+ "muestra": [
+  "es/rebajas-de-enero/index.html",
+  "es/regalos-de-reyes/index.html"
+ ],
+ "n": 2,
  "segundos": 0.0,
  "rol": "Jefa de SEO",
  "motor": "heading_orden_es",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-19",
  "firma": "— Equipo de Motores · Promozia, Jefa de SEO"
 }
