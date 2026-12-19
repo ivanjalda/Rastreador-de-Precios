@@ -1,61 +1,62 @@
 {
- "generated": "2026-12-18T19:52:25.975551+00:00",
+ "generated": "2026-12-19T00:43:33.478945+00:00",
  "es": {
   "featured": [
-   "9e7baf6931ec",
-   "c142007e45d3",
-   "7d41b8551acf",
-   "6f01a8520585",
    "6cc13fec2151",
-   "3040cd348511",
-   "500c16c41f09",
-   "88cfaa1259ee",
+   "8933549999e0",
    "c4ad6c74a3ab",
    "70a0ca09c7aa",
-   "a19057a6dc0c",
-   "a8000a3a8159"
+   "0c6688baa98f",
+   "0fcf647ccb60",
+   "4b53e6522aad",
+   "3611fea84e89",
+   "b3e7d19af200",
+   "3f64365d69c0",
+   "8e87fb4e4f06",
+   "7d41b8551acf"
   ],
   "per_menu": {
    "supermercado": [
-    "9e7baf6931ec",
     "7d41b8551acf",
-    "fc360296ea07",
-    "eb074cbc760e"
+    "98ba1a7ffe40",
+    "b07aa4e5f740",
+    "182ce551f62f"
    ],
    "tecnologia": [
-    "6f01a8520585",
     "6cc13fec2151",
-    "3040cd348511",
-    "88cfaa1259ee"
+    "c4ad6c74a3ab",
+    "0c6688baa98f",
+    "3611fea84e89"
    ],
    "moda": [
     "4b53e6522aad",
     "b0c787354cdb",
     "8acb2cc5c57a",
-    "c49aa269beed"
+    "e0fbdbbcbfcd"
    ],
    "belleza": [
     "8564f4b8e66e",
+    "a7afd2297b58",
     "acccbfdaf539",
-    "e65da7514cbc",
-    "d164f3183df4"
+    "e65da7514cbc"
    ],
    "viajes": [
-    "93ee5e4fb270",
-    "1e3bf2d8284c",
-    "6ee570a5e6f5",
-    "1c274fbc6004"
+    "76f7cca440e6",
+    "c61cff26c902",
+    "3d9e726b3f65",
+    "6fb7572467e5"
    ]
   },
   "free": [
-   "d604fbb2e5f6",
-   "6e2eaa20c49b",
-   "5d5a98c11f8f",
-   "8fda6c93fdae",
-   "e629eadc8472",
-   "2a3d73bb80a5"
+   "7af133748701",
+   "52c07b124241",
+   "89266c2d33df",
+   "fa38b77c05ad",
+   "c2067707f8c8",
+   "d604fbb2e5f6"
   ],
   "stores_live": [
+   "Adidas",
    "Alcampo",
    "AliExpress",
    "Amazon",
@@ -81,79 +82,79 @@
  },
  "us": {
   "featured": [
-   "c6aff5317c51",
-   "5e94f0a4f302",
-   "59a9f70d857c",
-   "6b26168a50cd",
-   "10c6b022bc66",
-   "f354e86699de",
-   "a0053781f5c8",
-   "4d95142f4277",
-   "4b1f468394c9",
-   "5ece2022cd12",
-   "4039d73ff939",
-   "c17bd05ee739"
+   "8ac1f7af71b8",
+   "47e508e7a93f",
+   "6f738770320c",
+   "ca70235990ae",
+   "febf9f101f45",
+   "3d7d6b213eaf",
+   "0f17e1da4906",
+   "3d59b1d6df28",
+   "29040ce45349",
+   "fdd8522ea439",
+   "b73b15a1ffc0",
+   "13284d5ac820"
   ],
   "per_menu": {
    "supermercado": [
-    "5e94f0a4f302",
-    "4b1f468394c9",
-    "dd6762711509",
-    "7c1e5b51b650"
-   ],
-   "belleza": [
-    "4d95142f4277",
-    "c17bd05ee739",
-    "821594833b74",
-    "fdd8522ea439"
+    "13284d5ac820",
+    "8ac1f7af71b8",
+    "29040ce45349",
+    "fd2a62d435c1"
    ],
    "viajes": [
+    "47e508e7a93f",
     "5ece2022cd12",
     "0711649fe9c8",
-    "d0a1ea68d782",
-    "c40f5c648d78"
+    "d0a1ea68d782"
+   ],
+   "belleza": [
+    "ca70235990ae",
+    "fdd8522ea439",
+    "221307bbb19f",
+    "f515bfaf34ac"
    ],
    "moda": [
-    "70ca73fdbd1a",
-    "e7bedf63e0ed",
-    "bd49ff94d125",
-    "16d8102b45c9"
+    "3c10363afa46",
+    "ba001b4165b7",
+    "112d32531b8b",
+    "70ca73fdbd1a"
    ],
    "tecnologia": [
     "90b3d1977f88",
-    "c5efe7b94d55",
-    "3b11a2a4be64",
-    "2950b2bc4037"
+    "ea3bff525145",
+    "4f1eeb32152d",
+    "b2f1c9fa752e"
    ]
   },
   "free": [
+   "6921b17027aa",
    "e2c7732b6608",
    "ef59fd35f92e",
    "0dd6260b31ff",
-   "6921b17027aa",
    "ade2633970ee",
    "838617497e4e"
   ],
   "stores_live": [
+   "Adidas",
+   "AliExpress",
    "Amazon",
    "Bath & Body Works",
    "Best Buy",
    "Booking.com",
    "CVS",
-   "Costco",
    "Dollar General",
    "Dunkin'",
    "Gap",
    "JCPenney",
+   "Kohl's",
    "Kroger",
    "Lowe's",
-   "Macy's",
    "Nike",
    "Nordstrom",
    "Old Navy",
    "Sam's Club",
    "Samsung",
-   "Staples",
    "Steam",
    "Target",
    "Walgreens",
