@@ -1,6 +1,71 @@
 {
- "generated": "2026-12-19T00:43:33.478945+00:00",
+ "generated": "2026-12-19T09:27:37.724664+00:00",
  "items": [
+  {
+   "id": "9588b6ecfe18",
+   "region": "es",
+   "title": "Death end re;Quest: Code Z - Day One Edition (PS4)",
+   "store": "Amazon",
+   "store_id": "amazon",
+   "code": "",
+   "url": "https://www.chollometro.com/ofertas/death-end-request-code-z-day-one-edition-ps4-2122287?utm_source=rss&utm_medium=rss&utm_campaign=hot&utm_content=death-end-request-code-z-day-one-edition-ps4-2122287",
+   "image": "https://static.chollometro.com/threads/raw/gv7Ol/2122287_1/re/300x300/qt/55/2122287_1.jpg",
+   "source": "Chollometro",
+   "date": "2026-12-19T09:08:01+01:00",
+   "last_seen": "2026-12-19T09:27:37.724664+00:00"
+  },
+  {
+   "id": "f5f96c07be7a",
+   "region": "us",
+   "title": "Woot Toymania Clearance: Up to 72% off + extra 20% off + free shipping w/ Prime",
+   "store": "Amazon",
+   "store_id": "amazon",
+   "code": "",
+   "url": "https://www.dealnews.com/Woot-Toymania-Clearance-Up-to-72-off-extra-20-off-free-shipping-w-Prime/22519101.html?iref=rss",
+   "image": "https://d.dlnws.com/64599/1797672227-product-trimmed.jpg?h=250&w=249",
+   "source": "dealnews",
+   "date": "2026-12-19T04:23:52-05:00",
+   "last_seen": "2026-12-19T09:27:37.724664+00:00"
+  },
+  {
+   "id": "2d37682692f6",
+   "region": "us",
+   "title": "Apple iPads & MacBooks Deals at Woot: Up to 31% off + extra 10% off + free shipping w/ Prime",
+   "store": "Amazon",
+   "store_id": "amazon",
+   "code": "",
+   "url": "https://www.dealnews.com/Apple-iPads-Mac-Books-Deals-at-Woot-Up-to-31-off-extra-10-off-free-shipping-w-Prime/22519099.html?iref=rss",
+   "image": "https://d.dlnws.com/64599/1797671823-product-trimmed.png?h=117&w=250",
+   "source": "dealnews",
+   "date": "2026-12-19T04:17:09-05:00",
+   "last_seen": "2026-12-19T09:27:37.724664+00:00"
+  },
+  {
+   "id": "5a19becd3d9d",
+   "region": "us",
+   "title": "Kohl's Last-Minute Christmas Clothing Deals: Up to 50% off + extra 25% off + free shipping w/ $49",
+   "store": "Kohl's",
+   "store_id": "kohls",
+   "code": "",
+   "url": "https://www.dealnews.com/Kohls-Last-Minute-Christmas-Clothing-Deals-Up-to-50-off-extra-25-off-free-shipping-w-49/22519051.html?iref=rss",
+   "image": "https://d.dlnws.com/64599/1797669902-product-trimmed.png?h=250&w=207",
+   "source": "dealnews",
+   "date": "2026-12-19T03:45:10-05:00",
+   "last_seen": "2026-12-19T09:27:37.724664+00:00"
+  },
+  {
+   "id": "7436637c3587",
+   "region": "us",
+   "title": "Kohl's Holiday Savings Blitz: Up to 50% off + extra 25% off + free shipping w/ $49",
+   "store": "Kohl's",
+   "store_id": "kohls",
+   "code": "",
+   "url": "https://www.dealnews.com/Kohls-Holiday-Savings-Blitz-Up-to-50-off-extra-25-off-free-shipping-w-49/22519035.html?iref=rss",
+   "image": "https://d.dlnws.com/64599/1701448358-dn-image-6648373.png?h=38&w=250",
+   "source": "dealnews",
+   "date": "2026-12-19T03:24:54-05:00",
+   "last_seen": "2026-12-19T09:27:37.724664+00:00"
+  },
   {
    "id": "6b571fcbfae6",
    "region": "es",
@@ -25,7 +90,7 @@
    "image": "",
    "source": "Hip2Save",
    "date": "2026-12-18T21:20:00+00:00",
-   "last_seen": "2026-12-19T00:43:33.478945+00:00"
+   "last_seen": "2026-12-19T09:27:37.724664+00:00"
   },
   {
    "id": "82ee13e7d9e4",
@@ -65,6 +130,19 @@
    "source": "Chollometro",
    "date": "2026-12-18T20:33:02+01:00",
    "last_seen": "2026-12-18T19:52:25.975551+00:00"
+  },
+  {
+   "id": "13722bea2c9c",
+   "region": "us",
+   "title": "Kohl's Last-Minute Holiday Savings Blitz Sale: Up to 50% off + extra 25% off + free shipping w/ $49",
+   "store": "Kohl's",
+   "store_id": "kohls",
+   "code": "",
+   "url": "https://www.dealnews.com/Kohls-Last-Minute-Holiday-Savings-Blitz-Sale-Up-to-50-off-extra-25-off-free-shipping-w-49/22515831.html?iref=rss",
+   "image": "https://d.dlnws.com/64599/1701448358-dn-image-6648373.png?h=38&w=250",
+   "source": "dealnews",
+   "date": "2026-12-18T19:00:00-05:00",
+   "last_seen": "2026-12-19T09:27:37.724664+00:00"
   },
   {
    "id": "56e9a0d2ddd1",
@@ -262,58 +340,6 @@
    "last_seen": "2026-12-17T22:16:52.292109+00:00"
   },
   {
-   "id": "dfdd0f37376f",
-   "region": "es",
-   "title": "NHL 27 Deluxe | Xbox Series X|S - Código de descarga",
-   "store": "Amazon",
-   "store_id": "amazon",
-   "code": "",
-   "url": "https://www.chollometro.com/ofertas/nhl-27-deluxe-xbox-series-xs-codigo-de-descarga-2120127?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nhl-27-deluxe-xbox-series-xs-codigo-de-descarga-2120127",
-   "image": "https://static.chollometro.com/threads/raw/fWG3Y/2120127_1/re/300x300/qt/55/2120127_1.jpg",
-   "source": "Chollometro",
-   "date": "2026-12-17T00:45:54+01:00",
-   "last_seen": "2026-12-17T01:49:50.007228+00:00"
-  },
-  {
-   "id": "50524fd36876",
-   "region": "es",
-   "title": "NHL 27 Deluxe | Xbox Series X|S - Código de descarga",
-   "store": "Amazon",
-   "store_id": "amazon",
-   "code": "",
-   "url": "https://www.chollometro.com/ofertas/nhl-27-deluxe-xbox-series-xs-codigo-de-descarga-2120127?utm_source=rss&utm_medium=rss&utm_campaign=group-consolas-y-videojuegos&utm_content=nhl-27-deluxe-xbox-series-xs-codigo-de-descarga-2120127",
-   "image": "https://static.chollometro.com/threads/raw/fWG3Y/2120127_1/re/300x300/qt/55/2120127_1.jpg",
-   "source": "Chollometro",
-   "date": "2026-12-17T00:45:54+01:00",
-   "last_seen": "2026-12-17T01:49:50.007228+00:00"
-  },
-  {
-   "id": "bd5a1374af7a",
-   "region": "es",
-   "title": "BATTLEFIELD 6 GOTY EDITION | Xbox Series X|S - Código de descarga",
-   "store": "Amazon",
-   "store_id": "amazon",
-   "code": "",
-   "url": "https://www.chollometro.com/ofertas/battlefield-6-goty-edition-xbox-series-xs-codigo-de-descarga-2120121?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=battlefield-6-goty-edition-xbox-series-xs-codigo-de-descarga-2120121",
-   "image": "https://static.chollometro.com/threads/raw/I1vFx/2120121_1/re/300x300/qt/55/2120121_1.jpg",
-   "source": "Chollometro",
-   "date": "2026-12-17T00:42:18+01:00",
-   "last_seen": "2026-12-17T01:49:50.007228+00:00"
-  },
-  {
-   "id": "4dc50bfc1b8e",
-   "region": "es",
-   "title": "BATTLEFIELD 6 GOTY EDITION | Xbox Series X|S - Código de descarga",
-   "store": "Amazon",
-   "store_id": "amazon",
-   "code": "",
-   "url": "https://www.chollometro.com/ofertas/battlefield-6-goty-edition-xbox-series-xs-codigo-de-descarga-2120121?utm_source=rss&utm_medium=rss&utm_campaign=group-consolas-y-videojuegos&utm_content=battlefield-6-goty-edition-xbox-series-xs-codigo-de-descarga-2120121",
-   "image": "https://static.chollometro.com/threads/raw/I1vFx/2120121_1/re/300x300/qt/55/2120121_1.jpg",
-   "source": "Chollometro",
-   "date": "2026-12-17T00:42:18+01:00",
-   "last_seen": "2026-12-17T01:49:50.007228+00:00"
-  },
-  {
    "id": "c4d816342194",
    "region": "us",
    "title": "Sephora Fragrances Extra 20% Off at Kohl’s (Sol de Janeiro Set $16)",
@@ -376,7 +402,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/173_2/re/352x352/qt/60/173_2.jpg",
    "source": "Chollometro",
    "date": "2026-12-15T09:15:11+01:00",
-   "last_seen": "2026-12-19T00:43:33.478945+00:00"
+   "last_seen": "2026-12-19T09:27:37.724664+00:00"
   },
   {
    "id": "3d0b704ca761",
@@ -389,7 +415,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/2753_1/re/352x352/qt/60/2753_1.jpg",
    "source": "Chollometro",
    "date": "2026-12-14T15:25:25+01:00",
-   "last_seen": "2026-12-19T00:43:33.478945+00:00"
+   "last_seen": "2026-12-19T09:27:37.724664+00:00"
   },
   {
    "id": "18715fbf8716",
@@ -402,7 +428,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/211_4/re/352x352/qt/60/211_4.jpg",
    "source": "Chollometro",
    "date": "2026-12-12T22:22:50+01:00",
-   "last_seen": "2026-12-19T00:43:33.478945+00:00"
+   "last_seen": "2026-12-19T09:27:37.724664+00:00"
   },
   {
    "id": "77b749d42e0c",
@@ -415,7 +441,7 @@
    "image": "https://static.chollometro.com/merchants/raw/avatar/173_2/re/352x352/qt/60/173_2.jpg",
    "source": "Chollometro",
    "date": "2026-12-11T11:29:17+01:00",
-   "last_seen": "2026-12-19T00:43:33.478945+00:00"
+   "last_seen": "2026-12-19T09:27:37.724664+00:00"
   }
  ]
 }
