@@ -22,7 +22,7 @@ Equipo **Equipo de Motores · Promozia**. Total: **152 motores reales** de la f�
 | 16 | canonical_privacy | Jefa de SEO | Enlace canónico en la sección privacy | semanal | pendiente ·  |
 | 17 | canonical_raiz | Jefa de SEO | Enlace canónico en la sección (raíz) | semanal | pendiente ·  |
 | 18 | canonical_us | Jefa de SEO | Enlace canónico en la sección us | semanal | pendiente ·  |
-| 19 | cupones_validos | Cumplimiento y Transparencia | Cupones con tienda y enlace | diaria | ok · 40 cupones con tienda y enlace |
+| 19 | cupones_validos | Cumplimiento y Transparencia | Cupones con tienda y enlace | diaria | ok · 38 cupones con tienda y enlace |
 | 20 | datos_frescos | Analista de Datos | Datos que llevan demasiado tiempo sin actualizarse | diaria | aviso · 2 archivos de datos llevan más de 10 días parados |
 | 21 | datos_validos | Analista de Datos | Archivos de datos con JSON válido | diaria | ok · Todos los data/*.json son JSON válido |
 | 22 | enlace_externo_seguro_en | Ingeniería Web | Enlaces externos en nueva pestana seguros en la seccion en | semanal | pendiente ·  |
