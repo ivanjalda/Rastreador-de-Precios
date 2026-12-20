@@ -1,17 +1,10 @@
 {
- "estado": "aviso",
- "resumen": "2 paginas sin twitter:card en us",
- "acciones": [
-  "Anadir <meta name=twitter:card content=summary_large_image>"
- ],
- "muestra": [
-  "us/es/index.html",
-  "us/index.html"
- ],
- "n": 2,
+ "estado": "ok",
+ "resumen": "twitter:card en todas las paginas de us",
+ "n": 0,
  "segundos": 0.0,
  "rol": "Jefa de SEO",
  "motor": "twitter_card_us",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-20",
  "firma": "— Equipo de Motores · Promozia, Jefa de SEO"
 }

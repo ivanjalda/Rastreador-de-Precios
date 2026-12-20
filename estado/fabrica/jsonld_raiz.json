@@ -1,16 +1,17 @@
 {
  "estado": "aviso",
- "resumen": "1 páginas sin datos estructurados en (raíz)",
+ "resumen": "2 páginas sin datos estructurados en (raíz)",
  "acciones": [
   "Añadir JSON-LD (WebPage/Article/Product según el caso) para Google"
  ],
  "muestra": [
+  "404.html",
   "googleca7daaefe3656615.html"
  ],
- "n": 1,
+ "n": 2,
  "segundos": 0.0,
  "rol": "Jefa de SEO",
  "motor": "jsonld_raiz",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-20",
  "firma": "— Equipo de Motores · Promozia, Jefa de SEO"
 }

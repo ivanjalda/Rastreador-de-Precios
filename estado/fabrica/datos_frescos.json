@@ -1,9 +1,17 @@
 {
- "estado": "ok",
- "resumen": "Los datos con fecha están frescos (<=10 días)",
+ "estado": "aviso",
+ "resumen": "2 archivos de datos llevan más de 10 días parados",
+ "acciones": [
+  "Comprobar que el workflow que genera esos datos sigue corriendo"
+ ],
+ "muestra": [
+  "data/suscriptores.json (11 días)",
+  "data/viralidad.json (11 días)"
+ ],
+ "n": 2,
  "segundos": 0.01,
  "rol": "Analista de Datos",
  "motor": "datos_frescos",
- "fecha": "2026-12-19",
+ "fecha": "2026-12-20",
  "firma": "— Equipo de Motores · Promozia, Analista de Datos"
 }
