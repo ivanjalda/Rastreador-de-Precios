@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T21:30:36.973543+00:00",
+ "generated": "2026-12-20T05:22:01.046156+00:00",
  "rule": "Fechas calculadas por calendario oficial y costumbre comercial de cada país",
  "campaigns": [
   {
@@ -170,6 +170,16 @@
    "emoji": "💻",
    "name_es": "Cyber Monday",
    "name_en": "Cyber Monday",
+   "live": false
+  },
+  {
+   "id": "navidad-2027",
+   "region": "both",
+   "date": "2027-12-25",
+   "days": 1,
+   "emoji": "🎄",
+   "name_es": "Navidad",
+   "name_en": "Christmas",
    "live": false
   }
  ]
