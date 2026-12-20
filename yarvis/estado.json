@@ -3,7 +3,7 @@
  "repo": "Rastreador-de-Precios",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-19T21:12:11+00:00",
+ "actualizado": "2026-12-20T04:50:53+00:00",
  "dominio": "promozia.com",
  "web": {
   "responde": true,
@@ -73,17 +73,22 @@
  "ejecuciones": {
   "radar_update.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T19:51:01Z",
+   "fecha": "2026-12-19T23:04:27Z",
+   "fallos_recientes": 0
+  },
+  "maintenance.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T21:40:58Z",
    "fallos_recientes": 0
   },
   "motores.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T17:13:00Z",
+   "fecha": "2026-12-19T21:30:55Z",
    "fallos_recientes": 0
   },
   "director-yarvis.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T16:57:16Z",
+   "fecha": "2026-12-19T21:12:17Z",
    "fallos_recientes": 0
   },
   "equipo-radar.yml": {
@@ -104,11 +109,6 @@
   "motores-diarios.yml": {
    "resultado": "success",
    "fecha": "2026-12-19T12:48:52Z",
-   "fallos_recientes": 0
-  },
-  "maintenance.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-19T12:46:59Z",
    "fallos_recientes": 0
   },
   "asistente.yml": {
