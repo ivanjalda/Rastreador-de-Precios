@@ -12,11 +12,18 @@
  *  3. POST /contact  → el chat de la web pasa aquí las dudas que no sabe resolver y llegan
  *                       al Telegram del equipo (OWNER_CHAT_ID).
  *
+ *  4. POST /stripe   → MOTOR 8 (ventas y cobros). Stripe avisa de un pago firmado y el plan del
+ *                       suscriptor pasa a Premium; si cancela, vuelve a Gratis. Comprueba la firma
+ *                       (STRIPE_WEBHOOK_SECRET) y está APAGADO mientras esa clave no exista.
+ *                       No crea productos, precios ni enlaces de pago: solo escucha.
+ *                       El enlace de pago (cuando el dueño lo apruebe) lleva
+ *                       ?client_reference_id=<código de la web>, el mismo del /start del bot.
+ *
  * Privacidad: los datos (chat de Telegram, alertas, plan) se guardan SOLO en Cloudflare KV
  * (espacio privado PZ_USERS). Nunca en el repositorio público.
  *
  * Configuración en Cloudflare (la hace el dueño o Claude con su permiso):
- *  - Variables secretas: BOT_TOKEN, WEBHOOK_SECRET, OWNER_CHAT_ID
+ *  - Variables secretas: BOT_TOKEN, WEBHOOK_SECRET, OWNER_CHAT_ID (y STRIPE_WEBHOOK_SECRET para cobrar)
  *  - Espacio KV enlazado con el nombre PZ_USERS
  *  - Disparador cron: "13 0-23/3 * * *" (cada 3 horas)
  *  - Webhook: https://api.telegram.org/bot<BOT_TOKEN>/setWebhook?url=<worker>/tg&secret_token=<WEBHOOK_SECRET>
@@ -33,6 +40,7 @@ const TXT = {
     list: (a) => (a.length ? "🔔 Tus alertas:\n• " + a.join("\n• ") : "Aún no tienes alertas. Escribe /alerta y una palabra."),
     removed: (w) => `🗑️ Alerta quitada: «${w}».`,
     region: (r) => `🌍 Ahora recibes ofertas de ${r === "us" ? "EE. UU." : "España"}.`,
+    premiumOn: "⭐ ¡Ya eres Premium! Alertas ilimitadas y avisos en cada vuelta, no solo una vez al día. Gracias por apoyar Promozia.",
     bye: "Tus datos se han borrado. ¡Hasta pronto! Puedes volver cuando quieras desde promozia.com.",
     help: "Escribe /alerta y una palabra (por ejemplo /alerta iPhone). /alertas para verlas, /baja para borrar tus datos.",
     digest: "📡 Promozia · tus alertas de hoy",
@@ -45,6 +53,7 @@ const TXT = {
     list: (a) => (a.length ? "🔔 Your alerts:\n• " + a.join("\n• ") : "You have no alerts yet. Type /alert and a word."),
     removed: (w) => `🗑️ Alert removed: «${w}».`,
     region: (r) => `🌍 You'll now get deals from ${r === "us" ? "the USA" : "Spain"}.`,
+    premiumOn: "⭐ You're Premium now! Unlimited alerts and updates every round, not just once a day. Thanks for supporting Promozia.",
     bye: "Your data has been deleted. See you soon! You can come back anytime from promozia.com.",
     help: "Type /alert and a word (e.g. /alert iPhone). /alerts to see them, /stop to delete your data.",
     digest: "📡 Promozia · your alerts today",
@@ -139,6 +148,7 @@ export default {
     if (url.pathname === "/evento" || url.pathname === "/resumen") return c16Analitica(request, env, url, env.PZ_USERS, "https://promozia.com");
     if (request.method === "OPTIONS") return new Response(null, { headers: cors });
     if (url.pathname === "/health") return new Response("ok");
+    if (url.pathname === "/stripe" && request.method === "POST") return stripeWebhook(request, env);
 
     if (url.pathname === "/tg" && request.method === "POST") {
       if (request.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.WEBHOOK_SECRET) return new Response("no", { status: 403 });
@@ -151,6 +161,7 @@ export default {
       if (text.startsWith("/start")) {
         const start = parseStart(text.split(" ")[1]);
         user = user || newUser(msg.chat.id, start, new Date().toISOString());
+        if (start.code && (await env.PZ_USERS.get("prem:" + start.code))) user.plan = "premium"; // pagó antes de abrir el bot
         await env.PZ_USERS.put(key, JSON.stringify(user));
         await tg(env, "sendMessage", { chat_id: msg.chat.id, text: (TXT[user.lang] || TXT.en).hi });
         return new Response("ok");
@@ -198,6 +209,81 @@ export default {
     } while (cursor);
   },
 };
+
+// ================= MOTOR 8 · VENTAS, SUSCRIPCIONES Y COBROS (solo escucha a Stripe) =================
+const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("");
+
+/* Comprueba la cabecera Stripe-Signature (t=...,v1=...) con HMAC-SHA256. Tolerancia: 5 minutos. */
+export async function verifyStripe(body, header, secret, nowSec = Math.floor(Date.now() / 1000)) {
+  if (!secret || !header) return false;
+  const parts = Object.fromEntries(String(header).split(",").map((p) => p.split("=")).filter((p) => p.length === 2).map(([k, v]) => [k.trim(), v.trim()]));
+  const v1s = String(header).split(",").filter((p) => p.trim().startsWith("v1=")).map((p) => p.trim().slice(3));
+  const t = Number(parts.t);
+  if (!t || !v1s.length || Math.abs(nowSec - t) > 300) return false;
+  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  const want = hex(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(`${t}.${body}`)));
+  return v1s.some((v) => v.length === want.length && [...v].reduce((d, ch, i) => d | (ch.charCodeAt(0) ^ want.charCodeAt(i)), 0) === 0);
+}
+
+/* Traduce un evento de Stripe a una acción: {action: "premium"|"free"|"failed"|null, code, sub} */
+export function stripeAction(ev) {
+  const o = (ev && ev.data && ev.data.object) || {};
+  const clean = (c) => String(c || "").replace(/[^a-z0-9]/gi, "").slice(0, 24);
+  if (ev.type === "checkout.session.completed" && (o.payment_status === "paid" || o.payment_status === "no_payment_required"))
+    return { action: "premium", code: clean(o.client_reference_id), sub: o.subscription || "", amount: o.amount_total, currency: o.currency };
+  if (ev.type === "customer.subscription.deleted") return { action: "free", code: "", sub: o.id || "" };
+  if (ev.type === "invoice.payment_failed") return { action: "failed", code: "", sub: o.subscription || "" };
+  return { action: null };
+}
+
+async function findUserByCode(kv, code) {
+  let cursor;
+  do {
+    const page = await kv.list({ prefix: "user:", cursor });
+    for (const k of page.keys) {
+      const u = await kv.get(k.name, "json");
+      if (u && u.code === code) return { key: k.name, user: u };
+    }
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor);
+  return null;
+}
+
+async function stripeWebhook(request, env) {
+  if (!env.STRIPE_WEBHOOK_SECRET) return new Response("cobro apagado", { status: 503 });
+  const body = await request.text();
+  if (!(await verifyStripe(body, request.headers.get("Stripe-Signature"), env.STRIPE_WEBHOOK_SECRET))) return new Response("firma no válida", { status: 400 });
+  const ev = JSON.parse(body);
+  if (await env.PZ_USERS.get("ev:" + ev.id)) return new Response("ok"); // ya procesado
+  await env.PZ_USERS.put("ev:" + ev.id, "1", { expirationTtl: 60 * 60 * 24 * 7 });
+  const a = stripeAction(ev);
+  const owner = (text) => (env.OWNER_CHAT_ID && env.BOT_TOKEN ? tg(env, "sendMessage", { chat_id: env.OWNER_CHAT_ID, text }) : null);
+  if (a.action === "premium") {
+    if (a.code) {
+      if (a.sub) await env.PZ_USERS.put("sub:" + a.sub, a.code);
+      const found = await findUserByCode(env.PZ_USERS, a.code);
+      if (found) {
+        found.user.plan = "premium";
+        await env.PZ_USERS.put(found.key, JSON.stringify(found.user));
+        const t = TXT[found.user.lang] || TXT.en;
+        await tg(env, "sendMessage", { chat_id: found.user.chat, text: t.premiumOn });
+      } else await env.PZ_USERS.put("prem:" + a.code, "1");
+    }
+    const amt = a.amount != null ? ` · ${(a.amount / 100).toFixed(2)} ${String(a.currency || "").toUpperCase()}` : "";
+    await owner(`💶 Promozia · nueva suscripción Premium${amt}${a.code ? "" : " (sin código de usuario: revisar en Stripe)"}`);
+  } else if (a.action === "free" && a.sub) {
+    const code = await env.PZ_USERS.get("sub:" + a.sub);
+    if (code) {
+      await env.PZ_USERS.delete("prem:" + code);
+      const found = await findUserByCode(env.PZ_USERS, code);
+      if (found) { found.user.plan = "free"; await env.PZ_USERS.put(found.key, JSON.stringify(found.user)); }
+    }
+    await owner("ℹ️ Promozia · una suscripción Premium se ha cancelado; ese usuario vuelve al plan gratis.");
+  } else if (a.action === "failed") {
+    await owner("⚠️ Promozia · un cobro de Premium ha fallado; Stripe lo reintentará solo.");
+  }
+  return new Response("ok");
+}
 
 // ================= ANALÍTICA ANÓNIMA CON CONSENTIMIENTO (kit Community16) =================
 // Rutas: POST /evento (lo manda analitica.js solo si la persona pulsa «Aceptar») y
