@@ -1,44 +1,44 @@
 {
- "generated": "2026-12-20T19:25:12.629690+00:00",
+ "generated": "2026-12-21T00:31:39.459999+00:00",
  "es": {
   "featured": [
+   "fa821b51ad67",
+   "6fad3c92ecb8",
    "917aacd4d74c",
    "a82782211dfa",
-   "f53f1ad90c40",
+   "51b6623072b3",
    "f8079f84a9aa",
-   "5f0f6cc0d058",
    "8a33691070d1",
-   "9164e482e4a6",
-   "f20799ad2f7c",
+   "ce3c2afc2aa0",
    "387875b6cb37",
-   "5db26774bb91",
-   "fa821b51ad67",
-   "6fad3c92ecb8"
+   "bc97dbf46ca1",
+   "8899411acd6a",
+   "2af31eb5dc7e"
   ],
   "per_menu": {
+   "supermercado": [
+    "bc97dbf46ca1",
+    "43b36c88b368",
+    "43f1e7c022f0",
+    "07c62021a6a3"
+   ],
+   "tecnologia": [
+    "2af31eb5dc7e",
+    "51b6623072b3",
+    "f8079f84a9aa",
+    "216103453a8d"
+   ],
    "moda": [
     "fa821b51ad67",
     "917aacd4d74c",
     "a82782211dfa",
-    "f20799ad2f7c"
+    "9a5d8f04c4d1"
    ],
    "belleza": [
     "6fad3c92ecb8",
     "ce2af2e02765",
     "848c0d3a80ab",
-    "925ab50a3555"
-   ],
-   "supermercado": [
-    "f53f1ad90c40",
-    "43b36c88b368",
-    "43f1e7c022f0",
-    "553bf09a0c84"
-   ],
-   "tecnologia": [
-    "f8079f84a9aa",
-    "5f0f6cc0d058",
-    "9164e482e4a6",
-    "d3e7230ddb56"
+    "4ed92005361e"
    ],
    "viajes": [
     "387875b6cb37",
@@ -48,12 +48,12 @@
    ]
   },
   "free": [
+   "d667f65ebbfa",
+   "07ef42390049",
+   "359ffb59ebc1",
+   "7af133748701",
    "a5cb705a3f19",
-   "936ffb93cbcb",
-   "2f3cb4eb7960",
-   "269fa1c8991d",
-   "d9361d1e8389",
-   "d9a099d18b46"
+   "936ffb93cbcb"
   ],
   "stores_live": [
    "Adidas",
@@ -66,7 +66,9 @@
    "Druni",
    "El Corte Inglés",
    "Epic Games Store",
+   "Fnac",
    "GAME",
+   "IKEA",
    "Lidl",
    "MediaMarkt",
    "Miravia",
@@ -81,62 +83,65 @@
  },
  "us": {
   "featured": [
-   "c86eb97ea30d",
-   "b5fd97ea52a5",
-   "fad39ed49961",
+   "f4116ef0460c",
+   "e8128a7739c9",
    "e29416869af5",
-   "980a9b615eb3",
-   "035c9da063fd",
-   "477b5a8c4550",
-   "a47e5d080687",
-   "c0f53533173a",
+   "83d23d33fd00",
+   "60528d5f6644",
+   "0d3960ef192d",
+   "e627239216dd",
+   "42ee9a98d687",
    "322ad0ed0097",
-   "c12c090d7ba7",
-   "0ea5db8536f9"
+   "3d59b1d6df28",
+   "3c10363afa46",
+   "8a81bd005696"
   ],
   "per_menu": {
    "belleza": [
-    "c12c090d7ba7",
-    "fad39ed49961",
+    "3d59b1d6df28",
     "e29416869af5",
-    "c0f53533173a"
+    "60528d5f6644",
+    "c12c090d7ba7"
+   ],
+   "moda": [
+    "e8128a7739c9",
+    "9cc875c47bff",
+    "6cf164ce0d01",
+    "e07310a46455"
    ],
    "tecnologia": [
+    "e627239216dd",
     "0ea5db8536f9",
     "3d83232899b7",
-    "e627239216dd",
     "54b2611e92c9"
    ],
    "supermercado": [
+    "8b38d62cb8a4",
+    "13284d5ac820",
     "035c9da063fd",
-    "5b2a6950d63a",
-    "5a575b4483b9",
-    "3be1ea380136"
-   ],
-   "moda": [
-    "9cc875c47bff",
-    "6cf164ce0d01",
-    "e07310a46455",
-    "1e466d652a3a"
+    "5b2a6950d63a"
    ]
   },
   "free": [
+   "5db88117b861",
    "5a575b4483b9",
    "f515bfaf34ac",
    "e7660f604817",
    "bc2f51c63142",
-   "b18913243267",
-   "8fecf4975578"
+   "b18913243267"
   ],
   "stores_live": [
    "Amazon",
+   "Bath & Body Works",
    "CVS",
    "Costco",
    "Kohl's",
    "Lowe's",
    "Macy's",
    "Nike",
+   "Old Navy",
    "Sam's Club",
+   "Samsung",
    "Target",
    "Ulta Beauty",
    "Walgreens",
