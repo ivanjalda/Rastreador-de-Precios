@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-21T00:31:39.459999+00:00",
+ "generated": "2026-12-21T10:55:20.824297+00:00",
  "es": {
   "featured": [
-   "fa821b51ad67",
-   "6fad3c92ecb8",
-   "917aacd4d74c",
-   "a82782211dfa",
+   "2af31eb5dc7e",
    "51b6623072b3",
    "f8079f84a9aa",
-   "8a33691070d1",
    "ce3c2afc2aa0",
    "387875b6cb37",
+   "5db26774bb91",
+   "216103453a8d",
+   "9a5d8f04c4d1",
+   "1450a77bcd0a",
    "bc97dbf46ca1",
    "8899411acd6a",
-   "2af31eb5dc7e"
+   "23f9d0a4e88b"
   ],
   "per_menu": {
    "supermercado": [
     "bc97dbf46ca1",
     "43b36c88b368",
-    "43f1e7c022f0",
-    "07c62021a6a3"
+    "07c62021a6a3",
+    "c6d79b4642d1"
    ],
    "tecnologia": [
     "2af31eb5dc7e",
@@ -28,36 +28,35 @@
     "f8079f84a9aa",
     "216103453a8d"
    ],
-   "moda": [
-    "fa821b51ad67",
-    "917aacd4d74c",
-    "a82782211dfa",
-    "9a5d8f04c4d1"
-   ],
-   "belleza": [
-    "6fad3c92ecb8",
-    "ce2af2e02765",
-    "848c0d3a80ab",
-    "4ed92005361e"
-   ],
    "viajes": [
     "387875b6cb37",
+    "6c89a4753eb7",
     "6ec4de79c74c",
-    "3827ed795db9",
-    "b7756cd6e9ad"
+    "3827ed795db9"
+   ],
+   "moda": [
+    "9a5d8f04c4d1",
+    "1450a77bcd0a",
+    "04f2104fe1cc",
+    "a407c4a9ddb4"
+   ],
+   "belleza": [
+    "848c0d3a80ab",
+    "3927b24a7123",
+    "4ed92005361e",
+    "67cb440c7a14"
    ]
   },
   "free": [
+   "da819c29531c",
+   "3de5bd654393",
+   "86bd30a63eb9",
    "d667f65ebbfa",
    "07ef42390049",
-   "359ffb59ebc1",
-   "7af133748701",
-   "a5cb705a3f19",
-   "936ffb93cbcb"
+   "359ffb59ebc1"
   ],
   "stores_live": [
    "Adidas",
-   "Alcampo",
    "AliExpress",
    "Amazon",
    "BuscoUnChollo",
@@ -77,49 +76,51 @@
    "Samsung",
    "Skyscanner",
    "Steam",
-   "Zalando",
-   "eBay"
+   "Zalando"
   ]
  },
  "us": {
   "featured": [
-   "f4116ef0460c",
-   "e8128a7739c9",
-   "e29416869af5",
-   "83d23d33fd00",
-   "60528d5f6644",
-   "0d3960ef192d",
-   "e627239216dd",
-   "42ee9a98d687",
-   "322ad0ed0097",
-   "3d59b1d6df28",
-   "3c10363afa46",
-   "8a81bd005696"
+   "ccbbac73040a",
+   "c37ae24a9021",
+   "804b7649c3c1",
+   "a40de5b8cec1",
+   "4fc0e9957987",
+   "2096ab2dd1b4",
+   "08f91058850e",
+   "04623f4c81a9",
+   "e19300e9419c",
+   "d537cd1956dc",
+   "69e194f98db9",
+   "570f149f07a9"
   ],
   "per_menu": {
-   "belleza": [
-    "3d59b1d6df28",
-    "e29416869af5",
-    "60528d5f6644",
-    "c12c090d7ba7"
-   ],
-   "moda": [
-    "e8128a7739c9",
-    "9cc875c47bff",
-    "6cf164ce0d01",
-    "e07310a46455"
-   ],
    "tecnologia": [
-    "e627239216dd",
-    "0ea5db8536f9",
-    "3d83232899b7",
-    "54b2611e92c9"
+    "69e194f98db9",
+    "570f149f07a9",
+    "a40de5b8cec1",
+    "4fc0e9957987"
    ],
    "supermercado": [
-    "8b38d62cb8a4",
-    "13284d5ac820",
+    "e19300e9419c",
     "035c9da063fd",
-    "5b2a6950d63a"
+    "5782a867f59b",
+    "8b38d62cb8a4"
+   ],
+   "belleza": [
+    "d9eff8176583",
+    "c0f53533173a",
+    "910addd7e654",
+    "8e609dac4697"
+   ],
+   "viajes": [
+    "47e508e7a93f"
+   ],
+   "moda": [
+    "9cc875c47bff",
+    "bb47d0ec3dc5",
+    "9613714a43d3",
+    "85b4a2af617c"
    ]
   },
   "free": [
@@ -132,18 +133,18 @@
   ],
   "stores_live": [
    "Amazon",
-   "Bath & Body Works",
    "CVS",
    "Costco",
+   "Disney Store",
    "Kohl's",
    "Lowe's",
    "Macy's",
-   "Nike",
    "Old Navy",
    "Sam's Club",
    "Samsung",
    "Target",
    "Ulta Beauty",
+   "Victoria's Secret",
    "Walgreens",
    "Walmart",
    "eBay"
