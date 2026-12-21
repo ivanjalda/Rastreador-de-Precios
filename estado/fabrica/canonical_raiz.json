@@ -1,16 +1,17 @@
 {
  "estado": "aviso",
- "resumen": "1 páginas sin enlace canónico en (raíz)",
+ "resumen": "2 páginas sin enlace canónico en (raíz)",
  "acciones": [
   "Añadir <link rel=canonical> con la URL preferida de la página"
  ],
  "muestra": [
+  "404.html",
   "googleca7daaefe3656615.html"
  ],
- "n": 1,
+ "n": 2,
  "segundos": 0.0,
  "rol": "Jefa de SEO",
  "motor": "canonical_raiz",
- "fecha": "2026-12-16",
+ "fecha": "2026-12-21",
  "firma": "— Equipo de Motores · Promozia, Jefa de SEO"
 }

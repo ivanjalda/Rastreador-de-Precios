@@ -1,21 +1,19 @@
 {
  "estado": "aviso",
- "resumen": "6 enlaces internos rotos en es",
+ "resumen": "4 enlaces internos rotos en es",
  "acciones": [
   "Corregir o quitar los enlaces que apuntan a páginas que no existen"
  ],
  "muestra": [
-  "es/rebajas-de-enero/index.html -> '+e(x.url)+'",
-  "es/rebajas-de-enero/index.html -> '+e(x.url)+'",
-  "es/rebajas-de-enero/index.html -> '+e(x.url)+'",
+  "es/rebajas-de-enero/index.html -> ../../aviso-legal/",
   "es/regalos-de-reyes/index.html -> '+e(x.url)+'",
   "es/regalos-de-reyes/index.html -> '+e(x.url)+'",
   "es/regalos-de-reyes/index.html -> '+e(x.url)+'"
  ],
- "n": 6,
+ "n": 4,
  "segundos": 0.0,
  "rol": "Ingeniería Web",
  "motor": "enlaces_rotos_es",
- "fecha": "2026-12-20",
+ "fecha": "2026-12-21",
  "firma": "— Equipo de Motores · Promozia, Ingeniería Web"
 }
